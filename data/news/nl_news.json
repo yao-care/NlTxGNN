@@ -1,17 +1,17 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-11-28T14:59:04.102630+00:00",
-  "count": 17,
+  "fetched_at": "2026-11-28T23:18:33.090807+00:00",
+  "count": 15,
   "news": [
     {
-      "id": "eae8995e297c",
-      "title": "Huisarts ziet meer luchtwegklachten nu coronavirus weer rondgaat - Omroep West",
-      "published": "2026-11-27T05:32:13+00:00",
-      "summary": "Huisarts ziet meer luchtwegklachten nu coronavirus weer rondgaat&nbsp;&nbsp;Omroep WestWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCorona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;De TelegraafAantal coronagevallen neemt toe, ook piek in Brabant&nbsp;&nbsp;Omroep BrabantCorona gaat weer rond: ben ik nog beschermd, ook als ik al jaren geen prik heb gehad?&nbsp;&nbsp;RTL.nl",
+      "id": "529c7adb5f37",
+      "title": "Én corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
+      "published": "2026-11-28T14:28:00+00:00",
+      "summary": "Én corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De GelderlanderCorona wint weer terrein: dit moet je weten&nbsp;&nbsp;Omroep GelderlandWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCoronadeeltjes in riool op hoogste niveau na pandemie, maar ziektebeeld mild&nbsp;&nbsp;NUCorona gaat weer rond: ben ik nog beschermd, ook als ik al jaren geen prik heb gehad?&nbsp;&nbsp;RTL.nl",
       "sources": [
         {
-          "name": "Omroep West",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkFodnpKLXk1RkdadkxuOUIwczhHeEFCMVVTLXpVOHUwS1EtME1oeE5xTkduRUd1d2tZU2Q4TlgwcG1rckVFamVjVm1HeHpNcE16SkVfM09kbzg4b1NaRnpzczEwdkJKdG9EdEVLNEhmU3g1YU4wVFFGMWlwTXpWSjgzVUlaRm9ZY0ZQZ3gxVnRLWjZxQUdBMHdmeUZhZHFMSzFjQUV3?oc=5"
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWRDanNuOWJueG5uWEhaTG1ueGJjcGxXMUdkTUEweGl0WnFWT25yZWtfVjl1ektjWXBLVWFSbnFaNnNIcEN5dGlQSUI3dlE3WDl1d2VoeWhIUEJLaVNjejd6QzdmQTl6a2VLazZGZWZTYUh3eGI3cDRROWNjcDd1U2VUaXlnUnFjYnoxMFdTb2JvSmtRWWtvWXVCSmJRNkRaaDZsbHNxQVEyaHZqaDFzUjJBeUdwUQ?oc=5"
         }
       ]
     },
@@ -36,18 +36,6 @@
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTByRnowNDJEcXYtWmZVMWdoNHBhdlk3U2ZmY1JqcTRBRUxwWVk1aE9CSUhDcVN0QTVjczB2ZVJyak5lbEh1UXBHcm1OUmtBaC1XeFJ4dzh5MWtrU3hUdHRnelE4OWZab2d1X2ZEYVlBNzEtdWlQeHlzbjhnb3ZWYUp4Nm9IQ19TampBb2lnd05SMUFrZWVpTGRhQWUyZG9SSnVpNDQyZTZ6YTl6WGFpVUl2LXhzVFBPMG1UdTFtM3pJS0pHQUFveg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e96357e9c57b",
-      "title": "'Ouders hebben recht om zelf te beslissen over vaccinatie van hun kind' - NU",
-      "published": "2026-11-24T10:41:47+00:00",
-      "summary": "'Ouders hebben recht om zelf te beslissen over vaccinatie van hun kind'&nbsp;&nbsp;NUStaatssecretaris Van Ooijen: twee prikken tegen het zeer besmettelijke humaan papillomavirus is genoeg voor mensen boven 15 jaar&nbsp;&nbsp;DVHNHPV-prik voorkomt bijna 12.800 kankerdiagnoses, maar kwam voor Wendy (41) te laat: ’Ik moest afscheid nemen van mijn kinderwens’&nbsp;&nbsp;Noordhollands DagbladGoed nieuws! Nieuwe HPV-prik zorgt dat veel minder mensen kanker krijgen&nbsp;&nbsp;JeugdjournaalWat houdt het",
-      "sources": [
-        {
-          "name": "NU",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Q4UkhObllOaVBSRHlRVENySmtrc0l4ZkxtS0pVSWJMaWp1cXJCQUZCVnJPSmppYnkzVEtRd3ZkR3h3TXJYdmFzSDNFTnhCUVgyTkhYQnAyeXFjb3NWdjItYy0wVjZ5dHp2UFRlM3NTbEozOGxaTjdTTjNPaC1DdkxNbzJ4UTZFZDFRVEgwRG41MjJ4SWE1MFdmV0VPUFJhbVpDcUpYOGM3dGxtWEtZUw?oc=5"
         }
       ]
     },
@@ -91,23 +79,11 @@
       "id": "b8d0b5e556cf",
       "title": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames - De Gelderlander",
       "published": "2026-11-27T05:30:00+00:00",
-      "summary": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De Gelderlander",
+      "summary": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De Gelderlander'Griepgolf nog niet voorbij, maar lijkt op zijn retour'&nbsp;&nbsp;Leeuwarder CourantGriep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan&nbsp;&nbsp;De TelegraafGriepseizoen lijkt weken eerder te beginnen: nu al oplopende cijfers bij RIVM&nbsp;&nbsp;De GelderlanderGriep of verkouden: deze huisarts weet wat je wél en juist niet moet doen&",
       "sources": [
         {
           "name": "De Gelderlander",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjlHbWk4aEtHcHpNbmtTMVdhOTNzQWRiMWZydksyRENYd2hWU2VGeXpEbHRSZjVUMHJvUXJxaUpnTlVjUG1BZVM3dmdEOFVRNV9iMWdZTHVER0lVZUV5WjUzcnl4ZkRrNm01bjh1S3h1MlZSdHJ6c3JpMFp5cEdFemJFanQ5azEwaUtWWXdnWnN2VDVONDRWTXAwaFZjN2tEVzZlelh4X0ZkMnNoMXdIN0tkQ01LTVByMVVZbEJjeTJ5ZV9kNkV5cDJn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b6058ea7ff3b",
-      "title": "Griep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan - De Telegraaf",
-      "published": "2026-11-26T09:25:00+00:00",
-      "summary": "Griep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan&nbsp;&nbsp;De TelegraafMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSll2My1lamlCcjI1VGhrRWxLYk8tY0xidGh1ZXdzWnFNMFFMSnhDNE9pWGoybHNmY3BTLTliYlhtaUZuSlBtSXBJT3BqTURCaVl1UmRtNDV5TW8tdE1nOVJ0N3AzX2txRVlaSDJXLU00eFlPZ05CeFFrWlRGUS1RcEplYmF4MmJ0ZVdqaHRaQk9TYnZlbGxOWlp1OHY2LVhFbmo4NE5DTURHdlpsbWRONllqRG10WlJBb0k0VVVMdUFYUkFjaXlYeWVYcW00MENsUTVpRi1yejlNY3lVWk5mLVNMZnpMemFRdUZIOTBaTkJPdw?oc=5"
         }
       ]
     },
@@ -148,14 +124,14 @@
       ]
     },
     {
-      "id": "2a8083fe9e39",
-      "title": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje” - Nieuwsblad",
-      "published": "2026-11-26T12:24:00+00:00",
-      "summary": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”&nbsp;&nbsp;NieuwsbladBelgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld&nbsp;&nbsp;RTL.nlIs stoppen met de pil gezonder? En heeft lichaam na jarenlang gebruik nood aan hormonale 'reset'?&nbsp;&nbsp;VRT17-jarig meisje krijgt trombose door anticonceptiepil Diane 35: gynaecologe legt uit wanneer je risico loopt&nbsp;&nbsp;HLNArts veroordeeld na voorschrift anticonc",
+      "id": "78984b8b463b",
+      "title": "Belgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld - RTL.nl",
+      "published": "2026-11-27T13:54:16+00:00",
+      "summary": "Belgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld&nbsp;&nbsp;RTL.nlIs stoppen met de pil gezonder? En heeft lichaam na jarenlang gebruik nood aan hormonale 'reset'?&nbsp;&nbsp;VRT17-jarig meisje krijgt trombose door anticonceptiepil Diane 35: gynaecologe legt uit wanneer je risico loopt&nbsp;&nbsp;HLNNa veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”&nbsp;&nbsp;NieuwsbladArts veroordeeld na voorschrift anticonc",
       "sources": [
         {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRG5DaFhZcEwweGFrSzIyQmM5U1pLR2RsUHQ2a096amtKeDgtcWlkQlBEQUczLUtVLXhaOWwyQXpRbm1udXN0dEhlc2RIYUhXeXVqUXBPblZ6RUhSajVIeVVHM2lyQ1d6dVMyZmVyV2MxMFRBd0x4ZGtJTV90Mjd6LXhmcmZDWUR0QkN0cFkweEdQV3JTdlpYeWgtSjVvdkRBM3VvSEZ2VDJJVVZZVkkwZUZMNEEtamVjNV9wdzJyMkFUZ01iM1ZubmJkWl90Tzh0TllJZzB0THVmeF9yY1ZnNDBHcw?oc=5"
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenhNLXlDZWFLYTZTbk8xRnVFbzBPSDRhLWZBVlB3MHRsdmhjbWttSDVUMEVWZzVMdGxxZ0poMjVMdUg4MHZUdkN2MGhFVFBFVG9xLThXenR6YjVIa0FfNVRqUFhmZUhtY0xBd3oySW0wVEVDNHpkMWJhanJQWjZCM2U1MnFzcktVcGoyTzRoTEFGc1VkT3RrVTBiR0dfZkVjQjlqbXBtUjQzLXQ3NW1KbkRhZGtvbzRYalE?oc=5"
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Paclitaxel. 2 voorspelde indicaties."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Nieuws over Paclitaxel
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Paclitaxel?">
-<strong>Paclitaxel</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Paclitaxel</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,21 @@ Deze pagina combineert de door AI voorspelde indicaties voor Paclitaxel met het 
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (15)
 
 ### [Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
 
 2026-11-27 <span class="news-indication-tag">borstkanker</span>
 
 Bron: [NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
+
+---
+
+### [Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5)
+
+2026-11-27 <span class="news-indication-tag">borstkanker</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5)
 
 ---
 

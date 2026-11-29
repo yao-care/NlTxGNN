@@ -1,25 +1,25 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-11-29T05:28:11.049283+00:00",
-  "count": 16,
+  "fetched_at": "2026-11-29T14:59:26.176007+00:00",
+  "count": 12,
   "news": [
     {
-      "id": "b180d7cd403f",
-      "title": "Coronavirus neemt toe in Nederland - Westlanders.nu",
-      "published": "2026-11-28T18:56:24+00:00",
-      "summary": "Coronavirus neemt toe in Nederland&nbsp;&nbsp;Westlanders.nuCorona wint weer terrein: dit moet je weten&nbsp;&nbsp;Omroep GelderlandWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCoronadeeltjes in riool op hoogste niveau na pandemie, maar ziektebeeld mild&nbsp;&nbsp;NUAantal nieuwe besmettingen met corona voor eerst sinds juli boven 6000. Hoge landelijke cijfers in het weekend&nbsp;&nbsp;DVHN",
+      "id": "7650410ffad4",
+      "title": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld? - Duurzaamnieuws",
+      "published": "2026-11-24T17:40:24+00:00",
+      "summary": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?&nbsp;&nbsp;DuurzaamnieuwsIn Beeld: Miljoenen missen mazelenprik&nbsp;&nbsp;DVHNAan mazelen gerelateerde sterfgevallen in Pennsylvania stijgen tot negen&nbsp;&nbsp;MarketScreener Nederland",
       "sources": [
         {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oRlZpT0JGcl9NSXFrOXpfcGVPVzdkdkdPMUNvbXZBaWtnWm9kak1FOEpPUGgyLTgwaVZhLTBsWmN6bFVDc09rZThmUEZSUnlPX04zU1pyYnJxdUVoQ3R1WWVtc1lSRmhDYS1QVFNDUU8?oc=5"
+          "name": "Duurzaamnieuws",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUk83dTBnMXRWdkoweXkwWjhEMEVDR0Q0VkVKWnFFeXJUbmZSWEhENUc4dnAyMjBFVzhTR0hfMGN4NWN2RkU0emMxNFdjdS1XMjBfdXJHa2w3VjlMN3EtQjFLRk5vLUF3c05ub090cUpWM3VyN1R0WGxHWVNsTXVJM25oT1dJOUQ5NElPZmg4LU9jWlFXQlBqY0g4Q2RxUzRlYTBiNVJTV1BGZGcxcFg2NTRacnQyZFlSRXptbTF4U1Z2cTljZTZSZWttajBxWkU4UDRfSXd1eU5vRXc?oc=5"
         }
       ]
     },
     {
-      "id": "529c7adb5f37",
-      "title": "Én corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-      "published": "2026-11-28T14:28:00+00:00",
-      "summary": "Én corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
+      "id": "7c294778e7e9",
+      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
+      "published": "2026-11-29T14:14:46+00:00",
+      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
       "sources": [
         {
           "name": "De Gelderlander",
@@ -28,26 +28,50 @@
       ]
     },
     {
-      "id": "e42bf5b9814f",
-      "title": "Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "published": "2026-11-27T21:42:45+00:00",
-      "summary": "Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "498a381e74cf",
+      "title": "Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje? - RTV Drenthe",
+      "published": "2026-11-29T10:01:31+00:00",
+      "summary": "Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje?&nbsp;&nbsp;RTV Drenthe",
       "sources": [
         {
-          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5"
+          "name": "RTV Drenthe",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29ISk5UTkpMcUhqcUhrSnB1ZmItVWRvQ0lTSUJVRjRPcUpaOEdOWjJiRkgzR01MZnBLVUR1SWFiOGJnVGxYRmdrakI3dG04M19MYmpTNjBSRGpOY1hHTDZqS0RIWXh4YUN6T3lOakVIX3hSNEVQRURva2FLZXEyS3ZJa0k2Q280X1F5S1BYNEpsY1hZWEx0T1J3VlQxOEJFZjVpajNDenNISmc?oc=5"
         }
       ]
     },
     {
-      "id": "0774a098db79",
-      "title": "Hoe een lichtflits straks een pijnlijke stroomschok bij hartritmestoornissen kan vervangen - AD.nl",
-      "published": "2026-11-27T13:00:00+00:00",
-      "summary": "Hoe een lichtflits straks een pijnlijke stroomschok bij hartritmestoornissen kan vervangen&nbsp;&nbsp;AD.nl",
+      "id": "b180d7cd403f",
+      "title": "Coronavirus neemt toe in Nederland - Westlanders.nu",
+      "published": "2026-11-28T18:56:24+00:00",
+      "summary": "Coronavirus neemt toe in Nederland&nbsp;&nbsp;Westlanders.nuCorona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;De TelegraafWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCoronadeeltjes in riool op hoogste niveau na pandemie, maar ziektebeeld mild&nbsp;&nbsp;NUHuisarts ziet meer luchtwegklachten nu coronavirus weer rondgaat&nbsp;&nbsp;Omroep West",
+      "sources": [
+        {
+          "name": "Westlanders.nu",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oRlZpT0JGcl9NSXFrOXpfcGVPVzdkdkdPMUNvbXZBaWtnWm9kak1FOEpPUGgyLTgwaVZhLTBsWmN6bFVDc09rZThmUEZSUnlPX04zU1pyYnJxdUVoQ3R1WWVtc1lSRmhDYS1QVFNDUU8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d4922d6728de",
+      "title": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker - AD.nl",
+      "published": "2026-11-27T20:10:00+00:00",
+      "summary": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
           "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTByRnowNDJEcXYtWmZVMWdoNHBhdlk3U2ZmY1JqcTRBRUxwWVk1aE9CSUhDcVN0QTVjczB2ZVJyak5lbEh1UXBHcm1OUmtBaC1XeFJ4dzh5MWtrU3hUdHRnelE4OWZab2d1X2ZEYVlBNzEtdWlQeHlzbjhnb3ZWYUp4Nm9IQ19TampBb2lnd05SMUFrZWVpTGRhQWUyZG9SSnVpNDQyZTZ6YTl6WGFpVUl2LXhzVFBPMG1UdTFtM3pJS0pHQUFveg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ea2596630cd8",
+      "title": "Vergoed de koppelbare sensor, want diabetes wacht niet - Petities.nl",
+      "published": "2026-11-23T19:47:51+00:00",
+      "summary": "Vergoed de koppelbare sensor, want diabetes wacht niet&nbsp;&nbsp;Petities.nl",
+      "sources": [
+        {
+          "name": "Petities.nl",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXlUczJIelhKYzZDa2RhdTRabEY4Zk5RMDg4M2YwazN6RGRMcWl4TUQ3UXkyQXBocUFKd3ZZNEpkc3dDQlR5YUpvZ0luSHVQVEVSa0VnZi1WT0YzZzAxaThxRUtuNGs2VUtuVWRRMXFNajk1S3ZaZ21nVmVHbXA0MzFfb05WR1RGTkE?oc=5"
         }
       ]
     },
@@ -67,71 +91,11 @@
       "id": "b8d0b5e556cf",
       "title": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames - De Gelderlander",
       "published": "2026-11-27T05:30:00+00:00",
-      "summary": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De Gelderlander",
+      "summary": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De Gelderlander'Griepgolf nog niet voorbij, maar lijkt op zijn retour'&nbsp;&nbsp;Leeuwarder CourantGriep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan&nbsp;&nbsp;De TelegraafGriepseizoen lijkt weken eerder te beginnen: nu al oplopende cijfers bij RIVM&nbsp;&nbsp;De GelderlanderGriep of verkouden: deze huisarts weet wat je wél en juist niet moet doen&",
       "sources": [
         {
           "name": "De Gelderlander",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjlHbWk4aEtHcHpNbmtTMVdhOTNzQWRiMWZydksyRENYd2hWU2VGeXpEbHRSZjVUMHJvUXJxaUpnTlVjUG1BZVM3dmdEOFVRNV9iMWdZTHVER0lVZUV5WjUzcnl4ZkRrNm01bjh1S3h1MlZSdHJ6c3JpMFp5cEdFemJFanQ5azEwaUtWWXdnWnN2VDVONDRWTXAwaFZjN2tEVzZlelh4X0ZkMnNoMXdIN0tkQ01LTVByMVVZbEJjeTJ5ZV9kNkV5cDJn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b6058ea7ff3b",
-      "title": "Griep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan - De Telegraaf",
-      "published": "2026-11-26T09:25:00+00:00",
-      "summary": "Griep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan&nbsp;&nbsp;De TelegraafMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSll2My1lamlCcjI1VGhrRWxLYk8tY0xidGh1ZXdzWnFNMFFMSnhDNE9pWGoybHNmY3BTLTliYlhtaUZuSlBtSXBJT3BqTURCaVl1UmRtNDV5TW8tdE1nOVJ0N3AzX2txRVlaSDJXLU00eFlPZ05CeFFrWlRGUS1RcEplYmF4MmJ0ZVdqaHRaQk9TYnZlbGxOWlp1OHY2LVhFbmo4NE5DTURHdlpsbWRONllqRG10WlJBb0k0VVVMdUFYUkFjaXlYeWVYcW00MENsUTVpRi1yejlNY3lVWk5mLVNMZnpMemFRdUZIOTBaTkJPdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7650410ffad4",
-      "title": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld? - Duurzaamnieuws",
-      "published": "2026-11-24T17:40:24+00:00",
-      "summary": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?&nbsp;&nbsp;DuurzaamnieuwsIn Beeld: Miljoenen missen mazelenprik&nbsp;&nbsp;DVHNAan mazelen gerelateerde sterfgevallen in Pennsylvania stijgen tot negen&nbsp;&nbsp;MarketScreener Nederland",
-      "sources": [
-        {
-          "name": "Duurzaamnieuws",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUk83dTBnMXRWdkoweXkwWjhEMEVDR0Q0VkVKWnFFeXJUbmZSWEhENUc4dnAyMjBFVzhTR0hfMGN4NWN2RkU0emMxNFdjdS1XMjBfdXJHa2w3VjlMN3EtQjFLRk5vLUF3c05ub090cUpWM3VyN1R0WGxHWVNsTXVJM25oT1dJOUQ5NElPZmg4LU9jWlFXQlBqY0g4Q2RxUzRlYTBiNVJTV1BGZGcxcFg2NTRacnQyZFlSRXptbTF4U1Z2cTljZTZSZWttajBxWkU4UDRfSXd1eU5vRXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4d80834220c3",
-      "title": "Nu in Afrika, straks in Europa? Nieuwe malariamug rukt op naar de stad - NOS",
-      "published": "2026-11-25T21:29:33+00:00",
-      "summary": "Nu in Afrika, straks in Europa? Nieuwe malariamug rukt op naar de stad&nbsp;&nbsp;NOSZorgen om nieuwe mug die ziekte verspreidt in Afrika&nbsp;&nbsp;JeugdjournaalAziatische malariamug rukt op in Afrikaanse steden&nbsp;&nbsp;Actueel365",
-      "sources": [
-        {
-          "name": "NOS",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2dEN2l4cHh1NzdSU0g3WUtGdHloaFBmeFlXQmFMV2dlTXA5U1ppVHdtTjJhTkpsSm8teU1Dd2hqUkxjNlRZdDV6TkFpOXF0UFNocUV0T3FxenI4WW1BRkRlZjQzRlNPMElzdHV2T0g0d1VQTENrSkoxVzV1cDZuLV9rdE14dzVILXJRYTNUVlVkMXRWY2ZSR3FBemFNcDhD?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "853c81ad9de7",
-      "title": "Thanksgiving-lunch valt slecht: 15 medewerkers kliniek VS naar ziekenhuis - RTL.nl",
-      "published": "2026-11-27T18:04:40+00:00",
-      "summary": "Thanksgiving-lunch valt slecht: 15 medewerkers kliniek VS naar ziekenhuis&nbsp;&nbsp;RTL.nl",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbS1OdjdOQjR6NWI5YVRXMUo4a0FOVHZBbUpWWXBabGhFRE5Bd2U2cWxZdkFQVWJsdjVveTAyY0ZDdjVUTHB4aW1yMDUtMDVsaDZMczVvSUJ4OUpwNzgxX2FVUzVsOTI3Qmx6d0ZRT21weDQzOHlUUWtpVExpZDhkemxkQVlGUlViM05nWTV2Vk5tQ1RHcVV5eUxFb25oTUg4cnhMOQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "78984b8b463b",
-      "title": "Belgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld - RTL.nl",
-      "published": "2026-11-27T13:54:16+00:00",
-      "summary": "Belgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld&nbsp;&nbsp;RTL.nlIs stoppen met de pil gezonder? En heeft lichaam na jarenlang gebruik nood aan hormonale 'reset'?&nbsp;&nbsp;VRT17-jarig meisje krijgt trombose door anticonceptiepil Diane 35: gynaecologe legt uit wanneer je risico loopt&nbsp;&nbsp;HLNNa veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”&nbsp;&nbsp;NieuwsbladArts veroordeeld na voorschrift anticonc",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenhNLXlDZWFLYTZTbk8xRnVFbzBPSDRhLWZBVlB3MHRsdmhjbWttSDVUMEVWZzVMdGxxZ0poMjVMdUg4MHZUdkN2MGhFVFBFVG9xLThXenR6YjVIa0FfNVRqUFhmZUhtY0xBd3oySW0wVEVDNHpkMWJhanJQWjZCM2U1MnFzcktVcGoyTzRoTEFGc1VkT3RrVTBiR0dfZkVjQjlqbXBtUjQzLXQ3NW1KbkRhZGtvbzRYalE?oc=5"
         }
       ]
     },
@@ -160,14 +124,14 @@
       ]
     },
     {
-      "id": "ea2596630cd8",
-      "title": "Vergoed de koppelbare sensor, want diabetes wacht niet - Petities.nl",
-      "published": "2026-11-23T19:47:51+00:00",
-      "summary": "Vergoed de koppelbare sensor, want diabetes wacht niet&nbsp;&nbsp;Petities.nl",
+      "id": "85e35f2d6599",
+      "title": "Kankers bij mannen: merk je deze ongewone veranderingen? Praat met je arts - Knack",
+      "published": "2026-11-24T15:36:44+00:00",
+      "summary": "Kankers bij mannen: merk je deze ongewone veranderingen? Praat met je arts&nbsp;&nbsp;Knack",
       "sources": [
         {
-          "name": "Petities.nl",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXlUczJIelhKYzZDa2RhdTRabEY4Zk5RMDg4M2YwazN6RGRMcWl4TUQ3UXkyQXBocUFKd3ZZNEpkc3dDQlR5YUpvZ0luSHVQVEVSa0VnZi1WT0YzZzAxaThxRUtuNGs2VUtuVWRRMXFNajk1S3ZaZ21nVmVHbXA0MzFfb05WR1RGTkE?oc=5"
+          "name": "Knack",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFh1N3FoU3FjbnlJVE1KUE9GRU1KQnV0c2xacjI0aHk4SzBId3pia3M3bWdNV3BWcXh3WkN4bVRvNi1NMFh2N1k4Nkh5ck9FTFRMSTlyR3JHWEhTOUJyWl82Q2l3dGxTaHVENU9zQUN1YWhtWXVRZjc0VmVhelRsa2ZSdEJwcmNodm1RTmtZNDNPY1RWT2tBOTcyZ3ZVd2JaTTlsYW93U2Q0R2dhWnp3VTV3?oc=5"
         }
       ]
     },
@@ -180,18 +144,6 @@
         {
           "name": "VRT",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0xFLVhDVmNaQm9fd29DZmxqX1V4TEFvWVVqSHdScjcybUZDTlI0ODN5Vm9xTDZxMXdaeWx4UDVIemtiVEwzeVcxblF1ay0tcVliQlBKYzhDM0pFeHBqQkVRMVF3OHNTMUhCMER5WFQ5RnNhcERlOWJadHY5emlhZ1FFSkd4RjhWWlFJdEZNTVExS3NSME1ibk54RFBHSHJ0NEdNc19UMA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "85e35f2d6599",
-      "title": "Kankers bij mannen: merk je deze ongewone veranderingen? Praat met je arts - Knack",
-      "published": "2026-11-24T15:36:44+00:00",
-      "summary": "Kankers bij mannen: merk je deze ongewone veranderingen? Praat met je arts&nbsp;&nbsp;Knack",
-      "sources": [
-        {
-          "name": "Knack",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFh1N3FoU3FjbnlJVE1KUE9GRU1KQnV0c2xacjI0aHk4SzBId3pia3M3bWdNV3BWcXh3WkN4bVRvNi1NMFh2N1k4Nkh5ck9FTFRMSTlyR3JHWEhTOUJyWl82Q2l3dGxTaHVENU9zQUN1YWhtWXVRZjc0VmVhelRsa2ZSdEJwcmNodm1RTmtZNDNPY1RWT2tBOTcyZ3ZVd2JaTTlsYW93U2Q0R2dhWnp3VTV3?oc=5"
         }
       ]
     }

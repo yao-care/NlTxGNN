@@ -1,26 +1,13 @@
 {
-  "last_updated": "2026-11-29T05:28:11.151257+00:00",
-  "total_count": 30,
-  "matched_count": 15,
+  "last_updated": "2026-11-29T14:59:26.373556+00:00",
+  "total_count": 27,
+  "matched_count": 17,
   "news": [
     {
-      "id": "b180d7cd403f",
-      "title": "Coronavirus neemt toe in Nederland",
-      "published": "2026-11-28T18:56:24+00:00",
-      "summary": "Coronavirus neemt toe in Nederland&nbsp;&nbsp;Westlanders.nuCorona wint weer terrein: dit moet je weten&nbsp;&nbsp;Omroep GelderlandWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCoronadeeltjes in riool op hoogste niveau na pandemie, maar ziektebeeld mild&nbsp;&nbsp;NUAantal nieuwe besmettingen met corona voor eerst sinds juli boven 6000. Hoge landelijke cijfers in het weekend&nbsp;&nbsp;DVHN",
-      "sources": [
-        {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oRlZpT0JGcl9NSXFrOXpfcGVPVzdkdkdPMUNvbXZBaWtnWm9kak1FOEpPUGgyLTgwaVZhLTBsWmN6bFVDc09rZThmUEZSUnlPX04zU1pyYnJxdUVoQ3R1WWVtc1lSRmhDYS1QVFNDUU8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "529c7adb5f37",
-      "title": "Én corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-      "published": "2026-11-28T14:28:00+00:00",
-      "summary": "Én corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
+      "id": "7c294778e7e9",
+      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
+      "published": "2026-11-29T14:14:46+00:00",
+      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
       "sources": [
         {
           "name": "De Gelderlander",
@@ -30,14 +17,53 @@
       "matched_keywords": []
     },
     {
-      "id": "e42bf5b9814f",
-      "title": "Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "published": "2026-11-27T21:42:45+00:00",
-      "summary": "Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "498a381e74cf",
+      "title": "Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje? - RTV Drenthe",
+      "published": "2026-11-29T10:01:31+00:00",
+      "summary": "Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje?&nbsp;&nbsp;RTV Drenthe",
       "sources": [
         {
-          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5"
+          "name": "RTV Drenthe",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29ISk5UTkpMcUhqcUhrSnB1ZmItVWRvQ0lTSUJVRjRPcUpaOEdOWjJiRkgzR01MZnBLVUR1SWFiOGJnVGxYRmdrakI3dG04M19MYmpTNjBSRGpOY1hHTDZqS0RIWXh4YUN6T3lOakVIX3hSNEVQRURva2FLZXEyS3ZJa0k2Q280X1F5S1BYNEpsY1hZWEx0T1J3VlQxOEJFZjVpajNDenNISmc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "verkoudheid",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b180d7cd403f",
+      "title": "Coronavirus neemt toe in Nederland",
+      "published": "2026-11-28T18:56:24+00:00",
+      "summary": "Coronavirus neemt toe in Nederland&nbsp;&nbsp;Westlanders.nuCorona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;De TelegraafWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCoronadeeltjes in riool op hoogste niveau na pandemie, maar ziektebeeld mild&nbsp;&nbsp;NUHuisarts ziet meer luchtwegklachten nu coronavirus weer rondgaat&nbsp;&nbsp;Omroep West",
+      "sources": [
+        {
+          "name": "Westlanders.nu",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oRlZpT0JGcl9NSXFrOXpfcGVPVzdkdkdPMUNvbXZBaWtnWm9kak1FOEpPUGgyLTgwaVZhLTBsWmN6bFVDc09rZThmUEZSUnlPX04zU1pyYnJxdUVoQ3R1WWVtc1lSRmhDYS1QVFNDUU8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d4922d6728de",
+      "title": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker",
+      "published": "2026-11-27T20:10:00+00:00",
+      "summary": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5"
         }
       ],
       "matched_keywords": [
@@ -61,19 +87,6 @@
       ]
     },
     {
-      "id": "853c81ad9de7",
-      "title": "Thanksgiving-lunch valt slecht: 15 medewerkers kliniek VS naar ziekenhuis",
-      "published": "2026-11-27T18:04:40+00:00",
-      "summary": "Thanksgiving-lunch valt slecht: 15 medewerkers kliniek VS naar ziekenhuis&nbsp;&nbsp;RTL.nl",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbS1OdjdOQjR6NWI5YVRXMUo4a0FOVHZBbUpWWXBabGhFRE5Bd2U2cWxZdkFQVWJsdjVveTAyY0ZDdjVUTHB4aW1yMDUtMDVsaDZMczVvSUJ4OUpwNzgxX2FVUzVsOTI3Qmx6d0ZRT21weDQzOHlUUWtpVExpZDhkemxkQVlGUlViM05nWTV2Vk5tQ1RHcVV5eUxFb25oTUg4cnhMOQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "1aa16b9db700",
       "title": "Code geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\"",
       "published": "2026-11-27T14:51:56+00:00",
@@ -87,53 +100,14 @@
       "matched_keywords": []
     },
     {
-      "id": "78984b8b463b",
-      "title": "Belgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld",
-      "published": "2026-11-27T13:54:16+00:00",
-      "summary": "Belgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld&nbsp;&nbsp;RTL.nlIs stoppen met de pil gezonder? En heeft lichaam na jarenlang gebruik nood aan hormonale 'reset'?&nbsp;&nbsp;VRT17-jarig meisje krijgt trombose door anticonceptiepil Diane 35: gynaecologe legt uit wanneer je risico loopt&nbsp;&nbsp;HLNNa veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”&nbsp;&nbsp;NieuwsbladArts veroordeeld na voorschrift anticonc",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenhNLXlDZWFLYTZTbk8xRnVFbzBPSDRhLWZBVlB3MHRsdmhjbWttSDVUMEVWZzVMdGxxZ0poMjVMdUg4MHZUdkN2MGhFVFBFVG9xLThXenR6YjVIa0FfNVRqUFhmZUhtY0xBd3oySW0wVEVDNHpkMWJhanJQWjZCM2U1MnFzcktVcGoyTzRoTEFGc1VkT3RrVTBiR0dfZkVjQjlqbXBtUjQzLXQ3NW1KbkRhZGtvbzRYalE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0774a098db79",
-      "title": "Hoe een lichtflits straks een pijnlijke stroomschok bij hartritmestoornissen kan vervangen",
-      "published": "2026-11-27T13:00:00+00:00",
-      "summary": "Hoe een lichtflits straks een pijnlijke stroomschok bij hartritmestoornissen kan vervangen&nbsp;&nbsp;AD.nl",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTByRnowNDJEcXYtWmZVMWdoNHBhdlk3U2ZmY1JqcTRBRUxwWVk1aE9CSUhDcVN0QTVjczB2ZVJyak5lbEh1UXBHcm1OUmtBaC1XeFJ4dzh5MWtrU3hUdHRnelE4OWZab2d1X2ZEYVlBNzEtdWlQeHlzbjhnb3ZWYUp4Nm9IQ19TampBb2lnd05SMUFrZWVpTGRhQWUyZG9SSnVpNDQyZTZ6YTl6WGFpVUl2LXhzVFBPMG1UdTFtM3pJS0pHQUFveg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "b8d0b5e556cf",
       "title": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames - De Gelderlander",
       "published": "2026-11-27T05:30:00+00:00",
-      "summary": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De Gelderlander",
+      "summary": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De Gelderlander'Griepgolf nog niet voorbij, maar lijkt op zijn retour'&nbsp;&nbsp;Leeuwarder CourantGriep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan&nbsp;&nbsp;De TelegraafGriepseizoen lijkt weken eerder te beginnen: nu al oplopende cijfers bij RIVM&nbsp;&nbsp;De GelderlanderGriep of verkouden: deze huisarts weet wat je wél en juist niet moet doen&",
       "sources": [
         {
           "name": "De Gelderlander",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjlHbWk4aEtHcHpNbmtTMVdhOTNzQWRiMWZydksyRENYd2hWU2VGeXpEbHRSZjVUMHJvUXJxaUpnTlVjUG1BZVM3dmdEOFVRNV9iMWdZTHVER0lVZUV5WjUzcnl4ZkRrNm01bjh1S3h1MlZSdHJ6c3JpMFp5cEdFemJFanQ5azEwaUtWWXdnWnN2VDVONDRWTXAwaFZjN2tEVzZlelh4X0ZkMnNoMXdIN0tkQ01LTVByMVVZbEJjeTJ5ZV9kNkV5cDJn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b6058ea7ff3b",
-      "title": "Griep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan - De Telegraaf",
-      "published": "2026-11-26T09:25:00+00:00",
-      "summary": "Griep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan&nbsp;&nbsp;De TelegraafMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSll2My1lamlCcjI1VGhrRWxLYk8tY0xidGh1ZXdzWnFNMFFMSnhDNE9pWGoybHNmY3BTLTliYlhtaUZuSlBtSXBJT3BqTURCaVl1UmRtNDV5TW8tdE1nOVJ0N3AzX2txRVlaSDJXLU00eFlPZ05CeFFrWlRGUS1RcEplYmF4MmJ0ZVdqaHRaQk9TYnZlbGxOWlp1OHY2LVhFbmo4NE5DTURHdlpsbWRONllqRG10WlJBb0k0VVVMdUFYUkFjaXlYeWVYcW00MENsUTVpRi1yejlNY3lVWk5mLVNMZnpMemFRdUZIOTBaTkJPdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -147,19 +121,6 @@
         {
           "name": "De Gelderlander",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhDemp3ZVhuR1dtZUkyRnFHUy1tVmc1ejY0SkltbXFVYmdDUFlQWnRkQVpubDJHTFdBY1Z4aEpqcEprTGY1bWU1TWs5ci1BVDZIYkF2b2lRYkpJbTZ4Mzl1ZzN1QWJqMUxWdWMxMHhWYjZjV1NIaG5TZjdpbW12REszVVZwbDB3dTF3QlRSX0FzQjIycWoxQlVGdXRsUE1ILWtjcUVBSkFKUm5VTkN2WmtUbjV5cmdaVXNZUks5VUhoMVRkVVJMYk5FQ1huemhpNjBNOFk5dnhCZVNQcFh0TC1IMlJfNFpoSGRjSg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4d80834220c3",
-      "title": "Nu in Afrika, straks in Europa? Nieuwe malariamug rukt op naar de stad",
-      "published": "2026-11-25T21:29:33+00:00",
-      "summary": "Nu in Afrika, straks in Europa? Nieuwe malariamug rukt op naar de stad&nbsp;&nbsp;NOSZorgen om nieuwe mug die ziekte verspreidt in Afrika&nbsp;&nbsp;JeugdjournaalAziatische malariamug rukt op in Afrikaanse steden&nbsp;&nbsp;Actueel365",
-      "sources": [
-        {
-          "name": "NOS",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2dEN2l4cHh1NzdSU0g3WUtGdHloaFBmeFlXQmFMV2dlTXA5U1ppVHdtTjJhTkpsSm8teU1Dd2hqUkxjNlRZdDV6TkFpOXF0UFNocUV0T3FxenI4WW1BRkRlZjQzRlNPMElzdHV2T0g0d1VQTENrSkoxVzV1cDZuLV9rdE14dzVILXJRYTNUVlVkMXRWY2ZSR3FBemFNcDhD?oc=5"
         }
       ],
       "matched_keywords": []
@@ -228,6 +189,37 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "e42bf5b9814f",
+      "title": "Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "published": "2026-11-27T21:42:45+00:00",
+      "summary": "Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "paclitaxel",
+              "name": "Paclitaxel",
+              "url": "/drugs/paclitaxel/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "e96357e9c57b",

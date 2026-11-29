@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-11-29T14:59:26.373556+00:00",
-  "total_count": 27,
+  "last_updated": "2026-11-29T23:39:46.724342+00:00",
+  "total_count": 25,
   "matched_count": 17,
   "news": [
     {
-      "id": "7c294778e7e9",
+      "id": "1b3711d767ab",
       "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
       "published": "2026-11-29T14:14:46+00:00",
       "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
       "sources": [
         {
           "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWRDanNuOWJueG5uWEhaTG1ueGJjcGxXMUdkTUEweGl0WnFWT25yZWtfVjl1ektjWXBLVWFSbnFaNnNIcEN5dGlQSUI3dlE3WDl1d2VoeWhIUEJLaVNjejd6QzdmQTl6a2VLazZGZWZTYUh3eGI3cDRROWNjcDd1U2VUaXlnUnFjYnoxMFdTb2JvSmtRWWtvWXVCSmJRNkRaaDZsbHNxQVEyaHZqaDFzUjJBeUdwUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzdEdUs0X0JsSkVaSk9uS0gybi1JdlpVc2RNMjBNWlBBV1pLbVBUbXhoMnBHMElwakpKZU81eEUzU2tPMzc0OU1BcmZhckVNN21pSXdXVE5nTXZOUVI1TFpqbFl6V1FjQjc1cUtCZnVZWUJPY2xac0lVbHdXWW5sLUx1bGZVemU2SFhGWHZGdk1FcmNoX0w2cUFkT095Z3lQMjNZOU1KUW5CM1prWlJLbmFB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -41,6 +41,19 @@
           ]
         }
       ]
+    },
+    {
+      "id": "9e68c90115ff",
+      "title": "’Mijn broer heeft long-covid en kan nog maar drie stappen zetten’. Coronaprik nog steeds gewild: GGD Zaanstreek-Waterland tevreden over opkomst bij vaccinatiedagen - Noordhollands Dagblad",
+      "published": "2026-11-29T05:00:00+00:00",
+      "summary": "’Mijn broer heeft long-covid en kan nog maar drie stappen zetten’. Coronaprik nog steeds gewild: GGD Zaanstreek-Waterland tevreden over opkomst bij vaccinatiedagen&nbsp;&nbsp;Noordhollands Dagblad",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZzBhSW54R0lpNjNVNEgxTENac2ZIVFF1YURzdFpnSzdEdkVZYUppWUpNcHdKYjBUWkJISU5tSGhVVnYxTDFfOVNvTnVENE54dUFnMWI2a1dwbl9IOHB1TndFcmZYVkdEamo2eDVkRndEZG1vOEZjajhLVEl4T1JuQXNFbmtobkc3WkRzWmZIbndrQk84dXlEQ190SnZYdlFQUEpSNDNwUDVNeGd6WndXQW9waW9QNjZKTTlhbFRTNTAxUGdBbFBvSkEzZWNrTEI0dEFjVURDOFRrYktmYjBjUU4xNDEwNmt0cGttM2VKdmN4ZkprclJnUzh6MEVZVVBuNzRMWC1DOVNMMUVXZDhLNHhCakpseVB5Szh2U1BRcWZPcFBkV2pCY0ttTDdKVzdCWjZHajR6UWQxSEFpN05EVUVxQnpmZ2JyWTJYdXd6XzFEcXJsZ1FVZm40ZF9PX2Q3dG92T2NBWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "b180d7cd403f",
@@ -100,32 +113,6 @@
       "matched_keywords": []
     },
     {
-      "id": "b8d0b5e556cf",
-      "title": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames - De Gelderlander",
-      "published": "2026-11-27T05:30:00+00:00",
-      "summary": "Griepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De Gelderlander'Griepgolf nog niet voorbij, maar lijkt op zijn retour'&nbsp;&nbsp;Leeuwarder CourantGriep grijpt om zich heen: arts vertelt wat écht helpt en welke middeltjes je beter kunt laten staan&nbsp;&nbsp;De TelegraafGriepseizoen lijkt weken eerder te beginnen: nu al oplopende cijfers bij RIVM&nbsp;&nbsp;De GelderlanderGriep of verkouden: deze huisarts weet wat je wél en juist niet moet doen&",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjlHbWk4aEtHcHpNbmtTMVdhOTNzQWRiMWZydksyRENYd2hWU2VGeXpEbHRSZjVUMHJvUXJxaUpnTlVjUG1BZVM3dmdEOFVRNV9iMWdZTHVER0lVZUV5WjUzcnl4ZkRrNm01bjh1S3h1MlZSdHJ6c3JpMFp5cEdFemJFanQ5azEwaUtWWXdnWnN2VDVONDRWTXAwaFZjN2tEVzZlelh4X0ZkMnNoMXdIN0tkQ01LTVByMVVZbEJjeTJ5ZV9kNkV5cDJn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b2409c85a5a3",
-      "title": "Plotseling tekort aan RS-vaccin voor volwassenen: ‘zeer sterk toegenomen’ vraag naar middel tegen luchtweginfectie - De Gelderlander",
-      "published": "2026-11-26T06:00:28+00:00",
-      "summary": "Plotseling tekort aan RS-vaccin voor volwassenen: ‘zeer sterk toegenomen’ vraag naar middel tegen luchtweginfectie&nbsp;&nbsp;De GelderlanderMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhDemp3ZVhuR1dtZUkyRnFHUy1tVmc1ejY0SkltbXFVYmdDUFlQWnRkQVpubDJHTFdBY1Z4aEpqcEprTGY1bWU1TWs5ci1BVDZIYkF2b2lRYkpJbTZ4Mzl1ZzN1QWJqMUxWdWMxMHhWYjZjV1NIaG5TZjdpbW12REszVVZwbDB3dTF3QlRSX0FzQjIycWoxQlVGdXRsUE1ILWtjcUVBSkFKUm5VTkN2WmtUbjV5cmdaVXNZUks5VUhoMVRkVVJMYk5FQ1huemhpNjBNOFk5dnhCZVNQcFh0TC1IMlJfNFpoSGRjSg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "7650410ffad4",
       "title": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?",
       "published": "2026-11-24T17:40:24+00:00",
@@ -147,19 +134,6 @@
         {
           "name": "Knack",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFh1N3FoU3FjbnlJVE1KUE9GRU1KQnV0c2xacjI0aHk4SzBId3pia3M3bWdNV3BWcXh3WkN4bVRvNi1NMFh2N1k4Nkh5ck9FTFRMSTlyR3JHWEhTOUJyWl82Q2l3dGxTaHVENU9zQUN1YWhtWXVRZjc0VmVhelRsa2ZSdEJwcmNodm1RTmtZNDNPY1RWT2tBOTcyZ3ZVd2JaTTlsYW93U2Q0R2dhWnp3VTV3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c0e826881ebb",
-      "title": "Vaccin hepatitis A standaard te krijgen voor mannen die seks hebben met mannen",
-      "published": "2026-11-24T13:16:31+00:00",
-      "summary": "Vaccin hepatitis A standaard te krijgen voor mannen die seks hebben met mannen&nbsp;&nbsp;NUMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "NU",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0E5YWhBT1BRUWZSSW5lODhETWFBXzNVWE9HRlc3cm40VGI4V3M4b1hhdlBiUVNqbWZzYnRVTTRxZ3dCc2txN29NNFFGcmYyZ2doVnVJX0VfeG5vdU9LT1ZjaVBUODR6S0NjbzFWTFhrd3d2ZHh4WG9rTkppRlZ0SHVncjZWREU0RmdEXzExVzBYOXVibTRWZ3Q1eXpSVXpaSk1FN3dBVWYyaWtZcGNaeDM5VWlXSzY3WUVKeg?oc=5"
         }
       ],
       "matched_keywords": []

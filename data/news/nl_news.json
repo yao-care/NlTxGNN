@@ -1,41 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-11-30T05:59:15.092547+00:00",
-  "count": 11,
+  "fetched_at": "2026-11-30T18:57:09.238869+00:00",
+  "count": 8,
   "news": [
     {
-      "id": "b180d7cd403f",
-      "title": "Coronavirus neemt toe in Nederland - Westlanders.nu",
-      "published": "2026-11-28T18:56:24+00:00",
-      "summary": "Coronavirus neemt toe in Nederland&nbsp;&nbsp;Westlanders.nuHuisarts ziet meer luchtwegklachten nu coronavirus weer rondgaat&nbsp;&nbsp;Omroep WestCorona wint weer terrein: dit moet je weten&nbsp;&nbsp;Omroep GelderlandCorona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;De TelegraafWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOS",
+      "id": "47a9288fdc50",
+      "title": "Vingerprik kan huisartsen helpen hartinfarct beter te herkennen - NU",
+      "published": "2026-11-30T15:23:43+00:00",
+      "summary": "Vingerprik kan huisartsen helpen hartinfarct beter te herkennen&nbsp;&nbsp;NUMet een vingerprik en hartfilmpje kunnen huisartsen beter inschatten of iemand naar het ziekenhuis moet vanwege een hartinfarct&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekAmbulance kan hartschade al in ambulance onderzoeken&nbsp;&nbsp;Amsterdamsdagblad.nlDecemberactie: 15% korting op Habru onderzoeksbanken en een gratis tabouret of halfrond kussen&nbsp;&nbsp;HuisartsVandaagNieuwe aanpak helpt huisa",
       "sources": [
         {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oRlZpT0JGcl9NSXFrOXpfcGVPVzdkdkdPMUNvbXZBaWtnWm9kak1FOEpPUGgyLTgwaVZhLTBsWmN6bFVDc09rZThmUEZSUnlPX04zU1pyYnJxdUVoQ3R1WWVtc1lSRmhDYS1QVFNDUU8?oc=5"
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0hkbHZFN3d1SkNFYlYzWERkRVlNcGJpVzB3SWxXYjc3U0FzNDZRb0RpNHdmUjBVaHBfbEJ1bXgyNVROZzhUWnpja3B0TjFNR09xcU9iWDBOeEUzeVVNODN0SGRrTFRqZDdsWkNLRGpFX29UMm9YRW50TFR4a0ZJa2VhZGtYZGFtWF9fU3pCYjV1Z19SR2ZERllpZFFVbFFRREpOckE0OFI?oc=5"
         }
       ]
     },
     {
-      "id": "7c294778e7e9",
-      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-      "published": "2026-11-29T14:14:46+00:00",
-      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
+      "id": "a41d878b9484",
+      "title": "\"Heel veel mensen in je buurt hebben corona\", blijkt uit metingen van het rioolwater - Omrop Fryslân",
+      "published": "2026-11-30T11:18:06+00:00",
+      "summary": "\"Heel veel mensen in je buurt hebben corona\", blijkt uit metingen van het rioolwater&nbsp;&nbsp;Omrop FryslânHuisarts ziet meer luchtwegklachten nu coronavirus weer rondgaat&nbsp;&nbsp;Omroep WestCorona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;De TelegraafWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCorona wint weer terrein: dit moet je weten&nbsp;&nbsp;Omroep Gelderland",
       "sources": [
         {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWRDanNuOWJueG5uWEhaTG1ueGJjcGxXMUdkTUEweGl0WnFWT25yZWtfVjl1ektjWXBLVWFSbnFaNnNIcEN5dGlQSUI3dlE3WDl1d2VoeWhIUEJLaVNjejd6QzdmQTl6a2VLazZGZWZTYUh3eGI3cDRROWNjcDd1U2VUaXlnUnFjYnoxMFdTb2JvSmtRWWtvWXVCSmJRNkRaaDZsbHNxQVEyaHZqaDFzUjJBeUdwUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7650410ffad4",
-      "title": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld? - Duurzaamnieuws",
-      "published": "2026-11-24T17:40:24+00:00",
-      "summary": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?&nbsp;&nbsp;DuurzaamnieuwsIn Beeld: Miljoenen missen mazelenprik&nbsp;&nbsp;DVHNAan mazelen gerelateerde sterfgevallen in Pennsylvania stijgen tot negen&nbsp;&nbsp;MarketScreener Nederland",
-      "sources": [
-        {
-          "name": "Duurzaamnieuws",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUk83dTBnMXRWdkoweXkwWjhEMEVDR0Q0VkVKWnFFeXJUbmZSWEhENUc4dnAyMjBFVzhTR0hfMGN4NWN2RkU0emMxNFdjdS1XMjBfdXJHa2w3VjlMN3EtQjFLRk5vLUF3c05ub090cUpWM3VyN1R0WGxHWVNsTXVJM25oT1dJOUQ5NElPZmg4LU9jWlFXQlBqY0g4Q2RxUzRlYTBiNVJTV1BGZGcxcFg2NTRacnQyZFlSRXptbTF4U1Z2cTljZTZSZWttajBxWkU4UDRfSXd1eU5vRXc?oc=5"
+          "name": "Omrop Fryslân",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOXNTVTE4aEFRUTlic2E1QlJ1MUV0NWsyelBpbE1PNzNMcTFPci1BUS1UdS1YQU9JQV9id3JtN2ZHTWlRZGxYOExCc1Bac21tdUVyN3ZIbzc2YVVqZmNQX05XRDhETE5sbHcxV3R2bHZzeFUzS3V6OEt6dGdxSjVFY1lJVl9ULU4tM051Q3YzNERGMGxFNUotRWhuY3FJSWhBeTNQbkVNa3RkUi1yZDVGYnZJRTh0cjBYWDJEYVN6SEtHeV93cG5R?oc=5"
         }
       ]
     },
@@ -43,7 +31,7 @@
       "id": "d4922d6728de",
       "title": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker - AD.nl",
       "published": "2026-11-27T20:10:00+00:00",
-      "summary": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "summary": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker&nbsp;&nbsp;AD.nlUtrechts onderzoek: geen verhoogd risico op borstkanker bij verpleegkundigen die nachtdiensten draaien&nbsp;&nbsp;De Utrechtse Internet CourantWaarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekNederlands onderzoek bij verpleegkundigen: geen verband tussen nachtdiensten en borstkankerrisico&nbsp;&nbs",
       "sources": [
         {
           "name": "AD.nl",
@@ -52,9 +40,21 @@
       ]
     },
     {
+      "id": "1b3711d767ab",
+      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
+      "published": "2026-11-28T14:28:00+00:00",
+      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzdEdUs0X0JsSkVaSk9uS0gybi1JdlpVc2RNMjBNWlBBV1pLbVBUbXhoMnBHMElwakpKZU81eEUzU2tPMzc0OU1BcmZhckVNN21pSXdXVE5nTXZOUVI1TFpqbFl6V1FjQjc1cUtCZnVZWUJPY2xac0lVbHdXWW5sLUx1bGZVemU2SFhGWHZGdk1FcmNoX0w2cUFkT095Z3lQMjNZOU1KUW5CM1prWlJLbmFB?oc=5"
+        }
+      ]
+    },
+    {
       "id": "498a381e74cf",
       "title": "Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje? - RTV Drenthe",
-      "published": "2026-11-29T10:01:31+00:00",
+      "published": "2026-11-29T10:00:00+00:00",
       "summary": "Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje?&nbsp;&nbsp;RTV Drenthe",
       "sources": [
         {
@@ -76,14 +76,14 @@
       ]
     },
     {
-      "id": "ea2596630cd8",
-      "title": "Vergoed de koppelbare sensor, want diabetes wacht niet - Petities.nl",
-      "published": "2026-11-23T19:47:51+00:00",
-      "summary": "Vergoed de koppelbare sensor, want diabetes wacht niet&nbsp;&nbsp;Petities.nl",
+      "id": "7650410ffad4",
+      "title": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld? - Duurzaamnieuws",
+      "published": "2026-11-24T17:40:24+00:00",
+      "summary": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?&nbsp;&nbsp;DuurzaamnieuwsIn Beeld: Miljoenen missen mazelenprik&nbsp;&nbsp;DVHN",
       "sources": [
         {
-          "name": "Petities.nl",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXlUczJIelhKYzZDa2RhdTRabEY4Zk5RMDg4M2YwazN6RGRMcWl4TUQ3UXkyQXBocUFKd3ZZNEpkc3dDQlR5YUpvZ0luSHVQVEVSa0VnZi1WT0YzZzAxaThxRUtuNGs2VUtuVWRRMXFNajk1S3ZaZ21nVmVHbXA0MzFfb05WR1RGTkE?oc=5"
+          "name": "Duurzaamnieuws",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUk83dTBnMXRWdkoweXkwWjhEMEVDR0Q0VkVKWnFFeXJUbmZSWEhENUc4dnAyMjBFVzhTR0hfMGN4NWN2RkU0emMxNFdjdS1XMjBfdXJHa2w3VjlMN3EtQjFLRk5vLUF3c05ub090cUpWM3VyN1R0WGxHWVNsTXVJM25oT1dJOUQ5NElPZmg4LU9jWlFXQlBqY0g4Q2RxUzRlYTBiNVJTV1BGZGcxcFg2NTRacnQyZFlSRXptbTF4U1Z2cTljZTZSZWttajBxWkU4UDRfSXd1eU5vRXc?oc=5"
         }
       ]
     },
@@ -91,47 +91,11 @@
       "id": "4e084e5ba0b4",
       "title": "Wetenschappers hebben het eetpatroon van 100.000 kinderen onder de loep genomen en één voedingsmiddel gevonden dat je kind op latere leeftijd darmklachten kan bezorgen - wibnet.nl",
       "published": "2026-11-28T19:30:29+00:00",
-      "summary": "Wetenschappers hebben het eetpatroon van 100.000 kinderen onder de loep genomen en één voedingsmiddel gevonden dat je kind op latere leeftijd darmklachten kan bezorgen&nbsp;&nbsp;wibnet.nlWat je als kind eet, kan jaren later nog gevolgen hebben voor je darmen&nbsp;&nbsp;Scientias.nlDeze doodnormale snacks kunnen grote gevolgen hebben voor de darmgezondheid van kinderen, blijkt uit onderzoek&nbsp;&nbsp;Kek MamaVeel chips en weinig fruit als tiener? Risico op chronische darmziektes gaat mogelijk o",
+      "summary": "Wetenschappers hebben het eetpatroon van 100.000 kinderen onder de loep genomen en één voedingsmiddel gevonden dat je kind op latere leeftijd darmklachten kan bezorgen&nbsp;&nbsp;wibnet.nlVan chips tot fruit: wat je kind nu eet, kan jaren later gevolgen hebben voor de darmen&nbsp;&nbsp;Kek MamaVeel chips en weinig fruit als tiener? Risico op chronische darmziektes gaat mogelijk omhoog&nbsp;&nbsp;HLNWat je eet als tiener, kan nog vele jaren later effect hebben -&nbsp;&nbsp;mariabodeWat je als kin",
       "sources": [
         {
           "name": "wibnet.nl",
           "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVGI5b3dqeVNQdXBxdVJkbWNPMVRvQ3VaSjhEblh5aS0yRDdtUTEyVEJKNXpubDRJa0lSRkdleE5Wb0Jyb3E5c1Y2WnZIbUxpX1VzSGM5V1RzVWswdktkdmktVzJzQjlOakdDNHJjSlBSeU1ZaFAtald2d0hkdmRzX1ZxOVRoNGctV056ZW90NUlQdng5SzFZTFZXSVVld0wxQVhNWnBhclRhR0Q2OFV4MTRiWURVXy1Iano1Z0h6TTl5YU5YdzY5dTVBaFZIaFlVV0RMMmRac1VrYVBmbm5BTVdvV3ZKbG1Xblg1MFJncXItbEg3LTlUN1ZwektfQ1ROX0lzMzJpSWsxTWRGcmJJVFpmR0lnLVFkbmtza3ZDWnlTUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5fa2bfa65999",
-      "title": "Basisarts zet aortadissectie bij jonge patiënt niet in de differentiaaldiagnose - Medisch Contact",
-      "published": "2026-11-24T07:00:00+00:00",
-      "summary": "Basisarts zet aortadissectie bij jonge patiënt niet in de differentiaaldiagnose&nbsp;&nbsp;Medisch Contact",
-      "sources": [
-        {
-          "name": "Medisch Contact",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZjNKTmhNRlBNU3FNT1VyenlpaEtYX1FTeTJ0VnZsdUpmUndVaUxENTFlaWpJOUJGU3h0M1NRcWZTbk1zOFFoaS1LaHpCYzRDSm5zbEYtNFBCRmFmTDcwcVlaT19JbWpsQTFhcEF0X1dKOVpTRFlnT2c5cVFBZEFjYzJva2RVMjdEMnJ0dEx2NXU3dFdmLUhpNERPNHcweVhNOTQzcFdPX3EyVzJhdzViZ0FEdjZmbDRzRUtPUGM2Y1JRTG02RDBaQnZxaUdjRzVrR1dN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "85e35f2d6599",
-      "title": "Kankers bij mannen: merk je deze ongewone veranderingen? Praat met je arts - Knack",
-      "published": "2026-11-24T15:36:44+00:00",
-      "summary": "Kankers bij mannen: merk je deze ongewone veranderingen? Praat met je arts&nbsp;&nbsp;Knack",
-      "sources": [
-        {
-          "name": "Knack",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFh1N3FoU3FjbnlJVE1KUE9GRU1KQnV0c2xacjI0aHk4SzBId3pia3M3bWdNV3BWcXh3WkN4bVRvNi1NMFh2N1k4Nkh5ck9FTFRMSTlyR3JHWEhTOUJyWl82Q2l3dGxTaHVENU9zQUN1YWhtWXVRZjc0VmVhelRsa2ZSdEJwcmNodm1RTmtZNDNPY1RWT2tBOTcyZ3ZVd2JaTTlsYW93U2Q0R2dhWnp3VTV3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1aa16b9db700",
-      "title": "Code geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\" - VRT",
-      "published": "2026-11-27T14:51:56+00:00",
-      "summary": "Code geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\"&nbsp;&nbsp;VRTMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "VRT",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0xFLVhDVmNaQm9fd29DZmxqX1V4TEFvWVVqSHdScjcybUZDTlI0ODN5Vm9xTDZxMXdaeWx4UDVIemtiVEwzeVcxblF1ay0tcVliQlBKYzhDM0pFeHBqQkVRMVF3OHNTMUhCMER5WFQ5RnNhcERlOWJadHY5emlhZ1FFSkd4RjhWWlFJdEZNTVExS3NSME1ibk54RFBHSHJ0NEdNc19UMA?oc=5"
         }
       ]
     }

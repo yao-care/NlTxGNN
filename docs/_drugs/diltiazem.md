@@ -3,7 +3,7 @@ layout: default
 title: Diltiazem
 parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 115
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Diltiazem: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 indication_count: 0
@@ -44,8 +44,8 @@ Het TxGNN-model (score ≥ 0,99) heeft kandidaten voor Diltiazem opgeleverd. All
 
 | Item | Inhoud |
 |------|------|
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 13 van 13) |
-| Aantal vergunningen | 13 (geldig: 13) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 14 van 14) |
+| Aantal vergunningen | 14 (geldig: 14) |
 | Bekende toepassingen onder de modelkandidaten | 1 |
 | Handelsstatus in Nederland | In de handel (geldige vergunningen: 1 van 1) |
 
@@ -88,6 +88,7 @@ Het TxGNN-model (score ≥ 0,99) heeft kandidaten voor Diltiazem opgeleverd. All
 | RVG 109448 | Diltiazem HCl retard 300 mg Teva, capsules met gereguleerde afgifte | DILTIAZEMHYDROCHLORIDE | Capsule met gereguleerde afgifte, hard | Teva Nederland B.V. | Geldig |
 | RVG 112636 | Diltiazem HCl Sandoz retard 200 mg, capsules met verlengde afgifte, hard | DILTIAZEMHYDROCHLORIDE | Capsule met verlengde afgifte, hard | Sandoz B.V. | Geldig |
 | RVG 112637 | Diltiazem HCl Sandoz retard 300 mg, capsules met verlengde afgifte, hard | DILTIAZEMHYDROCHLORIDE | Capsule met verlengde afgifte, hard | – | Geldig |
+| RVG 134760 | Diltiazem HCL Allgen 20 mg/g, zalf | DILTIAZEMHYDROCHLORIDE | Zalf | All-Gen Pharmaceuticals & Generics B.V. | Geldig |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

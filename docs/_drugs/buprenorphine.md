@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "buprenorphine"
 predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "continuous spikes and waves during sleep", "benign shuddering attacks", "extrapyramidal and movement disease"]
-last_modified_at: 2026-11-24
-description: "Buprenorphine: voorspelde nieuwe indicatie Acute intermitterende porfyrie (acute intermittent porphyria) (bewijsniveau L5). In Nederland, CBG-vergunningen: 62 (geldig: 62)"
+last_modified_at: 2026-12-01
+description: "Buprenorphine: voorspelde nieuwe indicatie Acute intermitterende porfyrie (acute intermittent porphyria) (bewijsniveau L5). In Nederland, CBG-vergunningen: 62 (geldig: 61)"
 ---
 
 # Buprenorphine
@@ -50,8 +50,8 @@ Buprenorfine is een partiële mu-opioïdagonist (met kappa-antagonistische werki
 | Voorspelde nieuwe indicatie | Acute intermitterende porfyrie (acute intermittent porphyria) |
 | TxGNN-voorspellingsscore | 0,9941 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 62 van 62) |
-| Aantal vergunningen | 62 (geldig: 62) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 61 van 62) |
+| Aantal vergunningen | 62 (geldig: 61) |
 | Aanbevolen besluit | Hold |
 
 ---

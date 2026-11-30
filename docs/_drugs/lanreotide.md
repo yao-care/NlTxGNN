@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 197
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "lanreotide"
 predicted_indications: ["hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita"]
-description: "Lanreotide: voorspelde nieuwe indicatie Hypertrichose (hypertrichosis (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 22)"
+description: "Lanreotide: voorspelde nieuwe indicatie Hypertrichose (hypertrichosis (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 18)"
 ---
 
 # Lanreotide
@@ -50,8 +50,8 @@ Lanreotide is een somatostatine-analoog dat oorspronkelijk wordt gebruikt bij de
 | Voorspelde nieuwe indicatie | Hypertrichose (hypertrichosis (disease)) |
 | TxGNN-voorspellingsscore | 0.9997 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 22 van 23) |
-| Aantal vergunningen | 23 (geldig: 22) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 18 van 23) |
+| Aantal vergunningen | 23 (geldig: 18) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -105,14 +105,14 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 124722 | Mytolac 120 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Amdipharm Limited | Geldig |
 | RVG 127028//26302 | Somatuline AutoSolution 90 mg, oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
 | RVG 127045//26303 | Somatuline AutoSolution 120 mg, oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
-| RVG 130678//124722 | Mytolac 120 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Orifarm A/S | Geldig |
-| RVG 130679//124720 | Mytolac 60 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Orifarm A/S | Geldig |
 | RVG 130727 | Lanreotide SUN 60 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Sun Pharmaceutical Industries Europe B.V. | Geldig |
 | RVG 130728 | Lanreotide SUN 90 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Sun Pharmaceutical Industries Europe B.V. | Geldig |
 | RVG 130729 | Lanreotide SUN 120 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Sun Pharmaceutical Industries Europe B.V. | Geldig |
-| RVG 131899//124722 | Mytolac 120 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Orifarm A/S | Geldig |
-| RVG 131901//124720 | Mytolac 60 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Orifarm A/S | Geldig |
 | RVG 136822//26301 | Somatuline AutoSolution 60 mg, oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 136823//26302 | Somatuline AutoSolution 90 mg, oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 136830//26303 | Somatuline AutoSolution 120 mg, oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 120433//26303 | Somatuline AutoSolution 120 mg, oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | – | – | Niet geregistreerd |
+| RVG 130678//124722 | Mytolac 120 mg oplossing voor injectie in een voorgevulde spuit | LANREOTIDEACETAAT | Oplossing voor injectie | Orifarm A/S | Niet geregistreerd |
 
 Getoond worden 20 van de 23 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

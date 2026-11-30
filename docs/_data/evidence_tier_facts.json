@@ -50,7 +50,7 @@
     "l": "L2",
     "i": "trombotische aandoening",
     "lt": 53,
-    "lv": 52,
+    "lv": 49,
     "r": 2,
     "rs": "“Het CBG-MEB heeft in de lokale gegevens één vergunning vastgelegd. Deze is geldi” → “Het CBG-MEB heeft in de…",
     "x": 0
@@ -61,7 +61,7 @@
     "l": "L2",
     "i": "HIV-infectie",
     "lt": 213,
-    "lv": 212,
+    "lv": 208,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
@@ -286,8 +286,8 @@
    "L3": 15,
    "L4": 25
   },
-  "with_current": 39,
-  "none_current": 1,
+  "with_current": 40,
+  "none_current": 0,
   "without_data": 0,
   "with_reviews": 40,
   "rows": [
@@ -670,8 +670,8 @@
     "u": "/drugs/ranitidine/",
     "l": "L4",
     "i": "peptic ulcer perforation",
-    "lt": 1,
-    "lv": 0,
+    "lt": 5,
+    "lv": 4,
     "r": 5,
     "rs": "“Besluit over de relevantie van de ingetrokken vergunning,” → “Besluit over de relevantie van de niet meer…",
     "x": 0
@@ -732,12 +732,7 @@
     "x": 0
    }
   ],
-  "none_current_list": [
-   {
-    "t": "Ranitidine",
-    "u": "/drugs/ranitidine/"
-   }
-  ],
+  "none_current_list": [],
   "cross": {
    "median_share": 9.2,
    "unique_drugs": 0
@@ -752,8 +747,8 @@
   "by_level": {
    "L5": 259
   },
-  "with_current": 252,
-  "none_current": 7,
+  "with_current": 251,
+  "none_current": 8,
   "without_data": 0,
   "with_reviews": 244,
   "rows": [
@@ -785,7 +780,7 @@
     "l": "L5",
     "i": "Hersenstaminfarct",
     "lt": 217,
-    "lv": 217,
+    "lv": 213,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
@@ -796,7 +791,7 @@
     "l": "L5",
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 177,
-    "lv": 177,
+    "lv": 176,
     "r": 2,
     "rs": "Verwijderd: “De enige Nederlandse registratie is vervallen, en g”",
     "x": 0
@@ -851,7 +846,7 @@
     "l": "L5",
     "i": "Maligne hypertensieve nierziekte",
     "lt": 124,
-    "lv": 114,
+    "lv": 110,
     "r": 0,
     "rs": "",
     "x": 0
@@ -960,8 +955,8 @@
     "u": "/drugs/mesalazine/",
     "l": "L5",
     "i": "congenital hypotrichosis with juvenile macular dystrophy",
-    "lt": 78,
-    "lv": 77,
+    "lt": 79,
+    "lv": 78,
     "r": 2,
     "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken veiligheidsgegevens uit de…",
     "x": 0
@@ -1082,7 +1077,7 @@
     "l": "L5",
     "i": "Acute intermitterende porfyrie",
     "lt": 62,
-    "lv": 62,
+    "lv": 61,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
@@ -1121,17 +1116,6 @@
     "x": 0
    },
    {
-    "t": "Tamsulosin",
-    "u": "/drugs/tamsulosin/",
-    "l": "L5",
-    "i": "Ambras type hypertrichosis universalis congenita",
-    "lt": 58,
-    "lv": 56,
-    "r": 4,
-    "rs": "“Alle vijf vergunningen zijn geldig. Vergunningsteksten met indicatie, doseringsv” → “Vergunningsteksten met…",
-    "x": 0
-   },
-   {
     "t": "Methionine",
     "u": "/drugs/methionine/",
     "l": "L5",
@@ -1162,6 +1146,17 @@
     "lv": 55,
     "r": 2,
     "rs": "Verwijderd: “Daarnaast zijn er 2 geldige vergunningen van 2 en ontbreken gegevens over werkingsmechanisme…",
+    "x": 0
+   },
+   {
+    "t": "Tamsulosin",
+    "u": "/drugs/tamsulosin/",
+    "l": "L5",
+    "i": "Ambras type hypertrichosis universalis congenita",
+    "lt": 58,
+    "lv": 54,
+    "r": 4,
+    "rs": "“Alle vijf vergunningen zijn geldig. Vergunningsteksten met indicatie, doseringsv” → “Vergunningsteksten met…",
     "x": 0
    },
    {
@@ -1202,8 +1197,8 @@
     "u": "/drugs/pantoprazole/",
     "l": "L5",
     "i": "duodenal obstruction",
-    "lt": 50,
-    "lv": 49,
+    "lt": 51,
+    "lv": 50,
     "r": 4,
     "rs": "Verwijderd: “De Nederlandse vergunningen zijn doorgehaald en veiligheidsgegevens uit de productinformatie…",
     "x": 0
@@ -1385,6 +1380,17 @@
     "x": 0
    },
    {
+    "t": "Latanoprost",
+    "u": "/drugs/latanoprost/",
+    "l": "L5",
+    "i": "visceral calciphylaxis",
+    "lt": 35,
+    "lv": 35,
+    "r": 2,
+    "rs": "Verwijderd: “aangezien de enige vermelde vergunning is doorgehaald”",
+    "x": 0
+   },
+   {
     "t": "Carvedilol",
     "u": "/drugs/carvedilol/",
     "l": "L5",
@@ -1393,17 +1399,6 @@
     "lv": 34,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
-    "t": "Latanoprost",
-    "u": "/drugs/latanoprost/",
-    "l": "L5",
-    "i": "visceral calciphylaxis",
-    "lt": 34,
-    "lv": 34,
-    "r": 2,
-    "rs": "Verwijderd: “aangezien de enige vermelde vergunning is doorgehaald”",
     "x": 0
    },
    {
@@ -1649,17 +1644,6 @@
     "x": 0
    },
    {
-    "t": "Lanreotide",
-    "u": "/drugs/lanreotide/",
-    "l": "L5",
-    "i": "Hypertrichose",
-    "lt": 23,
-    "lv": 22,
-    "r": 3,
-    "rs": "“Deze vergunning is ingetrokken.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
-    "x": 0
-   },
-   {
     "t": "Atenolol",
     "u": "/drugs/atenolol/",
     "l": "L5",
@@ -1844,6 +1828,17 @@
     "lv": 18,
     "r": 4,
     "rs": "Verwijderd: “De ingetrokken marktstatus kan bovendien de praktische haalbaarheid beïnvloeden.”",
+    "x": 0
+   },
+   {
+    "t": "Lanreotide",
+    "u": "/drugs/lanreotide/",
+    "l": "L5",
+    "i": "Hypertrichose",
+    "lt": 23,
+    "lv": 18,
+    "r": 3,
+    "rs": "“Deze vergunning is ingetrokken.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
     "x": 0
    },
    {
@@ -2353,17 +2348,6 @@
     "x": 0
    },
    {
-    "t": "Etoposide",
-    "u": "/drugs/etoposide/",
-    "l": "L5",
-    "i": "Goed gedifferentieerd foetaal adenocarcinoom van de long",
-    "lt": 10,
-    "lv": 9,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
     "t": "Fluvastatin",
     "u": "/drugs/fluvastatin/",
     "l": "L5",
@@ -2413,6 +2397,17 @@
     "l": "L5",
     "i": "Coronaire hartziekte",
     "lt": 9,
+    "lv": 8,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "x": 0
+   },
+   {
+    "t": "Etoposide",
+    "u": "/drugs/etoposide/",
+    "l": "L5",
+    "i": "Goed gedifferentieerd foetaal adenocarcinoom van de long",
+    "lt": 10,
     "lv": 8,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
@@ -2804,6 +2799,17 @@
     "x": 0
    },
    {
+    "t": "Adenosine",
+    "u": "/drugs/adenosine/",
+    "l": "L5",
+    "i": "Verouderde bundeltakblok",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "x": 0
+   },
+   {
     "t": "Amantadine",
     "u": "/drugs/amantadine/",
     "l": "L5",
@@ -2911,17 +2917,6 @@
     "lv": 5,
     "r": 3,
     "rs": "Verwijderd: “Bovendien is de enige Nederlandse registratie doorgehaald”",
-    "x": 0
-   },
-   {
-    "t": "Adenosine",
-    "u": "/drugs/adenosine/",
-    "l": "L5",
-    "i": "Verouderde bundeltakblok",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
    },
    {
@@ -3409,17 +3404,6 @@
     "x": 0
    },
    {
-    "t": "Benzydamine",
-    "u": "/drugs/benzydamine/",
-    "l": "L5",
-    "i": "Benigne prostaathyperplasie",
-    "lt": 2,
-    "lv": 1,
-    "r": 3,
-    "rs": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de…",
-    "x": 0
-   },
-   {
     "t": "Chlorambucil",
     "u": "/drugs/chlorambucil/",
     "l": "L5",
@@ -3552,6 +3536,17 @@
     "x": 0
    },
    {
+    "t": "Benzydamine",
+    "u": "/drugs/benzydamine/",
+    "l": "L5",
+    "i": "Benigne prostaathyperplasie",
+    "lt": 2,
+    "lv": 0,
+    "r": 3,
+    "rs": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de…",
+    "x": 0
+   },
+   {
     "t": "Chlordiazepoxide",
     "u": "/drugs/chlordiazepoxide/",
     "l": "L5",
@@ -3615,6 +3610,10 @@
    {
     "t": "Ambroxol",
     "u": "/drugs/ambroxol/"
+   },
+   {
+    "t": "Benzydamine",
+    "u": "/drugs/benzydamine/"
    },
    {
     "t": "Chlordiazepoxide",

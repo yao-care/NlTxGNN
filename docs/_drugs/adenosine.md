@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Adenosine"
 predicted_indications: ["obsolete bundle branch block"]
-last_modified_at: 2026-11-24
-description: "Adenosine: voorspelde nieuwe indicatie Verouderde bundeltakblok (obsolete bundle branch block) (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 4)"
+last_modified_at: 2026-12-01
+description: "Adenosine: voorspelde nieuwe indicatie Verouderde bundeltakblok (obsolete bundle branch block) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 5)"
 ---
 
 # Adenosine
@@ -48,8 +48,8 @@ Adenosine is een geneesmiddel dat via adenosinereceptoren op de hartgeleiding we
 | Voorspelde nieuwe indicatie | Verouderde bundeltakblok (obsolete bundle branch block) |
 | TxGNN-voorspellingsscore | 0,9994 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 4 van 4) |
-| Aantal vergunningen | 4 (geldig: 4) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 5 van 5) |
+| Aantal vergunningen | 5 (geldig: 5) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -76,6 +76,7 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 114014 | Adenosine Fresenius Kabi 3 mg/ml, oplossing voor injectie in een voorgevulde sp… | ADENOSINE | Oplossing voor injectie | – | Geldig |
 | RVG 124384 | Adenosine Hikma 6 mg/2 ml, oplossing voor injectie | ADENOSINE | Oplossing voor injectie | Hikma Farmaceutica (Portugal), S.A. | Geldig |
 | RVG 128962//16617 | Adenosine Eureco-Pharma, injectievloeistof voor intraveneuze toediening 3 mg/ml | ADENOSINE | Oplossing voor injectie | Eureco-Pharma B.V. | Geldig |
+| RVG 137259 | Adenosine Macure 5 mg/ml, oplossing voor injectie/infusie | ADENOSINE | Oplossing voor injectie of infusie | Macure Healthcare Limited | Geldig |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 308
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tamsulosin: voorspelde nieuwe indicatie Ambras-type hypertrichosis universalis congenita (bewijsniveau L5). Oorspronkelijke indicatie: Benigne prostaathyperplasie (BPH)"
 monitor_inn: "tamsulosin"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "migraine with brainstem aura"]
@@ -50,8 +50,8 @@ maar er zijn **0 klinische studies** en **0 publicaties** die deze richting onde
 | Voorspelde nieuwe indicatie | Ambras-type hypertrichosis universalis congenita |
 | TxGNN-voorspellingsscore | 1,0000 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 56 van 58) |
-| Aantal vergunningen | 58 (geldig: 56) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 54 van 58) |
+| Aantal vergunningen | 58 (geldig: 54) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?

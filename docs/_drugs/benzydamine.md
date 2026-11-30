@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "benzydamine"
 predicted_indications: ["benign prostatic hyperplasia (disease)"]
-last_modified_at: 2026-11-24
-description: "Benzydamine: voorspelde nieuwe indicatie Benigne prostaathyperplasie (benign prostatic hyperplasia (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 2 (geldig: 1)"
+last_modified_at: 2026-12-01
+description: "Benzydamine: voorspelde nieuwe indicatie Benigne prostaathyperplasie (benign prostatic hyperplasia (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 2 (geldig: 0)"
 ---
 
 # Benzydamine
@@ -48,8 +48,8 @@ Benzydamine is een lokaal werkend ontstekingsremmend en pijnstillend middel. Het
 | Voorspelde nieuwe indicatie | Benigne prostaathyperplasie (benign prostatic hyperplasia (disease)) |
 | TxGNN-voorspellingsscore | 0,9926 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 1 van 2) |
-| Aantal vergunningen | 2 (geldig: 1) |
+| Marktstatus in Nederland | Niet in de handel (niet geregistreerd: 2 van 2) |
+| Aantal vergunningen | 2 (geldig: 0) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -72,7 +72,7 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
-| RVG 06636 | Tantum benzydamine HCl 30 mg/g, creme | BENZYDAMINEHYDROCHLORIDE | Crème | Remark Pharma | Geldig |
+| RVG 06636 | Tantum benzydamine HCl 30 mg/g, creme | BENZYDAMINEHYDROCHLORIDE | Crème | Remark Pharma | Niet geregistreerd |
 | RVG 117651 | Benzydamine HCl Orifarm Honing/Sinaasappel, 3 mg zuigtabletten | BENZYDAMINEHYDROCHLORIDE | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

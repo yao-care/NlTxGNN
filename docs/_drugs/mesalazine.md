@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 222
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Mesalazine"
 predicted_indications: ["congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "rheumatoid arthritis", "seborrheic keratosis", "vulvar inverted follicular keratosis", "pseudoachondroplasia"]
-description: "Mesalazine: voorspelde nieuwe indicatie Congenital hypotrichosis with juvenile macular dystrophy (bewijsniveau L5). In Nederland, CBG-vergunningen: 78 (geldig: 77)"
+description: "Mesalazine: voorspelde nieuwe indicatie Congenital hypotrichosis with juvenile macular dystrophy (bewijsniveau L5). In Nederland, CBG-vergunningen: 79 (geldig: 78)"
 ---
 
 # Mesalazine
@@ -52,8 +52,8 @@ Mesalazine is een ontstekingsremmend middel dat oorspronkelijk wordt gebruikt vo
 | Voorspelde nieuwe indicatie | Congenital hypotrichosis with juvenile macular dystrophy |
 | TxGNN-voorspellingsscore | 0.9965 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 77 van 78) |
-| Aantal vergunningen | 78 (geldig: 77) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 78 van 79) |
+| Aantal vergunningen | 79 (geldig: 78) |
 | Aanbevolen besluit | Hold |
 
 ---
@@ -116,7 +116,7 @@ Er zijn geen RCT's. De gevonden publicaties zijn vooral reviews, bijwerkingenrap
 | RVG 28131 | Salofalk 1000 mg Granu-Stix, granulaat met verlengde afgifte | MESALAZINE | Granulaat met verlengde afgifte | Dr. Falk Pharma GmbH | Geldig |
 | RVG 28179 | Salofalk Schuim 1 g/dosis, schuim voor rectaal gebruik | MESALAZINE | Schuim voor rectaal gebruik | Dr. Falk Pharma GmbH | Geldig |
 
-Getoond worden 20 van de 78 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 79 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

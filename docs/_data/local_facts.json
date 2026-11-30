@@ -17,8 +17,8 @@
   "drugs_none_current": 9,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 8873,
-  "items_current": 8581
+  "items_total": 8882,
+  "items_current": 8564
  },
  "reviews": {
   "records": 691,
@@ -39,7 +39,7 @@
    "u": "/drugs/acetaminophen/",
    "l": "N/A",
    "lt": 279,
-   "lv": 279,
+   "lv": 278,
    "r": 0,
    "i": ""
   },
@@ -66,7 +66,7 @@
    "u": "/drugs/amlodipine/",
    "l": "L5",
    "lt": 217,
-   "lv": 217,
+   "lv": 213,
    "r": 1,
    "i": "Hersenstaminfarct"
   },
@@ -75,7 +75,7 @@
    "u": "/drugs/atorvastatin/",
    "l": "L2",
    "lt": 213,
-   "lv": 212,
+   "lv": 208,
    "r": 1,
    "i": "HIV-infectie"
   },
@@ -84,7 +84,7 @@
    "u": "/drugs/ibuprofen/",
    "l": "L5",
    "lt": 177,
-   "lv": 177,
+   "lv": 176,
    "r": 2,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },
@@ -125,6 +125,15 @@
    "lv": 0,
    "r": 3,
    "i": "Neusholteaandoening"
+  },
+  {
+   "t": "Benzydamine",
+   "u": "/drugs/benzydamine/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 0,
+   "r": 3,
+   "i": "Benigne prostaathyperplasie"
   },
   {
    "t": "Chlordiazepoxide",
@@ -170,15 +179,6 @@
    "lv": 0,
    "r": 5,
    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
-  },
-  {
-   "t": "Ranitidine",
-   "u": "/drugs/ranitidine/",
-   "l": "L4",
-   "lt": 1,
-   "lv": 0,
-   "r": 5,
-   "i": "peptic ulcer perforation"
   },
   {
    "t": "Tiapride",
@@ -471,11 +471,11 @@
   },
   "L4": {
    "n": 25,
-   "current": 24
+   "current": 25
   },
   "L5": {
    "n": 259,
-   "current": 252
+   "current": 251
   }
  },
  "cross": {

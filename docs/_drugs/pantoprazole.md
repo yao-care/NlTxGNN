@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 265
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "pantoprazole"
 predicted_indications: ["duodenal obstruction"]
-description: "Pantoprazole: voorspelde nieuwe indicatie Duodenal obstruction (bewijsniveau L5). In Nederland, CBG-vergunningen: 50 (geldig: 49)"
+description: "Pantoprazole: voorspelde nieuwe indicatie Duodenal obstruction (bewijsniveau L5). In Nederland, CBG-vergunningen: 51 (geldig: 50)"
 ---
 
 # Pantoprazole
@@ -50,8 +50,8 @@ Pantoprazol is een protonpompremmer die oorspronkelijk wordt gebruikt bij zuurge
 | Voorspelde nieuwe indicatie | Duodenal obstruction |
 | TxGNN-voorspellingsscore | 0.9921 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 49 van 50) |
-| Aantal vergunningen | 50 (geldig: 49) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 50 van 51) |
+| Aantal vergunningen | 51 (geldig: 50) |
 | Aanbevolen beslissing | Proceed with Guardrails (doorgaan met waarborgen) |
 
 ---
@@ -120,7 +120,7 @@ Voor de bredere context bij twaalfvingerige-darmzweer zijn bovendien meerdere RC
 | RVG 104919 | Pantoprazol Teva 20 mg, maagsapresistente tabletten | PANTOPRAZOL NATRIUM 1,5-WATER | Maagsapresistente tablet | Teva Nederland B.V. | Geldig |
 | RVG 104920 | Pantoprazol Teva 40 mg, maagsapresistente tabletten | PANTOPRAZOL NATRIUM 1,5-WATER | Maagsapresistente tablet | Teva Nederland B.V. | Geldig |
 
-Getoond worden 20 van de 50 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 51 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

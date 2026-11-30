@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 181
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ibuprofen: voorspelde nieuwe indicatie Acromesomelische dysplasie, type Hunter-Thompson (bewijsniveau L5). Oorspronkelijke indicatie: Reumatoïde artritis, artrose, juveniele idiopathische artritis…"
 monitor_inn: "Ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -48,8 +48,8 @@ Ibuprofen is een niet-selectieve COX-remmer (NSAID) die oorspronkelijk wordt geb
 | Voorspelde nieuwe indicatie | Acromesomelische dysplasie, type Hunter-Thompson |
 | TxGNN-voorspellingsscore | 0,9974 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 177 van 177) |
-| Aantal vergunningen | 177 (geldig: 177) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 176 van 177) |
+| Aantal vergunningen | 177 (geldig: 176) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?

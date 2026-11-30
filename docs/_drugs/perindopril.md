@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 266
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
-description: "Perindopril: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 124 (geldig: 114)"
+description: "Perindopril: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 124 (geldig: 110)"
 ---
 
 # Perindopril
@@ -50,8 +50,8 @@ Perindopril is een ACE-remmer die oorspronkelijk wordt gebruikt voor de behandel
 | Voorspelde nieuwe indicatie | Maligne hypertensieve nierziekte (malignant hypertensive renal disease) |
 | TxGNN-voorspellingsscore | 0.9977 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 114 van 124) |
-| Aantal vergunningen | 124 (geldig: 114) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 110 van 124) |
+| Aantal vergunningen | 124 (geldig: 110) |
 | Aanbevolen besluit | Hold |
 
 ---

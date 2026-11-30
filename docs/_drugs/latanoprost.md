@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 199
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Latanoprost"
 predicted_indications: ["visceral calciphylaxis", "hypotrichosis simplex of the scalp", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "congenital hypotrichosis milia", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis"]
-description: "Latanoprost: voorspelde nieuwe indicatie Visceral calciphylaxis (bewijsniveau L5). In Nederland, CBG-vergunningen: 34 (geldig: 34)"
+description: "Latanoprost: voorspelde nieuwe indicatie Visceral calciphylaxis (bewijsniveau L5). In Nederland, CBG-vergunningen: 35 (geldig: 35)"
 ---
 
 # Latanoprost
@@ -50,8 +50,8 @@ Latanoprost is een oogdruppel die oorspronkelijk wordt gebruikt voor de behandel
 | Voorspelde nieuwe indicatie | Visceral calciphylaxis |
 | TxGNN-voorspellingsscore | 0.9983 |
 | Evidentieniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 34 van 34) |
-| Aantal vergunningen | 34 (geldig: 34) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 35 van 35) |
+| Aantal vergunningen | 35 (geldig: 35) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -103,7 +103,7 @@ Er is momenteel geen gerelateerde literatuur beschikbaar.
 | RVG 134766 | Latanoprost CF 0,05 mg/ml, oogdruppels, oplossing in verpakking voor éénmalig g… | LATANOPROST | Oogdruppels, oplossing | Centrafarm B.V. | Geldig |
 | RVG 134969 | Latanea 50 microgram/ml oogdruppels, oplossing | LATANOPROST | Oogdruppels, oplossing | Horus Pharma S.A.S. | Geldig |
 
-Getoond worden 20 van de 34 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 35 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Etoposide"
 predicted_indications: ["well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "Ewing sarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "rhabdomyosarcoma (disease)", "embryonal extrahepatic bile duct rhabdomyosarcoma", "parameningeal embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Etoposide: voorspelde nieuwe indicatie Goed gedifferentieerd foetaal adenocarcinoom van de long (well-differentiated fetal adenocarcinoma of the lung) (bewijsniveau L5). Oorspronkelijke indicatie: Ni…"
 ---
 
@@ -50,8 +50,8 @@ Etoposide is een celdodend (cytotoxisch) middel dat al lang bij kanker wordt geb
 | Voorspelde nieuwe indicatie | Goed gedifferentieerd foetaal adenocarcinoom van de long (well-differentiated fetal adenocarcinoma of the lung) |
 | TxGNN-voorspellingsscore | 0,9994 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 9 van 10) |
-| Aantal vergunningen | 10 (geldig: 9) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 8 van 10) |
+| Aantal vergunningen | 10 (geldig: 8) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -94,8 +94,8 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd.
 | RVG 113482 | Etoposide Accord 20 mg/ml, concentraat voor oplossing voor infusie | ETOPOSIDE | Concentraat voor oplossing voor infusie | Accord Healthcare B.V. | Geldig |
 | RVG 125732 | Etoposide Hikma 20 mg/ml concentraat voor oplossing voor infusie | ETOPOSIDE | Concentraat voor oplossing voor infusie | Hikma Farmaceutica (Portugal), S.A. | Geldig |
 | RVG 128540//08543 | Vepesid 100 mg capsules, zacht | ETOPOSIDE | Capsule, zacht | Eureco-Pharma B.V. | Geldig |
-| RVG 131742//08543 | Vepesid 100 mg capsules, zacht | ETOPOSIDE | Capsule, zacht | Orifarm A/S | Geldig |
 | RVG 119839//10375 | Vepesid 50 mg, capsules, zacht | ETOPOSIDE | – | – | Niet geregistreerd |
+| RVG 131742//08543 | Vepesid 100 mg capsules, zacht | ETOPOSIDE | Capsule, zacht | Orifarm A/S | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

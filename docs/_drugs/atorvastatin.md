@@ -7,8 +7,8 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "atorvastatin"
 predicted_indications: ["HIV infectious disease", "brain stem infarction", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
-description: "Atorvastatin: voorspelde nieuwe indicatie HIV-infectie (HIV infectious disease) (bewijsniveau L2). In Nederland, CBG-vergunningen: 213 (geldig: 212)"
+last_modified_at: 2026-12-01
+description: "Atorvastatin: voorspelde nieuwe indicatie HIV-infectie (HIV infectious disease) (bewijsniveau L2). In Nederland, CBG-vergunningen: 213 (geldig: 208)"
 ---
 
 # Atorvastatin
@@ -50,8 +50,8 @@ Atorvastatine is een statine dat het cholesterolgehalte verlaagt. Het TxGNN-mode
 | Voorspelde nieuwe indicatie | HIV-infectie (HIV infectious disease) |
 | TxGNN-voorspellingsscore | 0,9931 |
 | Bewijsniveau | L2 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 212 van 213) |
-| Aantal vergunningen | 213 (geldig: 212) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 208 van 213) |
+| Aantal vergunningen | 213 (geldig: 208) |
 | Aanbevolen besluit | Doorgaan met randvoorwaarden |
 
 ---
@@ -112,11 +112,11 @@ Op dit moment is er geen gerelateerde literatuur beschikbaar.
 | RVG 105245 | Atorvastatine Teva 20 mg, filmomhulde tabletten | ATORVASTATINE CALCIUM 3-WATER | Filmomhulde tablet | Teva Nederland B.V. | Geldig |
 | RVG 105246 | Atorvastatine Teva 40 mg, filmomhulde tabletten | ATORVASTATINE CALCIUM 3-WATER | Filmomhulde tablet | Teva Nederland B.V. | Geldig |
 | RVG 105247 | Atorvastatine Teva 80 mg, filmomhulde tabletten | ATORVASTATINE CALCIUM 3-WATER | Filmomhulde tablet | Teva Nederland B.V. | Geldig |
-| RVG 106354 | Atorvastatine Pharmathen 10 mg filmomhulde tabletten | ATORVASTATINE CALCIUM 0-WATER | Filmomhulde tablet | Pharmathen S.A. | Geldig |
-| RVG 106356 | Atorvastatine Pharmathen 20 mg filmomhulde tabletten | ATORVASTATINE CALCIUM 0-WATER | Filmomhulde tablet | Pharmathen S.A. | Geldig |
-| RVG 106357 | Atorvastatine Pharmathen 40 mg filmomhulde tabletten | ATORVASTATINE CALCIUM 0-WATER | Filmomhulde tablet | Pharmathen S.A. | Geldig |
-| RVG 106358 | Atorvastatine Pharmathen 80 mg filmomhulde tabletten | ATORVASTATINE CALCIUM 0-WATER | Filmomhulde tablet | Pharmathen S.A. | Geldig |
 | RVG 107605 | Lipitor 5 mg, kauwtabletten | ATORVASTATINE CALCIUM 3-WATER | Kauwtablet | Viatris Healthcare Limited | Geldig |
+| RVG 107607 | Lipitor 10 mg, kauwtabletten | ATORVASTATINE CALCIUM 3-WATER | Kauwtablet | Viatris Healthcare Limited | Geldig |
+| RVG 107608 | Lipitor 20 mg, kauwtabletten | ATORVASTATINE CALCIUM 3-WATER | Kauwtablet | Viatris Healthcare Limited | Geldig |
+| RVG 107610 | Lipitor 40 mg, kauwtabletten | ATORVASTATINE CALCIUM 3-WATER | Kauwtablet | Viatris Healthcare Limited | Geldig |
+| RVG 108085 | Atorvastatine Viatris 10 mg, filmomhulde tabletten | ATORVASTATINE CALCIUM 3-WATER | Filmomhulde tablet | Viatris Limited | Geldig |
 
 Getoond worden 20 van de 213 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

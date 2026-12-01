@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 41
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: voorspelde nieuwe indicatie Gastroparese (bewijsniveau L4). Oorspronkelijke indicatie: Niet beschikbaar in de verzamelde gegevens"
 monitor_inn: "arginine"
 predicted_indications: ["gastroparesis (disease)"]
@@ -64,7 +64,7 @@ Voor de oorspronkelijke geregistreerde indicatie zijn in de voor dit rapport ver
 
 ## Waarom is deze voorspelling aannemelijk?
 
-Gegevens over het oorspronkelijke werkingsmechanisme van arginine zijn in de verzamelde gegevens niet beschikbaar. Op basis van bekende informatie is arginine een aminozuur dat als substraat dient voor neuronaal stikstofmonoxidesynthase (nNOS). Dit enzym produceert stikstofmonoxide (NO), de belangrijkste remmende neurotransmitter die betrokken is bij de accommodatie van de maagfundus en de relaxatie van de pylorus.
+Volgens de rubriek ‘Clinical Pharmacology’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Arginine (niet-officiële vertaling): ‘Intraveneuze infusie van R-Gene ® 10 induceert bij personen met een intacte hypofysefunctie vaak een uitgesproken stijging van de plasmaspiegel van humaan groeihormoon (HGH). Deze stijging is bij patiënten met een verminderde functie hiervan gewoonlijk verminderd of afwezig.’ Oorspronkelijke Engelse tekst: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), versie van 2024-04-02; geraadpleegd op 2026-12-01). Op basis van bekende informatie is arginine een aminozuur dat als substraat dient voor neuronaal stikstofmonoxidesynthase (nNOS). Dit enzym produceert stikstofmonoxide (NO), de belangrijkste remmende neurotransmitter die betrokken is bij de accommodatie van de maagfundus en de relaxatie van de pylorus.
 
 Preklinisch onderzoek ondersteunt dit verband. Glucocorticoïd-geïnduceerde gastroparese bij muizen werd gekoppeld aan uitputting van L-arginine (PMID 25057793). Bij een rattenmodel van de ziekte van Parkinson is verstoorde nitrerge relaxatie van de pylorussfincter beschreven (PMID 35380456). Bij diabetische BB-ratten werd myenterische neuropathie met verlies van nNOS-neuronen vastgesteld (PMID 18312542). Dit wijst op een plausibele, maar onbewezen grondslag voor suppletie van het substraat.
 
@@ -177,7 +177,7 @@ Het bewijs bestaat uitsluitend uit dierstudies en een model-voorspelling (L4), z
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
@@ -185,6 +185,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Daarnaast zijn de enige Nederlandse registraties doorgehaald en ontbreken de veiligheidsgegevens uit de officiële productinformatie, wat de ” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 113026: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-15 | Verwijderd: “en doorgehaald zijn” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

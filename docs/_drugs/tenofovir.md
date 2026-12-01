@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 314
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "tenofovir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Tenofovir: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 9 (geldig: 8)"
@@ -67,7 +67,7 @@ De drie scores liggen vrijwel gelijk, waardoor de score hier weinig onderscheide
 
 ## Waarom is deze voorspelling aannemelijk?
 
-Er zijn voor dit rapport geen gedetailleerde gegevens over het werkingsmechanisme beschikbaar. Bekend is dat tenofovir een nucleotide-reverse-transcriptaseremmer is en dat de werkzaamheid bij hiv en hepatitis B is vastgesteld.
+Volgens de rubrieken ‘Mechanism of Action’ en ‘Microbiology’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Tenofovir (niet-officiële vertaling): ‘Tenofoviralafenamide is een antiviraal geneesmiddel tegen het hepatitis B-virus. […] Tenofoviralafenamide is een fosfonamidaat-prodrug van tenofovir (2'-deoxyadenosinemonofosfaat-analoog). Tenofoviralafenamide komt als lipofiele, celpermeabele verbinding primaire hepatocyten binnen door passieve diffusie en via de hepatische opnametransporters OATP1B1 en OATP1B3.’ Oorspronkelijke Engelse tekst: "Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3." ([DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2), versie van 2025-07-14; geraadpleegd op 2026-12-01). Bekend is dat tenofovir een nucleotide-reverse-transcriptaseremmer is en dat de werkzaamheid bij hiv en hepatitis B is vastgesteld.
 
 Het felien immunodeficiëntievirus (FIV) is een lentivirus dat, net als hiv-1, reverse transcriptase gebruikt voor replicatie. Werking van tenofovir tegen FIV is daarom mechanistisch plausibel. Studies bij besmette katten met verwante verbindingen (PMEA/(R)-PMPA) ondersteunen antivirale activiteit in de natuurlijke gastheer.
 
@@ -170,12 +170,13 @@ Voor gevalideerde waarschuwingen, contra-indicaties en interacties raadpleegt u 
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “De enige Nederlandse vergunning is doorgehaald, en de voorspelling voor de neurologische stoornis mist elke onderbouwing” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 117135: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 
 <!-- review:end log -->
 

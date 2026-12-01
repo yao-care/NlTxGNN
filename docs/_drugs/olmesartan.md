@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 253
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Olmesartan: voorspelde nieuwe indicatie Prinzmetal-angina (vasospastische angina) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de beschikbare vergunningsgegevens"
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
@@ -58,7 +58,7 @@ Olmesartan is een angiotensine II-receptorblokker (AT1-blokker). In de voor dit 
 
 ## Waarom is deze voorspelling aannemelijk?
 
-Voor dit rapport zijn geen gedetailleerde gegevens over het werkingsmechanisme beschikbaar. Op basis van algemeen bekende informatie is olmesartan een AT1-receptorblokker: het remmen van de vaatvernauwende werking van angiotensine II is het kernprincipe.
+Volgens de rubriek ‘Mechanism of Action’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Olmesartan (niet-officiële vertaling): ‘Angiotensine II wordt gevormd uit angiotensine I in een reactie die wordt gekatalyseerd door angiotensineconverterend enzym (ACE, kininase II). Angiotensine II is de belangrijkste pressorstof van het renine-angiotensinesysteem, met effecten die vasoconstrictie, stimulatie van de synthese en afgifte van aldosteron, cardiale stimulatie en renale reabsorptie van natrium omvatten. […] Olmesartan blokkeert de vasoconstrictieve effecten van angiotensine II door selectief de binding van angiotensine II aan de AT 1-receptor in vasculair glad spierweefsel te blokkeren.’ Oorspronkelijke Engelse tekst: "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle." ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df), versie van 2025-09-23; geraadpleegd op 2026-12-01). Op basis van algemeen bekende informatie is olmesartan een AT1-receptorblokker: het remmen van de vaatvernauwende werking van angiotensine II is het kernprincipe.
 
 Prinzmetal-angina wordt veroorzaakt door spasmen van de kransslagaders. Angiotensine II-gemedieerde vaatvernauwing zou hieraan in theorie kunnen bijdragen, waardoor blokkade van de AT1-receptor mechanistisch denkbaar is. Een directe koppeling is echter niet aangetoond in de beschikbare gegevens. De hoge TxGNN-score is uitsluitend een computationele voorspelling en geen klinisch bewijs.
 
@@ -158,11 +158,12 @@ Naast prinzmetal-angina bevatten de gegevens enkele andere voorspellingen met me
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Alle 11 vergunningen zijn geldig; h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
 
 <!-- review:end log -->
 

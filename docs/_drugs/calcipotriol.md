@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 67
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: voorspelde nieuwe indicatie Seborroïsche keratose (bewijsniveau L3). Oorspronkelijke indicatie: Niet vastgelegd in de beschikbare vergunningsgegevens (de indicatiete…"
 monitor_inn: "Calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -60,7 +60,7 @@ Daarvoor zijn **geen geregistreerde klinische studies** en **4 publicaties** bes
 
 ## Waarom is deze voorspelling aannemelijk?
 
-Gegevens over het werkingsmechanisme zijn voor dit rapport niet beschikbaar uit de vergunningsbron. Op basis van de beschikbare informatie is calcipotriol een vitamine D3-analoog die zich bindt aan de vitamine D-receptor in keratinocyten. Het remt de celdeling, bevordert de uitrijping (differentiatie) en kan apoptose (geprogrammeerde celdood) induceren.
+Volgens de rubriek ‘Mechanism of Action’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Calcipotriol (niet-officiële vertaling): ‘Calcipotriol is een synthetisch vitamine D3-analoog dat een vergelijkbare receptorbindingsaffiniteit heeft als natuurlijk vitamine D3. Het exacte werkingsmechanisme dat bijdraagt aan de klinische werkzaamheid bij de behandeling van psoriasis is echter onbekend.’ Oorspronkelijke Engelse tekst: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), versie van 2024-05-09; geraadpleegd op 2026-12-01). Op basis van de beschikbare informatie is calcipotriol een vitamine D3-analoog die zich bindt aan de vitamine D-receptor in keratinocyten. Het remt de celdeling, bevordert de uitrijping (differentiatie) en kan apoptose (geprogrammeerde celdood) induceren.
 
 Seborroïsche keratose is een goedaardige, langzaam groeiende epitheliale tumor die vooral bij ouderen voorkomt. Omdat calcipotriol de overmatige groei van keratinocyten kan remmen, is het aannemelijk dat het goedaardige, hyperkeratotische huidafwijkingen kan laten verdwijnen. De zeer hoge TxGNN-score past bij het signaal in de literatuur. Dit blijft een hypothese: ontwerp en omvang van de beschikbare studies zijn beperkt.
 
@@ -176,12 +176,13 @@ Voor waarschuwingen en contra-indicaties uit de officiële productinformatie zij
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Er is momenteel 1 geldige vergunning van de 1 vergunning(en) voor calcipotriol in de gebruikte gegevens; h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken gegevens over de officiële veiligheidsinformatie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

@@ -21,12 +21,12 @@
   "items_current": 8564
  },
  "reviews": {
-  "records": 697,
+  "records": 701,
   "pages": 309,
   "public_pages_with_records": 309,
   "by_action": {
    "correct": 460,
-   "mechanism": 235,
+   "mechanism": 239,
    "rereview": 1,
    "rereview_result": 1
   }
@@ -222,6 +222,15 @@
    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
   },
   {
+   "t": "Arginine",
+   "u": "/drugs/arginine/",
+   "l": "L4",
+   "lt": 54,
+   "lv": 53,
+   "r": 5,
+   "i": "gastroparesis (disease)"
+  },
+  {
    "t": "Bendamustine",
    "u": "/drugs/bendamustine/",
    "l": "L1",
@@ -238,15 +247,6 @@
    "lv": 11,
    "r": 5,
    "i": "atopic eczema"
-  },
-  {
-   "t": "Dalteparin",
-   "u": "/drugs/dalteparin/",
-   "l": "L5",
-   "lt": 14,
-   "lv": 13,
-   "r": 5,
-   "i": "thrombophilia due to protein C deficiency, autosomal recessive"
   }
  ],
  "example": {

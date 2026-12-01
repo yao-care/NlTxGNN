@@ -58,7 +58,7 @@ Thiopental is een barbituraat dat oorspronkelijk wordt gebruikt bij epilepsie, p
 
 ## Waarom is deze voorspelling redelijk?
 
-Gedetailleerde gegevens over het werkingsmechanisme zijn momenteel niet beschikbaar. Thiopental is een barbituraat dat de activiteit van de GABA-A-receptor versterkt en daardoor het centrale zenuwstelsel remt. Dit verklaart het gebruik bij epilepsie en verhoogde intracraniële druk.
+Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Thiopental (niet-officiële vertaling): ‘GABA-A-receptor; positieve allostere modulator van anionkanalen’. Oorspronkelijke Engelse tekst: "GABA-A receptor; anion channel positive allosteric modulator" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; geraadpleegd op 2026-12-01). Thiopental is een barbituraat dat de activiteit van de GABA-A-receptor versterkt en daardoor het centrale zenuwstelsel remt. Dit verklaart het gebruik bij epilepsie en verhoogde intracraniële druk.
 
 Trichotillomanie is een gedrags- en impulscontrolestoornis. Er is geen bekende reden om een sederend-anesthetisch barbituraat hiervoor in te zetten. De hoge modelscore is een puur computationele voorspelling en wordt niet door een mechanistisch verband of door gegevens ondersteund.
 
@@ -132,11 +132,12 @@ Raadpleeg voor waarschuwingen en contra-indicaties volgens de officiële product
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Er is één registratie bij het CBG-MEB en deze is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738) |
 
 <!-- review:end log -->
 

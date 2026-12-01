@@ -21,12 +21,12 @@
   "items_current": 8564
  },
  "reviews": {
-  "records": 701,
-  "pages": 309,
-  "public_pages_with_records": 309,
+  "records": 706,
+  "pages": 310,
+  "public_pages_with_records": 310,
   "by_action": {
    "correct": 460,
-   "mechanism": 239,
+   "mechanism": 244,
    "rereview": 1,
    "rereview_result": 1
   }
@@ -152,7 +152,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "Allergische urticaria"
   },
   {

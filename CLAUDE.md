@@ -649,3 +649,12 @@ PAGE_NOTE（license_adapter 讀同一份）放行新標題行。全量量測 0 �
 用戶 2026-12-01 決定「依 methodology 重審」：母 repo 70f1ed5c 修了 checker 對 "Hodgkins"（所有格）同義詞的漏洞後，懷疑 bendamustine／idelalisib 頁的 Hodgkin 預測列等級偏低。30 站量測：只有本站 bendamustine 頁有 Hodgkin 的分級列（其他站的 Hodgkin 只在 front matter predicted_indications，頁面沒有分級列）。
 - 證據（PubMed、ClinicalTrials.gov 正反都查，查詢紀錄在 searches）：隨機分派第 3 期試驗 NCT07450508（BeGEV，R/R 經典 Hodgkin lymphoma，n=88，已完成）＋多個第 2 期試驗（PMID 23248254 單藥、29276022、31827067、27382096、37979133）。符合 methodology L2（一個 RCT 或多個第 2 期試驗），沒有第二個第 3 期 RCT、不到 L1。
 - `nl-rr-20261201-bendamustine-1`（rereview）→ `-1-result`（upgrade L3→L2，table_updates 改「Overige voorspelde indicaties」該列等級與建議）；頁首（主預測 L1）不變；搜尋索引與 FHIR 不存這一列的等級，不用重產。
+
+## 作用機轉節錄防重複（2026-12-01）
+
+用戶 2026-12-01 問「未來不會重複發生吧」：ethinylestradiol 那筆是複方仿單講複方療效的句子被當成本藥機轉，原因在程式，所以補程式防線並照同一規則全量更正。
+- `scripts/build_mechanism_reviews.py`（另成一組，原規則不動，標記 WEAK_EXCERPT_2026_12_01）：`weak_excerpt` 判定節錄沒有本藥作用機轉內容（講複方「the combination of／fixed-dose combination／consists of」、只寫機轉不明而沒有機轉內容、「X and Y is …」複方當主詞而後文不再提本藥）；複方仿單路徑的句子也過這個判定；選到的美國仿單節錄是 weak 時，ChEMBL 有具體機轉（不是 Unknown）就改用 ChEMBL，沒有就照用仿單。`chembl_source` 在本體編號查不到機轉時依 parent_molecule_chembl_id 查同一成分的鹽類（例 doxylamine succinate、minocycline hydrochloride、abacavir sulfate），來源附 note 寫明鹽類。
+- 既有紀錄照同一規則更正：weak 的美國仿單節錄 3 筆同 id 重發改用 ChEMBL（前版存 history；ChEMBL 也沒有具體機轉的 cantharidin、edaravone、pentosan polysulfate、pirfenidone 照留仿單原文）。
+- 之前標 unresolvable、ChEMBL 依鹽類查得到的頁：5 頁、新紀錄 5 筆（待查項目標 resolved，resolution 寫明依鹽類補查；仿單不重查，2026-12-01 已查過）。作用機轉待查剩 unresolvable 23 項（美國仿單與 ChEMBL 本體、鹽類都沒有）。
+- `scripts/apply_drug_reviews.py` 查核紀錄說明寫明「官方仿單或資料庫」的節錄（ChEMBL 來源不是仿單）。
+- 驗證：apply --check 0、gate 通過、逐語言抽頁讀過成品；full_check.sh 通過。

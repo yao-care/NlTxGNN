@@ -58,7 +58,7 @@ Fexofenadine is een selectieve perifere histamine-H1-receptorantagonist, oorspro
 
 ## Waarom is deze voorspelling aannemelijk?
 
-De voorspelling berust uitsluitend op de TxGNN-score. Er is geen ondersteunend klinisch of literatuurbewijs in de voor dit rapport verzamelde gegevens. Gegevens over het werkingsmechanisme zijn momenteel niet beschikbaar in de verzamelde gegevens. Op basis van algemeen bekende informatie is fexofenadine een selectieve perifere H1-antagonist.
+De voorspelling berust uitsluitend op de TxGNN-score. Er is geen ondersteunend klinisch of literatuurbewijs in de voor dit rapport verzamelde gegevens. Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Fexofenadine (niet-officiële vertaling): ‘Histamine-H1-receptorantagonist’. Oorspronkelijke Engelse tekst: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; geraadpleegd op 2026-12-01). Op basis van algemeen bekende informatie is fexofenadine een selectieve perifere H1-antagonist.
 
 Een mogelijk, maar niet geverifieerd verband: fexofenadine wordt al gebruikt bij allergische oogaandoeningen (atopische, papillaire en vernale conjunctivitis). Oculaire rosacea gaat gepaard met ontsteking van de ooglidrand en het oogoppervlak. Histamine-gemedieerde ontsteking zou hieraan kunnen bijdragen, waardoor H1-blokkade klachten als jeuk, roodheid en irritatie zou kunnen verlichten.
 
@@ -154,7 +154,7 @@ Voor waarschuwingen en contra-indicaties uit de officiële productinformatie: ra
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
@@ -162,6 +162,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Het regelgevingsroute en de commerciële haalbaarheid heroverwegen gezien de ingetrokken vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 118299: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-15 | Verwijderd: “De ingetrokken marktstatus kan bovendien de praktische haalbaarheid beïnvloeden.” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

@@ -58,7 +58,7 @@ Xylometazoline is een neusdecongestivum dat oorspronkelijk wordt gebruikt bij **
 
 ## Waarom is deze voorspelling aannemelijk?
 
-Voor dit rapport is geen gedetailleerde werkingsmechanismegegevens beschikbaar. Op basis van de bekende geneesmiddelklasse is xylometazoline een lokaal werkend alfa-adrenerg agonist (imidazolinederivaat). Het veroorzaakt vasoconstrictie van de bloedvaten in het neusslijmvlies, waardoor zwelling en neusweerstand afnemen en de neusholte wijder wordt. De farmacologiegegevens vermelden interactie met de α2A-, α2B- en α2C-adrenoreceptoren (mens) en de α1D-adrenoreceptor (rat), maar er zijn geen publiek beschikbare affiniteitsgegevens om een primair doelwit te onderbouwen.
+Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Xylometazoline (niet-officiële vertaling): ‘Alfa-adrenerge receptoragonist’. Oorspronkelijke Engelse tekst: "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; geraadpleegd op 2026-12-01). Op basis van de bekende geneesmiddelklasse is xylometazoline een lokaal werkend alfa-adrenerg agonist (imidazolinederivaat). Het veroorzaakt vasoconstrictie van de bloedvaten in het neusslijmvlies, waardoor zwelling en neusweerstand afnemen en de neusholte wijder wordt. De farmacologiegegevens vermelden interactie met de α2A-, α2B- en α2C-adrenoreceptoren (mens) en de α1D-adrenoreceptor (rat), maar er zijn geen publiek beschikbare affiniteitsgegevens om een primair doelwit te onderbouwen.
 
 De oorspronkelijke indicaties (verkoudheid, faryngitis) overlappen sterk met aandoeningen van de neusholte: neusverstopping is een kernsymptoom van verkoudheid. Deze voorspelling lijkt daarom meer op een uitbreiding van bestaand gebruik dan op een echte herpositionering. De zeer hoge TxGNN-score is een computationele voorspelling en op zichzelf geen klinisch bewijs.
 
@@ -154,13 +154,14 @@ Voor dit rapport zijn geen waarschuwingen of contra-indicaties uit de bijsluiter
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Beide registraties bij het CBG-MEB zijn geldig; h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 119827//23970: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 119750//102338: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

@@ -54,7 +54,7 @@ Cyclizine is een eerstegeneratie H1-antihistaminicum. Het TxGNN-model voorspelt 
 
 ## Waarom is deze voorspelling aannemelijk?
 
-Gedetailleerde gegevens over het werkingsmechanisme van cyclizine zijn momenteel niet beschikbaar in de voor dit rapport verzamelde gegevens. Op basis van bekende informatie is cyclizine een eerstegeneratie H1-antihistaminicum met ook anticholinerge eigenschappen.
+Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Cyclizine (niet-officiële vertaling): ‘Histamine-H1-receptorantagonist’. Oorspronkelijke Engelse tekst: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497), CC BY-SA 3.0; geraadpleegd op 2026-12-01). Op basis van bekende informatie is cyclizine een eerstegeneratie H1-antihistaminicum met ook anticholinerge eigenschappen.
 
 Urticaria wordt aangestuurd door histamine die vrijkomt uit mestcellen. Blokkade van de H1-receptor is het gevestigde werkingsprincipe van de behandeling hiervan. Het mechanisme is dus plausibel en sluit aan bij de allergische aandoeningen waarvoor cyclizine al wordt gebruikt.
 
@@ -98,6 +98,19 @@ Voor waarschuwingen en contra-indicaties raadpleeg de SmPC (Samenvatting van de 
 - Veiligheidsinformatie uit de SmPC van het CBG-MEB (waarschuwingen en contra-indicaties).
 - Gerichte literatuurstudie en, indien mogelijk, klinische studies naar cyclizine bij urticaria, inclusief vergelijking met niet-sederende antihistaminica.
 - Verduidelijking van de vergunningstatus en beschikbare toedieningsvormen in Nederland.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

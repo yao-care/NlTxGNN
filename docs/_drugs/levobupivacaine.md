@@ -58,7 +58,7 @@ Levobupivacaïne is een langwerkend lokaal anestheticum van het amide-type, dat 
 
 ## Waarom is deze voorspelling redelijk?
 
-Levobupivacaïne blokkeert spanningsafhankelijke natriumkanalen en remt zo de geleiding van zenuwprikkels. Daarom wordt het toegepast bij zenuwblokkades en regionale anesthesie. Gegevens over het werkingsmechanisme zijn in de voor dit rapport samengestelde data niet beschikbaar, wat de mechanistische beoordeling beperkt.
+Levobupivacaïne blokkeert spanningsafhankelijke natriumkanalen en remt zo de geleiding van zenuwprikkels. Daarom wordt het toegepast bij zenuwblokkades en regionale anesthesie. Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Levobupivacaine (niet-officiële vertaling): ‘Blokker van de alfasubeenheid van het natriumkanaaleiwit type IV’. Oorspronkelijke Engelse tekst: "Sodium channel protein type IV alpha subunit blocker" ([ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749), CC BY-SA 3.0; geraadpleegd op 2026-12-01).
 
 Een denkbare, maar niet onderbouwde link is verminderde viscerale pijnprikkeling of een lokaal ontstekingsremmend effect in het maagdarmslijmvlies. Er is echter geen bekende toedieningsroute of therapeutische onderbouwing voor gastroduodenitis. Die aandoening wordt meestal veroorzaakt door *H. pylori*-infectie, NSAID's of zuurgerelateerde slijmvliesschade.
 
@@ -140,12 +140,13 @@ Voor volledige waarschuwingen en contra-indicaties moet de SmPC (Samenvatting va
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Het CBG-MEB-register vermeldt voor dit middel uitsluitend een doorgehaalde vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “en de enige Nederlandse vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749) |
 
 <!-- review:end log -->
 

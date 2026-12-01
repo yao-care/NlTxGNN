@@ -452,7 +452,7 @@
     "i": "Neusholteaandoening",
     "lt": 100,
     "lv": 98,
-    "r": 3,
+    "r": 4,
     "rs": "Verwijderd: “Beide registraties bij het CBG-MEB zijn geldig; h”",
     "x": 0
    },
@@ -750,7 +750,7 @@
   "with_current": 251,
   "none_current": 8,
   "without_data": 0,
-  "with_reviews": 244,
+  "with_reviews": 245,
   "rows": [
    {
     "t": "Valsartan",
@@ -1826,7 +1826,7 @@
     "i": "rosacea conjunctivitis",
     "lt": 19,
     "lv": 18,
-    "r": 4,
+    "r": 5,
     "rs": "Verwijderd: “De ingetrokken marktstatus kan bovendien de praktische haalbaarheid beïnvloeden.”",
     "x": 0
    },
@@ -2442,7 +2442,7 @@
     "i": "gastroduodenitis",
     "lt": 8,
     "lv": 8,
-    "r": 2,
+    "r": 3,
     "rs": "Verwijderd: “en de enige Nederlandse vergunning is doorgehaald”",
     "x": 0
    },
@@ -3124,7 +3124,7 @@
     "i": "Trichotillomanie",
     "lt": 4,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "Verwijderd: “Er is één registratie bij het CBG-MEB en deze is doorgehaald”",
     "x": 0
    },
@@ -3564,8 +3564,8 @@
     "i": "Allergische urticaria",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
     "x": 0
    },
    {

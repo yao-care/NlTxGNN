@@ -1,13 +1,39 @@
 {
-  "last_updated": "2026-11-30T18:57:09.382314+00:00",
-  "total_count": 23,
+  "last_updated": "2026-12-01T14:05:09.674497+00:00",
+  "total_count": 25,
   "matched_count": 17,
   "news": [
+    {
+      "id": "e81444b4bb75",
+      "title": "Dijklander Ziekenhuis bereidt zich voor op griepgolf. Draaiboeken voor inrichten aparte isolatieafdeling liggen klaar - Noordhollands Dagblad",
+      "published": "2026-12-01T05:05:00+00:00",
+      "summary": "Dijklander Ziekenhuis bereidt zich voor op griepgolf. Draaiboeken voor inrichten aparte isolatieafdeling liggen klaar&nbsp;&nbsp;Noordhollands Dagblad",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQR2hYcFdVMVAtSFFCTDZmajlBcnJRNmR4dVJLeWhSU1owb2dUdzIxOXFqbjZ5NUdjd0kzcnhqRmptQnlPeXpWZk43NjJVbWZmVkxFc1lFOHNmMkdyZVVFeXc3TUZlUzFsQnowVjRKcWpWWGpvb3kxQXN5Rml5Q1hVMkZWZWhGQ3NISzlUeFB4VWZQWS13ZmdILXQxaUZfeGNtUFA5UVBmNUdQakJhSUJMQUNkRVo4dTNGN0s1eXlUeE44UWJtZnBvM1ZSR2pFYmtvWkN0Vy0tNlVtUGJFeURhUklDMWE4RHlTYjZsd3g2SjBLOEtva3pIV04zWTZkVkItNno4MFQ3V0JXVWVWem11US0yQWFmZTVz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9f0c0bdf018f",
+      "title": "’Hoge goudprijs leidt tot epidemieën’: hoe de jacht op het edelmetaal een gevaar vormt voor de wereldwijde volksgezondheid - De Telegraaf",
+      "published": "2026-11-30T20:15:15+00:00",
+      "summary": "’Hoge goudprijs leidt tot epidemieën’: hoe de jacht op het edelmetaal een gevaar vormt voor de wereldwijde volksgezondheid&nbsp;&nbsp;De Telegraaf",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZmtGUXhaZzNPSFM5dVlBX1hNWVdldjlYV3gzbnlMWmYtQWt4MVpndFpnQU5WTzN6aXl0YlRkanp1RjhXREc1MEVXY3p1RjVEUjdabDdGN0dVYzVwRVd0N2pBSTJRdk4yUFhzMW0xY1J2ZWhNSksweU5Pb19WMjdwZDJ2ZGllWlExc0xpSWw4dU5wR3c4emo2QjdvZjREcUJVanRqbjZvTGZpanM3dFBzTjlaOGtCVktuUUhmUDFJNUljUUlzOE9WdzFxeEdkaHcxYlNORzZGUk5sSllURTRwLTU0clg5eGM5Vm0wX2lWczhUWXpuaUtadWgybEZjZTg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "47a9288fdc50",
       "title": "Vingerprik kan huisartsen helpen hartinfarct beter te herkennen",
       "published": "2026-11-30T15:23:43+00:00",
-      "summary": "Vingerprik kan huisartsen helpen hartinfarct beter te herkennen&nbsp;&nbsp;NUMet een vingerprik en hartfilmpje kunnen huisartsen beter inschatten of iemand naar het ziekenhuis moet vanwege een hartinfarct&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekAmbulance kan hartschade al in ambulance onderzoeken&nbsp;&nbsp;Amsterdamsdagblad.nlDecemberactie: 15% korting op Habru onderzoeksbanken en een gratis tabouret of halfrond kussen&nbsp;&nbsp;HuisartsVandaagNieuwe aanpak helpt huisa",
+      "summary": "Vingerprik kan huisartsen helpen hartinfarct beter te herkennen&nbsp;&nbsp;NUMet een vingerprik en hartfilmpje kunnen huisartsen beter inschatten of iemand naar het ziekenhuis moet vanwege een hartinfarct&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekAmbulances in Noordkop kunnen hartschade voortaan met bloedtest onderzoeken&nbsp;&nbsp;Noordkop247Slechts 37% van de ziekenhuizen hebben contractbesprekingen met zorgverzekeraars afgerond&nbsp;&nbsp;HuisartsVandaagNieuwe aanpak he",
       "sources": [
         {
           "name": "NU",
@@ -17,14 +43,66 @@
       "matched_keywords": []
     },
     {
-      "id": "a41d878b9484",
-      "title": "\"Heel veel mensen in je buurt hebben corona\", blijkt uit metingen van het rioolwater - Omrop Fryslân",
-      "published": "2026-11-30T11:18:06+00:00",
-      "summary": "\"Heel veel mensen in je buurt hebben corona\", blijkt uit metingen van het rioolwater&nbsp;&nbsp;Omrop FryslânHuisarts ziet meer luchtwegklachten nu coronavirus weer rondgaat&nbsp;&nbsp;Omroep WestCorona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;De TelegraafWeer meer mensen met corona, maar geen reden tot zorg, zegt RIVM&nbsp;&nbsp;NOSCorona wint weer terrein: dit moet je weten&nbsp;&nbsp;Omroep Gelderland",
+      "id": "53a1eca4413b",
+      "title": "Stephanie Coorevits, winnaar van De Verraders België, maakt hiv-diagnose bekend: 'Ik ben hiv positief'",
+      "published": "2026-11-30T14:18:10+00:00",
+      "summary": "Stephanie Coorevits, winnaar van De Verraders België, maakt hiv-diagnose bekend: 'Ik ben hiv positief'&nbsp;&nbsp;RTL.nlBV's outen zich als ‘hiv positief’, mensen met hiv blijven op de achtergrond: slimme stunt of misplaatste clickbait?&nbsp;&nbsp;De MorgenSensoa oogst kritiek met opvallende strategie voor hiv-campagne: “ongepast”, “triest” en “wansmakelijke grap”&nbsp;&nbsp;NieuwsbladStephanie Coorevits ziet het positief in, maar Jacotte Brokken houdt het voor bekeken&nbsp;&nbsp;De StandaardSte",
       "sources": [
         {
-          "name": "Omrop Fryslân",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOXNTVTE4aEFRUTlic2E1QlJ1MUV0NWsyelBpbE1PNzNMcTFPci1BUS1UdS1YQU9JQV9id3JtN2ZHTWlRZGxYOExCc1Bac21tdUVyN3ZIbzc2YVVqZmNQX05XRDhETE5sbHcxV3R2bHZzeFUzS3V6OEt6dGdxSjVFY1lJVl9ULU4tM051Q3YzNERGMGxFNUotRWhuY3FJSWhBeTNQbkVNa3RkUi1yZDVGYnZJRTh0cjBYWDJEYVN6SEtHeV93cG5R?oc=5"
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGh5MGFlWklwc2stdWloSDdxR3k5MWdMMHp0bzhab19hcWJsX2pUTUQzTFQyOGNyVDZCTHAwdVVtUGhBZjkyS25va1hDNDBYUlBOTjhyRGViUnNvdGpOM2dIdnRDRjFWckotWG9tZXVPZWxHVjZPT1lIRUVFUHNpSUFCaXJsbTJfNk9QRUpwWDFPZTh0ZDJCZXYwNzBsSGRnTEoxRQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7c294778e7e9",
+      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
+      "published": "2026-11-29T14:14:46+00:00",
+      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWRDanNuOWJueG5uWEhaTG1ueGJjcGxXMUdkTUEweGl0WnFWT25yZWtfVjl1ektjWXBLVWFSbnFaNnNIcEN5dGlQSUI3dlE3WDl1d2VoeWhIUEJLaVNjejd6QzdmQTl6a2VLazZGZWZTYUh3eGI3cDRROWNjcDd1U2VUaXlnUnFjYnoxMFdTb2JvSmtRWWtvWXVCSmJRNkRaaDZsbHNxQVEyaHZqaDFzUjJBeUdwUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9e68c90115ff",
+      "title": "’Mijn broer heeft long-covid en kan nog maar drie stappen zetten’. Coronaprik nog steeds gewild: GGD Zaanstreek-Waterland tevreden over opkomst bij vaccinatiedagen - Noordhollands Dagblad",
+      "published": "2026-11-29T05:00:00+00:00",
+      "summary": "’Mijn broer heeft long-covid en kan nog maar drie stappen zetten’. Coronaprik nog steeds gewild: GGD Zaanstreek-Waterland tevreden over opkomst bij vaccinatiedagen&nbsp;&nbsp;Noordhollands Dagblad",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZzBhSW54R0lpNjNVNEgxTENac2ZIVFF1YURzdFpnSzdEdkVZYUppWUpNcHdKYjBUWkJISU5tSGhVVnYxTDFfOVNvTnVENE54dUFnMWI2a1dwbl9IOHB1TndFcmZYVkdEamo2eDVkRndEZG1vOEZjajhLVEl4T1JuQXNFbmtobkc3WkRzWmZIbndrQk84dXlEQ190SnZYdlFQUEpSNDNwUDVNeGd6WndXQW9waW9QNjZKTTlhbFRTNTAxUGdBbFBvSkEzZWNrTEI0dEFjVURDOFRrYktmYjBjUU4xNDEwNmt0cGttM2VKdmN4ZkprclJnUzh6MEVZVVBuNzRMWC1DOVNMMUVXZDhLNHhCakpseVB5Szh2U1BRcWZPcFBkV2pCY0ttTDdKVzdCWjZHajR6UWQxSEFpN05EVUVxQnpmZ2JyWTJYdXd6XzFEcXJsZ1FVZm40ZF9PX2Q3dG92T2NBWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2a8083fe9e39",
+      "title": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”",
+      "published": "2026-11-26T12:24:00+00:00",
+      "summary": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”&nbsp;&nbsp;Nieuwsblad“Als ik haar parfum ruik, schiet ik nog altijd vol.” Tom en Sophie verloren hun dochter Noor (20) aan gevolgen anticonceptiepil. Nu willen ze anderen waarschuwen&nbsp;&nbsp;HLNBelgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld&nbsp;&nbsp;RTL.nlIs stoppen met de pil gezonder? En heeft lichaam na jarenlang gebruik nood aan hormonale 'reset'?&n",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRG5DaFhZcEwweGFrSzIyQmM5U1pLR2RsUHQ2a096amtKeDgtcWlkQlBEQUczLUtVLXhaOWwyQXpRbm1udXN0dEhlc2RIYUhXeXVqUXBPblZ6RUhSajVIeVVHM2lyQ1d6dVMyZmVyV2MxMFRBd0x4ZGtJTV90Mjd6LXhmcmZDWUR0QkN0cFkweEdQV3JTdlpYeWgtSjVvdkRBM3VvSEZ2VDJJVVZZVkkwZUZMNEEtamVjNV9wdzJyMkFUZ01iM1ZubmJkWl90Tzh0TllJZzB0THVmeF9yY1ZnNDBHcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7650410ffad4",
+      "title": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?",
+      "published": "2026-11-24T17:40:24+00:00",
+      "summary": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?&nbsp;&nbsp;DuurzaamnieuwsIn Beeld: Miljoenen missen mazelenprik&nbsp;&nbsp;DVHN",
+      "sources": [
+        {
+          "name": "Duurzaamnieuws",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUk83dTBnMXRWdkoweXkwWjhEMEVDR0Q0VkVKWnFFeXJUbmZSWEhENUc4dnAyMjBFVzhTR0hfMGN4NWN2RkU0emMxNFdjdS1XMjBfdXJHa2w3VjlMN3EtQjFLRk5vLUF3c05ub090cUpWM3VyN1R0WGxHWVNsTXVJM25oT1dJOUQ5NElPZmg4LU9jWlFXQlBqY0g4Q2RxUzRlYTBiNVJTV1BGZGcxcFg2NTRacnQyZFlSRXptbTF4U1Z2cTljZTZSZWttajBxWkU4UDRfSXd1eU5vRXc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -56,45 +134,6 @@
       ]
     },
     {
-      "id": "9e68c90115ff",
-      "title": "’Mijn broer heeft long-covid en kan nog maar drie stappen zetten’. Coronaprik nog steeds gewild: GGD Zaanstreek-Waterland tevreden over opkomst bij vaccinatiedagen - Noordhollands Dagblad",
-      "published": "2026-11-29T05:00:00+00:00",
-      "summary": "’Mijn broer heeft long-covid en kan nog maar drie stappen zetten’. Coronaprik nog steeds gewild: GGD Zaanstreek-Waterland tevreden over opkomst bij vaccinatiedagen&nbsp;&nbsp;Noordhollands Dagblad",
-      "sources": [
-        {
-          "name": "Noordhollands Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQZzBhSW54R0lpNjNVNEgxTENac2ZIVFF1YURzdFpnSzdEdkVZYUppWUpNcHdKYjBUWkJISU5tSGhVVnYxTDFfOVNvTnVENE54dUFnMWI2a1dwbl9IOHB1TndFcmZYVkdEamo2eDVkRndEZG1vOEZjajhLVEl4T1JuQXNFbmtobkc3WkRzWmZIbndrQk84dXlEQ190SnZYdlFQUEpSNDNwUDVNeGd6WndXQW9waW9QNjZKTTlhbFRTNTAxUGdBbFBvSkEzZWNrTEI0dEFjVURDOFRrYktmYjBjUU4xNDEwNmt0cGttM2VKdmN4ZkprclJnUzh6MEVZVVBuNzRMWC1DOVNMMUVXZDhLNHhCakpseVB5Szh2U1BRcWZPcFBkV2pCY0ttTDdKVzdCWjZHajR6UWQxSEFpN05EVUVxQnpmZ2JyWTJYdXd6XzFEcXJsZ1FVZm40ZF9PX2Q3dG92T2NBWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4e084e5ba0b4",
-      "title": "Wetenschappers hebben het eetpatroon van 100.000 kinderen onder de loep genomen en één voedingsmiddel gevonden dat je kind op latere leeftijd darmklachten kan bezorgen",
-      "published": "2026-11-28T19:30:29+00:00",
-      "summary": "Wetenschappers hebben het eetpatroon van 100.000 kinderen onder de loep genomen en één voedingsmiddel gevonden dat je kind op latere leeftijd darmklachten kan bezorgen&nbsp;&nbsp;wibnet.nlVan chips tot fruit: wat je kind nu eet, kan jaren later gevolgen hebben voor de darmen&nbsp;&nbsp;Kek MamaVeel chips en weinig fruit als tiener? Risico op chronische darmziektes gaat mogelijk omhoog&nbsp;&nbsp;HLNWat je eet als tiener, kan nog vele jaren later effect hebben -&nbsp;&nbsp;mariabodeWat je als kin",
-      "sources": [
-        {
-          "name": "wibnet.nl",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVGI5b3dqeVNQdXBxdVJkbWNPMVRvQ3VaSjhEblh5aS0yRDdtUTEyVEJKNXpubDRJa0lSRkdleE5Wb0Jyb3E5c1Y2WnZIbUxpX1VzSGM5V1RzVWswdktkdmktVzJzQjlOakdDNHJjSlBSeU1ZaFAtald2d0hkdmRzX1ZxOVRoNGctV056ZW90NUlQdng5SzFZTFZXSVVld0wxQVhNWnBhclRhR0Q2OFV4MTRiWURVXy1Iano1Z0h6TTl5YU5YdzY5dTVBaFZIaFlVV0RMMmRac1VrYVBmbm5BTVdvV3ZKbG1Xblg1MFJncXItbEg3LTlUN1ZwektfQ1ROX0lzMzJpSWsxTWRGcmJJVFpmR0lnLVFkbmtza3ZDWnlTUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1b3711d767ab",
-      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-      "published": "2026-11-28T14:28:00+00:00",
-      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzdEdUs0X0JsSkVaSk9uS0gybi1JdlpVc2RNMjBNWlBBV1pLbVBUbXhoMnBHMElwakpKZU81eEUzU2tPMzc0OU1BcmZhckVNN21pSXdXVE5nTXZOUVI1TFpqbFl6V1FjQjc1cUtCZnVZWUJPY2xac0lVbHdXWW5sLUx1bGZVemU2SFhGWHZGdk1FcmNoX0w2cUFkT095Z3lQMjNZOU1KUW5CM1prWlJLbmFB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "d4922d6728de",
       "title": "Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker",
       "published": "2026-11-27T20:10:00+00:00",
@@ -124,19 +163,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "7650410ffad4",
-      "title": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?",
-      "published": "2026-11-24T17:40:24+00:00",
-      "summary": "Maken mazelen, vleesetende bacteriën en de vogelgriep de VS een gezondheidsrisico voor de rest van de wereld?&nbsp;&nbsp;DuurzaamnieuwsIn Beeld: Miljoenen missen mazelenprik&nbsp;&nbsp;DVHN",
-      "sources": [
-        {
-          "name": "Duurzaamnieuws",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUk83dTBnMXRWdkoweXkwWjhEMEVDR0Q0VkVKWnFFeXJUbmZSWEhENUc4dnAyMjBFVzhTR0hfMGN4NWN2RkU0emMxNFdjdS1XMjBfdXJHa2w3VjlMN3EtQjFLRk5vLUF3c05ub090cUpWM3VyN1R0WGxHWVNsTXVJM25oT1dJOUQ5NElPZmg4LU9jWlFXQlBqY0g4Q2RxUzRlYTBiNVJTV1BGZGcxcFg2NTRacnQyZFlSRXptbTF4U1Z2cTljZTZSZWttajBxWkU4UDRfSXd1eU5vRXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "e42bf5b9814f",

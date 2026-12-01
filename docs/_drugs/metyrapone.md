@@ -98,7 +98,13 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
-Metyrapon is momenteel op de markt: in de gegevens van het CBG-MEB is 1 van de 1 vergunningen geldig.
+De registraties van metyrapon bij het CBG-MEB staan in de vergunningstabel hierboven (aantallen en de status per registratie: zie het snelle overzicht en de vergunningstabel bij de marktinformatie).
+
+<!-- review:begin nl-lic-20261201s-metyrapone-1 -->
+
+> **Controlecorrectie (2026-12-01)**: Oorspronkelijk stond er: “Metyrapon is momenteel op de markt: in de gegevens van het CBG-MEB is 1 van de 1 vergunningen geldig.” Vaste aantallen of status van registraties verwijderd (controle 2026-12-01): die veranderen met de wekelijkse registratiegegevens van het CBG. Aantallen en de status per registratie staan in het snelle overzicht en in de vergunningstabel bij de marktinformatie. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv).
+
+<!-- review:end nl-lic-20261201s-metyrapone-1 -->
 
 ---
 
@@ -141,6 +147,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald en ontbreken de officiële veiligheidsgegevens, wat de veiligheidsscreening blokkeer” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Metopirone (metyrapone) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4046b167-7a46-8f4a-e063-6394a90a147f) |
+| 2026-12-01 | „momenteel op de markt … 1 van de 1 vergunningen geldig” → verwijzing naar overzicht en vergunningstabel | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv) |
 
 <!-- review:end log -->
 

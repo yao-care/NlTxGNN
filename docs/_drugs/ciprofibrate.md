@@ -95,7 +95,13 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
-Het product is in de handel in Nederland (CBG-MEB).
+Aantallen en de status per registratie bij het CBG-MEB staan in het snelle overzicht en in de vergunningstabel hierboven.
+
+<!-- review:begin nl-lic-20261201s-ciprofibrate-1 -->
+
+> **Controlecorrectie (2026-12-01)**: Oorspronkelijk stond er: “Het product is in de handel in Nederland (CBG-MEB).” Vaste aantallen of status van registraties verwijderd (controle 2026-12-01): die veranderen met de wekelijkse registratiegegevens van het CBG. Aantallen en de status per registratie staan in het snelle overzicht en in de vergunningstabel bij de marktinformatie. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv).
+
+<!-- review:end nl-lic-20261201s-ciprofibrate-1 -->
 
 ---
 
@@ -122,11 +128,12 @@ Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor i
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL557555 (ciprofibrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL557555) |
+| 2026-12-01 | „Het product is in de handel in Nederland” → verwijzing naar overzicht en vergunningstabel | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv) |
 
 <!-- review:end log -->
 

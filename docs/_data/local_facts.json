@@ -21,11 +21,11 @@
   "items_current": 8564
  },
  "reviews": {
-  "records": 691,
+  "records": 695,
   "pages": 309,
   "public_pages_with_records": 309,
   "by_action": {
-   "correct": 456,
+   "correct": 460,
    "mechanism": 235
   }
  },
@@ -177,7 +177,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 5,
+   "r": 6,
    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
   },
   {
@@ -211,6 +211,15 @@
    "i": "chronic rhinosinusitis"
   },
   {
+   "t": "Piroxicam",
+   "u": "/drugs/piroxicam/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 6,
+   "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
+  },
+  {
    "t": "Ciclesonide",
    "u": "/drugs/ciclesonide/",
    "l": "L5",
@@ -236,15 +245,6 @@
    "lv": 0,
    "r": 5,
    "i": "alopecia"
-  },
-  {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 5,
-   "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
   }
  ],
  "example": {
@@ -257,6 +257,54 @@
   "i": "aandachtstekortstoornis met hyperactiviteit"
  },
  "recent_reviews": [
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "„De marktstatus is In de handel; de vergunning is geldig” → verwijzing naar overzicht en vergunningstabel",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Piroxicam",
+   "u": "/drugs/piroxicam/",
+   "s": "„niet meer via deze vergunning beschikbaar” → beschikbaarheid bepaalt mede de toepasbaarheid",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Metyrapone",
+   "u": "/drugs/metyrapone/",
+   "s": "„momenteel op de markt … 1 van de 1 vergunningen geldig” → verwijzing naar overzicht en vergunningstabel",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ciprofibrate",
+   "u": "/drugs/ciprofibrate/",
+   "s": "„Het product is in de handel in Nederland” → verwijzing naar overzicht en vergunningstabel",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tiapride",
+   "u": "/drugs/tiapride/",
+   "s": "“De Nederlandse registratie is doorgehaald en veiligheidsgege” → “De Nederlandse registratie komt niet voor…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Pimecrolimus",
+   "u": "/drugs/pimecrolimus/",
+   "s": "“Deze vergunning is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Lubiprostone",
+   "u": "/drugs/lubiprostone/",
+   "s": "“aangezien de vergunning is doorgehaald.” → “aangezien de registratie niet voorkomt in de actuele Geneesm”",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ambroxol",
+   "u": "/drugs/ambroxol/",
+   "s": "“De enige Nederlandse vergunning is bovendien doorgehaald.” → “Bovendien komt de enige bekende Nederlandse…",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zuclopenthixol",
    "u": "/drugs/zuclopenthixol/",
@@ -330,12 +378,6 @@
    "d": "2026-11-24"
   },
   {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "s": "“Beoordeling van de beschikbaarheid van piroxicam in Nederland, gezien de geannul” → “Beoordeling van de…",
-   "d": "2026-11-24"
-  },
-  {
    "t": "Phenylephrine",
    "u": "/drugs/phenylephrine/",
    "s": "“Beoordeling van toedieningsroute en formulering (de vergunningen betreffen allee” → “Beoordeling van…",
@@ -358,98 +400,56 @@
    "u": "/drugs/ofloxacin/",
    "s": "“Beoordeling van de beschikbaarheid van een geschikte toedieningsvorm (de enige v” → “Beoordeling van de…",
    "d": "2026-11-24"
-  },
-  {
-   "t": "Nitrazepam",
-   "u": "/drugs/nitrazepam/",
-   "s": "“Daarnaast is de enige Nederlandse vergunning geschrapt en ontbreken veiligheidsg” → “Daarnaast ontbreken…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Miconazole",
-   "u": "/drugs/miconazole/",
-   "s": "“Er is 1 vergunning geregistreerd, en deze is geldig.” → “Er zijn geldige vergunningen geregistreerd…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Mianserin",
-   "u": "/drugs/mianserin/",
-   "s": "“Het mechanistische verband is speculatief, het gebruik bij zuigelingen is zorgwe” → “Het mechanistische…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Memantine",
-   "u": "/drugs/memantine/",
-   "s": "“De productinformatie van het CBG-MEB voor deze vergunning was niet beschikbaar.” → “De productinformatie van…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Mannitol",
-   "u": "/drugs/mannitol/",
-   "s": "“Opmerking: de tweede vergunning in de gegevens (RVG 108589) betreft een venlafax” → “Opmerking: RVG 108589…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Lynestrenol",
-   "u": "/drugs/lynestrenol/",
-   "s": "“Lynestrenol is een progestageen (voorloper van norethisteron) dat in Nederland i” → “Lynestrenol is een…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Lidocaine",
-   "u": "/drugs/lidocaine/",
-   "s": "“Er zijn 4 vergunningen voor lidocaïne als enkelvoudig middel.” → “Er zijn vergunningen voor lidocaïne als…",
-   "d": "2026-11-24"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zuclopenthixol",
-   "u": "/drugs/zuclopenthixol/",
-   "s": "“Duidelijkheid over de beschikbaarheid van het middel in Nederland, aangezien de ” → “Duidelijkheid over de…",
-   "d": "2026-11-24"
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "„De marktstatus is In de handel; de vergunning is geldig” → verwijzing naar overzicht en vergunningstabel",
+   "d": "2026-12-01"
   },
   {
-   "t": "Verapamil",
-   "u": "/drugs/verapamil/",
-   "s": "“Beoordeling van de regulatoire route, gezien het ontbreken van een geldige Neder” → “Beoordeling van de…",
-   "d": "2026-11-24"
+   "t": "Piroxicam",
+   "u": "/drugs/piroxicam/",
+   "s": "„niet meer via deze vergunning beschikbaar” → beschikbaarheid bepaalt mede de toepasbaarheid",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "“Een beoordeling van de kwaliteit en toedieningsroute van het product, gezien het” → “Een beoordeling van de…",
-   "d": "2026-11-24"
+   "t": "Metyrapone",
+   "u": "/drugs/metyrapone/",
+   "s": "„momenteel op de markt … 1 van de 1 vergunningen geldig” → verwijzing naar overzicht en vergunningstabel",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tramadol",
-   "u": "/drugs/tramadol/",
-   "s": "“Voor deze vergunningen is geen indicatietekst of toedieningsvorm beschikbaar.” → “Voor deze vergunningen is…",
-   "d": "2026-11-24"
+   "t": "Ciprofibrate",
+   "u": "/drugs/ciprofibrate/",
+   "s": "„Het product is in de handel in Nederland” → verwijzing naar overzicht en vergunningstabel",
+   "d": "2026-12-01"
   },
   {
-   "t": "Topiramate",
-   "u": "/drugs/topiramate/",
-   "s": "“Opheldering van de vergunningsstatus in Nederland (de enige vergunning is geannu” → “Opheldering van de…",
-   "d": "2026-11-24"
+   "t": "Tiapride",
+   "u": "/drugs/tiapride/",
+   "s": "“De Nederlandse registratie is doorgehaald en veiligheidsgege” → “De Nederlandse registratie komt niet voor…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Thymol",
-   "u": "/drugs/thymol/",
-   "s": "“Thymol is een natuurlijke fenolische monoterpeen die in de Nederlandse markt voo” → “Thymol is een…",
-   "d": "2026-11-24"
+   "t": "Pimecrolimus",
+   "u": "/drugs/pimecrolimus/",
+   "s": "“Deze vergunning is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
+   "d": "2026-12-01"
   },
   {
-   "t": "Terbutaline",
-   "u": "/drugs/terbutaline/",
-   "s": "“Het product is geregistreerd bij het CBG-MEB en de vergunning is geldig.” → “Terbutaline is geregistreerd…",
-   "d": "2026-11-24"
+   "t": "Lubiprostone",
+   "u": "/drugs/lubiprostone/",
+   "s": "“aangezien de vergunning is doorgehaald.” → “aangezien de registratie niet voorkomt in de actuele Geneesm”",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sertraline",
-   "u": "/drugs/sertraline/",
-   "s": "“Volgens de gegevens van het CBG-MEB is er 1 vergunning, en deze is geldig.” → “Volgens de gegevens van het…",
-   "d": "2026-11-24"
+   "t": "Ambroxol",
+   "u": "/drugs/ambroxol/",
+   "s": "“De enige Nederlandse vergunning is bovendien doorgehaald.” → “Bovendien komt de enige bekende Nederlandse…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

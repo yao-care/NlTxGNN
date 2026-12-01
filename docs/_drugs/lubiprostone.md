@@ -93,11 +93,11 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
-De enige bekende Nederlandse registratie komt niet voor in de actuele Geneesmiddeleninformatiebank van het CBG (niet geregistreerd).
+De status per registratie bij het CBG-MEB staat in het snelle overzicht en in de vergunningstabel hierboven.
 
 <!-- review:begin nl-lic-20261115-lubiprostone-1 -->
 
-> **Controlecorrectie (2026-11-15)**: Oorspronkelijk stond er: “De enige vergunning in Nederland (CBG-MEB) heeft de status doorgehaald.” Gecorrigeerd naar de formulering van het CBG: dit registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank (metadata.csv, 2026-11-15); de CBG-website vermeldt bij zulke nummers “Niet geregistreerd geneesmiddel”. Dat er een besluit tot doorhaling of intrekking is genomen, blijkt niet uit de CBG-gegevens. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/).
+> **Controlecorrectie (2026-12-01)**: Oorspronkelijk stond er: “De enige vergunning in Nederland (CBG-MEB) heeft de status doorgehaald.” Gecorrigeerd naar de formulering van het CBG: dit registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank (metadata.csv, 2026-11-15); de CBG-website vermeldt bij zulke nummers “Niet geregistreerd geneesmiddel”. Dat er een besluit tot doorhaling of intrekking is genomen, blijkt niet uit de CBG-gegevens. Bijgewerkt 2026-12-01: vaste aantallen of status verwijderd; de actuele stand staat in het snelle overzicht en in de vergunningstabel bij de marktinformatie. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/).
 
 <!-- review:end nl-lic-20261115-lubiprostone-1 -->
 
@@ -112,11 +112,11 @@ Raadpleeg voor overige veiligheidsinformatie (waarschuwingen en contra-indicatie
 **Besluit: Hold**
 
 **Onderbouwing:**
-- De voorspelling voor alopecia (en alle andere top-10-indicaties) is uitsluitend gebaseerd op het TxGNN-model, zonder klinische studies of publicaties (L5). Er is geen aannemelijke mechanistische link, en de enige bekende Nederlandse registratie komt niet voor in de actuele Geneesmiddeleninformatiebank.
+- De voorspelling voor alopecia (en alle andere top-10-indicaties) is uitsluitend gebaseerd op het TxGNN-model, zonder klinische studies of publicaties (L5). Er is geen aannemelijke mechanistische link, en de status van de Nederlandse registratie staat in de vergunningstabel bij de marktinformatie.
 
 <!-- review:begin nl-lic-20261115-lubiprostone-2 -->
 
-> **Controlecorrectie (2026-11-15)**: Oorspronkelijk stond er: “en de enige Nederlandse vergunning is doorgehaald.” Gecorrigeerd naar de formulering van het CBG: dit registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank (metadata.csv, 2026-11-15); de CBG-website vermeldt bij zulke nummers “Niet geregistreerd geneesmiddel”. Dat er een besluit tot doorhaling of intrekking is genomen, blijkt niet uit de CBG-gegevens. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/).
+> **Controlecorrectie (2026-12-01)**: Oorspronkelijk stond er: “en de enige Nederlandse vergunning is doorgehaald.” Gecorrigeerd naar de formulering van het CBG: dit registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank (metadata.csv, 2026-11-15); de CBG-website vermeldt bij zulke nummers “Niet geregistreerd geneesmiddel”. Dat er een besluit tot doorhaling of intrekking is genomen, blijkt niet uit de CBG-gegevens. Bijgewerkt 2026-12-01: vaste aantallen of status verwijderd; de actuele stand staat in het snelle overzicht en in de vergunningstabel bij de marktinformatie. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/).
 
 <!-- review:end nl-lic-20261115-lubiprostone-2 -->
 
@@ -126,11 +126,11 @@ Raadpleeg voor overige veiligheidsinformatie (waarschuwingen en contra-indicatie
 - Een systematische literatuur- en studieregistratiezoektocht uitvoeren naar lubiprostone bij alopecia.
 - Preklinisch of mechanistisch onderzoek dat een rol van ClC-2 of prostanoïdesignalering in haarfollikels aantoont.
 - De toedieningsroute en systemische beschikbaarheid beoordelen (lubiprostone wordt oraal gegeven en nauwelijks systemisch opgenomen).
-- De oorspronkelijke indicatie en de regulatoire status in Nederland verduidelijken, aangezien de registratie niet voorkomt in de actuele Geneesmiddeleninformatiebank.
+- De oorspronkelijke indicatie en de regulatoire status in Nederland verduidelijken, met de vergunningstabel bij de marktinformatie als uitgangspunt.
 
 <!-- review:begin nl-lic-20261115-lubiprostone-3 -->
 
-> **Controlecorrectie (2026-11-15)**: Oorspronkelijk stond er: “aangezien de vergunning is doorgehaald.” Gecorrigeerd naar de formulering van het CBG: dit registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank (metadata.csv, 2026-11-15); de CBG-website vermeldt bij zulke nummers “Niet geregistreerd geneesmiddel”. Dat er een besluit tot doorhaling of intrekking is genomen, blijkt niet uit de CBG-gegevens. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/).
+> **Controlecorrectie (2026-12-01)**: Oorspronkelijk stond er: “aangezien de vergunning is doorgehaald.” Gecorrigeerd naar de formulering van het CBG: dit registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank (metadata.csv, 2026-11-15); de CBG-website vermeldt bij zulke nummers “Niet geregistreerd geneesmiddel”. Dat er een besluit tot doorhaling of intrekking is genomen, blijkt niet uit de CBG-gegevens. Bijgewerkt 2026-12-01: vaste aantallen of status verwijderd; de actuele stand staat in het snelle overzicht en in de vergunningstabel bij de marktinformatie. Bron: [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/).
 
 <!-- review:end nl-lic-20261115-lubiprostone-3 -->
 
@@ -143,9 +143,9 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 115891: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
-| 2026-11-15 | “De enige vergunning in Nederland (CBG-MEB) heeft de status d” → “De enige bekende Nederlandse registratie komt niet voor in d” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
-| 2026-11-15 | “en de enige Nederlandse vergunning is doorgehaald.” → “en de enige bekende Nederlandse registratie komt niet voor i” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
-| 2026-11-15 | “aangezien de vergunning is doorgehaald.” → “aangezien de registratie niet voorkomt in de actuele Geneesm” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | “De enige vergunning in Nederland (CBG-MEB) heeft de status d” → “De enige bekende Nederlandse registratie komt niet voor in d” | Gecorrigeerd (herzien op 2026-12-01; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | “en de enige Nederlandse vergunning is doorgehaald.” → “en de enige bekende Nederlandse registratie komt niet voor i” | Gecorrigeerd (herzien op 2026-12-01; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-01 | “aangezien de vergunning is doorgehaald.” → “aangezien de registratie niet voorkomt in de actuele Geneesm” | Gecorrigeerd (herzien op 2026-12-01; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Amitiza (lubiprostone) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=164a2b47-0a52-4bb4-9e71-5342c2e951f4) |
 
 <!-- review:end log -->

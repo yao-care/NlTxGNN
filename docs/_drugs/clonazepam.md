@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 3
 monitor_inn: "Clonazepam"
 predicted_indications: ["restless legs syndrome", "insomnia (disease)", "trigeminal nerve neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Clonazepam: voorspelde nieuwe indicatie Restless legs syndroom (restless legs syndrome) (bewijsniveau L2). In Nederland, CBG-vergunningen: 9 (geldig: 8)"
 ---
 
@@ -50,7 +50,7 @@ Clonazepam is een benzodiazepine dat werkt als positieve allosterische modulator
 | Voorspelde nieuwe indicatie | Restless legs syndroom (restless legs syndrome) |
 | TxGNN-voorspellingsscore | 0.9965 |
 | Bewijsniveau | L2 |
-| Status in Nederland | In de handel |
+| Status in Nederland | In de handel (geldige vergunningen: 8 van 9) |
 | Aanbevolen besluit | Proceed with Guardrails (doorgaan met waarborgen) |
 
 ## Waarom is deze voorspelling aannemelijk?

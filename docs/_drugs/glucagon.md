@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 173
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "glucagon"
 predicted_indications: ["irritable bowel syndrome"]
 description: "Glucagon: voorspelde nieuwe indicatie Prikkelbare darmsyndroom (irritable bowel syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 6)"
@@ -52,7 +52,7 @@ Glucagon is een peptidehormoon dat in Nederland als geregistreerd geneesmiddel b
 | Voorspelde nieuwe indicatie | Prikkelbare darmsyndroom (irritable bowel syndrome) |
 | TxGNN-voorspellingsscore | 0.9924 |
 | Bewijsniveau | L5 |
-| Status in Nederland | In de handel |
+| Status in Nederland | In de handel (geldige vergunningen: 6 van 7) |
 | Aanbevolen besluit | Hold |
 
 ---

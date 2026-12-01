@@ -47,7 +47,7 @@ Het TxGNN-model (score ≥ 0,99) heeft kandidaten voor Diltiazem opgeleverd. All
 | Marktstatus in Nederland | In de handel (geldige vergunningen: 14 van 14) |
 | Aantal vergunningen | 14 (geldig: 14) |
 | Bekende toepassingen onder de modelkandidaten | 1 |
-| Handelsstatus in Nederland | In de handel (geldige vergunningen: 1 van 1) |
+| Handelsstatus in Nederland | In de handel (geldige vergunningen: 14 van 14) |
 
 ## Bekende toepassingen onder de kandidaten van het model
 

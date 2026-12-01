@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 2
 monitor_inn: "Alprazolam"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Alprazolam: voorspelde nieuwe indicatie Slapeloosheid (insomnia (disease)) (bewijsniveau L3). In Nederland, CBG-vergunningen: 24 (geldig: 23)"
 ---
 
@@ -52,7 +52,7 @@ Alprazolam is een benzodiazepine met een kalmerend en angstremmend effect. Het T
 | Voorspelde nieuwe indicatie | Slapeloosheid (insomnia (disease)) |
 | TxGNN-voorspellingsscore | 0.9981 |
 | Bewijsniveau | L3 |
-| Status in Nederland | In de handel |
+| Status in Nederland | In de handel (geldige vergunningen: 23 van 24) |
 | Aanbevolen beslissing | Hold |
 
 ---

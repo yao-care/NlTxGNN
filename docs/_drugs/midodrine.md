@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 234
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "midodrine"
 predicted_indications: ["variably protease-sensitive prionopathy", "faciodigitogenital syndrome", "attention deficit-hyperactivity disorder", "hypotensive disorder", "attention deficit hyperactivity disorder, inattentive type", "sinoatrial node disease", "monogenic obesity", "specific developmental disorder", "obsolete hypertelorism (disease)", "sinoatrial block"]
 description: "Midodrine: voorspelde nieuwe indicatie Variabel proteasegevoelige prionopathie (variably protease-sensitive prionopathy) (bewijsniveau L5)."
@@ -52,7 +52,7 @@ Midodrine is een perifere alfa-1-adrenerge agonist die vooral wordt gebruikt bij
 | Voorspelde nieuwe indicatie | Variabel proteasegevoelige prionopathie (variably protease-sensitive prionopathy) |
 | TxGNN-voorspellingsscore | 0.9999 |
 | Bewijsniveau | L5 |
-| Status in Nederland | In de handel |
+| Status in Nederland | In de handel (geldige vergunningen: 8 van 8) |
 | Aanbevolen besluit | Hold (aanhouden) |
 
 ---

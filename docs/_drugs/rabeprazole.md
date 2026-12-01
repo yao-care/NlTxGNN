@@ -3,7 +3,7 @@ layout: default
 title: Rabeprazole
 parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 286
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Rabeprazole: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 indication_count: 0
@@ -47,7 +47,7 @@ Het TxGNN-model (score ≥ 0,99) leverde voor Rabeprazole kandidaten op. Alle ka
 | Marktstatus in Nederland | In de handel (geldige vergunningen: 20 van 21) |
 | Aantal vergunningen | 21 (geldig: 20) |
 | Bekende toepassingen onder de modelkandidaten | 2 |
-| Handelsstatus in Nederland | In de handel (geldige vergunningen: 1 van 1) |
+| Handelsstatus in Nederland | In de handel (geldige vergunningen: 20 van 21) |
 
 ## Bekende toepassingen onder de kandidaten van het model
 

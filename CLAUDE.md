@@ -641,3 +641,9 @@ PAGE_NOTE（license_adapter 讀同一份）放行新標題行。全量量測 0 �
 - `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
 - `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
 - 2026-12-01 套用：334 個藥中 333 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 10 個）。頁面沒有改。
+
+## bendamustine 的 Hodgkin 預測列重審（2026-12-01）
+
+用戶 2026-12-01 決定「依 methodology 重審」：母 repo 70f1ed5c 修了 checker 對 "Hodgkins"（所有格）同義詞的漏洞後，懷疑 bendamustine／idelalisib 頁的 Hodgkin 預測列等級偏低。30 站量測：只有本站 bendamustine 頁有 Hodgkin 的分級列（其他站的 Hodgkin 只在 front matter predicted_indications，頁面沒有分級列）。
+- 證據（PubMed、ClinicalTrials.gov 正反都查，查詢紀錄在 searches）：隨機分派第 3 期試驗 NCT07450508（BeGEV，R/R 經典 Hodgkin lymphoma，n=88，已完成）＋多個第 2 期試驗（PMID 23248254 單藥、29276022、31827067、27382096、37979133）。符合 methodology L2（一個 RCT 或多個第 2 期試驗），沒有第二個第 3 期 RCT、不到 L1。
+- `nl-rr-20261201-bendamustine-1`（rereview）→ `-1-result`（upgrade L3→L2，table_updates 改「Overige voorspelde indicaties」該列等級與建議）；頁首（主預測 L1）不變；搜尋索引與 FHIR 不存這一列的等級，不用重產。

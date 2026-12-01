@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 51
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Bendamustine: voorspelde nieuwe indicatie Mantelcellymfoom (bewijsniveau L1). Oorspronkelijke indicatie: Folliculair lymfoom"
 monitor_inn: "bendamustine"
 predicted_indications: ["mantle cell lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Hodgkins lymphoma", "small intestinal Burkitt lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "MALT lymphoma", "relapsing-remitting multiple sclerosis"]
@@ -175,7 +175,7 @@ De waarschuwingen en contra-indicaties uit de officiële productinformatie ontbr
 | Voorspelde indicatie | Bewijsniveau | Aanbeveling |
 |---|---|---|
 | MALT-lymfoom | L2 | Doorgaan met waarborgen (fase 2-studie NCT01015248 met BR, n=60) |
-| Hodgkin-lymfoom | L3 | Onderzoeksvraag |
+| Hodgkin-lymfoom | L2 | Doorgaan met waarborgen (gerandomiseerde fase 3-studie NCT07450508 en meerdere fase 2-studies) |
 | Burkitt-lymfoom van de dunne darm | L3 | Onderzoeksvraag |
 | MALT-lymfoom van de dunne darm | L3 | Onderzoeksvraag |
 | Chronische myeloïde leukemie, BCR-ABL1-positief | L4 | Afwachten (Hold) |
@@ -184,17 +184,25 @@ De waarschuwingen en contra-indicaties uit de officiële productinformatie ontbr
 | MALT-lymfoom van de schildklier | L5 | Afwachten (Hold) |
 | Relapsing-remitting multiple sclerose | L5 | Afwachten (Hold) |
 
+<!-- review:begin nl-rr-20261201-bendamustine-1-result -->
+
+> **Resultaat herbeoordeling (2026-12-01)**: **Verhoogd** (bewijsniveau L3 → L2). Voor bendamustine bij het klassieke Hodgkin-lymfoom zijn er meerdere fase 2-studies, waaronder een studie met bendamustine als monotherapie bij recidiverend of refractair Hodgkin-lymfoom ([PMID 23248254](https://pubmed.ncbi.nlm.nih.gov/23248254/)) en studies in combinatie met brentuximab vedotin ([PMID 29276022](https://pubmed.ncbi.nlm.nih.gov/29276022/), [PMID 31827067](https://pubmed.ncbi.nlm.nih.gov/31827067/)), en een afgeronde gerandomiseerde fase 3-studie met het BeGEV-schema ([NCT07450508](https://clinicaltrials.gov/study/NCT07450508)). Dat voldoet aan L2 van de methodologie (één RCT of meerdere fase 2-studies); voor L1 zijn meerdere fase 3-RCT's nodig. Bewijsniveau op deze pagina zijn bijgewerkt volgens de herbeoordeling; de oorspronkelijke waarden staan in het controlelogboek hieronder. Bron: [ClinicalTrials.gov NCT07450508: Study of Bendamustine, Gemcitabine and Vinorelbine Regimen in Relapsed/Refractory Classical Hodgkin Lymphoma (fase 3, gerandomiseerd, n=88, afgerond)](https://clinicaltrials.gov/study/NCT07450508); [PubMed: Phase II study of bendamustine in relapsed and refractory Hodgkin lymphoma (J Clin Oncol 2013)](https://pubmed.ncbi.nlm.nih.gov/23248254/); [PubMed: Brentuximab vedotin plus bendamustine in relapsed or refractory Hodgkin's lymphoma: an international, multicentre, single-arm, phase 1-2 trial (2018)](https://pubmed.ncbi.nlm.nih.gov/29276022/); [PubMed: First salvage treatment with bendamustine and brentuximab vedotin in Hodgkin lymphoma: a phase 2 study of the Fondazione Italiana Linfomi (2019)](https://pubmed.ncbi.nlm.nih.gov/31827067/); [PubMed: Bendamustine in combination with gemcitabine and vinorelbine as induction chemotherapy before autologous stem-cell transplantation (fase 2, 2016)](https://pubmed.ncbi.nlm.nih.gov/27382096/); [PubMed: The phase 2 LYSA study of prednisone, vinblastine, doxorubicin, and bendamustine for untreated Hodgkin lymphoma in older patients (2024)](https://pubmed.ncbi.nlm.nih.gov/37979133/); [NlTxGNN – Methodologie: bewijsniveaus L1–L5](https://nltxgnn.yao.care/methodology/).
+
+<!-- review:end nl-rr-20261201-bendamustine-1-result -->
+
 <!-- review:begin log -->
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG. Correcties betreffen alleen feitelijke basisgegevens en de tekst van de modelvoorspellingen is niet herschreven; bewijsniveaus en besluiten zijn alleen gewijzigd door een resultaat van herbeoordeling (verlaging, verhoging of intrekking), met de oorspronkelijke waarden hieronder. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-10-31 | Verwijderd: “Voor het CBG-MEB is alleen deze ene, doorgehaalde registratie gevonden” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “De nationale beschikbaarheid is beperkt: de enige Nederlandse registratie is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Vivimusta (bendamustine hydrochloride) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bf0e08b3-50ab-48e0-a52b-89c04787a75f) |
+| 2026-12-01 | Hodgkin-lymfoom gemarkeerd voor herbeoordeling | Gemarkeerd voor herbeoordeling → herbeoordeeld (zie het resultaat van de herbeoordeling) | [NlTxGNN – Methodologie: bewijsniveaus L1–L5](https://nltxgnn.yao.care/methodology/) |
+| 2026-12-01 | Resultaat herbeoordeling Hodgkin-lymfoom | Herbeoordeling: Verhoogd, bewijsniveau L3 → L2; Bewijsniveau: “Hodgkin-lymfoom / L3 / Onderzoeksvraag” → “Hodgkin-lymfoom / L2 / Doorgaan met waarborgen (gerandomiseerde fase 3-studie NCT07450508 en meerdere fase 2-studies)” | [ClinicalTrials.gov NCT07450508: Study of Bendamustine, Gemcitabine and Vinorelbine Regimen in Relapsed/Refractory Classical Hodgkin Lymphoma (fase 3, gerandomiseerd, n=88, afgerond)](https://clinicaltrials.gov/study/NCT07450508); [PubMed: Phase II study of bendamustine in relapsed and refractory Hodgkin lymphoma (J Clin Oncol 2013)](https://pubmed.ncbi.nlm.nih.gov/23248254/); [PubMed: Brentuximab vedotin plus bendamustine in relapsed or refractory Hodgkin's lymphoma: an international, multicentre, single-arm, phase 1-2 trial (2018)](https://pubmed.ncbi.nlm.nih.gov/29276022/); [PubMed: First salvage treatment with bendamustine and brentuximab vedotin in Hodgkin lymphoma: a phase 2 study of the Fondazione Italiana Linfomi (2019)](https://pubmed.ncbi.nlm.nih.gov/31827067/); [PubMed: Bendamustine in combination with gemcitabine and vinorelbine as induction chemotherapy before autologous stem-cell transplantation (fase 2, 2016)](https://pubmed.ncbi.nlm.nih.gov/27382096/); [PubMed: The phase 2 LYSA study of prednisone, vinblastine, doxorubicin, and bendamustine for untreated Hodgkin lymphoma in older patients (2024)](https://pubmed.ncbi.nlm.nih.gov/37979133/); [NlTxGNN – Methodologie: bewijsniveaus L1–L5](https://nltxgnn.yao.care/methodology/) |
 
 <!-- review:end log -->
 

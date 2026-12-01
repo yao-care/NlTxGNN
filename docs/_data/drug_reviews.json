@@ -26562,6 +26562,113 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "nl-rr-20261201-bendamustine-1",
+   "drug": "bendamustine",
+   "file": "bendamustine.md",
+   "checked": "2026-12-01",
+   "action": "rereview",
+   "section": "Overige voorspelde indicaties (kort)",
+   "summary": "Hodgkin-lymfoom gemarkeerd voor herbeoordeling",
+   "prediction": "Hodgkins lymphoma",
+   "status": "rereviewed",
+   "claim": "| Hodgkin-lymfoom | L3 | Onderzoeksvraag |",
+   "finding": "2026-12-01：checker 對 \"Hodgkins\"（所有格）同義詞比對有漏洞（母 repo 70f1ed5c 修正），證據包裡的 Hodgkin 試驗／文獻沒被認到；依 methodology 重審這一列",
+   "note": "Het bewijsniveau van deze voorspelling is opnieuw beoordeeld volgens de methodologie.",
+   "sources": [
+    {
+     "title": "NlTxGNN – Methodologie: bewijsniveaus L1–L5",
+     "url": "https://nltxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "resolved_by": "nl-rr-20261201-bendamustine-1-result",
+   "anchor": "| Hodgkin-lymfoom | L2 | Doorgaan met waarborgen (gerandomiseerde fase 3-studie NCT07450508 en meerdere fase 2-studies) |"
+  },
+  {
+   "id": "nl-rr-20261201-bendamustine-1-result",
+   "drug": "bendamustine",
+   "file": "bendamustine.md",
+   "checked": "2026-12-01",
+   "action": "rereview_result",
+   "resolves": "nl-rr-20261201-bendamustine-1",
+   "summary": "Resultaat herbeoordeling Hodgkin-lymfoom",
+   "claim": "| Hodgkin-lymfoom | L3 | Onderzoeksvraag |",
+   "prediction": "Hodgkins lymphoma",
+   "verdict": "upgrade",
+   "original_level": "L3",
+   "new_level": "L2",
+   "level_note": "L2",
+   "flawed_premises": [
+    "等級格 L3 是依證據比對寫的，比對沒認到 \"Hodgkins\" 寫法的試驗與文獻"
+   ],
+   "remaining_support": [
+    "隨機分派第 3 期試驗 NCT07450508（BeGEV，R/R 經典 Hodgkin lymphoma，n=88，已完成）",
+    "多個第 2 期試驗：PMID 23248254（單藥）、29276022、31827067、27382096、37979133"
+   ],
+   "contrary_evidence": [
+    "沒有第二個第 3 期 RCT，不到 L1（多個第 3 期 RCT／系統性回顧）"
+   ],
+   "rationale": "一個隨機分派第 3 期試驗加多個第 2 期試驗，符合 methodology L2「一個 RCT 或多個第 2 期試驗」；只有一個第 3 期 RCT，不到 L1。",
+   "note": "Voor bendamustine bij het klassieke Hodgkin-lymfoom zijn er meerdere fase 2-studies, waaronder een studie met bendamustine als monotherapie bij recidiverend of refractair Hodgkin-lymfoom ([PMID 23248254](https://pubmed.ncbi.nlm.nih.gov/23248254/)) en studies in combinatie met brentuximab vedotin ([PMID 29276022](https://pubmed.ncbi.nlm.nih.gov/29276022/), [PMID 31827067](https://pubmed.ncbi.nlm.nih.gov/31827067/)), en een afgeronde gerandomiseerde fase 3-studie met het BeGEV-schema ([NCT07450508](https://clinicaltrials.gov/study/NCT07450508)). Dat voldoet aan L2 van de methodologie (één RCT of meerdere fase 2-studies); voor L1 zijn meerdere fase 3-RCT's nodig",
+   "table_updates": [
+    {
+     "label": "Bewijsniveau",
+     "claim": "| Hodgkin-lymfoom | L3 | Onderzoeksvraag |",
+     "replacement": "| Hodgkin-lymfoom | L2 | Doorgaan met waarborgen (gerandomiseerde fase 3-studie NCT07450508 en meerdere fase 2-studies) |"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ClinicalTrials.gov NCT07450508: Study of Bendamustine, Gemcitabine and Vinorelbine Regimen in Relapsed/Refractory Classical Hodgkin Lymphoma (fase 3, gerandomiseerd, n=88, afgerond)",
+     "url": "https://clinicaltrials.gov/study/NCT07450508",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: Phase II study of bendamustine in relapsed and refractory Hodgkin lymphoma (J Clin Oncol 2013)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23248254/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: Brentuximab vedotin plus bendamustine in relapsed or refractory Hodgkin's lymphoma: an international, multicentre, single-arm, phase 1-2 trial (2018)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29276022/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: First salvage treatment with bendamustine and brentuximab vedotin in Hodgkin lymphoma: a phase 2 study of the Fondazione Italiana Linfomi (2019)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31827067/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: Bendamustine in combination with gemcitabine and vinorelbine as induction chemotherapy before autologous stem-cell transplantation (fase 2, 2016)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27382096/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "PubMed: The phase 2 LYSA study of prednisone, vinblastine, doxorubicin, and bendamustine for untreated Hodgkin lymphoma in older patients (2024)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37979133/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "NlTxGNN – Methodologie: bewijsniveaus L1–L5",
+     "url": "https://nltxgnn.yao.care/methodology/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "searches": [
+    {
+     "source": "PubMed",
+     "query": "bendamustine[tiab] AND (\"hodgkin lymphoma\"[ti] OR \"hodgkin's lymphoma\"[ti] OR \"classical hodgkin\"[ti]) NOT non-hodgkin[ti]",
+     "result": "86 treffers, waarvan meerdere fase 2-studies (o.a. PMID 23248254, 29276022, 31827067, 27382096, 37979133); geen gerandomiseerde fase 3-publicatie"
+    },
+    {
+     "source": "ClinicalTrials.gov",
+     "query": "condition=Hodgkin Disease, intervention=bendamustine",
+     "result": "o.a. NCT00705250 (fase 2), NCT01657331 (fase 1/2), NCT03739619 (fase 1/2), NCT03615664 (fase 2), NCT07450508 (fase 3, gerandomiseerd, afgerond); geen tweede fase 3-RCT"
+    }
+   ],
+   "anchor": "| Hodgkin-lymfoom | L2 | Doorgaan met waarborgen (gerandomiseerde fase 3-studie NCT07450508 en meerdere fase 2-studies) |"
   }
  ]
 }

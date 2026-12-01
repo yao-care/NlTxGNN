@@ -21,12 +21,14 @@
   "items_current": 8564
  },
  "reviews": {
-  "records": 695,
+  "records": 697,
   "pages": 309,
   "public_pages_with_records": 309,
   "by_action": {
    "correct": 460,
-   "mechanism": 235
+   "mechanism": 235,
+   "rereview": 1,
+   "rereview_result": 1
   }
  },
  "fhir": {
@@ -220,6 +222,15 @@
    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
   },
   {
+   "t": "Bendamustine",
+   "u": "/drugs/bendamustine/",
+   "l": "L1",
+   "lt": 6,
+   "lv": 6,
+   "r": 5,
+   "i": "mantle cell lymphoma"
+  },
+  {
    "t": "Ciclesonide",
    "u": "/drugs/ciclesonide/",
    "l": "L5",
@@ -236,15 +247,6 @@
    "lv": 13,
    "r": 5,
    "i": "thrombophilia due to protein C deficiency, autosomal recessive"
-  },
-  {
-   "t": "Lubiprostone",
-   "u": "/drugs/lubiprostone/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 5,
-   "i": "alopecia"
   }
  ],
  "example": {
@@ -257,6 +259,12 @@
   "i": "aandachtstekortstoornis met hyperactiviteit"
  },
  "recent_reviews": [
+  {
+   "t": "Bendamustine",
+   "u": "/drugs/bendamustine/",
+   "s": "Resultaat herbeoordeling Hodgkin-lymfoom",
+   "d": "2026-12-01"
+  },
   {
    "t": "Vinblastine",
    "u": "/drugs/vinblastine/",
@@ -393,12 +401,6 @@
    "t": "Olodaterol",
    "u": "/drugs/olodaterol/",
    "s": "“Alle drie de vergunningen hebben de status \"geldig\".” → “Aantallen en de status per registratie staan in het…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ofloxacin",
-   "u": "/drugs/ofloxacin/",
-   "s": "“Beoordeling van de beschikbaarheid van een geschikte toedieningsvorm (de enige v” → “Beoordeling van de…",
    "d": "2026-11-24"
   }
  ],

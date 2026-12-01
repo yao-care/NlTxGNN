@@ -17965,26 +17965,56 @@
    "file": "abacavir.md",
    "action": "mechanism",
    "claim": "Gedetailleerde gegevens over het werkingsmechanisme zijn in de voor dit rapport verzamelde data niet opgenomen; de beschrijving hierboven berust op algemeen bekende farmacologie.",
-   "replacement": "Volgens de rubriek ‘Mechanism of Action’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor abacavir and lamivudine (combinatiepreparaat met Abacavir) (niet-officiële vertaling): ‘Abacavir en lamivudine is een antiretroviraal middel met activiteit tegen HIV-1.’ Oorspronkelijke Engelse tekst: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), versie van 2026-09-18; geraadpleegd op 2026-11-19).",
-   "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Abacavir (niet-officiële vertaling): ‘Remmer van het reverse transcriptase van humaan immunodeficiëntievirus type 1’. Oorspronkelijke Engelse tekst: \"Human immunodeficiency virus type 1 reverse transcriptase inhibitor\" ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288), CC BY-SA 3.0; geraadpleegd op 2026-12-01).",
+   "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "accessed": "2026-11-19",
-     "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
-     "label_version": "2026-09-18",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "translation": "Abacavir en lamivudine is een antiretroviraal middel met activiteit tegen HIV-1.",
+     "title": "ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 reverse transcriptase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL4303288",
+     "note": "ChEMBL records this mechanism under the salt form (abacavir sulfate) of the same active substance",
+     "translation": "Remmer van het reverse transcriptase van humaan immunodeficiëntievirus type 1",
      "translation_lang": "nl",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nl-moa-20261119-abacavir-1",
+     "drug": "abacavir",
+     "file": "abacavir.md",
+     "action": "mechanism",
+     "claim": "Gedetailleerde gegevens over het werkingsmechanisme zijn in de voor dit rapport verzamelde data niet opgenomen; de beschrijving hierboven berust op algemeen bekende farmacologie.",
+     "replacement": "Volgens de rubriek ‘Mechanism of Action’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor abacavir and lamivudine (combinatiepreparaat met Abacavir) (niet-officiële vertaling): ‘Abacavir en lamivudine is een antiretroviraal middel met activiteit tegen HIV-1.’ Oorspronkelijke Engelse tekst: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), versie van 2026-09-18; geraadpleegd op 2026-11-19).",
+     "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "accessed": "2026-11-19",
+       "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
+       "label_version": "2026-09-18",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "translation": "Abacavir en lamivudine is een antiretroviraal middel met activiteit tegen HIV-1.",
+       "translation_lang": "nl",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nl-moa-20261119-acarbose-1",
@@ -18046,26 +18076,55 @@
    "file": "acitretin.md",
    "action": "mechanism",
    "claim": "Gedetailleerde gegevens over het werkingsmechanisme zijn momenteel niet beschikbaar.",
-   "replacement": "Volgens de rubriek ‘Clinical Pharmacology’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Acitretin (niet-officiële vertaling): ‘Het werkingsmechanisme van acitretine is onbekend.’ Oorspronkelijke Engelse tekst: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), versie van 2026-10-20; geraadpleegd op 2026-11-19).",
-   "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Acitretin (niet-officiële vertaling): ‘Retinoïdreceptoragonist’. Oorspronkelijke Engelse tekst: \"Retinoid receptor agonist\" ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131), CC BY-SA 3.0; geraadpleegd op 2026-12-01).",
+   "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: acitretin prescribing information, AvKARE",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of acitretin is unknown.",
-     "label_version": "2026-10-20",
-     "section": "Clinical Pharmacology",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
-     "translation": "Het werkingsmechanisme van acitretine is onbekend.",
+     "title": "ChEMBL CHEMBL1131 (acitretin): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131",
+     "accessed": "2026-12-01",
+     "excerpt": "Retinoid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1131",
+     "translation": "Retinoïdreceptoragonist",
      "translation_lang": "nl",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nl-moa-20261119-acitretin-1",
+     "drug": "acitretin",
+     "file": "acitretin.md",
+     "action": "mechanism",
+     "claim": "Gedetailleerde gegevens over het werkingsmechanisme zijn momenteel niet beschikbaar.",
+     "replacement": "Volgens de rubriek ‘Clinical Pharmacology’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Acitretin (niet-officiële vertaling): ‘Het werkingsmechanisme van acitretine is onbekend.’ Oorspronkelijke Engelse tekst: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), versie van 2026-10-20; geraadpleegd op 2026-11-19).",
+     "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: acitretin prescribing information, AvKARE",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of acitretin is unknown.",
+       "label_version": "2026-10-20",
+       "section": "Clinical Pharmacology",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
+       "translation": "Het werkingsmechanisme van acitretine is onbekend.",
+       "translation_lang": "nl",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nl-moa-20261119-acyclovir-1",
@@ -23654,26 +23713,55 @@
    "file": "riluzole.md",
    "action": "mechanism",
    "claim": "Gegevens over het werkingsmechanisme van riluzol zijn voor dit rapport niet beschikbaar.",
-   "replacement": "Volgens de rubriek ‘Mechanism of Action’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Riluzole (niet-officiële vertaling): ‘Het mechanisme waarmee riluzol zijn therapeutische effecten uitoefent bij patiënten met ALS is onbekend.’ Oorspronkelijke Engelse tekst: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), versie van 2026-07-27; geraadpleegd op 2026-11-19).",
-   "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Volgens ChEMBL (EMBL-EBI) is het geregistreerde werkingsmechanisme van Riluzole (niet-officiële vertaling): ‘Blokker van de alfasubeenheid van het natriumkanaal’. Oorspronkelijke Engelse tekst: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; geraadpleegd op 2026-12-01).",
+   "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
-     "label_version": "2026-07-27",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
-     "translation": "Het mechanisme waarmee riluzol zijn therapeutische effecten uitoefent bij patiënten met ALS is onbekend.",
+     "title": "ChEMBL CHEMBL744 (riluzole): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL744",
+     "translation": "Blokker van de alfasubeenheid van het natriumkanaal",
      "translation_lang": "nl",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "nl-moa-20261119-riluzole-1",
+     "drug": "riluzole",
+     "file": "riluzole.md",
+     "action": "mechanism",
+     "claim": "Gegevens over het werkingsmechanisme van riluzol zijn voor dit rapport niet beschikbaar.",
+     "replacement": "Volgens de rubriek ‘Mechanism of Action’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Riluzole (niet-officiële vertaling): ‘Het mechanisme waarmee riluzol zijn therapeutische effecten uitoefent bij patiënten met ALS is onbekend.’ Oorspronkelijke Engelse tekst: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), versie van 2026-07-27; geraadpleegd op 2026-11-19).",
+     "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
+       "label_version": "2026-07-27",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
+       "translation": "Het mechanisme waarmee riluzol zijn therapeutische effecten uitoefent bij patiënten met ALS is onbekend.",
+       "translation_lang": "nl",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "nl-moa-20261119-risperidone-1",

@@ -194,7 +194,7 @@ De waarschuwingen en contra-indicaties uit de officiële productinformatie ontbr
 
 ## Controlelogboek
 
-Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG. Correcties betreffen alleen feitelijke basisgegevens en de tekst van de modelvoorspellingen is niet herschreven; bewijsniveaus en besluiten zijn alleen gewijzigd door een resultaat van herbeoordeling (verlaging, verhoging of intrekking), met de oorspronkelijke waarden hieronder. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG. Correcties betreffen alleen feitelijke basisgegevens en de tekst van de modelvoorspellingen is niet herschreven; bewijsniveaus en besluiten zijn alleen gewijzigd door een resultaat van herbeoordeling (verlaging, verhoging of intrekking), met de oorspronkelijke waarden hieronder. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|

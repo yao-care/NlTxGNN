@@ -58,8 +58,8 @@ DISCLAIMER_RE = C.DISCLAIMER_RE
 
 # 作用機轉紀錄（mechanism，2026-11-19）的查核紀錄表字樣
 MOA_ACTION = 'Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron'
-MOA_INTRO_ONLY = 'Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.'
-MOA_INTRO_ADD = ' De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie (met niet-officiële vertaling).'
+MOA_INTRO_ONLY = 'Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.'
+MOA_INTRO_ADD = ' De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).'
 ACTION_EN = dict(ACTION_EN, mechanism=MOA_ACTION)
 
 

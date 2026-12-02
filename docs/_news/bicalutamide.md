@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-02
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (15)
+
+### [Primeur voor Engeland: bloedtest achterhaalt oorsprong van uitgezaaide kanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">kanker</span>
+
+Bron: [bnr.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5)
+
+---
 
 ### [Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
 

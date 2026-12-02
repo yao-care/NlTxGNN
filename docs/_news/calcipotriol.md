@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Calcipotriol. 10 voorspelde indicaties."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-02
 ---
 
 # Nieuws over Calcipotriol
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Calcipotriol?">
-<strong>Calcipotriol</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Calcipotriol</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Deze pagina combineert de door AI voorspelde indicaties voor Calcipotriol met he
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (12)
+## Gerelateerd nieuws (13)
+
+### [Primeur voor Engeland: bloedtest achterhaalt oorsprong van uitgezaaide kanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">kanker</span>
+
+Bron: [bnr.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5)
+
+---
 
 ### [Opinie: Goede zorg rond de overgang verdient een vaste plek in de reguliere zorg - de Volkskrant](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbWd2RUtPZU1NcGFaci14UEhnVDMzVnB3TnVwUThuNEFDaEszdTVmUFZ4Q3dMN1J1YkV5TVJpRmo4YktSb0drdmZUOWgwOXV2OEpaRjVGMW4yVkJWVTRYekthV1RmT2t3eFREYllmcVhKeHA0S3dEUjhNMEl0UlVwZWh4MktxM1Zmd1hYSkZZWXRBV2QxaVlXbEJNV0J4OVM4bGJ3aWVTTXVVQjFBTWQ1MHBVOXhPeWJiZDFjT1A3XzdvUFhpUUd5S0NXVQ?oc=5)
 

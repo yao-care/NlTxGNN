@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/vecuronium/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nieuws over Vecuronium"
+parent: Gezondheidsnieuws
 nav_exclude: true
+description: "Gezondheidsnieuws over Vecuronium. 2 voorspelde indicaties."
+permalink: /news/vecuronium/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/vecuronium/">
-<meta http-equiv="refresh" content="0; url=/drugs/vecuronium/">
-<script>location="/drugs/vecuronium/"</script>
-<a href="/drugs/vecuronium/">/drugs/vecuronium/</a>
-</html>
+
+# Nieuws over Vecuronium
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over Vecuronium?">
+<strong>Vecuronium</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 2 voorspelde indicaties.
+</p>
+
+<div class="key-takeaway">
+Deze pagina combineert de door AI voorspelde indicaties voor Vecuronium met het laatste gezondheidsnieuws. Oranje gemarkeerde indicaties zijn recent in het nieuws geweest.
+</div>
+
+<div class="drug-info-card">
+<strong>Geneesmiddelinformatie</strong>
+<ul>
+<li><strong>Bewijsniveau</strong>: L5</li>
+<li><strong>Voorspelde indicaties (2)</strong>:<ul>
+<li>Insomnia (insomnia (disease))</li>
+<li>Prikkelbare darmsyndroom (irritable bowel syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/vecuronium/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
+</div>
+
+## Gerelateerd nieuws (1)
+
+### [Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
+
+2026-11-28 <span class="news-indication-tag">slapeloosheid</span>
+
+<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

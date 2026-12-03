@@ -1,39 +1,373 @@
 {
-  "last_updated": "2026-12-02T14:51:04.933909+00:00",
-  "total_count": 27,
-  "matched_count": 19,
+  "last_updated": "2026-12-03T19:18:11.060814+00:00",
+  "total_count": 68,
+  "matched_count": 32,
   "news": [
     {
-      "id": "8a40abcbbfd8",
-      "title": "Lectoren Hanze werken aan vroege opsporing alzheimer. ’Het is een bewegingsziekte’",
-      "published": "2026-12-02T11:59:46+00:00",
-      "summary": "Lectoren Hanze werken aan vroege opsporing alzheimer. ’Het is een bewegingsziekte’&nbsp;&nbsp;DVHN",
+      "id": "dba4e50d54d4",
+      "title": "Gerrit Methorst B.V. neemt activiteiten F. Roos Containertransport over",
+      "published": "2026-12-03T18:27:05+00:00",
+      "summary": "Gerrit Methorst B.V. neemt activiteiten F. Roos Containertransport over&nbsp;&nbsp;Drimble",
       "sources": [
         {
-          "name": "DVHN",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXpoRjBodjhkQ2lZQURDNU5BeHNpanh0WTNXSExHcjNjR1I4OWs0ZTZNczNpUU9rRUdqX1lhWmNyZW1OUTV6eXAzSTloY1l4SWJHU3R2UTN6TkIteUpGWnMtZEZBSVFtVVU5bHBkV2J6WTR1ODgtS29xTlk0UFRYU2l1ZG5IcmQ3Vm1qVXpmb1BDdGNER0pHSGhrNEszczI1Q0RXYVpXU1JrRTVEODRVVTl2VGZtdEUzREc4dGZ1YmNxdm9HSlB6ZDlVOUE?oc=5"
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblZoOTVSVnRiTUhTY0NDdW9EeERiM3FmdlAtU25FQzZSVkZRd3JqN1NOX2J6WnlkbTYzZDNvWk1LaU03YXMwbEluWVVleDBjdlg4cGJsOFVHWG5Fc0JiZEhkemVEa2htVk9UOEE0N05nVC1JRHN1WEhLaW5WanFPUXY0NGVDS3cwckFOcVVHeGJzVElLRmVWUmZJMTY1dGRfM01IdWtMR0wtMS1ZMUJMZlVfQlJUMzVROGZCbUxRcW9lSUsxYm1yMndHTmQ?oc=5"
+        },
+        {
+          "name": "Transport Online",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTJseVZIOGp1RHFEUEtZMjJES0hDM1VKTXRjOG1mVzF3VGtRT2tCMjh0MWc3aFZTN2JVZWVoT2NvZzNFZ2NUUHBtV18yMS1ZbDZ4TW5uRWczYUZtbVVVSHB5ZldVUG44TkJ2blNEcVVlRFZ6VU51MElROTVQa25EZlNTZkxQdXlObWFIMDZGekV4ZDJBU1lhTmljbVhNbTBUZUVUUFp0X1NpaVdJQ0E?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "dementia",
-          "keyword": "alzheimer",
-          "related_drugs": [
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            }
-          ]
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
         }
       ]
+    },
+    {
+      "id": "cad1f63daa59",
+      "title": "FC Emmen vs FC Utrecht: Kelle Roos onder de lat in eerste ronde KNVB Beker - Head Topics",
+      "published": "2026-12-03T18:17:00+00:00",
+      "summary": "FC Emmen vs FC Utrecht: Kelle Roos onder de lat in eerste ronde KNVB Beker&nbsp;&nbsp;Head Topics",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnI3RUhidEIxSHhURjVqTDdsU1lFaEVJYWNoanhCeklFemZDcUo4LXBXVDdWMzZOQVBvd3BreEVlZm02a2NUQ2VZX3p1TTVIQU9nSk91MHhoX1M4U3hBdXdFR1VBRHlyeUhfVjVIZUVucmRnc1FoUmV2OU56U0VfOVRabmw4a29jbmFBc2dlUS1ESVN6dlZrY0ZCR00?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
+        }
+      ]
+    },
+    {
+      "id": "d57ca99876ee",
+      "title": "“Ze is uiteraard teleurgesteld”: hoe gaat Roos Vanotterdijk om met nieuwe tegenslag op WK?",
+      "published": "2026-12-03T18:02:38+00:00",
+      "summary": "“Ze is uiteraard teleurgesteld”: hoe gaat Roos Vanotterdijk om met nieuwe tegenslag op WK?&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVi1TanNwX3REcUJxM3k1bWFDdTdUQmdZcjdDUjdSSHJkMzFCRzk5Vzg5XzdULW82X2tlNUdvUXAxZE1JT3JUcTRxSlY2RVdLMWpVXzZqXzkxMXltOS1RRVByb0FKTzdEYWtPbnFZN3l4aU1KNXNWTUhlanNFc2RTa201RXVKYXhQSS1lelJwVC1OZGR5Z0R2bE5KUUhFbXBHd000Mm90aXloVzM2Z19xbzUxY3ZfQjBUWmxIazM2cnJ0TldDRzNybzhQV2c1LVQxOF8tT2s5MXFUV0x3N1BBZXEtdnpBSGtWQkE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
+        }
+      ]
+    },
+    {
+      "id": "72f159fdc899",
+      "title": "Christophe Roeland heeft een darmstoma - Alles over kanker",
+      "published": "2026-12-03T14:51:01+00:00",
+      "summary": "Christophe Roeland heeft een darmstoma&nbsp;&nbsp;Alles over kanker",
+      "sources": [
+        {
+          "name": "Alles over kanker",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker"
+        }
+      ]
+    },
+    {
+      "id": "3314ad469e9f",
+      "title": "Ardelyx schrapt 20% van personeel; aandeel stijgt Door Investing.com",
+      "published": "2026-12-03T13:53:42+00:00",
+      "summary": "Ardelyx schrapt 20% van personeel; aandeel stijgt Door Investing.com&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVlY5NktUX2F1NjN4blJHX29uRHFTLWZwM1R0UmJxcjA3Ulh3UXM2dGdyYUthNFRHNFNwM0ZLSUJTSi0yQUZxelhuRi1ISG9MNHhpcWxmMV9ZWldBZzFLRmdWa0FIdlc2dWR2OUhUYW1udlBQWnIxcUlLbnJkeUVfOW93aHhXNFhyQmJfaUl2Q0U1NlQwU1JNZEZmMHZSQ3BRdHBqVA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fdcaf6d7255a",
+      "title": "Met omgebouwd alarmpistool op willekeurige slachtoffers geschoten. Alkmaarder (25) krijgt in hoger beroep vijf jaar cel en tbs - Noordhollands Dagblad",
+      "published": "2026-12-03T13:50:34+00:00",
+      "summary": "Met omgebouwd alarmpistool op willekeurige slachtoffers geschoten. Alkmaarder (25) krijgt in hoger beroep vijf jaar cel en tbs&nbsp;&nbsp;Noordhollands Dagblad",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPM2hxZ0xkeDU2NFYzRXEtTm91YVpBN1JYS1FTOWNLQ2swNmsxdzhtVVZTRzhQa01EeVBkYkxfQlhaQ3cyeHlaNTFsOTJNY3hDSGJNTkJVTjRPZ3FJNElKa0poczhlcWpvMkI2X090VGFCZ1UzbXk5aUVhNTZmclAweGhRWFB5VjcxMjdOd1o3czhpT1hEdWVwVGlYUDhDd3E3cEFoWFBPeGctTVNWOWRITXo1ZklfNkJ4MUJYdnNqQldlMnZkSVBRcEMwTDluNnMtRXR1QjR2Z1NTb1pVaGliMWtYR2VfTU9QQlloeS0waUdGcFpMb3FZUFhuVFdmbFRpZHV1ZkVMY19nVURHMUMzaW4ydFdfSm1E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a887f08ade5b",
+      "title": "Foto-expositie In de Roos! bij Galerie De Roos",
+      "published": "2026-12-03T12:00:32+00:00",
+      "summary": "Foto-expositie In de Roos! bij Galerie De Roos&nbsp;&nbsp;Tilburg.com",
+      "sources": [
+        {
+          "name": "Tilburg.com",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBra1d1T2dMOHpZOUM5eDl4ZjdwYlJTRFlxNFRfOGVpSGRZNGp4YlhiRmN3SFBsNjllT1hYOTdQTWhoV3A5R2N1RGtkaGVWcVVWZmlaSGVsdjVuaVQybDZnM3JFSDB0Ykk4ZjJFSm5FYjhZY1ZfVHllenI2MTc4Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
+        }
+      ]
+    },
+    {
+      "id": "75011e1fd95e",
+      "title": "Slechte omstandigheden in Moerwijk schokten Roos, die met onderzoek hulpverlening in wijk wil verbeteren",
+      "published": "2026-12-03T10:33:15+00:00",
+      "summary": "Slechte omstandigheden in Moerwijk schokten Roos, die met onderzoek hulpverlening in wijk wil verbeteren&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkFVVmhOX0xsRGxrMG1TWGFXaFBuaHk0aWo3SlVpOTRaZFFLX1I1OTR2Umg1MHdtbWxUTkF4VFNWTTdGRjlvX29CMXFUVnBQREk1MHV2d2xjdC1GUXVfX3FfdW1RVTBOQWM0TTdJSHdNX0dYdExIc3FyLUtMa0xBSnpYV1NTbzh3NWJVdEk0a084b1I1b0lGLUhQSWh0M2wwM2VUWlRxNlRBR0hWcXgwZW9rMWlYNGdTb3pYZlctX3dLR1BhT0NKWlVlNXV0clVXNDlYNWhRMA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
+        }
+      ]
+    },
+    {
+      "id": "e045ddbf18e1",
+      "title": "Jan Roos reageert op arrestatie en misbruikverdenkingen RoddelPraat-editor Gerben de J.",
+      "published": "2026-12-03T10:06:00+00:00",
+      "summary": "Jan Roos reageert op arrestatie en misbruikverdenkingen RoddelPraat-editor Gerben de J.&nbsp;&nbsp;Panorama",
+      "sources": [
+        {
+          "name": "Panorama",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSU9kekdTQTlqcDF1RndyeFl5Q29KNkk5dG9NRG90TmNXWERwY3Z4czk3eW15NGhONFpMc3F5UTFvRUNOeHV4R3dTMXJUeHVVTE1fOXo1UnlXak1uRnZSWklza1JOb1EtRHk0SVVNV09XcE92S0YxRjBnYkpqTFRhUjkxOHAtZDFsNzJkUU4yckZLOEhMUUhfS19lSVdjeXhBamx1aFN4V055cHViUHc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
+        }
+      ]
+    },
+    {
+      "id": "2cd083c65654",
+      "title": "Wordt Kelle Roos weer de bekerheld van FC Emmen? 'Moeten gas geven' - RTV Drenthe",
+      "published": "2026-12-03T09:24:43+00:00",
+      "summary": "Wordt Kelle Roos weer de bekerheld van FC Emmen? 'Moeten gas geven'&nbsp;&nbsp;RTV Drenthe",
+      "sources": [
+        {
+          "name": "RTV Drenthe",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUtZUlVmNnJjVXRHbE9XWFJWMFVwU0V4RmlHQ1N6SE9hOEVwODhZMm1YQUk0QUdoTEY4aXNXMnNOQWM5MVlhb3BteFFwM1hHTDJlanZ5MkxIYk1XUEUzMlJTalBtWTcxNVpwOXNkbl9IUW16NVU2ME5DU0I1ODhNOWVtN0ZBcjVYSFI2Ry10ekF1S0tmV2pKcjQ4QkJhU0dIdWd0N2NqNDVtMEZk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
+        }
+      ]
+    },
+    {
+      "id": "84819f92ce42",
+      "title": "Jarig Alzheimer Café Peelland schiet in roos met mantelzorgavond: ‘Wat staat ons nog allemaal te wachten?’",
+      "published": "2026-12-03T09:00:18+00:00",
+      "summary": "Jarig Alzheimer Café Peelland schiet in roos met mantelzorgavond: ‘Wat staat ons nog allemaal te wachten?’&nbsp;&nbsp;ed.nl",
+      "sources": [
+        {
+          "name": "ed.nl",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUxfeHpyR19menZTSzhiRXEtaERMZ240cXRZcm14ckEtaVZRVTMwRlFURnhNczdoS1NBVUNxNUphdWZmbHJ3MWJ0ODdsV3VQMF9Xd0dZQXBhZHQ2cTEyeFFPUzYxNkJTbHl1SVNNamtjMGVrdGQzOHJwdHFRZXlXdU9Pc050UVd6UTREczRnaVFxTnE0dHBZNm8yb0hGLUNFX0M1RDlxR0I5eEowdVduTjNKcVVHT0hvcEFYbUlxaFZ5blFjOFdRNFpkVFdSdG1RbTBR?oc=5"
+        },
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVjhOOC1TQ3d3TWZ3VVhPS2VtUmtVZnpwREVaZDhWTjFyYzNCYW9DVHBoRF8yaVJYeHFXc3BIM2ZVMTJ5LUpxZGFBb0pyNFcyY3FkWHpLbS1qTllXV2Q3QnZCRUhEdzdTSkFMdzY1cjJFX1RVZGFwUmFpdDd5WWtDYmFsaERjTm5NY25xX01zaVBtTm1sUzFkdkV5dm1FVEwxcWV3eHpzSjhNYkdjbEx4RlBxS1JMUG5xWFVsakNSdTAwRDR1c25OVU9vZ3NFb3VCdnktUnpB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos"
+        }
+      ]
+    },
+    {
+      "id": "c194fbaa856e",
+      "title": "Rusland versnelt de lokalisatie van essentiële medische en farmaceutische technologieën.",
+      "published": "2026-12-03T05:52:07+00:00",
+      "summary": "Rusland versnelt de lokalisatie van essentiële medische en farmaceutische technologieën.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb21jeGNKbHEwU2JNT2VmdDB0Z1RQcjUtUGNLclFqSjJURVB6eVJ1V0NiNVRDVW8tcTVKQnR0dEs0QmZnYmJuZmc0bXBsUXdKYWtYby03WjFBa3hxV2IxM0NrYVB2TnV1Wmt0TDNYel9KVmdLRTRXRGYtOUNFN0w5RVJ4NGVRSUl0Y0FSQ0xPSnhTQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b3721c490989",
+      "title": "Bij de jonge man werden op 28-jarige leeftijd gelijktijdig twee ziekten vastgesteld.",
+      "published": "2026-12-03T00:25:17+00:00",
+      "summary": "Bij de jonge man werden op 28-jarige leeftijd gelijktijdig twee ziekten vastgesteld.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ic3RQekY0bFlkX0NIZnNSR2lreXNVcXUtRFZTMG85c0F3ekFYLUQyY3lqRGRDamI2d1ZBSVlISjhwOW9hcXZvdmh3NFY5ejVoOWl5ajRZbmN5NjBLaWFvVDF3ci1RRXllSDNfQWtwZEpNNGJBQzEtV2g0OTg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "614b4dab01a0",
+      "title": "Wat als je als eeneiige tweeling zoveel van elkaar verschilt dat je twijfelt of je eeneiig bent? Lenneke en Gitta maken expositie over ’spiegeltweelingen’ zoals zijzelf - Haarlems Dagblad",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Wat als je als eeneiige tweeling zoveel van elkaar verschilt dat je twijfelt of je eeneiig bent? Lenneke en Gitta maken expositie over ’spiegeltweelingen’ zoals zijzelf&nbsp;&nbsp;Haarlems Dagblad",
+      "sources": [
+        {
+          "name": "Haarlems Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORDNLOUh4UHdtRldLNXpWM1h1UmU2SVhxeFNVSzE2X2t0YkN4ZVdqVVBEMzFxcTZ0Tk5oZWREaHZEcVhMTDZXQ1ZveEtaNEVYV2NYVHE4SjNBMG5JRmFMaThfd1ZBUnJEcnhyNDBtTjFRaEd4RG5ueWpGVVpYY1VSZzVWZUxhaVFJX0pzSmw4ZzVMaUhCZ3ZCS0pPS2JSNjBkNGF6aWw2Q2M2Q0xGMmloOHp0QVBETENRa1pRR21ZSW5lLTNoTXpQbm5BOTk4ekFqTlFpcjA1SGpWRWsxR2wwLXdERzBlOF9hYU03UUhkU3BzczhRTlNKd19HTllfNVh5dEdPZmtWM2NnSWZENWowTXdLWmJWOEVJem1XaEs0SzNOc21hanJEUm1TeHFTbWJneFlaUDhDejFVc0ZaNFJnVVFsR3pQeDJ2?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e0f8e30d4bd",
+      "title": "Het eten van spinazie drie keer per dag gedurende een week leverde verrassende resultaten op voor de 52-jarige man.",
+      "published": "2026-12-02T18:33:32+00:00",
+      "summary": "Het eten van spinazie drie keer per dag gedurende een week leverde verrassende resultaten op voor de 52-jarige man.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1Z5Sm12a2hZejZ3OGhiYndIeV9GU1hEMGZncjVVUzNhenR4UzRRal9LblpyVTdNWE5GQi1mRV9ybzB0VWs3OGkyTW5zYjhTcTdLd1dSTnlFdG51eHRza2tPYTdYbWU3RjZpdEhjWjZrVm1XZWhqUE94RzdHUm9kLXdWRkYtZC1OTzZHclhvX2MwdDh6bEdaU01WbVlkR0hPbDZXUWpfekg4Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d5d2ac32ba0f",
+      "title": "Anita Witzier houdt haar kleindochter voor het eerst vast: ‘Natuurlijk smoorverliefd’",
+      "published": "2026-12-02T14:51:32+00:00",
+      "summary": "Anita Witzier houdt haar kleindochter voor het eerst vast: ‘Natuurlijk smoorverliefd’&nbsp;&nbsp;LINDA.",
+      "sources": [
+        {
+          "name": "LINDA.",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsdXdHSGVrNkhGc0dWdlptRXEzSUxKVTBUWFV6NlpTS0lFNTBPcVM4czVIU2FHUnlHOUFuazVpX2dySmF6VTBJN0hDMm1lQjByT3E3MkgxYlhuaU1zUWY5dVNZdXBvY09LeUM0TG9SZGF3ZmNodHlVZ3d3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a90516b4750d",
+      "title": "Angst verhoogt het risico op een beroerte met 71%: hartpatiënten mogen niet zelfgenoegzaam zijn.",
+      "published": "2026-12-02T11:26:31+00:00",
+      "summary": "Angst verhoogt het risico op een beroerte met 71%: hartpatiënten mogen niet zelfgenoegzaam zijn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmFEbHlhTzllbGo4Qkl5LUw1WFhMSUFNcVdCd2doOVdOQ3BCZklMXzI5NzJhOXdnb1NQeVl0VXVoT0JVRVNRUjNCbHRnY1VJcFRpanI2ODFfUkpGTUJsWUtOUFAyV0V6REdIU2Vwc3pBODFqc3JJN3VjSG01R1ZqVzRfMmVnNG5lS3p3dVBaXzM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst"
+        }
+      ]
+    },
+    {
+      "id": "2cc5aa2ff548",
+      "title": "Magnesium voor het slapen: helpt het echt of kun je het beter laten?",
+      "published": "2026-12-02T11:05:18+00:00",
+      "summary": "Magnesium voor het slapen: helpt het echt of kun je het beter laten?&nbsp;&nbsp;Margriet",
+      "sources": [
+        {
+          "name": "Margriet",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ19kbG5TX201bC1vZjBLbHM5R0UyRXUtMm9GckZOa1p6Tm81cWltZWVVYjNMRjZoNk81U0xjRW9mM3hQWWR2OGlMZDR4MXYwMHNuU1V5MVZYWk42bGhlVUI1ckFfcWRrMEV4eHpmTVFvTEpWTVBQT2xKX01DeFVfTVFpb25kcS1fRUFMNQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "18efc054e00c",
+      "title": "Hau Hoang, die een kankerbehandeling ondergaat, deelt advies over een veelvoorkomende gewoonte onder jongeren.",
+      "published": "2026-12-02T09:42:26+00:00",
+      "summary": "Hau Hoang, die een kankerbehandeling ondergaat, deelt advies over een veelvoorkomende gewoonte onder jongeren.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaGhGMEptV0ZoMW5yei03ZnhzYTk3SEhrN3hRM3h5MWlvd1lnR2h0Y1dYVEZiNkxrb25GS0laSEs0YS1DblNQOFZZbEVDaHc4TlBTdnEwZGI5N3pxMFIxQVNFWE5JREpnOXJIa0hON2FscEx0SEM5Nlo0c0wxUExUVnZCUzBQWmlNTThsWnkweTVwdWhZVFU1N3pmd19UNHRoaHpNYkEtZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "34dc51536751",
+      "title": "Drie salmonella-serotypen betrokken bij uitbraken rond tomaten",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Drie salmonella-serotypen betrokken bij uitbraken rond tomaten&nbsp;&nbsp;www.vmt.nl",
+      "sources": [
+        {
+          "name": "www.vmt.nl",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU9wanNoZUkwajd5SElBcVpwWUY2b055OGZFcVlmSkdzZUMwNUsxR3hjQktJNEZzcUdIZzg4NGdnVHZkcUFpQWE3emZBMHpJaWo1dUlicEw4OGJyVG4zMTRYQmFDY1gwMVFZbnQtTnN4SWM0YmJrd19zOFNwbDJDMDVWY1JlSjFwaV9HZ0pVTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "615ff7146b9b",
+      "title": "Eieren in de koelkast? Zo blijven ze vier weken goed, volgens het Voedingscentrum - Welingelichte Kringen",
+      "published": "2026-12-02T07:28:00+00:00",
+      "summary": "Eieren in de koelkast? Zo blijven ze vier weken goed, volgens het Voedingscentrum&nbsp;&nbsp;Welingelichte Kringen",
+      "sources": [
+        {
+          "name": "Welingelichte Kringen",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQmF5N1pCaDZMdENRQlFRU0ZSWE5HNjRWaGM4S1hqZ2dvM25NSkQwVnBZRzNjczUzMlA0WmYxOHBGQk1KTG1pX3BwVTIwQXhSSndabk12eElSeHpTTWk5UTBMUVkyTjZLbmEtWlY3X3FhZFVUdVluQm1pOFBLWmpYa0xJcE5CUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bd30a8713301",
+      "title": "De 42-jarige man dacht dat hij een evenwichtsstoornis had, maar was geschokt toen hij een hersentumor van 4 cm ontdekte.",
+      "published": "2026-12-02T03:49:00+00:00",
+      "summary": "De 42-jarige man dacht dat hij een evenwichtsstoornis had, maar was geschokt toen hij een hersentumor van 4 cm ontdekte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmFUZlM5OXVNUHVHWU1mclUwQTdFeTkxZWdLNjNXekY3eXBua2VWMGU4RDZyU3FGRllvaHRrekYtWjdWQjluMlcxTlJKQW92bGx1elUyWjZvR1FibVZFUzI5alQ0V1AwY2xVdXVFQ3YzcXB6eVh5akhva3lQN0lfZ0txTHljamtCM21LbXJqd1R0YXRvTGFESFpRSWVWT0RIbmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "70f30d129887",
       "title": "Celicia (45) leeft al 16 jaar met hiv: ’Mijn diagnose werd via de buurtapp verspreid’ - De Telegraaf",
       "published": "2026-12-01T22:30:00+00:00",
-      "summary": "Celicia (45) leeft al 16 jaar met hiv: ’Mijn diagnose werd via de buurtapp verspreid’&nbsp;&nbsp;De TelegraafGebrek aan kennis en vooroordelen houden hiv-stigma in stand&nbsp;&nbsp;Maastricht UniversityHIV besmetting stijgt: \"Maak PrEP gratis\"&nbsp;&nbsp;rnonline.nl",
+      "summary": "Celicia (45) leeft al 16 jaar met hiv: ’Mijn diagnose werd via de buurtapp verspreid’&nbsp;&nbsp;De Telegraaf",
       "sources": [
         {
           "name": "De Telegraaf",
@@ -45,12 +379,386 @@
     {
       "id": "c6f51fb256ca",
       "title": "Nu het aantal coronabesmettingen oploopt, halen mensen in de laatste week nog snel een vaccinatie - Omrop Fryslân",
-      "published": "2026-12-01T19:28:33+00:00",
+      "published": "2026-12-01T18:45:00+00:00",
       "summary": "Nu het aantal coronabesmettingen oploopt, halen mensen in de laatste week nog snel een vaccinatie&nbsp;&nbsp;Omrop Fryslân",
       "sources": [
         {
           "name": "Omrop Fryslân",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaFFqdkcxRXItOWlUbVdfNlBLYnZDQ0tScy1QcC1ZSXB6RkNqdWp3cTRZMTFpMHVLTVZsUkpoX2M0Q2VTdGhVTlU0ZE9XS3hnLXFnZ21COE9CU2dGY09sZTNIbTVSVW5PVFVxejJTZXJLa0RJOHVTTnlNTUI5a0NQS0xmLWtlTWk0M2VwUzVQNWRuRXcxb1JnQ0kwWEFBSkl6eWtjeGpZb1NOX1NqX0trMVBPcmdMSzlKT2xwb3FWblhDcjBzN3lHM1lEMS04bHdqSXJjRTlhMFl3SFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5bc699ce5ab0",
+      "title": "Going My Way vanaf vandaag verkrijgbaar - That's Gaming",
+      "published": "2026-12-01T17:05:56+00:00",
+      "summary": "Going My Way vanaf vandaag verkrijgbaar&nbsp;&nbsp;That's Gaming",
+      "sources": [
+        {
+          "name": "That's Gaming",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qYV9KRVNydFhKZVBHZHdLN0JGZ01ZM3lrT1NDTC1EcXFnVEFpZmVVbWNQc0xXRENTREtyWnlJdDd3b2VBbDUzY1BQOTRkQmJ3RXYwRFdncE5Ialc4WmI0bkFoMlRRM2Rxb2JNVGIxZUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "acd86125df24",
+      "title": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter",
+      "published": "2026-12-01T15:46:00+00:00",
+      "summary": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter&nbsp;&nbsp;StarnieuwsHIV onderwerp tijdens Almeerse talkshow dokter in de zaal&nbsp;&nbsp;Omroep FlevolandPer jaar sterven nog 570.000 mensen aan aids, directeur Aidsfonds kent de redenen: 'Medicijnen zijn er echter wél'&nbsp;&nbsp;Metronieuws.nlSaanna leeft al haar hele leven met hiv: \"Ik was erg bang voor verkeerde reacties\"&nbsp;&nbsp;FunXAHF viert Wereldaidsdag 2026 met evenementen in 46 landen&nbsp;&nbsp;Business",
+      "sources": [
+        {
+          "name": "Starnieuws",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZERXOVg1VmZJcjF6VnFRcGhTZWZuSV9EY0dCbG44MVBqMm9qd2tNVnVSRVVuckVfY3FvTEpXcFhrSExVamx3eDBQTkw3QVZZTkxxd28yckF2M2NYdzdkTTZCWUg4THRIUjdCVEVuczN4bF9jNFE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "aids"
+        }
+      ]
+    },
+    {
+      "id": "516c97c678b8",
+      "title": "Het vaststellen van nationale technische normen voor verse rijstnoedels en pho-noedels.",
+      "published": "2026-12-01T03:08:41+00:00",
+      "summary": "Het vaststellen van nationale technische normen voor verse rijstnoedels en pho-noedels.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUDdmY05DNWI2NDktUzhlQ0p1ZUVXNWwwUS1kUGVJMDYwYVg1TkNsZmlZY3d4U2k5TzRyOFVpbTJLTFVMLUpVcUo0cUlHUnhzZzV0Y1ZHcHhSNXpIRkFYb05XU2dHRDdxMGtmRXhyRDVLTUJZUkY2MkFuNmlmVFFCckNhaW85cTdNZjNF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f5d2510d72b1",
+      "title": "Gelukkig en gezond nieuwjaar? 'Voor ons een pijnlijke wens'",
+      "published": "2026-11-30T22:53:56+00:00",
+      "summary": "Gelukkig en gezond nieuwjaar? 'Voor ons een pijnlijke wens'&nbsp;&nbsp;Dementie.nl",
+      "sources": [
+        {
+          "name": "Dementie.nl",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVmpUS2Y4eDVLNEZ2aEU3UEV2NGhLODlKOW0zRmFmZDhhM0hNMjU4N0dvUUs2Yk5XS3FacGVYcUltZ3NUMWlSWnRXeHJwellLcTBFTGdQeHhRS3RuZ2JFLXRnRFZSQ2p1X3RINXB6eDJqWThXVFVGU1N6cC1zSHJrRm85SGR5U0xrcGkwN2dsVlEzdGtRSmVZOFhuWXZua1hPZGg3M1lHYnp5TExHbUZySkxzR0tueF9vVTJRYzBndEZDZGRXWGNBTDRB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "af81f9531aab",
+      "title": "Eerste hulp bij een blikseminslag",
+      "published": "2026-11-30T16:04:38+00:00",
+      "summary": "Eerste hulp bij een blikseminslag&nbsp;&nbsp;gezondheidenwetenschap.be",
+      "sources": [
+        {
+          "name": "gezondheidenwetenschap.be",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR3F4ZGhJdzl0LWt5VGg4RVhCMlhfMFE1VnRrVGU2dG9yNktOZ01pREQtNmpuUnB3NEtoaDl1T241aVNjXzhQbktxekZqOHotSXIxRG5iUDA2MGx3ZVluREcwQTRQenpuanpNMmxneml4N0laWnNWOEhjYUhOUUQ0NnNyVldtUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4e1c39e5ff29",
+      "title": "5 vragen over het reinigen en ontsmetten van veewagens - Nieuwe Oogst",
+      "published": "2026-11-30T13:30:00+00:00",
+      "summary": "5 vragen over het reinigen en ontsmetten van veewagens&nbsp;&nbsp;Nieuwe Oogst",
+      "sources": [
+        {
+          "name": "Nieuwe Oogst",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXoyMy1ORnllR1hnYTBrcEdTZmlMX2ZjM2FxZjUwUUVFSXE0TlRqNVNKWEdzbnh2WnhWbnJzVVkzS0ZKU3VQV0NzZDFWRldWbTMwVjR6NEM3dzNxNldjVkxxbFlndExhdUdjQUdYdWZ6TXdQcFZ4ck45V3NYWk1FY0kxamVvSVEyeFI5cjlNa0RsQ0pJb2dVZmF0Z3lfS090?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "afa2dc80694a",
+      "title": "De weekendbijlage: geweld tegen vrouwen, pseudokroep bij kinderen en meer",
+      "published": "2026-11-30T12:40:10+00:00",
+      "summary": "De weekendbijlage: geweld tegen vrouwen, pseudokroep bij kinderen en meer&nbsp;&nbsp;Nieuwsplein33",
+      "sources": [
+        {
+          "name": "Nieuwsplein33",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2UzQ0NZMUo3VEVBTUR3UGFMTXVCaGlBdkRrQmRyNFZtZEk4VlNTbVprM1lCQ2ZYM1ZOMmp6c3RnQjB5eS1HYVVhLVBlNklXRDZrUkoyX3BfNzJhdW92T0xuYUtvNzg2cUVrTmY3WXpZeFc5RFhmbEhOcWp3SzJYdkYwbV9QcmNuS0hWRW45cnk1X2M4VDFIczJJejVUN0R4OG84MDRYc3VBVnNlenN6VFpMV3FOdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "pseudokroep"
+        }
+      ]
+    },
+    {
+      "id": "b003f069db2b",
+      "title": "Het redden van pasgeborenen met longbloedingen en hypoxie-geïnduceerde encefalopathie na de geboorte.",
+      "published": "2026-11-30T12:10:42+00:00",
+      "summary": "Het redden van pasgeborenen met longbloedingen en hypoxie-geïnduceerde encefalopathie na de geboorte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFVveFpPU2I4OGNDU0RsQjhkend3SUV5RmM4SFIwdGxxRk1mNmZycUc5WGZOb1RmS0ljSDkwNGU2QUs1RnBUZGsxanBPZHVRZGFyVVMyX090VXc0WmNXOEtjQUllQzMyQkJNcWZBaE5xSmYyWlg3cnluUUtoc2ktTVdGQ1lPSjdfVnplcEtTNi1FQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0f29712778a7",
+      "title": "Een ontroerende handgeschreven brief van een vader wiens pasgeboren kind door artsen is gered.",
+      "published": "2026-11-30T12:00:42+00:00",
+      "summary": "Een ontroerende handgeschreven brief van een vader wiens pasgeboren kind door artsen is gered.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFp6OHpvZmd1TEtoeU14RHYyVm14TzFIYmc5bVozTGl1OU5SQU5LYm1JLWpqelMyVzg4X3d2aGpURUpULTQ2NGo3QUYybElqRVY5T18yb2tVaHhFazVrX2xFbEt5cFVMZHlnZ0lMN0dHUERRY0JCTi0yQTVSZktHT20yMEdNbGkyWF9FZ21VWTZ5VGQ0Um9qV1o3MA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a5635220c741",
+      "title": "CBD-olie en slapen: wanneer helpt CBD bij slaapproblemen?",
+      "published": "2026-11-30T08:00:00+00:00",
+      "summary": "CBD-olie en slapen: wanneer helpt CBD bij slaapproblemen?&nbsp;&nbsp;Mediwietsite",
+      "sources": [
+        {
+          "name": "Mediwietsite",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40UkgzT1ZPZlV2V3h2VW9UbVJRc3dXZ2hvYzNyVzNzb3pYNG94LUNRMFlWSnp2T0swanNDMkowWi10eUY3eHZ4OGJFT19GT0xMSjJNbEE2SQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eb022f296c03",
+      "title": "Voorspelmodel kan risico op therapieresistente psychose vroeg herkennen -",
+      "published": "2026-11-29T14:47:35+00:00",
+      "summary": "Voorspelmodel kan risico op therapieresistente psychose vroeg herkennen -&nbsp;&nbsp;ggznieuws.nl",
+      "sources": [
+        {
+          "name": "ggznieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHZFRHhjTnNfVU4zVGhCdlpzNFZYNmdXbUxSVVJaMWpvSUZ3elVqNzZ3MUM2UmFMOXlTWXBJR0VBZUpxNTlrc21hZWFnVEgxSDd5T1p3d09UQXlJR29kRmJDVS1FYTUxaWFUSFQwaHEzOXFTMHJ1NDJzaDFLVW1MNnh6Z2NYWmxYcU5SVVZnNEdOampSbGtRb2EwaldBdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b73a7d55404b",
+      "title": "Deze sombere en uitputtende zesdelige miniserie op HBO Max is één van de beste series die HBO ooit maakte",
+      "published": "2026-11-29T12:42:01+00:00",
+      "summary": "Deze sombere en uitputtende zesdelige miniserie op HBO Max is één van de beste series die HBO ooit maakte&nbsp;&nbsp;SerieTotaal",
+      "sources": [
+        {
+          "name": "SerieTotaal",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ0JGeGRTTWFJSkRGZUJMMkZYMVRxeWEwSDdqaWM2NnB0VVFtOEV3cGF1MGxxOW5lZm9hZ0xIVFN2c3pNRDlRRk90Vno4a2d0ZzdWQlJHQlZYQUFOaWk0LTBnY1p2bDJZZEt3UXVHOEdfQUZxLWRSZmxMTlJOLWVMemNuZTctVTFxLWhiNWtsXzRJdjVwdFA3TWdweDVMWU9OWkwxZElBTnZmSzVnUXU5cVBYeGZPRHYyenpSTUgzWHh5T3UwNnUtMU1tSjJnc3FNeUpvcFdZLUtTNEU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f2f697ca8c7e",
+      "title": "Nieuws: Henk van Straten zet zich met Ziel onder de darm schrap voor ‘weer een flop’ – ‘Ik ken deze stilte’ - Tzum | literair weblog",
+      "published": "2026-11-29T10:00:47+00:00",
+      "summary": "Nieuws: Henk van Straten zet zich met Ziel onder de darm schrap voor ‘weer een flop’ – ‘Ik ken deze stilte’&nbsp;&nbsp;Tzum | literair weblog",
+      "sources": [
+        {
+          "name": "Tzum | literair weblog",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlowd3JZNTNJbEJMb2RheVZ0dGtkeGtaelVoNlFodUtrb1NEVnBIN3o1c0d6ZWdMbGdKZUpHVWJ5U014cFdYVXNsRUpsU3BrWnRIUFBsTGJkWE0zY19aYWMySWxhalp3ckJnTi1aSHVvQWhNTXFDT2tyVXpVcnhJWEoyVDVSV1VmYjZQVWtqR3MtdnZmTHQweFFQbkQ0M0lyOURPUFlra3REZTlGVXdmX09rcEExc2lpQ1c2WUxvOXQ5Wl9kS0JBal9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a2ca9daeb064",
+      "title": "Experts van het Bach Mai Ziekenhuis: 4 manieren om diabetes vast te stellen",
+      "published": "2026-11-29T00:24:33+00:00",
+      "summary": "Experts van het Bach Mai Ziekenhuis: 4 manieren om diabetes vast te stellen&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWZMa3hkbGNYb3h4Qlh6dHFjMnVVU3ltYnJOS0xENkU2Qks0Rnl1Zm5IVUJVSGtaOHp2bE9aUWZudE1Oa25XV0Jzdm1MQWdQNEdiNzdFRVc4dlltY3BUYVVHOGRsNFVyMFQ2MGRKSWVUV0taZDl6SUUzeUptVUxHNXZsc1BTNDNnblg3MHRXbGJEa0k?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "42eb908349d0",
+      "title": "Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.",
+      "published": "2026-11-28T23:54:32+00:00",
+      "summary": "Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "slapeloosheid"
+        }
+      ]
+    },
+    {
+      "id": "8fe6b564aee1",
+      "title": "Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad",
+      "published": "2026-11-28T18:25:00+00:00",
+      "summary": "Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken&nbsp;&nbsp;Reformatorisch Dagblad",
+      "sources": [
+        {
+          "name": "Reformatorisch Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "reuma"
+        }
+      ]
+    },
+    {
+      "id": "dbd8c7364fd5",
+      "title": "Grote problemen bij de afbouw van antidepressiva - Kassa",
+      "published": "2026-11-28T13:16:43+00:00",
+      "summary": "Grote problemen bij de afbouw van antidepressiva - Kassa&nbsp;&nbsp;bnnvara",
+      "sources": [
+        {
+          "name": "bnnvara",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdEhTY0NLamh5WHZ5MVNpbnlxa2RYWDlhdWlFT1hKNHhkNlNPbkhpSGlzT3BCUTB6Z1FTeURKT2xPSV9Oek1YVzMtSVh0SnhKaTVGY1JJTjFhT1A2em9pUkJCVzR4amtkWVNCUkJpYVhUOEJDT3N3aDQ4VGZYTjJHMDhkOGxVNXRvNDZ6T3VfZFQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ecc51dba587a",
+      "title": "Bellarom-koffiedosettes bij Lidl teruggeroepen wegens te hoge hoeveelheid schimmeltoxine",
+      "published": "2026-11-28T10:22:26+00:00",
+      "summary": "Bellarom-koffiedosettes bij Lidl teruggeroepen wegens te hoge hoeveelheid schimmeltoxine&nbsp;&nbsp;frankrijkactueel.nl",
+      "sources": [
+        {
+          "name": "frankrijkactueel.nl",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOHVoa25NRW14MWNoU2tjYjVUU3h5dXh2LWZJVGtJczhjX3poV1NYd2x2a2F5RklDTng0a256akxGOEpfVEVSVGpoYUQ5NGpfRTNNa3NEcTVMa2hXd2lydXl5MFUxTk0zNHlFc1c0dXlGM1llSFB5eWRjLUFkNVFSalA2MThhNnBiR0FkdWtNTVlLUlJ4LWs1TDUwNTRSdU1SaGh0YUdrdFdSVHRmNFUyai1FM1lITXZSWjAzaEZ2WQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d87a1d0ab0e",
+      "title": "Altijd koude handen? Dat is niet altijd onschuldig",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "Altijd koude handen? Dat is niet altijd onschuldig&nbsp;&nbsp;Plusonline.nl",
+      "sources": [
+        {
+          "name": "Plusonline.nl",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGRGVUhDUUxBQnVQOWtrT0pVOU8walkzdi1VVXpwRVZWZVRuaE02ZmFlQUpzRUZmd1pFTGhCOGlVZWpYTUJXYTE1NTNFRU9KQUJIX1IzdEZxdEE4TnBjaDRfX1p6c2VVYkVlVE9kUk5NTHpheWdvVFZGV040cnBFQXBNeExCTURfUFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fd7d4cc151a9",
+      "title": "Netflix past documentaire over Tyson Fury aan na correctie over geestelijke gezondheid - Newsmonkey -",
+      "published": "2026-11-27T19:37:42+00:00",
+      "summary": "Netflix past documentaire over Tyson Fury aan na correctie over geestelijke gezondheid&nbsp;&nbsp;Newsmonkey -",
+      "sources": [
+        {
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3NJQ0Y4WV9xOXNoSTlyakd0ODVPNlhEN2NJUW1ZaUg0UFBYekJFb0Y5Q01WUnA4QllfWldLU0xudE5VQ2pjY3pyVmFyMzZuRy1LZFVDZktzSW9VcDNjdTFoY3M0a0ZmcDNfVVRMaDgwTVZtdGhZUEV3ZFFMb2pEemJVeWZaNTdFUnloa1F6d3R3bWo5Vmc0d3luUmRWcHpRdjFTVGRwOUN3aTJIZ3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "aad6f72ba8e9",
+      "title": "Artsen twijfelen aan geestelijke gezondheid Tyson Fury, maar licht staat op groen voor lucratieve partij tegen Anthony Joshua",
+      "published": "2026-11-27T15:30:00+00:00",
+      "summary": "Artsen twijfelen aan geestelijke gezondheid Tyson Fury, maar licht staat op groen voor lucratieve partij tegen Anthony Joshua&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNYTVqajV0SVJBM3lxcXg0UU5oclViRHRnYmJPTkYtNU1Za2g3MURkOHM3OXdxeUdmMHRsaFZqaWc2SGxzRklRRmt0aHcxWlJpVlZGN2lpVks1Tjk1dnlUWFB2Sm1qaU9lcFliSlI2eGNiMVdNZWJEV3JxdU9zVEZwX2djTzNlUlNUUmFjZUtsVFFwcy1BNVlNdWVWa3owZUZVVllEblpGdmNqcWZ4ZnhweVNxV3Fva2UteGFraU9LbTFXel9xR3pRTFRmRW03RmM2azV3Wk05S0s2WldfS2N4eTRuUlZKMUIyRzNnc2N0ZXg1T0NVRlhzYzRMRkRPOG83M0Y2TEg1dFJMX0NiVTFZT1NBRS1YdGtVM2U0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1aa16b9db700",
+      "title": "Code geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\"",
+      "published": "2026-11-27T14:51:56+00:00",
+      "summary": "Code geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\"&nbsp;&nbsp;VRTCode geel voor luchtwegvirussen: heeft een griepprik nog zin en hoe vermijd je dat je ziek wordt?&nbsp;&nbsp;HLNGrenswaarden aangegeven voor monitoring acute luchtweginfecties&nbsp;&nbsp;ZorgKrant.nlCode geel voor luchtweginfecties&nbsp;&nbsp;Stad BrusselCode geel voor luchtweginfecties: overheid geeft belangrijke aanbevelingen&nbsp;&nbsp;Redactie24",
+      "sources": [
+        {
+          "name": "VRT",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0xFLVhDVmNaQm9fd29DZmxqX1V4TEFvWVVqSHdScjcybUZDTlI0ODN5Vm9xTDZxMXdaeWx4UDVIemtiVEwzeVcxblF1ay0tcVliQlBKYzhDM0pFeHBqQkVRMVF3OHNTMUhCMER5WFQ5RnNhcERlOWJadHY5emlhZ1FFSkd4RjhWWlFJdEZNTVExS3NSME1ibk54RFBHSHJ0NEdNc19UMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3d556fc75d63",
+      "title": "Rie-Anne (50) moest op haar billen de trap af, maar met een camera in haar handen verdwijnt haar pijn voor even - De Gelderlander",
+      "published": "2026-11-27T11:54:17+00:00",
+      "summary": "Rie-Anne (50) moest op haar billen de trap af, maar met een camera in haar handen verdwijnt haar pijn voor even&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOVRsNGN0N1FGd0pGWVpoaXJwel9HYVphc1diaS1CelZnTlYtQ2JEWk5HSEtXVVdWSGRqQXptX2ZDQ05oOFNkbDdKMmFVc0xpRDdIT2w4NkgtaEFTY0ZnRHhzSmhDOEZraS1GWDBOSnNmSENDaXlLdEl0Wk9vS3NPRzJLMVIwb2gxSTBiVFZ3QU5XcG5HRmdvc042aHR4bjFOTlZwVFdZUjhUdTlZYl9YVk53WjFuWFhXaXQybXdYZ2NvNm9QWU9UT3REeVh1SmFaLXJPUjdPakI0aEVRVk1fMTV1dFBFSjJqQVZZVg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "faa33f62a629",
+      "title": "“Hij heeft nooit diagnose gekregen”: vrouw Paris komt terug op uitspraken rond schizofrenie van Tyson Fury, gevecht met Anthony Joshua even op de helling",
+      "published": "2026-11-27T10:16:00+00:00",
+      "summary": "“Hij heeft nooit diagnose gekregen”: vrouw Paris komt terug op uitspraken rond schizofrenie van Tyson Fury, gevecht met Anthony Joshua even op de helling&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOU19BYjhhQlROMThKZzNPbG1rbXFDbTBsX3ZiUmVQWUZtWkFDeGQ2YzFWY0JwYllwT1Z4MzNPY3pDREJHN2QxNFM5MXZfLWF2OGtGenRGR0NRWHdWQXZLTVFTY1lBWGRvZzd3WG45aXg4Uk52clZtNVhvODZVNWlUajZJMmpxXzBoYnoyTnNvREdIOV9tY2JBWlpvcmpZNWVOU0htV3NSZTAzUmxYT0FPd0FqVlhYZS1kS0h3WVBXUGt6TS1EY1VkODkwVmU0eEtpRnd2T194Z3JiZnFNU19TdGhjZWVCQXNPRkFzOHdVWHFzSHYwWGM3WnBTa3RPeWpPRVpxVTNJQUNlYjNtTUFMNEs1MVFEVENR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofrenie"
+        }
+      ]
+    },
+    {
+      "id": "2a263f409080",
+      "title": "Corona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen? - Noordhollands Dagblad",
+      "published": "2026-11-27T05:00:00+00:00",
+      "summary": "Corona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;Noordhollands Dagblad\"Heel veel mensen in je buurt hebben corona\", blijkt uit metingen van het rioolwater&nbsp;&nbsp;Omrop FryslânCorona gaat weer rond: alleen deze week nog prik zonder afspraak van GGD Twente&nbsp;&nbsp;TubantiaAantal coronabesmettingen en ziekenhuisopnames stijgt weer. Hoogste aantal positieve tests in zes weken tijd&nbsp;&nbsp;DVHNAantal coronagevallen schiet omhoog, najaarsgol",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWZQNFBWOGRQS3h5ZEdTOGdYYl9yQVFoLW82aXotMUZ6LXk2aTFvX1B1M0dLN0N6OEV2UjI4Ym1SanFpTlhUbGtBMW5HR24zT1hncXFtQkVFa2lSWFNUVXdUNmU3cVAtV1FhTEluTHhvMmcxMHlISTZ0dXVGYVZ3bWZwbnoyaEVjd0lTSHFLdVpZMnJWUll1NkFhNElWand3YnBoV2dZTUN0dnlzTGVxQlp4eURzam5aVFhjVmx1U21qUkp1bTIydmdLME9XeHFoQ2pXb2ttY3JEVHc2ZmQ0Y2dn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8a40abcbbfd8",
+      "title": "Lectoren Hanze werken aan vroege opsporing alzheimer. ’Het is een bewegingsziekte’",
+      "published": "2026-12-02T11:59:46+00:00",
+      "summary": "Lectoren Hanze werken aan vroege opsporing alzheimer. ’Het is een bewegingsziekte’&nbsp;&nbsp;DVHN",
+      "sources": [
+        {
+          "name": "DVHN",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXpoRjBodjhkQ2lZQURDNU5BeHNpanh0WTNXSExHcjNjR1I4OWs0ZTZNczNpUU9rRUdqX1lhWmNyZW1OUTV6eXAzSTloY1l4SWJHU3R2UTN6TkIteUpGWnMtZEZBSVFtVVU5bHBkV2J6WTR1ODgtS29xTlk0UFRYU2l1ZG5IcmQ3Vm1qVXpmb1BDdGNER0pHSGhrNEszczI1Q0RXYVpXU1JrRTVEODRVVTl2VGZtdEUzREc4dGZ1YmNxdm9HSlB6ZDlVOUE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -70,219 +778,9 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         }
       ]
-    },
-    {
-      "id": "e81444b4bb75",
-      "title": "Dijklander Ziekenhuis bereidt zich voor op griepgolf. Draaiboeken voor inrichten aparte isolatieafdeling liggen klaar - Noordhollands Dagblad",
-      "published": "2026-12-01T05:05:00+00:00",
-      "summary": "Dijklander Ziekenhuis bereidt zich voor op griepgolf. Draaiboeken voor inrichten aparte isolatieafdeling liggen klaar&nbsp;&nbsp;Noordhollands Dagblad",
-      "sources": [
-        {
-          "name": "Noordhollands Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQR2hYcFdVMVAtSFFCTDZmajlBcnJRNmR4dVJLeWhSU1owb2dUdzIxOXFqbjZ5NUdjd0kzcnhqRmptQnlPeXpWZk43NjJVbWZmVkxFc1lFOHNmMkdyZVVFeXc3TUZlUzFsQnowVjRKcWpWWGpvb3kxQXN5Rml5Q1hVMkZWZWhGQ3NISzlUeFB4VWZQWS13ZmdILXQxaUZfeGNtUFA5UVBmNUdQakJhSUJMQUNkRVo4dTNGN0s1eXlUeE44UWJtZnBvM1ZSR2pFYmtvWkN0Vy0tNlVtUGJFeURhUklDMWE4RHlTYjZsd3g2SjBLOEtva3pIV04zWTZkVkItNno4MFQ3V0JXVWVWem11US0yQWFmZTVz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9f0c0bdf018f",
-      "title": "’Hoge goudprijs leidt tot epidemieën’: hoe de jacht op het edelmetaal een gevaar vormt voor de wereldwijde volksgezondheid - De Telegraaf",
-      "published": "2026-11-30T20:15:15+00:00",
-      "summary": "’Hoge goudprijs leidt tot epidemieën’: hoe de jacht op het edelmetaal een gevaar vormt voor de wereldwijde volksgezondheid&nbsp;&nbsp;De Telegraaf",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZmtGUXhaZzNPSFM5dVlBX1hNWVdldjlYV3gzbnlMWmYtQWt4MVpndFpnQU5WTzN6aXl0YlRkanp1RjhXREc1MEVXY3p1RjVEUjdabDdGN0dVYzVwRVd0N2pBSTJRdk4yUFhzMW0xY1J2ZWhNSksweU5Pb19WMjdwZDJ2ZGllWlExc0xpSWw4dU5wR3c4emo2QjdvZjREcUJVanRqbjZvTGZpanM3dFBzTjlaOGtCVktuUUhmUDFJNUljUUlzOE9WdzFxeEdkaHcxYlNORzZGUk5sSllURTRwLTU0clg5eGM5Vm0wX2lWczhUWXpuaUtadWgybEZjZTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8f9707dab28a",
-      "title": "Code geel voor luchtwegvirussen: heeft een griepprik nog zin en hoe vermijd je dat je ziek wordt?",
-      "published": "2026-11-30T15:00:00+00:00",
-      "summary": "Code geel voor luchtwegvirussen: heeft een griepprik nog zin en hoe vermijd je dat je ziek wordt?&nbsp;&nbsp;HLNCode geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\"&nbsp;&nbsp;VRTGriepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De GelderlanderMeer luchtweginfecties: \"Winterplan en code geel\"&nbsp;&nbsp;GVAGrenswaarden aangegeven voor monitoring acute luchtweginfecties&nbsp;&nbsp;ZorgKrant.nl",
-      "sources": [
-        {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaGdCSEpUTlBaVnVackRLcm9VaFZySlJMTEdibHh5UDVGdlhWc0tJa09xOG1mbU82MVNZTHRLTTJJZnpMbmxDcHg5WGZIcXRvYXU5ZzloUzJWM3ZweGRxMjB2bGVIbmNGYW1VaUNwejdXMDdKQXZDeWdrZzVuZ2swUkd6dkcyLWd2dHNJdU5fRlBrRzZGN3pMLTNYenEydFJocUJ4dEtfRzdOQ0xCOUJoVVp6ZF9EZHRDT2VaeTNkWnAtLWlLTTBjd2tCb1NPTFRl?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4cd45f289451",
-      "title": "Is te veel slapen echt even ongezond als te weinig slapen? Experts lichten toe",
-      "published": "2026-11-30T02:00:00+00:00",
-      "summary": "Is te veel slapen echt even ongezond als te weinig slapen? Experts lichten toe&nbsp;&nbsp;NieuwsbladLanger slapen als hartpatiënt niet gezond&nbsp;&nbsp;medischdossier.org",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYTNkLVY2TTFRRUREUlVrMXRMaWRVQklBY2hmMHY2dF94RHplU1FKSXFCR1l3emNscTlZci1NWUM2d016ODlOTnF0QUc3b2xrWC1ScHU4d2tmeXdjbWJpLUNWUDk1blBXSi01dldQQXRnVlB2dEJkaW5QU09WZjRMd0lrbk5qSk5kNnBKSW1JX0JoLUdURUhUaGZxVU5Za05LSXFEajdiTUJWaUNWanpKME44UVdOV2V0bEtSRExHSWRxTUlSanNTTVlkUlNjUjd6bG5NMVlyY2Y2RFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7c294778e7e9",
-      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-      "published": "2026-11-29T14:14:46+00:00",
-      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWRDanNuOWJueG5uWEhaTG1ueGJjcGxXMUdkTUEweGl0WnFWT25yZWtfVjl1ektjWXBLVWFSbnFaNnNIcEN5dGlQSUI3dlE3WDl1d2VoeWhIUEJLaVNjejd6QzdmQTl6a2VLazZGZWZTYUh3eGI3cDRROWNjcDd1U2VUaXlnUnFjYnoxMFdTb2JvSmtRWWtvWXVCSmJRNkRaaDZsbHNxQVEyaHZqaDFzUjJBeUdwUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2a8083fe9e39",
-      "title": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”",
-      "published": "2026-11-26T12:24:00+00:00",
-      "summary": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”&nbsp;&nbsp;Nieuwsblad“Als ik haar parfum ruik, schiet ik nog altijd vol.” Tom en Sophie verloren hun dochter Noor (20) aan gevolgen anticonceptiepil. Nu willen ze anderen waarschuwen&nbsp;&nbsp;HLNIs stoppen met de pil gezonder? En heeft lichaam na jarenlang gebruik nood aan hormonale 'reset'?&nbsp;&nbsp;VRTBelgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld&nbsp",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRG5DaFhZcEwweGFrSzIyQmM5U1pLR2RsUHQ2a096amtKeDgtcWlkQlBEQUczLUtVLXhaOWwyQXpRbm1udXN0dEhlc2RIYUhXeXVqUXBPblZ6RUhSajVIeVVHM2lyQ1d6dVMyZmVyV2MxMFRBd0x4ZGtJTV90Mjd6LXhmcmZDWUR0QkN0cFkweEdQV3JTdlpYeWgtSjVvdkRBM3VvSEZ2VDJJVVZZVkkwZUZMNEEtamVjNV9wdzJyMkFUZ01iM1ZubmJkWl90Tzh0TllJZzB0THVmeF9yY1ZnNDBHcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "498a381e74cf",
@@ -299,14 +797,7 @@
         {
           "type": "indication",
           "name": "common cold",
-          "keyword": "verkoudheid",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            }
-          ]
+          "keyword": "verkoudheid"
         }
       ]
     },
@@ -325,19 +816,7 @@
         {
           "type": "indication",
           "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
+          "keyword": "borstkanker"
         }
       ]
     },
@@ -356,19 +835,7 @@
         {
           "type": "indication",
           "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
+          "keyword": "borstkanker"
         }
       ]
     },
@@ -387,139 +854,7 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         }
       ]
     },
@@ -538,19 +873,7 @@
         {
           "type": "indication",
           "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
+          "keyword": "borstkanker"
         }
       ]
     },
@@ -565,145 +888,7 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamtLSWx4RmFnZ2lWb1ZjZXc2bEVnTTVGZGZVQlFvUFpXTXVzbE8zMVN4Z1NJNkVycDdCQ01PR2NVVmdGSEExUnZRSG9HaXl6VkhpUDFOYVkzbUxTN2NNX1g0YXpGbGN3aHY4VlNLa0NocGEzMTdIMFBlSU5FQUctQTJHdlZlWjROd3Y5Mkw4OUtGaWpwZHNJdUNn?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "65895f296c78",
@@ -716,25 +901,7 @@
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbWd2RUtPZU1NcGFaci14UEhnVDMzVnB3TnVwUThuNEFDaEszdTVmUFZ4Q3dMN1J1YkV5TVJpRmo4YktSb0drdmZUOWgwOXV2OEpaRjVGMW4yVkJWVTRYekthV1RmT2t3eFREYllmcVhKeHA0S3dEUjhNMEl0UlVwZWh4MktxM1Zmd1hYSkZZWXRBV2QxaVlXbEJNV0J4OVM4bGJ3aWVTTXVVQjFBTWQ1MHBVOXhPeWJiZDFjT1A3XzdvUFhpUUd5S0NXVQ?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "menopause",
-          "keyword": "overgang",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            }
-          ]
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "6310665cc963",
@@ -751,139 +918,7 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "tumor"
         }
       ]
     },
@@ -902,139 +937,7 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         }
       ]
     },
@@ -1053,139 +956,7 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         }
       ]
     },
@@ -1204,139 +975,7 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         }
       ]
     },
@@ -1355,156 +994,12 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         },
         {
           "type": "indication",
           "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
+          "keyword": "borstkanker"
         }
       ]
     },
@@ -1523,139 +1018,7 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         }
       ]
     },
@@ -1670,20 +1033,7 @@
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGxDWmpNbDFHbmREZ2tsclFWenZUTjBHajhoNmF5RmNVUmdMcnJ3b3pPRXYweDBzWG1zdlUtdldvQndsZFBUNWhDdDdMcjlGNFBrMFhVdTRUUGcyUGpxRE5QQ1o5b3FLMlhhZzJYRTd3OU9ESUhJenBnMUNVOUNoMGR1ZEkyMUpqRTZNMTlUR2RtR2JHYUlxZ1p2N2l4TURZMlFKbGlUckRBM2Ro?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "alzheimer",
-          "related_drugs": [
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            }
-          ]
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "d5ab89b0fb7b",
@@ -1700,156 +1050,12 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         },
         {
           "type": "indication",
           "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
+          "keyword": "borstkanker"
         }
       ]
     },
@@ -1868,156 +1074,12 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         },
         {
           "type": "indication",
           "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
+          "keyword": "borstkanker"
         }
       ]
     },
@@ -2036,156 +1098,12 @@
         {
           "type": "indication",
           "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
+          "keyword": "kanker"
         },
         {
           "type": "indication",
           "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
+          "keyword": "borstkanker"
         }
       ]
     }

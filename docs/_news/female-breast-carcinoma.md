@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 7 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-03
 ---
 
 # Nieuws over borstkanker (female breast carcinoma)
@@ -19,15 +19,15 @@ last_modified_at: 2026-11-29
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “borstkanker” en toont de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten.
+Deze pagina bundelt het laatste gezondheidsnieuws over “borstkanker” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
-<strong>Gerelateerde geneesmiddelrapporten</strong>
-<p>De voorspelde indicaties van de volgende geneesmiddelen kunnen met deze ziekte samenhangen:</p>
+<strong>Geneesmiddelen met een gerelateerde voorspelde indicatie</strong>
+<p>De door AI voorspelde indicaties van de volgende geneesmiddelen omvatten deze ziekte. De voorspellingen zijn niet klinisch gevalideerd:</p>
 <ul>
 <li><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bicalutamide</a></li>
-<li><a href="{{ '/drugs/paclitaxel/' | relative_url }}">Paclitaxel</a></li>
+<li><a href="{{ '/drugs/topotecan/' | relative_url }}">Topotecan</a></li>
 </ul>
 </div>
 

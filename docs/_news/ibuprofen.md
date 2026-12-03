@@ -1,16 +1,98 @@
 ---
-layout: id_redirect
-permalink: /news/ibuprofen/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nieuws over Ibuprofen"
+parent: Gezondheidsnieuws
 nav_exclude: true
+description: "Gezondheidsnieuws over Ibuprofen. 7 voorspelde indicaties."
+permalink: /news/ibuprofen/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ibuprofen/">
-<meta http-equiv="refresh" content="0; url=/drugs/ibuprofen/">
-<script>location="/drugs/ibuprofen/"</script>
-<a href="/drugs/ibuprofen/">/drugs/ibuprofen/</a>
-</html>
+
+# Nieuws over Ibuprofen
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over Ibuprofen?">
+<strong>Ibuprofen</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 7 voorspelde indicaties.
+</p>
+
+<div class="key-takeaway">
+Deze pagina combineert de door AI voorspelde indicaties voor Ibuprofen met het laatste gezondheidsnieuws. Oranje gemarkeerde indicaties zijn recent in het nieuws geweest.
+</div>
+
+<div class="drug-info-card">
+<strong>Geneesmiddelinformatie</strong>
+<ul>
+<li><strong>Bewijsniveau</strong>: L5</li>
+<li><strong>Voorspelde indicaties (7)</strong>:<ul>
+<li>acromesomele dysplasie type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)</li>
+<li>brachyolmie-amelogenesis-imperfecta-syndroom (brachyolmia-amelogenesis imperfecta syndrome)</li>
+<li>myosclerosis</li>
+<li>brachyolmia</li>
+<li>Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome)</li>
+<li>pseudoachondroplasia</li>
+<li>Colobomateuze microftalmie-rizomele dysplasiesyndroom (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
+</div>
+
+## Gerelateerd nieuws (1)
+
+### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">reuma</span>
+
+<span class="news-basis">Verband: “reuma” → oorspronkelijke indicatie</span>
+
+Bron: [Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,25 +1,49 @@
 {
-  "/drugs/amlodipine/": [
+  "/drugs/acetylcysteine/": [
     {
-      "url": "/news/amlodipine/",
-      "title": "Nieuws over Amlodipine",
-      "count": 12
+      "url": "/news/acetylcysteine/",
+      "title": "Nieuws over Acetylcysteine",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/laryngotracheitis/",
+      "title": "Nieuws over pseudokroep (laryngotracheitis)",
+      "count": 1
     }
   ],
-  "/drugs/atenolol/": [
+  "/drugs/alprazolam/": [
     {
-      "url": "/news/atenolol/",
-      "title": "Nieuws over Atenolol",
+      "url": "/news/alprazolam/",
+      "title": "Nieuws over Alprazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/amiodarone/": [
+    {
+      "url": "/news/amiodarone/",
+      "title": "Nieuws over Amiodarone",
+      "count": 1
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/bendamustine/": [
+    {
+      "url": "/news/bendamustine/",
+      "title": "Nieuws over Bendamustine",
       "count": 12
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
+      "title": "Nieuws over kanker",
       "count": 12
     }
   ],
@@ -27,12 +51,7 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 15
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "count": 7
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -40,81 +59,52 @@
       "count": 7
     }
   ],
-  "/drugs/cabergoline/": [
+  "/drugs/chlordiazepoxide/": [
     {
-      "url": "/news/cabergoline/",
-      "title": "Nieuws over Cabergoline",
-      "count": 12
+      "url": "/news/chlordiazepoxide/",
+      "title": "Nieuws over Chlordiazepoxide",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
-    }
-  ],
-  "/drugs/calcipotriol/": [
-    {
-      "url": "/news/calcipotriol/",
-      "title": "Nieuws over Calcipotriol",
-      "count": 13
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
-    },
-    {
-      "url": "/news/menopause/",
-      "title": "Nieuws over overgang (menopause)",
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
       "count": 1
     }
   ],
-  "/drugs/capecitabine/": [
+  "/drugs/cilastatin/": [
     {
-      "url": "/news/capecitabine/",
-      "title": "Nieuws over Capecitabine",
-      "count": 12
+      "url": "/news/cilastatin/",
+      "title": "Nieuws over Cilastatin",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
-    }
-  ],
-  "/drugs/carvedilol/": [
-    {
-      "url": "/news/carvedilol/",
-      "title": "Nieuws over Carvedilol",
-      "count": 12
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/salmonellosis/",
+      "title": "Nieuws over salmonella (salmonellosis)",
+      "count": 1
     }
   ],
   "/drugs/clonazepam/": [
     {
       "url": "/news/clonazepam/",
       "title": "Nieuws over Clonazepam",
-      "count": 12
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
     }
   ],
-  "/drugs/colchicine/": [
+  "/drugs/clopidogrel/": [
     {
-      "url": "/news/colchicine/",
-      "title": "Nieuws over Colchicine",
-      "count": 12
+      "url": "/news/clopidogrel/",
+      "title": "Nieuws over Clopidogrel",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
     }
   ],
   "/drugs/cytarabine/": [
@@ -125,7 +115,43 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
+      "title": "Nieuws over kanker",
+      "count": 12
+    }
+  ],
+  "/drugs/dexketoprofen/": [
+    {
+      "url": "/news/dexketoprofen/",
+      "title": "Nieuws over Dexketoprofen",
+      "count": 1
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Nieuws over Diazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Nieuws over Doxorubicin",
+      "count": 12
+    },
+    {
+      "url": "/news/generic-cancer/",
+      "title": "Nieuws over kanker",
       "count": 12
     }
   ],
@@ -141,28 +167,16 @@
       "count": 1
     }
   ],
-  "/drugs/entacapone/": [
+  "/drugs/emtricitabine/": [
     {
-      "url": "/news/entacapone/",
-      "title": "Nieuws over Entacapone",
-      "count": 2
+      "url": "/news/emtricitabine/",
+      "title": "Nieuws over Emtricitabine",
+      "count": 1
     },
     {
-      "url": "/news/dementia/",
-      "title": "Nieuws over alzheimer (dementia)",
-      "count": 2
-    }
-  ],
-  "/drugs/etoposide/": [
-    {
-      "url": "/news/etoposide/",
-      "title": "Nieuws over Etoposide",
-      "count": 12
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/hiv-infection/",
+      "title": "Nieuws over aids (HIV infection)",
+      "count": 1
     }
   ],
   "/drugs/everolimus/": [
@@ -173,68 +187,80 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
+      "title": "Nieuws over kanker",
       "count": 12
     }
   ],
-  "/drugs/famciclovir/": [
+  "/drugs/fludarabine/": [
     {
-      "url": "/news/famciclovir/",
-      "title": "Nieuws over Famciclovir",
+      "url": "/news/fludarabine/",
+      "title": "Nieuws over Fludarabine",
       "count": 12
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
+      "title": "Nieuws over kanker",
       "count": 12
     }
   ],
-  "/drugs/felodipine/": [
+  "/drugs/flunitrazepam/": [
     {
-      "url": "/news/felodipine/",
-      "title": "Nieuws over Felodipine",
-      "count": 12
+      "url": "/news/flunitrazepam/",
+      "title": "Nieuws over Flunitrazepam",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/anxiety-disorder/",
+      "title": "Nieuws over angst (anxiety disorder)",
+      "count": 1
     }
   ],
-  "/drugs/fluorouracil/": [
+  "/drugs/fulvestrant/": [
     {
-      "url": "/news/fluorouracil/",
-      "title": "Nieuws over Fluorouracil",
-      "count": 12
+      "url": "/news/fulvestrant/",
+      "title": "Nieuws over Fulvestrant",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
     }
   ],
-  "/drugs/irbesartan/": [
+  "/drugs/glimepiride/": [
     {
-      "url": "/news/irbesartan/",
-      "title": "Nieuws over Irbesartan",
-      "count": 12
+      "url": "/news/glimepiride/",
+      "title": "Nieuws over Glimepiride",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nieuws over diabetes (diabetes mellitus)",
+      "count": 1
     }
   ],
-  "/drugs/lactulose/": [
+  "/drugs/ibuprofen/": [
     {
-      "url": "/news/lactulose/",
-      "title": "Nieuws over Lactulose",
-      "count": 12
+      "url": "/news/ibuprofen/",
+      "title": "Nieuws over Ibuprofen",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/iohexol/": [
+    {
+      "url": "/news/iohexol/",
+      "title": "Nieuws over Iohexol",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/lamotrigine/": [
@@ -245,114 +271,284 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
+      "title": "Nieuws over kanker",
       "count": 12
     }
   ],
-  "/drugs/lorazepam/": [
+  "/drugs/levocarnitine/": [
     {
-      "url": "/news/lorazepam/",
-      "title": "Nieuws over Lorazepam",
+      "url": "/news/levocarnitine/",
+      "title": "Nieuws over Levocarnitine",
+      "count": 1
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/levocetirizine/": [
+    {
+      "url": "/news/levocetirizine/",
+      "title": "Nieuws over Levocetirizine",
+      "count": 1
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/lormetazepam/": [
+    {
+      "url": "/news/lormetazepam/",
+      "title": "Nieuws over Lormetazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Nieuws over angst (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/lynestrenol/": [
+    {
+      "url": "/news/lynestrenol/",
+      "title": "Nieuws over Lynestrenol",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/mesalazine/": [
+    {
+      "url": "/news/mesalazine/",
+      "title": "Nieuws over Mesalazine",
+      "count": 1
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/methadone/": [
+    {
+      "url": "/news/methadone/",
+      "title": "Nieuws over Methadone",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Nieuws over verkoudheid (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/midazolam/": [
+    {
+      "url": "/news/midazolam/",
+      "title": "Nieuws over Midazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/modafinil/": [
+    {
+      "url": "/news/modafinil/",
+      "title": "Nieuws over Modafinil",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/nortriptyline/": [
+    {
+      "url": "/news/nortriptyline/",
+      "title": "Nieuws over Nortriptyline",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Nieuws over angst (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxaliplatin/": [
+    {
+      "url": "/news/oxaliplatin/",
+      "title": "Nieuws over Oxaliplatin",
       "count": 12
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
+      "title": "Nieuws over kanker",
       "count": 12
     }
   ],
-  "/drugs/mannitol/": [
+  "/drugs/oxazepam/": [
     {
-      "url": "/news/mannitol/",
-      "title": "Nieuws over Mannitol",
-      "count": 12
+      "url": "/news/oxazepam/",
+      "title": "Nieuws over Oxazepam",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
     }
   ],
-  "/drugs/paclitaxel/": [
+  "/drugs/pimecrolimus/": [
     {
-      "url": "/news/paclitaxel/",
-      "title": "Nieuws over Paclitaxel",
-      "count": 16
+      "url": "/news/pimecrolimus/",
+      "title": "Nieuws over Pimecrolimus",
+      "count": 8
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/seborrheic-dermatitis/",
+      "title": "Nieuws over roos (seborrheic dermatitis)",
+      "count": 8
+    }
+  ],
+  "/drugs/pimozide/": [
+    {
+      "url": "/news/pimozide/",
+      "title": "Nieuws over Pimozide",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "Nieuws over Pregabalin",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Nieuws over angst (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/rifampicin/": [
+    {
+      "url": "/news/rifampicin/",
+      "title": "Nieuws over Rifampicin",
+      "count": 1
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Nieuws over Ropinirole",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nieuws over schizofrenie (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Nieuws over Salbutamol",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Nieuws over verkoudheid (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/topotecan/": [
+    {
+      "url": "/news/topotecan/",
+      "title": "Nieuws over Topotecan",
+      "count": 7
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
       "count": 7
+    }
+  ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Nieuws over Tryptophan",
+      "count": 1
     },
     {
-      "url": "/news/menopause/",
-      "title": "Nieuws over overgang (menopause)",
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
       "count": 1
     }
   ],
-  "/drugs/ramipril/": [
+  "/drugs/vancomycin/": [
     {
-      "url": "/news/ramipril/",
-      "title": "Nieuws over Ramipril",
+      "url": "/news/vancomycin/",
+      "title": "Nieuws over Vancomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nieuws over salmonella (salmonellosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/vecuronium/": [
+    {
+      "url": "/news/vecuronium/",
+      "title": "Nieuws over Vecuronium",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/vinblastine/": [
+    {
+      "url": "/news/vinblastine/",
+      "title": "Nieuws over Vinblastine",
       "count": 12
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
+      "title": "Nieuws over kanker",
       "count": 12
     }
   ],
-  "/drugs/sorbitol/": [
+  "/drugs/zuclopenthixol/": [
     {
-      "url": "/news/sorbitol/",
-      "title": "Nieuws over Sorbitol",
-      "count": 12
+      "url": "/news/zuclopenthixol/",
+      "title": "Nieuws over Zuclopenthixol",
+      "count": 1
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
-    }
-  ],
-  "/drugs/telmisartan/": [
-    {
-      "url": "/news/telmisartan/",
-      "title": "Nieuws over Telmisartan",
-      "count": 12
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
-    }
-  ],
-  "/drugs/temozolomide/": [
-    {
-      "url": "/news/temozolomide/",
-      "title": "Nieuws over Temozolomide",
-      "count": 12
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
-    }
-  ],
-  "/drugs/valsartan/": [
-    {
-      "url": "/news/valsartan/",
-      "title": "Nieuws over Valsartan",
-      "count": 12
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker (generic_cancer)",
-      "count": 12
+      "url": "/news/schizophrenia/",
+      "title": "Nieuws over schizofrenie (schizophrenia)",
+      "count": 1
     }
   ]
 }

@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/fulvestrant/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nieuws over Fulvestrant"
+parent: Gezondheidsnieuws
 nav_exclude: true
+description: "Gezondheidsnieuws over Fulvestrant. 10 voorspelde indicaties."
+permalink: /news/fulvestrant/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/fulvestrant/">
-<meta http-equiv="refresh" content="0; url=/drugs/fulvestrant/">
-<script>location="/drugs/fulvestrant/"</script>
-<a href="/drugs/fulvestrant/">/drugs/fulvestrant/</a>
-</html>
+
+# Nieuws over Fulvestrant
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over Fulvestrant?">
+<strong>Fulvestrant</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+</p>
+
+<div class="key-takeaway">
+Deze pagina combineert de door AI voorspelde indicaties voor Fulvestrant met het laatste gezondheidsnieuws. Oranje gemarkeerde indicaties zijn recent in het nieuws geweest.
+</div>
+
+<div class="drug-info-card">
+<strong>Geneesmiddelinformatie</strong>
+<ul>
+<li><strong>Bewijsniveau</strong>: L4</li>
+<li><strong>Voorspelde indicaties (10)</strong>:<ul>
+<li>Hiv-infectie (HIV infectious disease)</li>
+<li>multiple endocrine neoplasia</li>
+<li>Simian immunodeficiency virus-infectie (simian immunodeficiency virus infection)</li>
+<li>feline acquired immunodeficiency syndrome</li>
+<li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
+<li>Reumatoïde artritis (rheumatoid arthritis)</li>
+<li>acne (acne (disease))</li>
+<li>Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome)</li>
+<li>Hemoglobinopathie (hemoglobinopathy)</li>
+<li>Colobomateuze microftalmie-rizomele dysplasiesyndroom (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
+</div>
+
+## Gerelateerd nieuws (1)
+
+### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">reuma</span>
+
+<span class="news-basis">Verband: “reuma” → voorspelde indicatie “Reumatoïde artritis (rheumatoid arthritis)” (L5)</span>
+
+Bron: [Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

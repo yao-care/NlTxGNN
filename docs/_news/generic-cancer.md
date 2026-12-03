@@ -1,61 +1,51 @@
 ---
 layout: default
-title: "Nieuws over kanker (generic_cancer)"
+title: "Nieuws over kanker"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over kanker (generic_cancer). 12 berichten, 26 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over kanker. 12 berichten, 8 gerelateerde geneesmiddelen."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# Nieuws over kanker (generic_cancer)
+# Nieuws over kanker
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over kanker (generic_cancer)?">
-<strong>kanker (generic_cancer)</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 26 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over kanker?">
+<strong>kanker</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 8 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “kanker” en toont de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten.
+Deze pagina bundelt het laatste gezondheidsnieuws over “kanker” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
-<strong>Gerelateerde geneesmiddelrapporten</strong>
-<p>De voorspelde indicaties van de volgende geneesmiddelen kunnen met deze ziekte samenhangen:</p>
+<strong>Geneesmiddelen met een gerelateerde voorspelde indicatie</strong>
+<p>De door AI voorspelde indicaties van de volgende geneesmiddelen omvatten deze ziekte. De voorspellingen zijn niet klinisch gevalideerd:</p>
 <ul>
-<li><a href="{{ '/drugs/amlodipine/' | relative_url }}">Amlodipine</a></li>
-<li><a href="{{ '/drugs/atenolol/' | relative_url }}">Atenolol</a></li>
-<li><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bicalutamide</a></li>
-<li><a href="{{ '/drugs/cabergoline/' | relative_url }}">Cabergoline</a></li>
-<li><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Calcipotriol</a></li>
-<li><a href="{{ '/drugs/capecitabine/' | relative_url }}">Capecitabine</a></li>
-<li><a href="{{ '/drugs/carvedilol/' | relative_url }}">Carvedilol</a></li>
-<li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
-<li><a href="{{ '/drugs/colchicine/' | relative_url }}">Colchicine</a></li>
+<li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
 <li><a href="{{ '/drugs/cytarabine/' | relative_url }}">Cytarabine</a></li>
-<li><a href="{{ '/drugs/etoposide/' | relative_url }}">Etoposide</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
 <li><a href="{{ '/drugs/everolimus/' | relative_url }}">Everolimus</a></li>
-<li><a href="{{ '/drugs/famciclovir/' | relative_url }}">Famciclovir</a></li>
-<li><a href="{{ '/drugs/felodipine/' | relative_url }}">Felodipine</a></li>
-<li><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Fluorouracil</a></li>
-<li><a href="{{ '/drugs/irbesartan/' | relative_url }}">Irbesartan</a></li>
-<li><a href="{{ '/drugs/lactulose/' | relative_url }}">Lactulose</a></li>
+<li><a href="{{ '/drugs/fludarabine/' | relative_url }}">Fludarabine</a></li>
 <li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
-<li><a href="{{ '/drugs/lorazepam/' | relative_url }}">Lorazepam</a></li>
-<li><a href="{{ '/drugs/mannitol/' | relative_url }}">Mannitol</a></li>
-<li><a href="{{ '/drugs/paclitaxel/' | relative_url }}">Paclitaxel</a></li>
-<li><a href="{{ '/drugs/ramipril/' | relative_url }}">Ramipril</a></li>
-<li><a href="{{ '/drugs/sorbitol/' | relative_url }}">Sorbitol</a></li>
-<li><a href="{{ '/drugs/telmisartan/' | relative_url }}">Telmisartan</a></li>
-<li><a href="{{ '/drugs/temozolomide/' | relative_url }}">Temozolomide</a></li>
-<li><a href="{{ '/drugs/valsartan/' | relative_url }}">Valsartan</a></li>
+<li><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Oxaliplatin</a></li>
+<li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>
 </ul>
 </div>
 
 ## Gerelateerd nieuws (12)
+
+### [Christophe Roeland heeft een darmstoma - Alles over kanker](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5)
+
+2026-12-03
+
+Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5)
+
+---
 
 ### [Primeur voor Engeland: bloedtest achterhaalt oorsprong van uitgezaaide kanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5)
 
@@ -78,14 +68,6 @@ Bron: [NU](https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Q4UkhObllOaVBS
 2026-11-24
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMiugFBVV95cUxQclJtQ2NqbTNBeGdJdXB2N015VHhuOTEwSFJkbDI2Zkw1MmZteE1BV25qUGw3YW54YWdPVWJpektwV1ZyMjIxX0l3ZzhNWTlLc2g0ckZmbjJQRjFoRE9RYXhqQ2gtR0Rrc19ZZlVDYk9IN0VES0hGWXplWjk5ZUY3NWtBSDBTempZV3lXZHppb1E3ZGNLZ0JuSmMwajZhOUVwdFJqQ2k4aVY0TXp4QXpPNFVmOUp4ZFBxc3c?oc=5)
-
----
-
-### [Onderzoek: HPV-vaccin kan bijna 13.000 kankerdiagnoses voorkomen](https://news.google.com/rss/articles/CBMimgFBVV95cUxQamtLSWx4RmFnZ2lWb1ZjZXc2bEVnTTVGZGZVQlFvUFpXTXVzbE8zMVN4Z1NJNkVycDdCQ01PR2NVVmdGSEExUnZRSG9HaXl6VkhpUDFOYVkzbUxTN2NNX1g0YXpGbGN3aHY4VlNLa0NocGEzMTdIMFBlSU5FQUctQTJHdlZlWjROd3Y5Mkw4OUtGaWpwZHNJdUNn?oc=5)
-
-2026-11-24
-
-Bron: [NOS](https://news.google.com/rss/articles/CBMimgFBVV95cUxQamtLSWx4RmFnZ2lWb1ZjZXc2bEVnTTVGZGZVQlFvUFpXTXVzbE8zMVN4Z1NJNkVycDdCQ01PR2NVVmdGSEExUnZRSG9HaXl6VkhpUDFOYVkzbUxTN2NNX1g0YXpGbGN3aHY4VlNLa0NocGEzMTdIMFBlSU5FQUctQTJHdlZlWjROd3Y5Mkw4OUtGaWpwZHNJdUNn?oc=5)
 
 ---
 

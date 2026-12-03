@@ -1,0 +1,153 @@
+---
+layout: default
+title: "Nieuws over Topotecan"
+parent: Gezondheidsnieuws
+nav_exclude: true
+description: "Gezondheidsnieuws over Topotecan. 2 voorspelde indicaties."
+permalink: /news/topotecan/
+last_modified_at: 2026-12-03
+---
+
+# Nieuws over Topotecan
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over Topotecan?">
+<strong>Topotecan</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 2 voorspelde indicaties.
+</p>
+
+<div class="key-takeaway">
+Deze pagina combineert de door AI voorspelde indicaties voor Topotecan met het laatste gezondheidsnieuws. Oranje gemarkeerde indicaties zijn recent in het nieuws geweest.
+</div>
+
+<div class="drug-info-card">
+<strong>Geneesmiddelinformatie</strong>
+<ul>
+<li><strong>Bewijsniveau</strong>: L5</li>
+<li><strong>Voorspelde indicaties (2)</strong>:<ul>
+<li>Mammacarcinoom (female breast carcinoma)</li>
+<li>adult germ cell tumor</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/topotecan/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
+</div>
+
+## Gerelateerd nieuws (7)
+
+### [Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
+
+---
+
+### [Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5)
+
+2026-11-27 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5)
+
+---
+
+### [Onderzoek: geen verband nachtdienst verpleegkundigen en borstkanker](https://news.google.com/rss/articles/CBMingFBVV95cUxNbmt3cm00SkxqSDhzSi1SYTVfTGhIblpzbnR3M2dyVTZOV3RwQnMxMFhmU0IxazZrY0dBd2lNM0VSdnVGMTFjOVdhaFZTVFRRUVAyYlFIZTVuRnBJMjJJM0l5TUtSVWF5NUZjUUJ3OW1nSFl0UFR3bTJfb0lGSWk5ZTNNYlNSczRxNTA5bE9tZU5zRnBXSzZIRmYzR2pMdw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [RTL.nl](https://news.google.com/rss/articles/CBMingFBVV95cUxNbmt3cm00SkxqSDhzSi1SYTVfTGhIblpzbnR3M2dyVTZOV3RwQnMxMFhmU0IxazZrY0dBd2lNM0VSdnVGMTFjOVdhaFZTVFRRUVAyYlFIZTVuRnBJMjJJM0l5TUtSVWF5NUZjUUJ3OW1nSFl0UFR3bTJfb0lGSWk5ZTNNYlNSczRxNTA5bE9tZU5zRnBXSzZIRmYzR2pMdw?oc=5)
+
+---
+
+### [Na behandeling is kanker vaak nog lang niet voorbij: ‘Borstkanker is meer dan woekerende cellen in je lichaam’ - Het Parool](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzZZV1c1NXV3X09IMjVPc2ZxQzNVZXBJUFhzN0Q5ZWlPSWRNT0FQX2Zabmd3LU5kUXRiNjN1UVN4S0UwSDlnZ2kyUUwyMldxQUIwOWJKYXZqUlJhNkhpU3BYMlF4R0FjV0FsMmNOMklnU2hWUU9kYjBCeXdEd1pBMTJoMzJKZjhzd3RYTkhkOW54S19CNjRKeE16Sl81R2pxdE90Yjd1dEFQVkMtV3diU3prNlNxMUVmZVlIdFV4dFFEejhDZ1UxLURET1JpY1JqaXJTUHE4WmQzemYtc3FXTS1JUQ?oc=5)
+
+2026-11-16 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Het Parool](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzZZV1c1NXV3X09IMjVPc2ZxQzNVZXBJUFhzN0Q5ZWlPSWRNT0FQX2Zabmd3LU5kUXRiNjN1UVN4S0UwSDlnZ2kyUUwyMldxQUIwOWJKYXZqUlJhNkhpU3BYMlF4R0FjV0FsMmNOMklnU2hWUU9kYjBCeXdEd1pBMTJoMzJKZjhzd3RYTkhkOW54S19CNjRKeE16Sl81R2pxdE90Yjd1dEFQVkMtV3diU3prNlNxMUVmZVlIdFV4dFFEejhDZ1UxLURET1JpY1JqaXJTUHE4WmQzemYtc3FXTS1JUQ?oc=5)
+
+---
+
+### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkxPMnN1alpmZGVFNEdEcVRJSmdVM094YjJrTHJEOUptbUp1R1BmbFZKSDVsbFY4YURtSnBFcXNzWTVQekI4T2hod1BSdjNuak5jZm1mbjMzMDh5NkJDTy0xYXkxWjRFYmdPTDJEM3dYUjBHV25KWEloeWtGMW1pNzZSMV9tMElUNTBmUGFjdlBPNHZ2cE1DaW42eXZmbHNoa21SQ183UWVKbGlTdDlwbEQ4dF9zS0wzcUpKTkJHbi11VHNhRE1Oc1VFQTlhTnM4XzF5dzJPQmgwUQ?oc=5)
+
+2026-11-16 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkxPMnN1alpmZGVFNEdEcVRJSmdVM094YjJrTHJEOUptbUp1R1BmbFZKSDVsbFY4YURtSnBFcXNzWTVQekI4T2hod1BSdjNuak5jZm1mbjMzMDh5NkJDTy0xYXkxWjRFYmdPTDJEM3dYUjBHV25KWEloeWtGMW1pNzZSMV9tMElUNTBmUGFjdlBPNHZ2cE1DaW42eXZmbHNoa21SQ183UWVKbGlTdDlwbEQ4dF9zS0wzcUpKTkJHbi11VHNhRE1Oc1VFQTlhTnM4XzF5dzJPQmgwUQ?oc=5)
+
+---
+
+### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam - BN DeStem](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnFQRkxvQk5TUHBQbHRVY2plbkl3QUdMNFZWbm5XZ0pid0RSdGlxSUVBbGQybGRrWEJCaGJvdjAzdlZCTHRZaDRRdUVXb0hEZ1FBeXNKSDNwcTJNOGl0Y0NDdXBPZ21xTHhaNUhJVjB3cUdMRlU1ekRnRW16ZGVSZEJjdlNLMjJqdW1zVndmUUgzdm9VN1cxemVCMGhPa1BtTm5RNjRLeUFhaVAzVzBkM2xqbDdKUzdWREoyT2VyT1FLbER5djFVMzBVVjBibHFOeHZCYWFUZk5FMXlwaTItZ2ZB?oc=5)
+
+2026-11-16 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [BN DeStem](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnFQRkxvQk5TUHBQbHRVY2plbkl3QUdMNFZWbm5XZ0pid0RSdGlxSUVBbGQybGRrWEJCaGJvdjAzdlZCTHRZaDRRdUVXb0hEZ1FBeXNKSDNwcTJNOGl0Y0NDdXBPZ21xTHhaNUhJVjB3cUdMRlU1ekRnRW16ZGVSZEJjdlNLMjJqdW1zVndmUUgzdm9VN1cxemVCMGhPa1BtTm5RNjRLeUFhaVAzVzBkM2xqbDdKUzdWREoyT2VyT1FLbER5djFVMzBVVjBibHFOeHZCYWFUZk5FMXlwaTItZ2ZB?oc=5)
+
+---
+
+### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam - Brabants Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHNOTmhUbU1OSnNWTkpnZGV0VW9rdy1pX2NwWW13RlRjQUx2NXFsZ05NbHd6dm1EbXA2MWl6X1VMQ0hUdmt1ODZDa1lJQ3ZjdC0wNl9DUVdaMGhOOG9FTlZxbnZXTXo2RVFYVjE3SVZweU9IdTBVdjlNVlQtbWs1dTRGSEIwR3VjZ0dvb3dlTGtWQ29rMDJ2VlBSOUFLOVJTTEpHMWhvZ2dZVUdSVEFyMGttdXNycWVNNHRWTV80ZUYyaGpYN0IyWHA3SUxrYktGc09CbjhVakVTUQ?oc=5)
+
+2026-11-15 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Brabants Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHNOTmhUbU1OSnNWTkpnZGV0VW9rdy1pX2NwWW13RlRjQUx2NXFsZ05NbHd6dm1EbXA2MWl6X1VMQ0hUdmt1ODZDa1lJQ3ZjdC0wNl9DUVdaMGhOOG9FTlZxbnZXTXo2RVFYVjE3SVZweU9IdTBVdjlNVlQtbWs1dTRGSEIwR3VjZ0dvb3dlTGtWQ29rMDJ2VlBSOUFLOVJTTEpHMWhvZ2dZVUdSVEFyMGttdXNycWVNNHRWTV80ZUYyaGpYN0IyWHA3SUxrYktGc09CbjhVakVTUQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

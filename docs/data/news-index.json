@@ -1,27 +1,558 @@
 {
-  "generated": "2026-12-02T14:51:04.960454+00:00",
-  "count": 19,
+  "generated": "2026-12-03T19:18:11.114355+00:00",
+  "count": 32,
   "news": [
     {
-      "id": "8a40abcbbfd8",
-      "title": "Lectoren Hanze werken aan vroege opsporing alzheimer. ’Het is een bewegingsziekte’",
-      "published": "2026-12-02T11:59:46+00:00",
+      "id": "dba4e50d54d4",
+      "title": "Gerrit Methorst B.V. neemt activiteiten F. Roos Containertransport over",
+      "published": "2026-12-03T18:27:05+00:00",
       "sources": [
         {
-          "name": "DVHN",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXpoRjBodjhkQ2lZQURDNU5BeHNpanh0WTNXSExHcjNjR1I4OWs0ZTZNczNpUU9rRUdqX1lhWmNyZW1OUTV6eXAzSTloY1l4SWJHU3R2UTN6TkIteUpGWnMtZEZBSVFtVVU5bHBkV2J6WTR1ODgtS29xTlk0UFRYU2l1ZG5IcmQ3Vm1qVXpmb1BDdGNER0pHSGhrNEszczI1Q0RXYVpXU1JrRTVEODRVVTl2VGZtdEUzREc4dGZ1YmNxdm9HSlB6ZDlVOUE?oc=5"
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblZoOTVSVnRiTUhTY0NDdW9EeERiM3FmdlAtU25FQzZSVkZRd3JqN1NOX2J6WnlkbTYzZDNvWk1LaU03YXMwbEluWVVleDBjdlg4cGJsOFVHWG5Fc0JiZEhkemVEa2htVk9UOEE0N05nVC1JRHN1WEhLaW5WanFPUXY0NGVDS3cwckFOcVVHeGJzVElLRmVWUmZJMTY1dGRfM01IdWtMR0wtMS1ZMUJMZlVfQlJUMzVROGZCbUxRcW9lSUsxYm1yMndHTmQ?oc=5"
+        },
+        {
+          "name": "Transport Online",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTJseVZIOGp1RHFEUEtZMjJES0hDM1VKTXRjOG1mVzF3VGtRT2tCMjh0MWc3aFZTN2JVZWVoT2NvZzNFZ2NUUHBtV18yMS1ZbDZ4TW5uRWczYUZtbVVVSHB5ZldVUG44TkJ2blNEcVVlRFZ6VU51MElROTVQa25EZlNTZkxQdXlObWFIMDZGekV4ZDJBU1lhTmljbVhNbTBUZUVUUFp0X1NpaVdJQ0E?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "dementia",
-          "keyword": "alzheimer",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
           "related_drugs": [
             {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad1f63daa59",
+      "title": "FC Emmen vs FC Utrecht: Kelle Roos onder de lat in eerste ronde KNVB Beker - Head Topics",
+      "published": "2026-12-03T18:17:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnI3RUhidEIxSHhURjVqTDdsU1lFaEVJYWNoanhCeklFemZDcUo4LXBXVDdWMzZOQVBvd3BreEVlZm02a2NUQ2VZX3p1TTVIQU9nSk91MHhoX1M4U3hBdXdFR1VBRHlyeUhfVjVIZUVucmRnc1FoUmV2OU56U0VfOVRabmw4a29jbmFBc2dlUS1ESVN6dlZrY0ZCR00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d57ca99876ee",
+      "title": "“Ze is uiteraard teleurgesteld”: hoe gaat Roos Vanotterdijk om met nieuwe tegenslag op WK?",
+      "published": "2026-12-03T18:02:38+00:00",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVi1TanNwX3REcUJxM3k1bWFDdTdUQmdZcjdDUjdSSHJkMzFCRzk5Vzg5XzdULW82X2tlNUdvUXAxZE1JT3JUcTRxSlY2RVdLMWpVXzZqXzkxMXltOS1RRVByb0FKTzdEYWtPbnFZN3l4aU1KNXNWTUhlanNFc2RTa201RXVKYXhQSS1lelJwVC1OZGR5Z0R2bE5KUUhFbXBHd000Mm90aXloVzM2Z19xbzUxY3ZfQjBUWmxIazM2cnJ0TldDRzNybzhQV2c1LVQxOF8tT2s5MXFUV0x3N1BBZXEtdnpBSGtWQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72f159fdc899",
+      "title": "Christophe Roeland heeft een darmstoma - Alles over kanker",
+      "published": "2026-12-03T14:51:01+00:00",
+      "sources": [
+        {
+          "name": "Alles over kanker",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a887f08ade5b",
+      "title": "Foto-expositie In de Roos! bij Galerie De Roos",
+      "published": "2026-12-03T12:00:32+00:00",
+      "sources": [
+        {
+          "name": "Tilburg.com",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBra1d1T2dMOHpZOUM5eDl4ZjdwYlJTRFlxNFRfOGVpSGRZNGp4YlhiRmN3SFBsNjllT1hYOTdQTWhoV3A5R2N1RGtkaGVWcVVWZmlaSGVsdjVuaVQybDZnM3JFSDB0Ykk4ZjJFSm5FYjhZY1ZfVHllenI2MTc4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75011e1fd95e",
+      "title": "Slechte omstandigheden in Moerwijk schokten Roos, die met onderzoek hulpverlening in wijk wil verbeteren",
+      "published": "2026-12-03T10:33:15+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkFVVmhOX0xsRGxrMG1TWGFXaFBuaHk0aWo3SlVpOTRaZFFLX1I1OTR2Umg1MHdtbWxUTkF4VFNWTTdGRjlvX29CMXFUVnBQREk1MHV2d2xjdC1GUXVfX3FfdW1RVTBOQWM0TTdJSHdNX0dYdExIc3FyLUtMa0xBSnpYV1NTbzh3NWJVdEk0a084b1I1b0lGLUhQSWh0M2wwM2VUWlRxNlRBR0hWcXgwZW9rMWlYNGdTb3pYZlctX3dLR1BhT0NKWlVlNXV0clVXNDlYNWhRMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e045ddbf18e1",
+      "title": "Jan Roos reageert op arrestatie en misbruikverdenkingen RoddelPraat-editor Gerben de J.",
+      "published": "2026-12-03T10:06:00+00:00",
+      "sources": [
+        {
+          "name": "Panorama",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSU9kekdTQTlqcDF1RndyeFl5Q29KNkk5dG9NRG90TmNXWERwY3Z4czk3eW15NGhONFpMc3F5UTFvRUNOeHV4R3dTMXJUeHVVTE1fOXo1UnlXak1uRnZSWklza1JOb1EtRHk0SVVNV09XcE92S0YxRjBnYkpqTFRhUjkxOHAtZDFsNzJkUU4yckZLOEhMUUhfS19lSVdjeXhBamx1aFN4V055cHViUHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2cd083c65654",
+      "title": "Wordt Kelle Roos weer de bekerheld van FC Emmen? 'Moeten gas geven' - RTV Drenthe",
+      "published": "2026-12-03T09:24:43+00:00",
+      "sources": [
+        {
+          "name": "RTV Drenthe",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUtZUlVmNnJjVXRHbE9XWFJWMFVwU0V4RmlHQ1N6SE9hOEVwODhZMm1YQUk0QUdoTEY4aXNXMnNOQWM5MVlhb3BteFFwM1hHTDJlanZ5MkxIYk1XUEUzMlJTalBtWTcxNVpwOXNkbl9IUW16NVU2ME5DU0I1ODhNOWVtN0ZBcjVYSFI2Ry10ekF1S0tmV2pKcjQ4QkJhU0dIdWd0N2NqNDVtMEZk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84819f92ce42",
+      "title": "Jarig Alzheimer Café Peelland schiet in roos met mantelzorgavond: ‘Wat staat ons nog allemaal te wachten?’",
+      "published": "2026-12-03T09:00:18+00:00",
+      "sources": [
+        {
+          "name": "ed.nl",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUxfeHpyR19menZTSzhiRXEtaERMZ240cXRZcm14ckEtaVZRVTMwRlFURnhNczdoS1NBVUNxNUphdWZmbHJ3MWJ0ODdsV3VQMF9Xd0dZQXBhZHQ2cTEyeFFPUzYxNkJTbHl1SVNNamtjMGVrdGQzOHJwdHFRZXlXdU9Pc050UVd6UTREczRnaVFxTnE0dHBZNm8yb0hGLUNFX0M1RDlxR0I5eEowdVduTjNKcVVHT0hvcEFYbUlxaFZ5blFjOFdRNFpkVFdSdG1RbTBR?oc=5"
+        },
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVjhOOC1TQ3d3TWZ3VVhPS2VtUmtVZnpwREVaZDhWTjFyYzNCYW9DVHBoRF8yaVJYeHFXc3BIM2ZVMTJ5LUpxZGFBb0pyNFcyY3FkWHpLbS1qTllXV2Q3QnZCRUhEdzdTSkFMdzY1cjJFX1RVZGFwUmFpdDd5WWtDYmFsaERjTm5NY25xX01zaVBtTm1sUzFkdkV5dm1FVEwxcWV3eHpzSjhNYkdjbEx4RlBxS1JMUG5xWFVsakNSdTAwRDR1c25OVU9vZ3NFb3VCdnktUnpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "roos",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a90516b4750d",
+      "title": "Angst verhoogt het risico op een beroerte met 71%: hartpatiënten mogen niet zelfgenoegzaam zijn.",
+      "published": "2026-12-02T11:26:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmFEbHlhTzllbGo4Qkl5LUw1WFhMSUFNcVdCd2doOVdOQ3BCZklMXzI5NzJhOXdnb1NQeVl0VXVoT0JVRVNRUjNCbHRnY1VJcFRpanI2ODFfUkpGTUJsWUtOUFAyV0V6REdIU2Vwc3pBODFqc3JJN3VjSG01R1ZqVzRfMmVnNG5lS3p3dVBaXzM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34dc51536751",
+      "title": "Drie salmonella-serotypen betrokken bij uitbraken rond tomaten",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "www.vmt.nl",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU9wanNoZUkwajd5SElBcVpwWUY2b055OGZFcVlmSkdzZUMwNUsxR3hjQktJNEZzcUdIZzg4NGdnVHZkcUFpQWE3emZBMHpJaWo1dUlicEw4OGJyVG4zMTRYQmFDY1gwMVFZbnQtTnN4SWM0YmJrd19zOFNwbDJDMDVWY1JlSjFwaV9HZ0pVTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acd86125df24",
+      "title": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter",
+      "published": "2026-12-01T15:46:00+00:00",
+      "sources": [
+        {
+          "name": "Starnieuws",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZERXOVg1VmZJcjF6VnFRcGhTZWZuSV9EY0dCbG44MVBqMm9qd2tNVnVSRVVuckVfY3FvTEpXcFhrSExVamx3eDBQTkw3QVZZTkxxd28yckF2M2NYdzdkTTZCWUg4THRIUjdCVEVuczN4bF9jNFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "aids",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "afa2dc80694a",
+      "title": "De weekendbijlage: geweld tegen vrouwen, pseudokroep bij kinderen en meer",
+      "published": "2026-11-30T12:40:10+00:00",
+      "sources": [
+        {
+          "name": "Nieuwsplein33",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2UzQ0NZMUo3VEVBTUR3UGFMTXVCaGlBdkRrQmRyNFZtZEk4VlNTbVprM1lCQ2ZYM1ZOMmp6c3RnQjB5eS1HYVVhLVBlNklXRDZrUkoyX3BfNzJhdW92T0xuYUtvNzg2cUVrTmY3WXpZeFc5RFhmbEhOcWp3SzJYdkYwbV9QcmNuS0hWRW45cnk1X2M4VDFIczJJejVUN0R4OG84MDRYc3VBVnNlenN6VFpMV3FOdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "pseudokroep",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2ca9daeb064",
+      "title": "Experts van het Bach Mai Ziekenhuis: 4 manieren om diabetes vast te stellen",
+      "published": "2026-11-29T00:24:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWZMa3hkbGNYb3h4Qlh6dHFjMnVVU3ltYnJOS0xENkU2Qks0Rnl1Zm5IVUJVSGtaOHp2bE9aUWZudE1Oa25XV0Jzdm1MQWdQNEdiNzdFRVc4dlltY3BUYVVHOGRsNFVyMFQ2MGRKSWVUV0taZDl6SUUzeUptVUxHNXZsc1BTNDNnblg3MHRXbGJEa0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "42eb908349d0",
+      "title": "Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.",
+      "published": "2026-11-28T23:54:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "slapeloosheid",
+          "related_drugs": [
+            {
+              "slug": "alprazolam",
+              "name": "Alprazolam",
+              "url": "/drugs/alprazolam/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "oxazepam",
+              "name": "Oxazepam",
+              "url": "/drugs/oxazepam/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "vecuronium",
+              "name": "Vecuronium",
+              "url": "/drugs/vecuronium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fe6b564aee1",
+      "title": "Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad",
+      "published": "2026-11-28T18:25:00+00:00",
+      "sources": [
+        {
+          "name": "Reformatorisch Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "reuma",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "levocetirizine",
+              "name": "Levocetirizine",
+              "url": "/drugs/levocetirizine/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa33f62a629",
+      "title": "“Hij heeft nooit diagnose gekregen”: vrouw Paris komt terug op uitspraken rond schizofrenie van Tyson Fury, gevecht met Anthony Joshua even op de helling",
+      "published": "2026-11-27T10:16:00+00:00",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOU19BYjhhQlROMThKZzNPbG1rbXFDbTBsX3ZiUmVQWUZtWkFDeGQ2YzFWY0JwYllwT1Z4MzNPY3pDREJHN2QxNFM5MXZfLWF2OGtGenRGR0NRWHdWQXZLTVFTY1lBWGRvZzd3WG45aXg4Uk52clZtNVhvODZVNWlUajZJMmpxXzBoYnoyTnNvREdIOV9tY2JBWlpvcmpZNWVOU0htV3NSZTAzUmxYT0FPd0FqVlhYZS1kS0h3WVBXUGt6TS1EY1VkODkwVmU0eEtpRnd2T194Z3JiZnFNU19TdGhjZWVCQXNPRkFzOHdVWHFzSHYwWGM3WnBTa3RPeWpPRVpxVTNJQUNlYjNtTUFMNEs1MVFEVENR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -44,54 +575,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -99,49 +595,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -149,29 +605,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -197,6 +638,16 @@
               "slug": "droperidol",
               "name": "Droperidol",
               "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -219,14 +670,14 @@
           "keyword": "borstkanker",
           "related_drugs": [
             {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
               "slug": "bicalutamide",
               "name": "Bicalutamide",
               "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -249,14 +700,14 @@
           "keyword": "borstkanker",
           "related_drugs": [
             {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
               "slug": "bicalutamide",
               "name": "Bicalutamide",
               "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -279,54 +730,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -334,49 +750,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -384,29 +760,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -429,194 +790,14 @@
           "keyword": "borstkanker",
           "related_drugs": [
             {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aa29d91eb0b5",
-      "title": "Onderzoek: HPV-vaccin kan bijna 13.000 kankerdiagnoses voorkomen",
-      "published": "2026-11-24T08:09:01+00:00",
-      "sources": [
-        {
-          "name": "NOS",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamtLSWx4RmFnZ2lWb1ZjZXc2bEVnTTVGZGZVQlFvUFpXTXVzbE8zMVN4Z1NJNkVycDdCQ01PR2NVVmdGSEExUnZRSG9HaXl6VkhpUDFOYVkzbUxTN2NNX1g0YXpGbGN3aHY4VlNLa0NocGEzMTdIMFBlSU5FQUctQTJHdlZlWjROd3Y5Mkw4OUtGaWpwZHNJdUNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
               "slug": "bicalutamide",
               "name": "Bicalutamide",
               "url": "/drugs/bicalutamide/"
             },
             {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "65895f296c78",
-      "title": "Opinie: Goede zorg rond de overgang verdient een vaste plek in de reguliere zorg - de Volkskrant",
-      "published": "2026-11-24T19:00:27+00:00",
-      "sources": [
-        {
-          "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbWd2RUtPZU1NcGFaci14UEhnVDMzVnB3TnVwUThuNEFDaEszdTVmUFZ4Q3dMN1J1YkV5TVJpRmo4YktSb0drdmZUOWgwOXV2OEpaRjVGMW4yVkJWVTRYekthV1RmT2t3eFREYllmcVhKeHA0S3dEUjhNMEl0UlVwZWh4MktxM1Zmd1hYSkZZWXRBV2QxaVlXbEJNV0J4OVM4bGJ3aWVTTXVVQjFBTWQ1MHBVOXhPeWJiZDFjT1A3XzdvUFhpUUd5S0NXVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "menopause",
-          "keyword": "overgang",
-          "related_drugs": [
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -639,54 +820,19 @@
           "keyword": "tumor",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -694,49 +840,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -744,29 +850,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -789,54 +880,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -844,49 +900,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -894,29 +910,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -939,54 +940,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -994,49 +960,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -1044,29 +970,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -1089,54 +1000,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -1144,49 +1020,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -1194,29 +1030,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -1239,54 +1060,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -1294,49 +1080,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -1344,29 +1090,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         },
@@ -1376,14 +1107,14 @@
           "keyword": "borstkanker",
           "related_drugs": [
             {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
               "slug": "bicalutamide",
               "name": "Bicalutamide",
               "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -1406,54 +1137,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -1461,49 +1157,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -1511,54 +1167,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3e15bdfb98b6",
-      "title": "Hoop op remmen alzheimer: viagrapil lijkt te helpen",
-      "published": "2026-11-18T17:00:05+00:00",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGxDWmpNbDFHbmREZ2tsclFWenZUTjBHajhoNmF5RmNVUmdMcnJ3b3pPRXYweDBzWG1zdlUtdldvQndsZFBUNWhDdDdMcjlGNFBrMFhVdTRUUGcyUGpxRE5QQ1o5b3FLMlhhZzJYRTd3OU9ESUhJenBnMUNVOUNoMGR1ZEkyMUpqRTZNMTlUR2RtR2JHYUlxZ1p2N2l4TURZMlFKbGlUckRBM2Ro?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "alzheimer",
-          "related_drugs": [
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -1581,54 +1197,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -1636,49 +1217,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -1686,29 +1227,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         },
@@ -1718,14 +1244,14 @@
           "keyword": "borstkanker",
           "related_drugs": [
             {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
               "slug": "bicalutamide",
               "name": "Bicalutamide",
               "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -1748,54 +1274,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -1803,49 +1294,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -1853,29 +1304,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         },
@@ -1885,14 +1321,14 @@
           "keyword": "borstkanker",
           "related_drugs": [
             {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
               "slug": "bicalutamide",
               "name": "Bicalutamide",
               "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -1915,54 +1351,19 @@
           "keyword": "kanker",
           "related_drugs": [
             {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
               "slug": "cytarabine",
               "name": "Cytarabine",
               "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
-            {
-              "slug": "sorbitol",
-              "name": "Sorbitol",
-              "url": "/drugs/sorbitol/"
-            },
-            {
-              "slug": "etoposide",
-              "name": "Etoposide",
-              "url": "/drugs/etoposide/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
             },
             {
               "slug": "everolimus",
@@ -1970,49 +1371,9 @@
               "url": "/drugs/everolimus/"
             },
             {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "lorazepam",
-              "name": "Lorazepam",
-              "url": "/drugs/lorazepam/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "capecitabine",
-              "name": "Capecitabine",
-              "url": "/drugs/capecitabine/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
             },
             {
               "slug": "lamotrigine",
@@ -2020,29 +1381,14 @@
               "url": "/drugs/lamotrigine/"
             },
             {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
             },
             {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         },
@@ -2052,14 +1398,14 @@
           "keyword": "borstkanker",
           "related_drugs": [
             {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
               "slug": "bicalutamide",
               "name": "Bicalutamide",
               "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
             }
           ]
         }

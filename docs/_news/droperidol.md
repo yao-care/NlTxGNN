@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Droperidol. 10 voorspelde indicaties."
 permalink: /news/droperidol/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-03
 ---
 
 # Nieuws over Droperidol
@@ -48,6 +48,8 @@ Deze pagina combineert de door AI voorspelde indicaties voor Droperidol met het 
 
 2026-11-29 <span class="news-indication-tag">verkoudheid</span>
 
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
 Bron: [RTV Drenthe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29ISk5UTkpMcUhqcUhrSnB1ZmItVWRvQ0lTSUJVRjRPcUpaOEdOWjJiRkgzR01MZnBLVUR1SWFiOGJnVGxYRmdrakI3dG04M19MYmpTNjBSRGpOY1hHTDZqS0RIWXh4YUN6T3lOakVIX3hSNEVQRURva2FLZXEyS3ZJa0k2Q280X1F5S1BYNEpsY1hZWEx0T1J3VlQxOEJFZjVpajNDenNISmc?oc=5)
 
 ---
@@ -81,6 +83,11 @@ Bron: [RTV Drenthe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

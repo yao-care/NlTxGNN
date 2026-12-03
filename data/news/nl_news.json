@@ -1,36 +1,36 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-02T14:51:04.797815+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-03T19:17:08.477370+00:00",
+  "count": 5,
   "news": [
     {
-      "id": "70f30d129887",
-      "title": "Celicia (45) leeft al 16 jaar met hiv: ’Mijn diagnose werd via de buurtapp verspreid’ - De Telegraaf",
-      "published": "2026-12-01T22:30:00+00:00",
-      "summary": "Celicia (45) leeft al 16 jaar met hiv: ’Mijn diagnose werd via de buurtapp verspreid’&nbsp;&nbsp;De TelegraafGebrek aan kennis en vooroordelen houden hiv-stigma in stand&nbsp;&nbsp;Maastricht UniversityHIV besmetting stijgt: \"Maak PrEP gratis\"&nbsp;&nbsp;rnonline.nl",
+      "id": "acd86125df24",
+      "title": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter - Starnieuws",
+      "published": "2026-12-01T15:46:00+00:00",
+      "summary": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter&nbsp;&nbsp;StarnieuwsHIV onderwerp tijdens Almeerse talkshow dokter in de zaal&nbsp;&nbsp;Omroep FlevolandPer jaar sterven nog 570.000 mensen aan aids, directeur Aidsfonds kent de redenen: 'Medicijnen zijn er echter wél'&nbsp;&nbsp;Metronieuws.nlSaanna leeft al haar hele leven met hiv: \"Ik was erg bang voor verkeerde reacties\"&nbsp;&nbsp;FunXAHF viert Wereldaidsdag 2026 met evenementen in 46 landen&nbsp;&nbsp;Business",
       "sources": [
         {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbmg3MWNVTjVnaTdKNXNmUjBzcy1RN3B3UTVReld6ZnhQWmcwWnNZcUltUElLOGRuMXJnN19Eak5fdm1obWlfM3RQQmxrNmlRZEI1OHhKT2d4elBLOGVzWHdWd09ORFhRRlJwalVIYjFpbVppSmFuaklNMnA4LUwxTWYxby1aWjZ6dVBXNmR0V3lFTjgzZ2x3NEpZUWFTUllHU2VrZHRtd0VyZF9BVm1JSlFwRlNpZmNWSWExbmdpLUVmRWRReEFqcDNOQWkzQQ?oc=5"
+          "name": "Starnieuws",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZERXOVg1VmZJcjF6VnFRcGhTZWZuSV9EY0dCbG44MVBqMm9qd2tNVnVSRVVuckVfY3FvTEpXcFhrSExVamx3eDBQTkw3QVZZTkxxd28yckF2M2NYdzdkTTZCWUg4THRIUjdCVEVuczN4bF9jNFE?oc=5"
         }
       ]
     },
     {
-      "id": "8a40abcbbfd8",
-      "title": "Lectoren Hanze werken aan vroege opsporing alzheimer. ’Het is een bewegingsziekte’ - DVHN",
-      "published": "2026-12-02T11:59:46+00:00",
-      "summary": "Lectoren Hanze werken aan vroege opsporing alzheimer. ’Het is een bewegingsziekte’&nbsp;&nbsp;DVHN",
+      "id": "2a263f409080",
+      "title": "Corona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen? - Noordhollands Dagblad",
+      "published": "2026-11-27T05:00:00+00:00",
+      "summary": "Corona rukt snel op: hoe gevaarlijk is het virus eigenlijk nog en wat zijn de symptomen?&nbsp;&nbsp;Noordhollands Dagblad\"Heel veel mensen in je buurt hebben corona\", blijkt uit metingen van het rioolwater&nbsp;&nbsp;Omrop FryslânCorona gaat weer rond: alleen deze week nog prik zonder afspraak van GGD Twente&nbsp;&nbsp;TubantiaAantal coronabesmettingen en ziekenhuisopnames stijgt weer. Hoogste aantal positieve tests in zes weken tijd&nbsp;&nbsp;DVHNAantal coronagevallen schiet omhoog, najaarsgol",
       "sources": [
         {
-          "name": "DVHN",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXpoRjBodjhkQ2lZQURDNU5BeHNpanh0WTNXSExHcjNjR1I4OWs0ZTZNczNpUU9rRUdqX1lhWmNyZW1OUTV6eXAzSTloY1l4SWJHU3R2UTN6TkIteUpGWnMtZEZBSVFtVVU5bHBkV2J6WTR1ODgtS29xTlk0UFRYU2l1ZG5IcmQ3Vm1qVXpmb1BDdGNER0pHSGhrNEszczI1Q0RXYVpXU1JrRTVEODRVVTl2VGZtdEUzREc4dGZ1YmNxdm9HSlB6ZDlVOUE?oc=5"
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWZQNFBWOGRQS3h5ZEdTOGdYYl9yQVFoLW82aXotMUZ6LXk2aTFvX1B1M0dLN0N6OEV2UjI4Ym1SanFpTlhUbGtBMW5HR24zT1hncXFtQkVFa2lSWFNUVXdUNmU3cVAtV1FhTEluTHhvMmcxMHlISTZ0dXVGYVZ3bWZwbnoyaEVjd0lTSHFLdVpZMnJWUll1NkFhNElWand3YnBoV2dZTUN0dnlzTGVxQlp4eURzam5aVFhjVmx1U21qUkp1bTIydmdLME9XeHFoQ2pXb2ttY3JEVHc2ZmQ0Y2dn?oc=5"
         }
       ]
     },
     {
       "id": "c6f51fb256ca",
       "title": "Nu het aantal coronabesmettingen oploopt, halen mensen in de laatste week nog snel een vaccinatie - Omrop Fryslân",
-      "published": "2026-12-01T19:28:33+00:00",
+      "published": "2026-12-01T18:45:00+00:00",
       "summary": "Nu het aantal coronabesmettingen oploopt, halen mensen in de laatste week nog snel een vaccinatie&nbsp;&nbsp;Omrop Fryslân",
       "sources": [
         {
@@ -40,86 +40,26 @@
       ]
     },
     {
-      "id": "b8dc30c5c724",
-      "title": "Primeur voor Engeland: bloedtest achterhaalt oorsprong van uitgezaaide kanker - bnr.nl",
-      "published": "2026-12-01T12:40:00+00:00",
-      "summary": "Primeur voor Engeland: bloedtest achterhaalt oorsprong van uitgezaaide kanker&nbsp;&nbsp;bnr.nl",
-      "sources": [
-        {
-          "name": "bnr.nl",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8f9707dab28a",
-      "title": "Code geel voor luchtwegvirussen: heeft een griepprik nog zin en hoe vermijd je dat je ziek wordt? - HLN",
-      "published": "2026-11-30T15:00:00+00:00",
-      "summary": "Code geel voor luchtwegvirussen: heeft een griepprik nog zin en hoe vermijd je dat je ziek wordt?&nbsp;&nbsp;HLNCode geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\"&nbsp;&nbsp;VRTGriepvirus duikt dit jaar veel eerder op, ziekenhuizen zien al de eerste extra opnames&nbsp;&nbsp;De GelderlanderMeer luchtweginfecties: \"Winterplan en code geel\"&nbsp;&nbsp;GVAGrenswaarden aangegeven voor monitoring acute luchtweginfecties&nbsp;&nbsp;ZorgKrant.nl",
-      "sources": [
-        {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaGdCSEpUTlBaVnVackRLcm9VaFZySlJMTEdibHh5UDVGdlhWc0tJa09xOG1mbU82MVNZTHRLTTJJZnpMbmxDcHg5WGZIcXRvYXU5ZzloUzJWM3ZweGRxMjB2bGVIbmNGYW1VaUNwejdXMDdKQXZDeWdrZzVuZ2swUkd6dkcyLWd2dHNJdU5fRlBrRzZGN3pMLTNYenEydFJocUJ4dEtfRzdOQ0xCOUJoVVp6ZF9EZHRDT2VaeTNkWnAtLWlLTTBjd2tCb1NPTFRl?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e81444b4bb75",
-      "title": "Dijklander Ziekenhuis bereidt zich voor op griepgolf. Draaiboeken voor inrichten aparte isolatieafdeling liggen klaar - Noordhollands Dagblad",
-      "published": "2026-12-01T05:05:00+00:00",
-      "summary": "Dijklander Ziekenhuis bereidt zich voor op griepgolf. Draaiboeken voor inrichten aparte isolatieafdeling liggen klaar&nbsp;&nbsp;Noordhollands Dagblad",
-      "sources": [
-        {
-          "name": "Noordhollands Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQR2hYcFdVMVAtSFFCTDZmajlBcnJRNmR4dVJLeWhSU1owb2dUdzIxOXFqbjZ5NUdjd0kzcnhqRmptQnlPeXpWZk43NjJVbWZmVkxFc1lFOHNmMkdyZVVFeXc3TUZlUzFsQnowVjRKcWpWWGpvb3kxQXN5Rml5Q1hVMkZWZWhGQ3NISzlUeFB4VWZQWS13ZmdILXQxaUZfeGNtUFA5UVBmNUdQakJhSUJMQUNkRVo4dTNGN0s1eXlUeE44UWJtZnBvM1ZSR2pFYmtvWkN0Vy0tNlVtUGJFeURhUklDMWE4RHlTYjZsd3g2SjBLOEtva3pIV04zWTZkVkItNno4MFQ3V0JXVWVWem11US0yQWFmZTVz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7c294778e7e9",
-      "title": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-      "published": "2026-11-29T14:14:46+00:00",
-      "summary": "Corona én griep: beide virussen gaan rond, moeten we ons zorgen maken?&nbsp;&nbsp;De Gelderlander",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWRDanNuOWJueG5uWEhaTG1ueGJjcGxXMUdkTUEweGl0WnFWT25yZWtfVjl1ektjWXBLVWFSbnFaNnNIcEN5dGlQSUI3dlE3WDl1d2VoeWhIUEJLaVNjejd6QzdmQTl6a2VLazZGZWZTYUh3eGI3cDRROWNjcDd1U2VUaXlnUnFjYnoxMFdTb2JvSmtRWWtvWXVCSmJRNkRaaDZsbHNxQVEyaHZqaDFzUjJBeUdwUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9f0c0bdf018f",
-      "title": "’Hoge goudprijs leidt tot epidemieën’: hoe de jacht op het edelmetaal een gevaar vormt voor de wereldwijde volksgezondheid - De Telegraaf",
-      "published": "2026-11-30T20:15:15+00:00",
-      "summary": "’Hoge goudprijs leidt tot epidemieën’: hoe de jacht op het edelmetaal een gevaar vormt voor de wereldwijde volksgezondheid&nbsp;&nbsp;De Telegraaf",
+      "id": "70f30d129887",
+      "title": "Celicia (45) leeft al 16 jaar met hiv: ’Mijn diagnose werd via de buurtapp verspreid’ - De Telegraaf",
+      "published": "2026-12-01T22:30:00+00:00",
+      "summary": "Celicia (45) leeft al 16 jaar met hiv: ’Mijn diagnose werd via de buurtapp verspreid’&nbsp;&nbsp;De Telegraaf",
       "sources": [
         {
           "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZmtGUXhaZzNPSFM5dVlBX1hNWVdldjlYV3gzbnlMWmYtQWt4MVpndFpnQU5WTzN6aXl0YlRkanp1RjhXREc1MEVXY3p1RjVEUjdabDdGN0dVYzVwRVd0N2pBSTJRdk4yUFhzMW0xY1J2ZWhNSksweU5Pb19WMjdwZDJ2ZGllWlExc0xpSWw4dU5wR3c4emo2QjdvZjREcUJVanRqbjZvTGZpanM3dFBzTjlaOGtCVktuUUhmUDFJNUljUUlzOE9WdzFxeEdkaHcxYlNORzZGUk5sSllURTRwLTU0clg5eGM5Vm0wX2lWczhUWXpuaUtadWgybEZjZTg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbmg3MWNVTjVnaTdKNXNmUjBzcy1RN3B3UTVReld6ZnhQWmcwWnNZcUltUElLOGRuMXJnN19Eak5fdm1obWlfM3RQQmxrNmlRZEI1OHhKT2d4elBLOGVzWHdWd09ORFhRRlJwalVIYjFpbVppSmFuaklNMnA4LUwxTWYxby1aWjZ6dVBXNmR0V3lFTjgzZ2x3NEpZUWFTUllHU2VrZHRtd0VyZF9BVm1JSlFwRlNpZmNWSWExbmdpLUVmRWRReEFqcDNOQWkzQQ?oc=5"
         }
       ]
     },
     {
-      "id": "4cd45f289451",
-      "title": "Is te veel slapen echt even ongezond als te weinig slapen? Experts lichten toe - Nieuwsblad",
-      "published": "2026-11-30T02:00:00+00:00",
-      "summary": "Is te veel slapen echt even ongezond als te weinig slapen? Experts lichten toe&nbsp;&nbsp;NieuwsbladLanger slapen als hartpatiënt niet gezond&nbsp;&nbsp;medischdossier.org",
+      "id": "1aa16b9db700",
+      "title": "Code geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\" - VRT",
+      "published": "2026-11-27T14:51:56+00:00",
+      "summary": "Code geel voor griep, covid en verkoudheden: \"Blijf thuis als je je ziek voelt\"&nbsp;&nbsp;VRTCode geel voor luchtwegvirussen: heeft een griepprik nog zin en hoe vermijd je dat je ziek wordt?&nbsp;&nbsp;HLNGrenswaarden aangegeven voor monitoring acute luchtweginfecties&nbsp;&nbsp;ZorgKrant.nlCode geel voor luchtweginfecties&nbsp;&nbsp;Stad BrusselCode geel voor luchtweginfecties: overheid geeft belangrijke aanbevelingen&nbsp;&nbsp;Redactie24",
       "sources": [
         {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYTNkLVY2TTFRRUREUlVrMXRMaWRVQklBY2hmMHY2dF94RHplU1FKSXFCR1l3emNscTlZci1NWUM2d016ODlOTnF0QUc3b2xrWC1ScHU4d2tmeXdjbWJpLUNWUDk1blBXSi01dldQQXRnVlB2dEJkaW5QU09WZjRMd0lrbk5qSk5kNnBKSW1JX0JoLUdURUhUaGZxVU5Za05LSXFEajdiTUJWaUNWanpKME44UVdOV2V0bEtSRExHSWRxTUlSanNTTVlkUlNjUjd6bG5NMVlyY2Y2RFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2a8083fe9e39",
-      "title": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje” - Nieuwsblad",
-      "published": "2026-11-26T12:24:00+00:00",
-      "summary": "Na veroordeling huisarts: hoe gevaarlijk is omstreden pil Diane-35? “Stop zeker niet op eigen houtje”&nbsp;&nbsp;Nieuwsblad“Als ik haar parfum ruik, schiet ik nog altijd vol.” Tom en Sophie verloren hun dochter Noor (20) aan gevolgen anticonceptiepil. Nu willen ze anderen waarschuwen&nbsp;&nbsp;HLNIs stoppen met de pil gezonder? En heeft lichaam na jarenlang gebruik nood aan hormonale 'reset'?&nbsp;&nbsp;VRTBelgisch meisje in levensgevaar door anticonceptiepil Diane 35, huisarts veroordeeld&nbsp",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRG5DaFhZcEwweGFrSzIyQmM5U1pLR2RsUHQ2a096amtKeDgtcWlkQlBEQUczLUtVLXhaOWwyQXpRbm1udXN0dEhlc2RIYUhXeXVqUXBPblZ6RUhSajVIeVVHM2lyQ1d6dVMyZmVyV2MxMFRBd0x4ZGtJTV90Mjd6LXhmcmZDWUR0QkN0cFkweEdQV3JTdlpYeWgtSjVvdkRBM3VvSEZ2VDJJVVZZVkkwZUZMNEEtamVjNV9wdzJyMkFUZ01iM1ZubmJkWl90Tzh0TllJZzB0THVmeF9yY1ZnNDBHcw?oc=5"
+          "name": "VRT",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0xFLVhDVmNaQm9fd29DZmxqX1V4TEFvWVVqSHdScjcybUZDTlI0ODN5Vm9xTDZxMXdaeWx4UDVIemtiVEwzeVcxblF1ay0tcVliQlBKYzhDM0pFeHBqQkVRMVF3OHNTMUhCMER5WFQ5RnNhcERlOWJadHY5emlhZ1FFSkd4RjhWWlFJdEZNTVExS3NSME1ibk54RFBHSHJ0NEdNc19UMA?oc=5"
         }
       ]
     }

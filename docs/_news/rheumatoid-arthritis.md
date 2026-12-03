@@ -1,0 +1,61 @@
+---
+layout: default
+title: "Nieuws over reuma (rheumatoid arthritis)"
+parent: Gezondheidsnieuws
+nav_exclude: true
+description: "Gezondheidsnieuws over reuma (rheumatoid arthritis). 1 berichten, 9 gerelateerde geneesmiddelen."
+permalink: /news/rheumatoid-arthritis/
+last_modified_at: 2026-12-03
+---
+
+# Nieuws over reuma (rheumatoid arthritis)
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over reuma (rheumatoid arthritis)?">
+<strong>reuma (rheumatoid arthritis)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 9 gerelateerde geneesmiddelen.
+</p>
+
+<div class="key-takeaway">
+Deze pagina bundelt het laatste gezondheidsnieuws over “reuma” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Geneesmiddelen met een gerelateerde voorspelde indicatie</strong>
+<p>De door AI voorspelde indicaties van de volgende geneesmiddelen omvatten deze ziekte. De voorspellingen zijn niet klinisch gevalideerd:</p>
+<ul>
+<li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
+<li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
+<li><a href="{{ '/drugs/levocarnitine/' | relative_url }}">Levocarnitine</a></li>
+<li><a href="{{ '/drugs/levocetirizine/' | relative_url }}">Levocetirizine</a></li>
+<li><a href="{{ '/drugs/mesalazine/' | relative_url }}">Mesalazine</a></li>
+<li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Geneesmiddelen waarvan de oorspronkelijke indicatie deze ziekte noemt</strong>
+<p>De tekst van de oorspronkelijke indicatie van de volgende geneesmiddelen noemt deze ziekte. Dit is een bestaand gebruik, geen voorspelling:</p>
+<ul>
+<li><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Ibuprofen</a></li>
+</ul>
+</div>
+
+## Gerelateerd nieuws (1)
+
+### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
+
+2026-11-28
+
+Bron: [Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>

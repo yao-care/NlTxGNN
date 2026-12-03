@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over verkoudheid (common cold)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over verkoudheid (common cold). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over verkoudheid (common cold). 1 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/common-cold/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-03
 ---
 
 # Nieuws over verkoudheid (common cold)
@@ -15,18 +15,20 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over verkoudheid (common cold)?">
-<strong>verkoudheid (common cold)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>verkoudheid (common cold)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “verkoudheid” en toont de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten.
+Deze pagina bundelt het laatste gezondheidsnieuws over “verkoudheid” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
-<strong>Gerelateerde geneesmiddelrapporten</strong>
-<p>De voorspelde indicaties van de volgende geneesmiddelen kunnen met deze ziekte samenhangen:</p>
+<strong>Geneesmiddelen met een gerelateerde voorspelde indicatie</strong>
+<p>De door AI voorspelde indicaties van de volgende geneesmiddelen omvatten deze ziekte. De voorspellingen zijn niet klinisch gevalideerd:</p>
 <ul>
 <li><a href="{{ '/drugs/droperidol/' | relative_url }}">Droperidol</a></li>
+<li><a href="{{ '/drugs/methadone/' | relative_url }}">Methadone</a></li>
+<li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
 </ul>
 </div>
 

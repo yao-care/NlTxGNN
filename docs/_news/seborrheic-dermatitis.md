@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over roos (seborrheic dermatitis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 8 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 15 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nieuws over roos (seborrheic dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over roos (seborrheic dermatitis)?">
-<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “roos” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (15)
+
+### [Roos Vanotterdijk geeft zich laatste kans op medaille: “Als alles klopt zoals vandaag wordt het mooi”](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPczNPdEZ6VmRJcDRLVV8tR0h2U2hhUE1kdm83S01PSUZ0MXAtbll3MnN3YXdyUWRzWDc1NEx5cjBCd2pRQ3ZxQTdVVXctWk5tWE5hbjNJOUtDWFZtQVFLbGZkSGxZZXF6VGljSVJ0MFZvTWpzTzUtcHBVRktfeEt5OU1BcTlGVnVtT2UybkF0VjZkTXFmVjk2aml0VVFnYnQzMC1SQlVycm53M1MyVHR5U3MwMUJBZlVFUUFUY3FtSFV1ODh3czh5emdvUlN2aDhTVkNycGZqM25SX0d5M0ZGZHlhak1UTG9ITDI1SVNyMjhDQQ?oc=5)
+
+2026-12-04
+
+Bron: [HBVL](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPczNPdEZ6VmRJcDRLVV8tR0h2U2hhUE1kdm83S01PSUZ0MXAtbll3MnN3YXdyUWRzWDc1NEx5cjBCd2pRQ3ZxQTdVVXctWk5tWE5hbjNJOUtDWFZtQVFLbGZkSGxZZXF6VGljSVJ0MFZvTWpzTzUtcHBVRktfeEt5OU1BcTlGVnVtT2UybkF0VjZkTXFmVjk2aml0VVFnYnQzMC1SQlVycm53M1MyVHR5U3MwMUJBZlVFUUFUY3FtSFV1ODh3czh5emdvUlN2aDhTVkNycGZqM25SX0d5M0ZGZHlhak1UTG9ITDI1SVNyMjhDQQ?oc=5)
+
+---
+
+### [Roos Vanotterdijk met tweede tijd naar WK-finale 100m vlinderslag - TV Limburg](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjEyOEJFYThBb0VxMURjbl8wa1FxclBIN19XMjJPZDBKbHFxNzQ4SERFaGxUQTg4N1VxRHNBWVdqYzhIRVg2NlpGdVRHVUVPX19rYml0VU81SFFJZDlnRS1jSWdUNW9DWnVEWkNFUzNlUURCQjNrbFh6elpmdF9weXBGR1FxMnQ5dEdFWVJpaTdoVFM4LWZxcjRudWg1bm8?oc=5)
+
+2026-12-04
+
+Bron: [TV Limburg](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjEyOEJFYThBb0VxMURjbl8wa1FxclBIN19XMjJPZDBKbHFxNzQ4SERFaGxUQTg4N1VxRHNBWVdqYzhIRVg2NlpGdVRHVUVPX19rYml0VU81SFFJZDlnRS1jSWdUNW9DWnVEWkNFUzNlUURCQjNrbFh6elpmdF9weXBGR1FxMnQ5dEdFWVJpaTdoVFM4LWZxcjRudWg1bm8?oc=5)
+
+---
+
+### [Eerste BRRBQ in Middelkerke werd een schot in de roos](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaExULTZCejFnSzI3TTNZQ0NhYzJjZFZ6eVFwMW5rYklmT3pTX09PT25Ba2tTSWhhNW1wNE9WeFZ1ZnI4WXVRWTJLVHk5RXBNNTd4ejloMHVxMEJGMVROcDRFV2V0NFlHLVFkSXRGbFc0eUdDVHN6X2F5VlgzQTF5VnFiLVRMV2VKLWVYbjBnUXBZMXkwbnZvQmdR?oc=5)
+
+2026-12-04
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaExULTZCejFnSzI3TTNZQ0NhYzJjZFZ6eVFwMW5rYklmT3pTX09PT25Ba2tTSWhhNW1wNE9WeFZ1ZnI4WXVRWTJLVHk5RXBNNTd4ejloMHVxMEJGMVROcDRFV2V0NFlHLVFkSXRGbFc0eUdDVHN6X2F5VlgzQTF5VnFiLVRMV2VKLWVYbjBnUXBZMXkwbnZvQmdR?oc=5)
+
+---
+
+### [De Bende Van De Witte Roos - Flessenpost uit Egmond](https://news.google.com/rss/articles/CBMia0FVX3lxTE9nSUZYb3BqY1lhMVZnd3lkTWtiSjJfVnJvUVljWWs3X3FleEJMeC1peDRSODBrd0ZxMW9Va0h3LUktUTB0cnhsN0I0Z1ViVE52V29wOWRQeUhTZzJfUFNkZlI5N0lXR1VBM1ZB?oc=5)
+
+2026-12-04
+
+Bron: [Flessenpost uit Egmond](https://news.google.com/rss/articles/CBMia0FVX3lxTE9nSUZYb3BqY1lhMVZnd3lkTWtiSjJfVnJvUVljWWs3X3FleEJMeC1peDRSODBrd0ZxMW9Va0h3LUktUTB0cnhsN0I0Z1ViVE52V29wOWRQeUhTZzJfUFNkZlI5N0lXR1VBM1ZB?oc=5)
+
+---
+
+### [WK zwemmen kortebaan - Roos Vanotterdijk stoot met tweede tijd door naar finale van 100 meter vlinderslag](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlNTbHEzV3dseFNKUWJDVU5jMGVXd0NlYnVuLU5IZVhxYmpNMXM5SHpPektNT19RWU5oeUdUeTE2M0ZwZjNyVXZXLTRVOUNHbWt5d1R3YmpUN3FEQTUyT1ZjQ2VfVEo3YURGZFhTRTRnTkJMOGs0anpmeHYxVHRESkg3dTRwT1c2Z25mR0tleWljeDF5TFExdk95TUdaZzk4eVE2R3BpUDlYQ2ZMN1IwNHVYcUYySnR0SmpNcUdSOC1JMm5fal9wWVNkY3EzdlE?oc=5)
+
+2026-12-04
+
+Bron: [Starsporttv](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlNTbHEzV3dseFNKUWJDVU5jMGVXd0NlYnVuLU5IZVhxYmpNMXM5SHpPektNT19RWU5oeUdUeTE2M0ZwZjNyVXZXLTRVOUNHbWt5d1R3YmpUN3FEQTUyT1ZjQ2VfVEo3YURGZFhTRTRnTkJMOGs0anpmeHYxVHRESkg3dTRwT1c2Z25mR0tleWljeDF5TFExdk95TUdaZzk4eVE2R3BpUDlYQ2ZMN1IwNHVYcUYySnR0SmpNcUdSOC1JMm5fal9wWVNkY3EzdlE?oc=5) · [Starsporttv](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0JmZTJudWtDWEJuY2FudGhCY21yLXRvM01ZYWVIZFQ5dFNMTzM3UjdidTV1ZzVtb0dXS3lObVRScVhHN0dBUm1IOUJEblh3ekJIOUxORzFieEhEZlc0V3h4bWdCY1BzQnp1WFNBVzRNdDhsT2NiUERpM2tFWkc4bzMzbGdhOW5uQ2Y5RXZKM0lOaHp5VmZsN09RbER0a05SSzBobkMzN240T1hqRlA5VEF1TnBNRUNvQ0NLTExLeUZ1NHc?oc=5)
+
+---
+
+### [Roos Vanotterdijk zwemt naar halve finales op 100 meter vlinderslag - TV Limburg](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEppZ05xQm1oendobXAwNzdaRjh5Y09HRkNmdDY3dXY3em1scVA0WGQ0dkRVZXZZZkJEZ3QxQXkwR202a0MydDNhcUZ3clFFb1VnaFpBWlo0OG5tSnV0V09sZXBIMF9BSThvdU82d0Y3a0ZITV9LWW9zQS1ucExrakdZenFnNVFRdkN3V0ZsWGljcG50QnphU0VtLVN1RGFwN2c?oc=5)
+
+2026-12-04
+
+Bron: [TV Limburg](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEppZ05xQm1oendobXAwNzdaRjh5Y09HRkNmdDY3dXY3em1scVA0WGQ0dkRVZXZZZkJEZ3QxQXkwR202a0MydDNhcUZ3clFFb1VnaFpBWlo0OG5tSnV0V09sZXBIMF9BSThvdU82d0Y3a0ZITV9LWW9zQS1ucExrakdZenFnNVFRdkN3V0ZsWGljcG50QnphU0VtLVN1RGFwN2c?oc=5)
+
+---
+
+### [Haar topvorm volstaat niet: het frustrerende WK van Roos Vanotterdijk](https://news.google.com/rss/articles/CBMiygFBVV95cUxOY1JlcFlsWURUMVdwSTBYb3ZuemNoLUx3OTZjbkl0ZkpRQUQ5SFlZcnlnRmRmeFM3WWFqNTAwUWNxLVlFS3A0NDJlNF9QaEtKeFZ0YzRTTmVOeTA2S0ZuWlVSQUphNEpuU2ZZSHdBMzN1REt5NjhrNEh3TVNkX0lHN1VtcEo4RmxqbERnV3ktSU80UmhielJLak9OcjJWRG5NbVhlWlFacE9yVXJnQUx4RlJEaVpyc2t2bTMwcURrMjFvNUl0NV9jbS1R?oc=5)
+
+2026-12-04
+
+Bron: [HBVL](https://news.google.com/rss/articles/CBMiygFBVV95cUxOY1JlcFlsWURUMVdwSTBYb3ZuemNoLUx3OTZjbkl0ZkpRQUQ5SFlZcnlnRmRmeFM3WWFqNTAwUWNxLVlFS3A0NDJlNF9QaEtKeFZ0YzRTTmVOeTA2S0ZuWlVSQUphNEpuU2ZZSHdBMzN1REt5NjhrNEh3TVNkX0lHN1VtcEo4RmxqbERnV3ktSU80UmhielJLak9OcjJWRG5NbVhlWlFacE9yVXJnQUx4RlJEaVpyc2t2bTMwcURrMjFvNUl0NV9jbS1R?oc=5)
+
+---
 
 ### [Gerrit Methorst B.V. neemt activiteiten F. Roos Containertransport over](https://news.google.com/rss/articles/CBMizAFBVV95cUxNblZoOTVSVnRiTUhTY0NDdW9EeERiM3FmdlAtU25FQzZSVkZRd3JqN1NOX2J6WnlkbTYzZDNvWk1LaU03YXMwbEluWVVleDBjdlg4cGJsOFVHWG5Fc0JiZEhkemVEa2htVk9UOEE0N05nVC1JRHN1WEhLaW5WanFPUXY0NGVDS3cwckFOcVVHeGJzVElLRmVWUmZJMTY1dGRfM01IdWtMR0wtMS1ZMUJMZlVfQlJUMzVROGZCbUxRcW9lSUsxYm1yMndHTmQ?oc=5)
 

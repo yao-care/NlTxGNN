@@ -35,6 +35,13 @@
       "count": 1
     }
   ],
+  "/drugs/atomoxetine/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/bendamustine/": [
     {
       "url": "/news/bendamustine/",
@@ -95,6 +102,13 @@
       "count": 1
     }
   ],
+  "/drugs/clonidine/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/clopidogrel/": [
     {
       "url": "/news/clopidogrel/",
@@ -104,6 +118,13 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/clozapine/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     }
   ],
@@ -162,6 +183,11 @@
       "count": 1
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
+    },
+    {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
       "count": 1
@@ -189,6 +215,13 @@
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
       "count": 12
+    }
+  ],
+  "/drugs/fentanyl/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/fludarabine/": [
@@ -236,6 +269,13 @@
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
+      "count": 1
+    }
+  ],
+  "/drugs/granisetron/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     }
   ],
@@ -339,6 +379,11 @@
     {
       "url": "/news/methadone/",
       "title": "Nieuws over Methadone",
+      "count": 2
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     },
     {
@@ -411,12 +456,12 @@
     {
       "url": "/news/pimecrolimus/",
       "title": "Nieuws over Pimecrolimus",
-      "count": 8
+      "count": 15
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "Nieuws over roos (seborrheic dermatitis)",
-      "count": 8
+      "count": 15
     }
   ],
   "/drugs/pimozide/": [
@@ -440,6 +485,13 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/propofol/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     }
   ],
@@ -476,6 +528,20 @@
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/thiopental/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/tizanidine/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     }
   ],
@@ -537,6 +603,13 @@
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
       "count": 12
+    }
+  ],
+  "/drugs/zonisamide/": [
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/zuclopenthixol/": [

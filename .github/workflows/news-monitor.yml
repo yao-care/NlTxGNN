@@ -2,7 +2,7 @@ name: Gezondheidsnieuws Monitoring
 
 on:
   schedule:
-    - cron: '0 */6 * * *'  # Every 6 hours
+    - cron: '37 */6 * * *'  # Every 6 hours
   workflow_dispatch:
   push:                    # 2026-12-04：雲端 session 不能手動觸發 workflow，改 .github/news-request 推到 main 就跑一次
     branches: [main]

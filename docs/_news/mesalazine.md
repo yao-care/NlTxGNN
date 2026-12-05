@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Mesalazine. 6 voorspelde indicaties."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Nieuws over Mesalazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Mesalazine?">
-<strong>Mesalazine</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 6 voorspelde indicaties.
+<strong>Mesalazine</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 6 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Mesalazine met het 
 <li><strong>Bewijsniveau</strong>: L5</li>
 <li><strong>Voorspelde indicaties (6)</strong>:<ul>
 <li>congenital hypotrichosis with juvenile macular dystrophy</li>
-<li>osteoarthritis</li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 artrose</span></li>
 <li>Reumatoïde artritis (rheumatoid arthritis)</li>
 <li>Seborroïsche keratose (seborrheic keratosis)</li>
 <li>Vulvaire inverted follicular keratosis (vulvar inverted follicular keratosis)</li>
@@ -38,7 +38,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Mesalazine met het 
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [Een man uit Turkmenistan, die al tien jaar aan artrose leed, reisde naar Vietnam voor een operatie.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
+
+2026-12-03 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
+
+---
+
+### [Nieuw Artrose Netwerk West-Friesland moet patiënten (langer) uit de operatiekamer houden. ’Als er niet geopereerd hoeft te worden, is dat voor iedereen een win-winsituatie’ - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
+
+---
 
 ### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
 

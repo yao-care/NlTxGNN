@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over borstkanker (female breast carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 7 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 12 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Nieuws over borstkanker (female breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over borstkanker (female breast carcinoma)?">
-<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “borstkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (12)
+
+### [Alice had borstkanker: ‘Dankzij de tattoo accepteer ik mezelf weer zoals ik ben, ga ik weer naar de sauna en het zwembad’ - De Gelderlander](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3pFaFc3OWdIN01GTjNkSThlOVdPTl96N0tPcDFpNU9TWGRtSzZVVVdfSTB3bDdObERzRkZzU2ItSFhpdTVmTVhsVFdSSXBSVHdRR2pxcDZhU2VPamFoX0doT05hcFhmMGRpV2R5U3BkTkRIb2FUWmVIMnREWUtScDFCX2RHdzlPaWpDRjhCZHplVDVVNW5UOWZIVkx0QU5DQnZ3Qjd3RVRfRkc1U3NNXzJ2MTEtMTFjNUZqTGNiR0RUU2tIMTh4d1dmYkRpVEE0SVI5TllkX0VCMlctR0gzWWdqSnJKUTZ4UVZfWkVpOURxNGM?oc=5)
+
+2026-12-05
+
+Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3pFaFc3OWdIN01GTjNkSThlOVdPTl96N0tPcDFpNU9TWGRtSzZVVVdfSTB3bDdObERzRkZzU2ItSFhpdTVmTVhsVFdSSXBSVHdRR2pxcDZhU2VPamFoX0doT05hcFhmMGRpV2R5U3BkTkRIb2FUWmVIMnREWUtScDFCX2RHdzlPaWpDRjhCZHplVDVVNW5UOWZIVkx0QU5DQnZ3Qjd3RVRfRkc1U3NNXzJ2MTEtMTFjNUZqTGNiR0RUU2tIMTh4d1dmYkRpVEE0SVI5TllkX0VCMlctR0gzWWdqSnJKUTZ4UVZfWkVpOURxNGM?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUV9lTE1SS1MxUEswUHlna2ZVaVNnUTFVQ0JXV2VJUklxa0tpeENtaXp2RThSTmVQWHNTc19KbnVCN3Zja3B0TEhZWmpjNEE1cmhnamM2d1N4OUVUdTBjcDNXNF9iaDhpNFBhdHFXRlpWeFBKNGVHYjFCSTJVaWhrYVpONVpicm8wS0tlVzF2ajVsNHNaZWg4aEFLUldpQ0NTMTRGLTVROXFNbzJVWUFBbDIwRjV3MzhFdlRNRVdFUURRRnFjMWo4SHFVVllLaUlBMXpBZ2pfRXMyRFZmVjdIN0RYSXJ5SC1Ucm9kR3A2MA?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN0hfZlpFUTNKcllWMlUyS05qaGNZdTcyYjMyMWNfUTVXbmVqUExMclBYTTBkc0dISVA4SGFyejh3Wmp3RHY1Q2RzbVhRWkFuQzVEUWN2UWpLYzdHamdDcXcxQUZNY1NhN3pVU3BkNi1EcXNqTDBTNHNFekZhenVXeHM5YTF0dHNvMXJWMkJCZzA2UGV2X2NNenJBbUpIbks1bVVzT2c0ZEFfeVdaUG9jdE1Bb3MwMldJbzV1RS16WEtITkdXQTlVaXhxTDctcW1yelhiQ2otMVF1a1VYRm5hUHlXN2Vydw?oc=5) · [ed.nl](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaHZONzBKOGdERHkwdkRseGZXQUlIUVZrd1FrbldZZFdFLU1OYzFaakNCLXRSTkpYNWlNek5UZWNwYWRBUGNzcENEb0otb1hLblNINjBQV0ZMQlNSb01OdUpHWFdDdkVrVWhBQ2dYamJjelVZck9qQ1owQWY3WHVlWEt0MWZDRzlKQUN4LVZHSzVrbklKc2M1UV9wblF6a09uakFCQXRTbHF1LWtPS2NaUVNKT3JpRWRVN09fS1JEejF1OUZPZHl3Mjg1cklEUGFoUmZqZVJPalgtZDR2alp0MFZJek9xZw?oc=5)
+
+---
+
+### [Máxima MC onderzoekt behandeling van borstkanker zonder operatie en narcose - Studio 040](https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1VNUWFhSTd5bVJJZUkxaV9fNjA3Yk1md3JoNWNFTTBnNno0Q2FVdFFfaW9KZGRzaS1CQmhLOTZleXlyZGViQjhva1VXS0YyaVJ5aS1OSTRDOG9vYXRFb1ZyVjdnSXRfNHFqYUVkeVhVdHRDOTZUcm5iTlBrZVlWbV8wTV8zdnJCX3BOR0tiLVdkMDNBRG9FSGo2dTFFNGYxb2c?oc=5)
+
+2026-12-05
+
+Bron: [Studio 040](https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1VNUWFhSTd5bVJJZUkxaV9fNjA3Yk1md3JoNWNFTTBnNno0Q2FVdFFfaW9KZGRzaS1CQmhLOTZleXlyZGViQjhva1VXS0YyaVJ5aS1OSTRDOG9vYXRFb1ZyVjdnSXRfNHFqYUVkeVhVdHRDOTZUcm5iTlBrZVlWbV8wTV8zdnJCX3BOR0tiLVdkMDNBRG9FSGo2dTFFNGYxb2c?oc=5)
+
+---
+
+### [Máxima Medisch Centreert cryoablatie bij borstkanker: Bevriezen zonder narcose - Head Topics](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3hRU044QlE0b04tSW5vM2RuMEV0dkZLeXkxdWRqR2NidlBKblBlbEhkekdJc2ZMdWNMektnVWxjYzVhY2JCTmhaZjBfMXpFemtBQkM5ckxicTctMFFlRWJzcjI5cEw1a2NudVVoVU5rbGdYVFhmdW9DZGdHSWNVaTAyaTZhT0RRN3RKM19pZFZlNjZXd2xV?oc=5)
+
+2026-12-04
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3hRU044QlE0b04tSW5vM2RuMEV0dkZLeXkxdWRqR2NidlBKblBlbEhkekdJc2ZMdWNMektnVWxjYzVhY2JCTmhaZjBfMXpFemtBQkM5ckxicTctMFFlRWJzcjI5cEw1a2NudVVoVU5rbGdYVFhmdW9DZGdHSWNVaTAyaTZhT0RRN3RKM19pZFZlNjZXd2xV?oc=5)
+
+---
+
+### [Nieuwe behandeling voor borstkanker: 'Zonder narcose en operatie' - Omroep Brabant](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2k5S3JHekhKaFZ5RFBrb1UxZGhMMExZUUpjeGZvVFA3NXJTTG1VVEZCRzJtZDZ0MlVBMFBKMC1YRzdGZ0sxV0J4YlZ6OWllSEFaWEU0OVRhdkNjX0UtTm5pb0pEX29hNnFtVmUyWEpIMHlKLVJzcXFxc0NGS042ZDZRT2VQd1dTVnAtUkdWcnBfZXB6Qld6S0xtVlpoLVdwQ0dNamJSd2Nmdw?oc=5)
+
+2026-12-04
+
+Bron: [Omroep Brabant](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2k5S3JHekhKaFZ5RFBrb1UxZGhMMExZUUpjeGZvVFA3NXJTTG1VVEZCRzJtZDZ0MlVBMFBKMC1YRzdGZ0sxV0J4YlZ6OWllSEFaWEU0OVRhdkNjX0UtTm5pb0pEX29hNnFtVmUyWEpIMHlKLVJzcXFxc0NGS042ZDZRT2VQd1dTVnAtUkdWcnBfZXB6Qld6S0xtVlpoLVdwQ0dNamJSd2Nmdw?oc=5) · [Omroep Brabant](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3h6a3ZndG5TQ2Y1TWFsVWswUXFQYnkyZEk3NFV3b3Jnd25XdXFyZDVlczNEREZBeDB6OGdfeGkyckNqSk1OYlVaY2M0U2tVXzhHdWFYZHQ0eGwtM2FjZGNzUDE5Tm9VeXp5TU4yaFRubVJZMlZ3Y1ZjQWQ1elJwRE9pTU9CeDFiUmNNckh0VjRxdWk2YU1FY0J0Y2NMWWp3enpEWlA0Wnl5d3V0LWtxbzA2dnBzUQ?oc=5)
+
+---
+
+### [Zij na twee keer borstkanker, hij na een nierinfarct: Isabelle Beernaert (53) staat voor het eerst samen met neef Stanley-Louis (30) op het podium met ‘ROUGE’](https://news.google.com/rss/articles/CBMikgJBVV95cUxQbFJfUkt5TER2WGNfRTUyR0tFeTFpbXcwTWxnb1BwRGpsWVZpcUxDd21VeG0zdnV1UHlRM0JYWXNnTUg3eE0yLUc3RzNLalVXWmdtVC15TEFyb25BakVueVhfVHoyWnU5eTN5eFNlY2FVYk9XdkhnV1VYNHc5SjNjbFpEYnQ5MmdqRWlWS3NLekQ1YWl0Zm41ZTJqVXJTMkpRRzNxMTlrMGk3TUpseXo1RjQ4cGRjMlkxTDY0WVQyWHZYSXQwbXBqN3kydm8zRXFyVGNLMUVsYWczRk1yUHI4eUs4Zjl2SzVPRUFWblRkamVyNHk1QjJIOVdyTnlnRnkwV0NBTUIwSVpXZmhYSFJtNWFR?oc=5)
+
+2026-12-04
+
+Bron: [pzc.nl](https://news.google.com/rss/articles/CBMikgJBVV95cUxQbFJfUkt5TER2WGNfRTUyR0tFeTFpbXcwTWxnb1BwRGpsWVZpcUxDd21VeG0zdnV1UHlRM0JYWXNnTUg3eE0yLUc3RzNLalVXWmdtVC15TEFyb25BakVueVhfVHoyWnU5eTN5eFNlY2FVYk9XdkhnV1VYNHc5SjNjbFpEYnQ5MmdqRWlWS3NLekQ1YWl0Zm41ZTJqVXJTMkpRRzNxMTlrMGk3TUpseXo1RjQ4cGRjMlkxTDY0WVQyWHZYSXQwbXBqN3kydm8zRXFyVGNLMUVsYWczRk1yUHI4eUs4Zjl2SzVPRUFWblRkamVyNHk1QjJIOVdyTnlnRnkwV0NBTUIwSVpXZmhYSFJtNWFR?oc=5)
+
+---
 
 ### [Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
 

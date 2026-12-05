@@ -35,6 +35,18 @@
       "count": 1
     }
   ],
+  "/drugs/anastrozole/": [
+    {
+      "url": "/news/anastrozole/",
+      "title": "Nieuws over Anastrozole",
+      "count": 2
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 2
+    }
+  ],
   "/drugs/atomoxetine/": [
     {
       "url": "/news/tourette-syndrome/",
@@ -42,28 +54,76 @@
       "count": 1
     }
   ],
+  "/drugs/azathioprine/": [
+    {
+      "url": "/news/azathioprine/",
+      "title": "Nieuws over Azathioprine",
+      "count": 2
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Nieuws over artrose (osteoarthritis)",
+      "count": 2
+    }
+  ],
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Nieuws over Baclofen",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/bendamustine/": [
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/bicalutamide/": [
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 7
+      "count": 12
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 7
+      "count": 12
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Nieuws over Bupropion",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/cefazolin/": [
+    {
+      "url": "/news/cefazolin/",
+      "title": "Nieuws over Cefazolin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Nieuws over longontsteking (pneumonia)",
+      "count": 1
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -113,7 +173,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nieuws over Clopidogrel",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Nieuws over artrose (osteoarthritis)",
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -122,6 +187,21 @@
     }
   ],
   "/drugs/clozapine/": [
+    {
+      "url": "/news/clozapine/",
+      "title": "Nieuws over Clozapine",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Nieuws over bipolaire stoornis (bipolar disorder)",
+      "count": 1
+    },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
@@ -132,12 +212,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -156,6 +236,11 @@
     {
       "url": "/news/diazepam/",
       "title": "Nieuws over Diazepam",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
       "count": 1
     },
     {
@@ -164,22 +249,44 @@
       "count": 1
     }
   ],
+  "/drugs/dorzolamide/": [
+    {
+      "url": "/news/dorzolamide/",
+      "title": "Nieuws over Dorzolamide",
+      "count": 1
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Nieuws over ademhalingsfalen (respiratory failure)",
+      "count": 1
+    }
+  ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 2
     }
   ],
   "/drugs/droperidol/": [
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
       "count": 1
     },
     {
@@ -205,16 +312,52 @@
       "count": 1
     }
   ],
+  "/drugs/epinephrine/": [
+    {
+      "url": "/news/epinephrine/",
+      "title": "Nieuws over Epinephrine",
+      "count": 1
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "Nieuws over Obstructieve longziekte (obstructive lung disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/epirubicin/": [
+    {
+      "url": "/news/epirubicin/",
+      "title": "Nieuws over Epirubicin",
+      "count": 2
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 2
+    }
+  ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
+    }
+  ],
+  "/drugs/famciclovir/": [
+    {
+      "url": "/news/famciclovir/",
+      "title": "Nieuws over Famciclovir",
+      "count": 5
+    },
+    {
+      "url": "/news/chickenpox/",
+      "title": "Nieuws over waterpokken (chickenpox)",
+      "count": 5
     }
   ],
   "/drugs/fentanyl/": [
@@ -224,28 +367,40 @@
       "count": 1
     }
   ],
+  "/drugs/flavoxate/": [
+    {
+      "url": "/news/flavoxate/",
+      "title": "Nieuws over Flavoxate",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/flunitrazepam/": [
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/fulvestrant/": [
@@ -283,7 +438,12 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nieuws over Ibuprofen",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Nieuws over artrose (osteoarthritis)",
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -307,12 +467,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/levocarnitine/": [
@@ -339,16 +499,28 @@
       "count": 1
     }
   ],
+  "/drugs/levodopa/": [
+    {
+      "url": "/news/levodopa/",
+      "title": "Nieuws over Levodopa",
+      "count": 1
+    },
+    {
+      "url": "/news/parkinson-disease/",
+      "title": "Nieuws over parkinson (Parkinson disease)",
+      "count": 1
+    }
+  ],
   "/drugs/lormetazepam/": [
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/lynestrenol/": [
@@ -367,7 +539,12 @@
     {
       "url": "/news/mesalazine/",
       "title": "Nieuws over Mesalazine",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Nieuws over artrose (osteoarthritis)",
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -404,6 +581,18 @@
       "count": 1
     }
   ],
+  "/drugs/midodrine/": [
+    {
+      "url": "/news/midodrine/",
+      "title": "Nieuws over Midodrine",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/modafinil/": [
     {
       "url": "/news/modafinil/",
@@ -420,11 +609,16 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nieuws over Nortriptyline",
-      "count": 1
+      "count": 9
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
       "count": 1
     }
   ],
@@ -432,12 +626,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/oxazepam/": [
@@ -468,6 +662,11 @@
     {
       "url": "/news/pimozide/",
       "title": "Nieuws over Pimozide",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
       "count": 1
     },
     {
@@ -480,12 +679,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 1
+      "count": 8
     }
   ],
   "/drugs/propofol/": [
@@ -511,6 +710,11 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nieuws over Ropinirole",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
       "count": 1
     },
     {
@@ -531,6 +735,18 @@
       "count": 1
     }
   ],
+  "/drugs/sulfasalazine/": [
+    {
+      "url": "/news/sulfasalazine/",
+      "title": "Nieuws over Sulfasalazine",
+      "count": 2
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Nieuws over artrose (osteoarthritis)",
+      "count": 2
+    }
+  ],
   "/drugs/thiopental/": [
     {
       "url": "/news/tourette-syndrome/",
@@ -549,12 +765,36 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 7
+      "count": 12
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 7
+      "count": 12
+    }
+  ],
+  "/drugs/tramadol/": [
+    {
+      "url": "/news/tramadol/",
+      "title": "Nieuws over Tramadol",
+      "count": 2
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Nieuws over artrose (osteoarthritis)",
+      "count": 2
+    }
+  ],
+  "/drugs/tretinoin/": [
+    {
+      "url": "/news/tretinoin/",
+      "title": "Nieuws over Tretinoin",
+      "count": 2
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Nieuws over artrose (osteoarthritis)",
+      "count": 2
     }
   ],
   "/drugs/tryptophan/": [
@@ -597,12 +837,17 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 13
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 2
     }
   ],
   "/drugs/zonisamide/": [

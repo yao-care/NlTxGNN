@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Pimozide. 10 voorspelde indicaties."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Nieuws over Pimozide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Pimozide?">
-<strong>Pimozide</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Pimozide</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Pimozide met het la
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Alan Ritchson opent zijn hart: diagnose bipolaire stoornis en ADHD na crisis in 2019](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolaire stoornis</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
+
+---
 
 ### [Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
 

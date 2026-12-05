@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fludarabine?">
-<strong>Fludarabine</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fludarabine</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (15)
+
+### [Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
+
+2026-12-05 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
+
+---
 
 ### [Vader van zieke Amanda (39) werd niet getest op erfelijke kanker: nu vreest zij ook voor haar 2 kinderen](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pFMmE2M3ZSeUsxNzl2U1JOQllqYS1lOTJLdXJNd0kzd0p6SGtTeXF1SzcwQ0lLU1dWNDR6SlVjOXVlRGlDbnhOR1lzLUhsRHlGV2lZdUw1eWN3UXhFMmllQTRxYnZnczMzQ1ZUMVE3aGoyYjRqX1QwRjhacy1XZjRobmdVbXdlQTJGdVN3c2lseDRrX180Uno4OC1pV1JsQ3FtQTBrVHZfeTBOLUoxNHdaWk9jbXl3Rk5kaW5rVQ?oc=5)
 
@@ -71,6 +81,16 @@ Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [bnr.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5)
+
+---
+
+### [Deze vreemde vorm van huidjeuk kan een waarschuwingssignaal zijn voor kanker.](https://news.google.com/rss/articles/CBMifEFVX3lxTE1zQzZsQlpSSGo4dDgtVGR1cW1pZFdkeUh3WkZuMTdSenZZSTFDbUtHTTN5SnBFMXNyOTVxT2RLbGlBX1lYNHJPS0x0X0VlQWo3S29ncWUtb3d6SloyS1ZENk9DeUJ3X3V0SmhLT1dmbUVzQ2lzZTN6aUNwZVE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE1zQzZsQlpSSGo4dDgtVGR1cW1pZFdkeUh3WkZuMTdSenZZSTFDbUtHTTN5SnBFMXNyOTVxT2RLbGlBX1lYNHJPS0x0X0VlQWo3S29ncWUtb3d6SloyS1ZENk9DeUJ3X3V0SmhLT1dmbUVzQ2lzZTN6aUNwZVE?oc=5)
 
 ---
 

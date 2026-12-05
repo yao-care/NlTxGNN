@@ -1,7 +1,1044 @@
 {
-  "generated": "2026-12-05T01:19:04.540946+00:00",
-  "count": 49,
+  "generated": "2026-12-05T15:55:25.646956+00:00",
+  "count": 75,
   "news": [
+    {
+      "id": "52bbc5d17136",
+      "title": "Bitcoin verliest 28% door angst voor AI en quantum-bedreigingen - Blockchain Stories",
+      "published": "2026-12-05T15:38:00+00:00",
+      "sources": [
+        {
+          "name": "Blockchain Stories",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRxbVlrMDBvUTlRbW9uVlBrczVvY0E1Y0pCU1ZJc1E3TUQwb0lSd0dvdjkwQlVzdmdoVmJ4dDY2QjBPeGx5VV9YTmZVcV9KS1BKemV5TF9CelRaMXVyLThpTDE1Zzd4R1V4QkVOV0psLWdFdnJBUzhfZVB5NlpDZUE4Y1hPLW5OT0wwT0RPbFhKTmpuejJRdjc1YjhJLU5XRzI5akpaQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "569ee0f8b039",
+      "title": "Assita Kanko over genitale verminking: het scheermes en de geur van urine, bloed en angst vergeet ik nooit meer - De Telegraaf",
+      "published": "2026-12-05T14:31:03+00:00",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmQxb2djX3ZjOThtZ2RwMFNZWjVjdi1WTTU4S1ZUbndFSlNTUmpSN2VHV0tPaUZ6WWxJbWNXWlVoUUxWMGV5NHZKVjN1M0NQNjI2YkZOaUkybkxqbVVHOXlFbHVXSjh0UlJDM0FLbmktc3Z1a1BPVExSRW5EU2JnMW5GTm4zaHZHMmY2cnQ0OTdWQTNvLVNqN2NCS0RoMmF1U21IdjA4b3dUbk9QTnBtc2tIVFhYUWZ3d1BYT2hfQXkxVVZWTXQ5Y1liNmZjUVNFendwTlV6T0FGUzdmZ25YOXJNbHNoa2ZEV1d4SA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93bebca0d1b8",
+      "title": "Bizarre situatie: ´wedstrijd United onder hoogspanning, angst voor afgelasting’",
+      "published": "2026-12-05T14:06:16+00:00",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaTlzQ1UydkM3ZjhhYzRxNkNBNVFkazhhRDZBTU1VYmNfdjJnWHhES1dQMjk0Uml3Wm9EazdmaWM0Sjl1OTljTjJrWXVQcnE4UTBKSTEzWDJmLUk1SVdBTkV2OTktV0M5cFRnV3Bya0tvUS1ZNVBCQTZ3UlNGU0RJVFQ4SVl1aDRmUTZnT2NIQzgwdXdkeXkxVVNpWVNEUzJjb0RXR2c2UTBld3BxQjBGbExLekJZN09EbEVZekpfeTExYWotR2VEdXBwUllhNXhWZ2pwR2p3UW1kSWd3X3YxanF0ZGNzRmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4216f118e820",
+      "title": "Alice had borstkanker: ‘Dankzij de tattoo accepteer ik mezelf weer zoals ik ben, ga ik weer naar de sauna en het zwembad’ - De Gelderlander",
+      "published": "2026-12-05T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3pFaFc3OWdIN01GTjNkSThlOVdPTl96N0tPcDFpNU9TWGRtSzZVVVdfSTB3bDdObERzRkZzU2ItSFhpdTVmTVhsVFdSSXBSVHdRR2pxcDZhU2VPamFoX0doT05hcFhmMGRpV2R5U3BkTkRIb2FUWmVIMnREWUtScDFCX2RHdzlPaWpDRjhCZHplVDVVNW5UOWZIVkx0QU5DQnZ3Qjd3RVRfRkc1U3NNXzJ2MTEtMTFjNUZqTGNiR0RUU2tIMTh4d1dmYkRpVEE0SVI5TllkX0VCMlctR0gzWWdqSnJKUTZ4UVZfWkVpOURxNGM?oc=5"
+        },
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUV9lTE1SS1MxUEswUHlna2ZVaVNnUTFVQ0JXV2VJUklxa0tpeENtaXp2RThSTmVQWHNTc19KbnVCN3Zja3B0TEhZWmpjNEE1cmhnamM2d1N4OUVUdTBjcDNXNF9iaDhpNFBhdHFXRlpWeFBKNGVHYjFCSTJVaWhrYVpONVpicm8wS0tlVzF2ajVsNHNaZWg4aEFLUldpQ0NTMTRGLTVROXFNbzJVWUFBbDIwRjV3MzhFdlRNRVdFUURRRnFjMWo4SHFVVllLaUlBMXpBZ2pfRXMyRFZmVjdIN0RYSXJ5SC1Ucm9kR3A2MA?oc=5"
+        },
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN0hfZlpFUTNKcllWMlUyS05qaGNZdTcyYjMyMWNfUTVXbmVqUExMclBYTTBkc0dISVA4SGFyejh3Wmp3RHY1Q2RzbVhRWkFuQzVEUWN2UWpLYzdHamdDcXcxQUZNY1NhN3pVU3BkNi1EcXNqTDBTNHNFekZhenVXeHM5YTF0dHNvMXJWMkJCZzA2UGV2X2NNenJBbUpIbks1bVVzT2c0ZEFfeVdaUG9jdE1Bb3MwMldJbzV1RS16WEtITkdXQTlVaXhxTDctcW1yelhiQ2otMVF1a1VYRm5hUHlXN2Vydw?oc=5"
+        },
+        {
+          "name": "ed.nl",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaHZONzBKOGdERHkwdkRseGZXQUlIUVZrd1FrbldZZFdFLU1OYzFaakNCLXRSTkpYNWlNek5UZWNwYWRBUGNzcENEb0otb1hLblNINjBQV0ZMQlNSb01OdUpHWFdDdkVrVWhBQ2dYamJjelVZck9qQ1owQWY3WHVlWEt0MWZDRzlKQUN4LVZHSzVrbklKc2M1UV9wblF6a09uakFCQXRTbHF1LWtPS2NaUVNKT3JpRWRVN09fS1JEejF1OUZPZHl3Mjg1cklEUGFoUmZqZVJPalgtZDR2alp0MFZJek9xZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af62b97194fb",
+      "title": "Máxima MC onderzoekt behandeling van borstkanker zonder operatie en narcose - Studio 040",
+      "published": "2026-12-05T10:55:14+00:00",
+      "sources": [
+        {
+          "name": "Studio 040",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1VNUWFhSTd5bVJJZUkxaV9fNjA3Yk1md3JoNWNFTTBnNno0Q2FVdFFfaW9KZGRzaS1CQmhLOTZleXlyZGViQjhva1VXS0YyaVJ5aS1OSTRDOG9vYXRFb1ZyVjdnSXRfNHFqYUVkeVhVdHRDOTZUcm5iTlBrZVlWbV8wTV8zdnJCX3BOR0tiLVdkMDNBRG9FSGo2dTFFNGYxb2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ff223ce2249",
+      "title": "Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO",
+      "published": "2026-12-05T10:00:27+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd36192f45e4",
+      "title": "Duitse ministers passen stemregels aan uit angst voor toekomstige AfD-minister",
+      "published": "2026-12-05T06:50:54+00:00",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc25pWHJRVktCQW5wOGNwWkVUdXVaMkxmaUFTYjlYT2VXWDJmVV94bkhPQW9TWTBKVVRFUEVxbEJ0Tmk5TDRwZnZiM05DUmxLZXRhY25NdHdacnBEWVpraVJKYnV1dUdZejRCUHJYTm44N1ZzTllMTWpDclJRRnJQdXFxVmtNX1pWcGxRaTFYZjcwWlRNZWk0WUhjWUVpWmV2eElySnJBalhmbXkxV29LRVFnVVJZZG94NjZReU9hRXBOSXpN?oc=5"
+        },
+        {
+          "name": "Nieuw Rechts",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYldoS3QzQ3IzWGlNN19OT0NuMGZvdld3b09tVHdhX21oWjkwa3NtM0wzUy1aY0xaQXVCTHFDUmp6UHVqSUloemVkSmpNMUJaQ1VUdkJ1cEJDRWtaTGRRTUxrZl9vNXZfX1p6eTRLWEkyMU1UYVZ4blByV29obFB5OHdMXzk4Tnl3Mlh6R0QxLXNGdWpha1YxQzVpZWFTNjhPQnY2WTJ1SXZobTVN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e6831dd8817",
+      "title": "Bitcoin koers crasht naar $42.000: extreme angst op de cryptomarkt",
+      "published": "2026-12-05T06:50:14+00:00",
+      "sources": [
+        {
+          "name": "BitcoinKoers.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkc3Ylp1WktMQU1YOWFja1VWWURyWHJYbXZ3NkZybmMxeFpVekpJQW5RcFAzcVMxaUY1bWVESzFWb1VCNjVXYm9hSEFjZlgtSGdHajVGX0J5Z1ZlbzNmTWVWNEdxNHZwTnFRTlJGa0tiR3R6N2xyOE5EQ2hRZ3ZUMjVtdV8yc3J3UlNBeE01Qmh5YnJlbDJV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9b9a6f24c71",
+      "title": "De Johnsons (1992): Nederhorror over de angst voor mannen",
+      "published": "2026-12-05T06:47:04+00:00",
+      "sources": [
+        {
+          "name": "25yearslatersite.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDV0ZDd4WXVRbDhnbjZtUlRwWGdudUcweVppblQ3ZF8tc0NtZ3pnc05GM1AtcjVSYkk1am12dXhVcVcxM2ZBaWg0dGVicjcwd190djhKSjRrNU83Zzd6SG5xendXX3owRl9FWktxSWhudVJOSVVzRHRHNkt5c2plSk13ZmtmTURtZVJzcWQyam9hY19CQlZYUkdwN05ZVmUy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c0ac1b20347",
+      "title": "Angst bij omwonenden, maar ook vrijwilligers die klaarstaan: noodopvang Tholen roept verschillende gevoelens op",
+      "published": "2026-12-05T05:45:16+00:00",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkdsQldyWG1PRGZkMVpXMWFQTHhIYXJTMEFkdy1rUFlycjNuXzEtSlNaTU8tcGtDamRNV0JKMktDdjNxRTVJUzlXczB1eXc5cW1CY0pNRUYydTFMNW1VeXA1aHJtYkV4ZXFGaVB5TGVGd1hQcVRhN09Ba1FqNm04czNuWGs2RGRiT09jZGNmTEczSTVFMFA4SG9EZDAwYnlvZlRQajNhcmRDWE5BaVljckJfQUIybU9MNjdBVU5wRXF2T2RpRF9VSzdPRHBPN3dtYWk5Nk91R3pXaXZCOHc?oc=5"
+        },
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3ZJMHl3TllnYnAtQmxGaVZrWG1EVElEUVExVV8wWklncVd6U3BONFRpYVlQWWpybEV4XzEzTnR1MlB2cUEyeFJNcjNJcTM1MnJtWlZwUUZYWUZ2MENQRWcxSF9BeHdHRm1ZMWtxM3pzMXNhR2I4dHhDU0pPbzhoVTQ0SksyZ2RORV9paGNzRVZBNlUyX19iRzNYNndRcXpZZ2FTRXJrbC1ZZm1LV1hDdHRFME5IaVZOeXEycWQ1aGl0WFp5dzVENXRsSFN0M1BjUkNxNWIxNUxadUNQejhRc2pLaGo?oc=5"
+        },
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdHZ0dlJkYnpTRmpHMTdHdU0xdmhUSFd1TFZ2dGg0RmZYVWc2eElCZ1BTYVoteXlqR2Q3TGtpekc0R09VNXNBVUNxR245WXl4cEdNMDRTVHlHZy1kS0Q0YmZmNG5FWmI3a2ttVDV6Nm1fNGVObmtDa2NSMEd2UXJhd1htNXJpeDJMQmViZUpPdl9NZlZzcEJhT3EyRjRZeUdmaVg5OW4xWlRwb2JKQmdPZlY2anRWTXN3QnJzczVLZHBLNC1hZU1qdGszVTBVc2Vvbkp5OGQ1OGQtZUZ0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed5a6ecd1482",
+      "title": "Máxima Medisch Centreert cryoablatie bij borstkanker: Bevriezen zonder narcose - Head Topics",
+      "published": "2026-12-04T19:13:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3hRU044QlE0b04tSW5vM2RuMEV0dkZLeXkxdWRqR2NidlBKblBlbEhkekdJc2ZMdWNMektnVWxjYzVhY2JCTmhaZjBfMXpFemtBQkM5ckxicTctMFFlRWJzcjI5cEw1a2NudVVoVU5rbGdYVFhmdW9DZGdHSWNVaTAyaTZhT0RRN3RKM19pZFZlNjZXd2xV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2daeec155414",
+      "title": "Nieuwe behandeling voor borstkanker: 'Zonder narcose en operatie' - Omroep Brabant",
+      "published": "2026-12-04T18:32:31+00:00",
+      "sources": [
+        {
+          "name": "Omroep Brabant",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2k5S3JHekhKaFZ5RFBrb1UxZGhMMExZUUpjeGZvVFA3NXJTTG1VVEZCRzJtZDZ0MlVBMFBKMC1YRzdGZ0sxV0J4YlZ6OWllSEFaWEU0OVRhdkNjX0UtTm5pb0pEX29hNnFtVmUyWEpIMHlKLVJzcXFxc0NGS042ZDZRT2VQd1dTVnAtUkdWcnBfZXB6Qld6S0xtVlpoLVdwQ0dNamJSd2Nmdw?oc=5"
+        },
+        {
+          "name": "Omroep Brabant",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3h6a3ZndG5TQ2Y1TWFsVWswUXFQYnkyZEk3NFV3b3Jnd25XdXFyZDVlczNEREZBeDB6OGdfeGkyckNqSk1OYlVaY2M0U2tVXzhHdWFYZHQ0eGwtM2FjZGNzUDE5Tm9VeXp5TU4yaFRubVJZMlZ3Y1ZjQWQ1elJwRE9pTU9CeDFiUmNNckh0VjRxdWk2YU1FY0J0Y2NMWWp3enpEWlA0Wnl5d3V0LWtxbzA2dnBzUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8e6e0864799",
+      "title": "Zij na twee keer borstkanker, hij na een nierinfarct: Isabelle Beernaert (53) staat voor het eerst samen met neef Stanley-Louis (30) op het podium met ‘ROUGE’",
+      "published": "2026-12-04T15:00:32+00:00",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbFJfUkt5TER2WGNfRTUyR0tFeTFpbXcwTWxnb1BwRGpsWVZpcUxDd21VeG0zdnV1UHlRM0JYWXNnTUg3eE0yLUc3RzNLalVXWmdtVC15TEFyb25BakVueVhfVHoyWnU5eTN5eFNlY2FVYk9XdkhnV1VYNHc5SjNjbFpEYnQ5MmdqRWlWS3NLekQ1YWl0Zm41ZTJqVXJTMkpRRzNxMTlrMGk3TUpseXo1RjQ4cGRjMlkxTDY0WVQyWHZYSXQwbXBqN3kydm8zRXFyVGNLMUVsYWczRk1yUHI4eUs4Zjl2SzVPRUFWblRkamVyNHk1QjJIOVdyTnlnRnkwV0NBTUIwSVpXZmhYSFJtNWFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9085a82f4ac",
+      "title": "De Parkinson-diagnose raakte Monique (56) hard: ‘Mijn eigen vrienden begrepen me niet’",
+      "published": "2026-12-04T12:56:28+00:00",
+      "sources": [
+        {
+          "name": "Libelle",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkpCeGYyNXd1eFBMN3BhMWIzRHVSYkZRN0J2c1k3ekhRSmdLU2FIZGVQc2dncGk2NW1xYlBlWFptUjRCSXlxem5rY1oxX05lVlRfYVo5MzRjX0tPYXZoeVozd1FuLTJLbWhERGgyNnp4OXVGRFBOZlB6SGQxQW1ORlI1UjFqaFAzY1NicEIxd3N6cUlXM2w4R3oyb0lrTlE4SEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Parkinson disease",
+          "keyword": "parkinson",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c16f5368f660",
+      "title": "Vader van zieke Amanda (39) werd niet getest op erfelijke kanker: nu vreest zij ook voor haar 2 kinderen",
+      "published": "2026-12-04T07:02:58+00:00",
+      "sources": [
+        {
+          "name": "Metronieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pFMmE2M3ZSeUsxNzl2U1JOQllqYS1lOTJLdXJNd0kzd0p6SGtTeXF1SzcwQ0lLU1dWNDR6SlVjOXVlRGlDbnhOR1lzLUhsRHlGV2lZdUw1eWN3UXhFMmllQTRxYnZnczMzQ1ZUMVE3aGoyYjRqX1QwRjhacy1XZjRobmdVbXdlQTJGdVN3c2lseDRrX180Uno4OC1pV1JsQ3FtQTBrVHZfeTBOLUoxNHdaWk9jbXl3Rk5kaW5rVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75e1b2d9d4fb",
+      "title": "Waterpokken bij volwassenen: onderschat het risico op ernstige complicaties niet.",
+      "published": "2026-12-03T17:49:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "732d89e379e5",
+      "title": "Een man uit Turkmenistan, die al tien jaar aan artrose leed, reisde naar Vietnam voor een operatie.",
+      "published": "2026-12-03T09:16:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1767d4bfc57c",
+      "title": "Waterpokken bij volwassenen: zelfs met weinig blaasjes kan er nog steeds ernstige ademhalingsproblemen ontstaan.",
+      "published": "2026-12-02T11:48:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a90516b4750d",
+      "title": "Angst verhoogt het risico op een beroerte met 71%: hartpatiënten mogen niet zelfgenoegzaam zijn.",
+      "published": "2026-12-02T11:26:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmFEbHlhTzllbGo4Qkl5LUw1WFhMSUFNcVdCd2doOVdOQ3BCZklMXzI5NzJhOXdnb1NQeVl0VXVoT0JVRVNRUjNCbHRnY1VJcFRpanI2ODFfUkpGTUJsWUtOUFAyV0V6REdIU2Vwc3pBODFqc3JJN3VjSG01R1ZqVzRfMmVnNG5lS3p3dVBaXzM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c213dfa0cbd2",
+      "title": "Alan Ritchson opent zijn hart: diagnose bipolaire stoornis en ADHD na crisis in 2019",
+      "published": "2026-12-02T10:02:07+00:00",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolaire stoornis",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd48b9e0028b",
+      "title": "Een 15-jarig meisje met een zeldzame vorm van leukemie ontsnapt ternauwernood aan de dood; artsen wezen slechts op de symptomen.",
+      "published": "2026-12-02T08:01:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlo5NW12RDJtWjJWQjVobWVPcEdMN0dvZ3FFT1ppeDJ6WkJyNXRhdHRwVVR5MUF4VXNCbFFCeDZ2cVdVQlBFR19qbTMtLVVKQXRhSEZsSDdpZ05Va3d2R01qLUctMEdRdFB4dm9ISkg4czZZNVlodFpfcGpXaXE5QnZiQWlvQVJJNDBfb09ER091cC1HUGxTVy1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8f462b3638f",
+      "title": "Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte.",
+      "published": "2026-12-01T17:58:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2414206db246",
+      "title": "Er is meer dan 330 miljoen VND gedoneerd ter ondersteuning van een mannelijke student uit de provincie Nghe An die aan leukemie lijdt.",
+      "published": "2026-12-01T16:04:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3U3Y0NCd0E1N0I4YUp5ajhiQk1jUDZuYlpHMUFoZjhiWldVOEZoc2Q4NlRSY2lENHgxTjFDbE9remVJa01vQ3JQeGhENDBfMEZUb3ltWmlpNFVfbVN3U3RPSlI3YTAxVGE4SHI2RURQak1KNFZKYmMySy1qNFFTWUlTNmVTM25zNEpyOFNzd09mWGho?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "546367951e28",
+      "title": "Waarom verloopt waterpokken vaker ernstig bij volwassenen?",
+      "published": "2026-11-30T20:48:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TNnFEdmlLWHNudGY0M004dDFTeHBfQlpHWG9fcDh6bkVWVnBRMjlJUHQ1QVFGUVBJVVo2MzJfcjFaT2ozMkhLMUhtOGpzTHhXeUpEZml1a1pfUWlJVlZiWndObWlYNVlmWTE0eUpvZFp3VVNfaGUxSDVqbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e739a5e35e9f",
+      "title": "Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.",
+      "published": "2026-11-30T14:13:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "longontsteking",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e4b526dfb47",
+      "title": "Nieuw Artrose Netwerk West-Friesland moet patiënten (langer) uit de operatiekamer houden. ’Als er niet geopereerd hoeft te worden, is dat voor iedereen een win-winsituatie’ - Noordhollands Dagblad",
+      "published": "2026-11-30T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ce209442f87",
+      "title": "Deze vreemde vorm van huidjeuk kan een waarschuwingssignaal zijn voor kanker.",
+      "published": "2026-11-30T10:22:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zQzZsQlpSSGo4dDgtVGR1cW1pZFdkeUh3WkZuMTdSenZZSTFDbUtHTTN5SnBFMXNyOTVxT2RLbGlBX1lYNHJPS0x0X0VlQWo3S29ncWUtb3d6SloyS1ZENk9DeUJ3X3V0SmhLT1dmbUVzQ2lzZTN6aUNwZVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31736433c0fc",
+      "title": "Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.",
+      "published": "2026-11-30T09:04:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8b446e46f4dc",
       "title": "Nieuwe tik voor Groninger Museum: artistiek directeur Roos Gortzak gedwongen met verlof",
@@ -230,96 +1267,6 @@
               "slug": "methadone",
               "name": "Methadone",
               "url": "/drugs/methadone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c16f5368f660",
-      "title": "Vader van zieke Amanda (39) werd niet getest op erfelijke kanker: nu vreest zij ook voor haar 2 kinderen",
-      "published": "2026-12-04T07:02:58+00:00",
-      "sources": [
-        {
-          "name": "Metronieuws.nl",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pFMmE2M3ZSeUsxNzl2U1JOQllqYS1lOTJLdXJNd0kzd0p6SGtTeXF1SzcwQ0lLU1dWNDR6SlVjOXVlRGlDbnhOR1lzLUhsRHlGV2lZdUw1eWN3UXhFMmllQTRxYnZnczMzQ1ZUMVE3aGoyYjRqX1QwRjhacy1XZjRobmdVbXdlQTJGdVN3c2lseDRrX180Uno4OC1pV1JsQ3FtQTBrVHZfeTBOLUoxNHdaWk9jbXl3Rk5kaW5rVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a90516b4750d",
-      "title": "Angst verhoogt het risico op een beroerte met 71%: hartpatiënten mogen niet zelfgenoegzaam zijn.",
-      "published": "2026-12-02T11:26:31+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmFEbHlhTzllbGo4Qkl5LUw1WFhMSUFNcVdCd2doOVdOQ3BCZklMXzI5NzJhOXdnb1NQeVl0VXVoT0JVRVNRUjNCbHRnY1VJcFRpanI2ODFfUkpGTUJsWUtOUFAyV0V6REdIU2Vwc3pBODFqc3JJN3VjSG01R1ZqVzRfMmVnNG5lS3p3dVBaXzM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "angst",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
             }
           ]
         }

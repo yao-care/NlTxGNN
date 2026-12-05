@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ropinirole. 10 voorspelde indicaties."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Nieuws over Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ropinirole?">
-<strong>Ropinirole</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Ropinirole</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ropinirole met het 
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Alan Ritchson opent zijn hart: diagnose bipolaire stoornis en ADHD na crisis in 2019](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolaire stoornis</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
+
+---
 
 ### [“Hij heeft nooit diagnose gekregen”: vrouw Paris komt terug op uitspraken rond schizofrenie van Tyson Fury, gevecht met Anthony Joshua even op de helling](https://news.google.com/rss/articles/CBMimAJBVV95cUxOU19BYjhhQlROMThKZzNPbG1rbXFDbTBsX3ZiUmVQWUZtWkFDeGQ2YzFWY0JwYllwT1Z4MzNPY3pDREJHN2QxNFM5MXZfLWF2OGtGenRGR0NRWHdWQXZLTVFTY1lBWGRvZzd3WG45aXg4Uk52clZtNVhvODZVNWlUajZJMmpxXzBoYnoyTnNvREdIOV9tY2JBWlpvcmpZNWVOU0htV3NSZTAzUmxYT0FPd0FqVlhYZS1kS0h3WVBXUGt6TS1EY1VkODkwVmU0eEtpRnd2T194Z3JiZnFNU19TdGhjZWVCQXNPRkFzOHdVWHFzSHYwWGM3WnBTa3RPeWpPRVpxVTNJQUNlYjNtTUFMNEs1MVFEVENR?oc=5)
 

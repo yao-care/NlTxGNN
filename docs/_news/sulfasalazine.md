@@ -1,16 +1,109 @@
 ---
-layout: id_redirect
-permalink: /news/sulfasalazine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nieuws over Sulfasalazine"
+parent: Gezondheidsnieuws
 nav_exclude: true
+description: "Gezondheidsnieuws over Sulfasalazine. 8 voorspelde indicaties."
+permalink: /news/sulfasalazine/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/sulfasalazine/">
-<meta http-equiv="refresh" content="0; url=/drugs/sulfasalazine/">
-<script>location="/drugs/sulfasalazine/"</script>
-<a href="/drugs/sulfasalazine/">/drugs/sulfasalazine/</a>
-</html>
+
+# Nieuws over Sulfasalazine
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over Sulfasalazine?">
+<strong>Sulfasalazine</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 8 voorspelde indicaties.
+</p>
+
+<div class="key-takeaway">
+Deze pagina combineert de door AI voorspelde indicaties voor Sulfasalazine met het laatste gezondheidsnieuws. Oranje gemarkeerde indicaties zijn recent in het nieuws geweest.
+</div>
+
+<div class="drug-info-card">
+<strong>Geneesmiddelinformatie</strong>
+<ul>
+<li><strong>Bewijsniveau</strong>: L5</li>
+<li><strong>Voorspelde indicaties (8)</strong>:<ul>
+<li>Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome)</li>
+<li>Colobomateuze microftalmie-rizomele dysplasiesyndroom (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+<li>congenital hypotrichosis with juvenile macular dystrophy</li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 artrose</span></li>
+<li>WHIM syndrome</li>
+<li>acromesomele dysplasie type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)</li>
+<li>brachyolmie-amelogenesis-imperfecta-syndroom (brachyolmia-amelogenesis imperfecta syndrome)</li>
+<li>myosclerosis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
+</div>
+
+## Gerelateerd nieuws (2)
+
+### [Een man uit Turkmenistan, die al tien jaar aan artrose leed, reisde naar Vietnam voor een operatie.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
+
+2026-12-03 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
+
+---
+
+### [Nieuw Artrose Netwerk West-Friesland moet patiënten (langer) uit de operatiekamer houden. ’Als er niet geopereerd hoeft te worden, is dat voor iedereen een win-winsituatie’ - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

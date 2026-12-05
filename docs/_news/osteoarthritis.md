@@ -1,0 +1,67 @@
+---
+layout: default
+title: "Nieuws over artrose (osteoarthritis)"
+parent: Gezondheidsnieuws
+nav_exclude: true
+description: "Gezondheidsnieuws over artrose (osteoarthritis). 2 berichten, 7 gerelateerde geneesmiddelen."
+permalink: /news/osteoarthritis/
+last_modified_at: 2026-12-05
+---
+
+# Nieuws over artrose (osteoarthritis)
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over artrose (osteoarthritis)?">
+<strong>artrose (osteoarthritis)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 7 gerelateerde geneesmiddelen.
+</p>
+
+<div class="key-takeaway">
+Deze pagina bundelt het laatste gezondheidsnieuws over “artrose” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Geneesmiddelen met een gerelateerde voorspelde indicatie</strong>
+<p>De door AI voorspelde indicaties van de volgende geneesmiddelen omvatten deze ziekte. De voorspellingen zijn niet klinisch gevalideerd:</p>
+<ul>
+<li><a href="{{ '/drugs/azathioprine/' | relative_url }}">Azathioprine</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/mesalazine/' | relative_url }}">Mesalazine</a></li>
+<li><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">Sulfasalazine</a></li>
+<li><a href="{{ '/drugs/tretinoin/' | relative_url }}">Tretinoin</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Geneesmiddelen waarvan de oorspronkelijke indicatie deze ziekte noemt</strong>
+<p>De tekst van de oorspronkelijke indicatie van de volgende geneesmiddelen noemt deze ziekte. Dit is een bestaand gebruik, geen voorspelling:</p>
+<ul>
+<li><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Ibuprofen</a></li>
+<li><a href="{{ '/drugs/tramadol/' | relative_url }}">Tramadol</a></li>
+</ul>
+</div>
+
+## Gerelateerd nieuws (2)
+
+### [Een man uit Turkmenistan, die al tien jaar aan artrose leed, reisde naar Vietnam voor een operatie.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
+
+2026-12-03
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
+
+---
+
+### [Nieuw Artrose Netwerk West-Friesland moet patiënten (langer) uit de operatiekamer houden. ’Als er niet geopereerd hoeft te worden, is dat voor iedereen een win-winsituatie’ - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
+
+2026-11-30
+
+Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>

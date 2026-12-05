@@ -46,12 +46,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/bicalutamide/": [
@@ -132,12 +132,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -168,12 +168,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/droperidol/": [
@@ -209,12 +209,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/fentanyl/": [
@@ -228,12 +228,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -307,12 +307,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/levocarnitine/": [
@@ -432,12 +432,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/oxazepam/": [
@@ -456,12 +456,12 @@
     {
       "url": "/news/pimecrolimus/",
       "title": "Nieuws over Pimecrolimus",
-      "count": 15
+      "count": 23
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "Nieuws over roos (seborrheic dermatitis)",
-      "count": 15
+      "count": 23
     }
   ],
   "/drugs/pimozide/": [
@@ -597,12 +597,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/zonisamide/": [

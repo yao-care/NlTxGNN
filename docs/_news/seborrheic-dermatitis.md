@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over roos (seborrheic dermatitis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 15 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 23 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nieuws over roos (seborrheic dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over roos (seborrheic dermatitis)?">
-<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “roos” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (15)
+## Gerelateerd nieuws (23)
+
+### [Nieuwe tik voor Groninger Museum: artistiek directeur Roos Gortzak gedwongen met verlof](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0RLa0laSEJ1bHZqY2lvNld3WEZtNGFjVzB3YlgtSktFMHIxR0tIdmE1M0VfYTFxdXhZbzZ6ME40eGE5eWpPWXd3TkI4aDFTVnVHclNPM3d3aTF2TnpyLVRnbXRvWGVvUEt2Q3k0Z05sdFJSVW10YzVUN3hQV0s5RTRRdHJtX1ZiS3lyY0ZNX3JLdWJZVjEwNDdONkF6MjR4Z1VyeUJoN244YVNLZ3VXQlZlV2xhUV9KbkpyT2dYR0l5QzNidXRuTUxoSl91bmlBZTVNWE12REstQQ?oc=5)
+
+2026-12-05
+
+Bron: [DVHN](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0RLa0laSEJ1bHZqY2lvNld3WEZtNGFjVzB3YlgtSktFMHIxR0tIdmE1M0VfYTFxdXhZbzZ6ME40eGE5eWpPWXd3TkI4aDFTVnVHclNPM3d3aTF2TnpyLVRnbXRvWGVvUEt2Q3k0Z05sdFJSVW10YzVUN3hQV0s5RTRRdHJtX1ZiS3lyY0ZNX3JLdWJZVjEwNDdONkF6MjR4Z1VyeUJoN244YVNLZ3VXQlZlV2xhUV9KbkpyT2dYR0l5QzNidXRuTUxoSl91bmlBZTVNWE12REstQQ?oc=5)
+
+---
+
+### [Roos Vanotterdijk klaar om laatste medaillekans te grijpen: “Als alles klopt zoals op vrijdag, wordt het mooi” - De Standaard](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkRWTXZKRk9ybHY0Sk5RV25XTnZETUIxRnVhWF9CZkxheGZYU0VYNzIzRlFXcEY0ZE9RMVJraVJxODJQN0tmcEdrQWpRaWpKb211MjVDbUxyWVRpQVhNalJzRXNqdjJ3MU50R0IxWTNYV0EwYjR5QVk2cXdtY1RXQ3o4bk9RT0dqUVc3R1VSazN6QTlZMkdldm9PX292WHk0eXo5YzQtNVVpU1g2SVlFZ3JhNlVYSFExQTYzZEg3c1ZjTVdWdzEwQ1FFTjd5M0U1SmN1UmZhZ1V6bUlJN1ZsLTdJRG9wNG8?oc=5)
+
+2026-12-05
+
+Bron: [De Standaard](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkRWTXZKRk9ybHY0Sk5RV25XTnZETUIxRnVhWF9CZkxheGZYU0VYNzIzRlFXcEY0ZE9RMVJraVJxODJQN0tmcEdrQWpRaWpKb211MjVDbUxyWVRpQVhNalJzRXNqdjJ3MU50R0IxWTNYV0EwYjR5QVk2cXdtY1RXQ3o4bk9RT0dqUVc3R1VSazN6QTlZMkdldm9PX292WHk0eXo5YzQtNVVpU1g2SVlFZ3JhNlVYSFExQTYzZEg3c1ZjTVdWdzEwQ1FFTjd5M0U1SmN1UmZhZ1V6bUlJN1ZsLTdJRG9wNG8?oc=5)
+
+---
+
+### [Koen Roos uit Markelo wint KHMW Jong Talent Prijs Natuurkunde](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sQ2lLVlh5d082V0dGaENpN3FLWDN1X3FaYzJVNkVYSkg4U09ScnQ3eTdET0VBZ1ItNl9DUmpCNmRfZVN5NWc1cDdrMlJYYjE5?oc=5)
+
+2026-12-04
+
+Bron: [Maarkelsnieuws](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sQ2lLVlh5d082V0dGaENpN3FLWDN1X3FaYzJVNkVYSkg4U09ScnQ3eTdET0VBZ1ItNl9DUmpCNmRfZVN5NWc1cDdrMlJYYjE5?oc=5)
+
+---
+
+### [Grethen Walsh is veel te snel maar ook Roos Vanotterdijk presteert sterk op het WK in Peking](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUldXLUZJOFZKTDQ3ZlBLSTUzN2M1Y0hmYXJGS3NUTnBuN2hQNmQtUVFDT29CU0JOTGxUR1ZiRzBqcGZSQXhla20xM1poa195NXJjR2h2RjYybEdPZUJUWWE0US1CVkVVZ3VMWXUwVTZjcGU1YmdmRWZEVlBNTFJ2SGVDSDIzUEdsWjdyRjRiNWtEeHRZcmJBWWZUUXpiSDhWcXVKVHFtcTR4d2cwQTJldzFVTGZMWEl5NGZnZndjY01hN2M?oc=5)
+
+2026-12-04
+
+Bron: [sportinantwerpen.be](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUldXLUZJOFZKTDQ3ZlBLSTUzN2M1Y0hmYXJGS3NUTnBuN2hQNmQtUVFDT29CU0JOTGxUR1ZiRzBqcGZSQXhla20xM1poa195NXJjR2h2RjYybEdPZUJUWWE0US1CVkVVZ3VMWXUwVTZjcGU1YmdmRWZEVlBNTFJ2SGVDSDIzUEdsWjdyRjRiNWtEeHRZcmJBWWZUUXpiSDhWcXVKVHFtcTR4d2cwQTJldzFVTGZMWEl5NGZnZndjY01hN2M?oc=5)
+
+---
+
+### [“Als de druk erop komt, wordt Roos nóg beter”: Bilzenaar Erwin Vanspauwen is hoofdcoach in Wallonië](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUFVXUUNEUTFKT0YxdlB6RmlWZFQyRjVhYmpCRnEwSzdhcGtFa0Zlb1dINElfWFlndDZuUk54RUQ0VUN3d1RUUm1qT3k3Zml3cHRpTi1QQUFiWUpMOVBxTU1mU1F1QzVWUEt4d3RTeHlpMjk5c2tsaVZ1MTRLQ0d6UWtjR3pUQVZxUTQ0QTBzOHYxVmMxNnkxdXNBdVFXbEtpTklxVTlLWTBQa08tSnozOUVhZEVlS0NpcHJKSUdpeG1GQmJ4M3gzSFBzSjBOTEE4RWZzdFpKUWJ2NVlIal8zQm5XVUc4QTVyMDQxREd3?oc=5)
+
+2026-12-04
+
+Bron: [HBVL](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUFVXUUNEUTFKT0YxdlB6RmlWZFQyRjVhYmpCRnEwSzdhcGtFa0Zlb1dINElfWFlndDZuUk54RUQ0VUN3d1RUUm1qT3k3Zml3cHRpTi1QQUFiWUpMOVBxTU1mU1F1QzVWUEt4d3RTeHlpMjk5c2tsaVZ1MTRLQ0d6UWtjR3pUQVZxUTQ0QTBzOHYxVmMxNnkxdXNBdVFXbEtpTklxVTlLWTBQa08tSnozOUVhZEVlS0NpcHJKSUdpeG1GQmJ4M3gzSFBzSjBOTEE4RWZzdFpKUWJ2NVlIal8zQm5XVUc4QTVyMDQxREd3?oc=5)
+
+---
+
+### [Twee uur voorbereiding om één minuut te zwemmen: waarom Roos Vanotterdijk nooit opwarmt in het water - De Standaard](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTW15VHBWY1c4bjJsXzMzNzBYTzJ0V09ydWUtUU51Zkw2T193TFBMWTdqUWRfTUxWYlBRaWNKTHYyYTZLdDhOcEFTZlhBOU5EeEVzOS1reVV0YTR3SGtNaFFhNDF0c0p1VHRiaWtnX2doS0FkMWxCMlhvcmMtMHM4R083cUZ4ZVlaMmNIVHBaLUFrMXgxN1FTSTE3cTRsSGlHMjdyWW84bFk3SFNDdkJXWjZrZjQ4eG51dGpQckd1TmpQX0JkUVlGS0w1SEdRWFRUOHc5VGRUMC1ERWF2TGc?oc=5)
+
+2026-12-04
+
+Bron: [De Standaard](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTW15VHBWY1c4bjJsXzMzNzBYTzJ0V09ydWUtUU51Zkw2T193TFBMWTdqUWRfTUxWYlBRaWNKTHYyYTZLdDhOcEFTZlhBOU5EeEVzOS1reVV0YTR3SGtNaFFhNDF0c0p1VHRiaWtnX2doS0FkMWxCMlhvcmMtMHM4R083cUZ4ZVlaMmNIVHBaLUFrMXgxN1FTSTE3cTRsSGlHMjdyWW84bFk3SFNDdkJXWjZrZjQ4eG51dGpQckd1TmpQX0JkUVlGS0w1SEdRWFRUOHc5VGRUMC1ERWF2TGc?oc=5) · [Nieuwsblad](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORm5GMjZOWTN3aUtXNUFDNmxEUVFsWjltWGY4U2ZOMDlEMlM3eklfRUpyUWJOMTNNaTNRTW9RNE9oR2NDWjFjS1l2VExDR0ZReGtISWdSNll0QzNmaG9lMFVsdHgzMWwybk1QeGxnSnIwTFNycWRxUExKdGVzSUZ6VjV6eW9UOHhhczlVTGlLQ0NCQUY2Q19IZXRURFVjYXFlWXZnN1V2Vi13enJaNFh0bnFqVlpfUkFCdGRqNk90N3NfQnBkNVdDSm5ZSTVSVEdiWGRJNlRCcHM3V24xb25mZVVmemdvb2FlOGZiMHNR?oc=5)
+
+---
+
+### [Roos van Rijswijk bewijst dat goede literatuur niet opbeurend hoeft te zijn - Focus Knack](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0x6LVpPTHB0UVREZ2NvcGtQaUNSSUl0WEFjeEtzRVF2ZXVxOEZ2Tjg2cWc3T3dya09xUldUQVFWNGhtUFRQLW9tMmtLWVd4WDRXMW96OFp6eUdOTnhOZ3ZlWWpxQjY2LUlQMGZUMlZObzVNX1QybkxXVkFVcERxVXpESkMtR2s4Z3pYZ2toSjFNdXNrWUpXNVVXT2tBMzNWN2RyTlQ0OWZlVXBMd1lGb21HWmZraE9wVUE?oc=5)
+
+2026-12-04
+
+Bron: [Focus Knack](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0x6LVpPTHB0UVREZ2NvcGtQaUNSSUl0WEFjeEtzRVF2ZXVxOEZ2Tjg2cWc3T3dya09xUldUQVFWNGhtUFRQLW9tMmtLWVd4WDRXMW96OFp6eUdOTnhOZ3ZlWWpxQjY2LUlQMGZUMlZObzVNX1QybkxXVkFVcERxVXpESkMtR2s4Z3pYZ2toSjFNdXNrWUpXNVVXT2tBMzNWN2RyTlQ0OWZlVXBMd1lGb21HWmZraE9wVUE?oc=5)
+
+---
+
+### [Roos Vanotterdijk geeft zichzelf laatste kans op medaille: “Als alles klopt zoals vandaag, wordt het mooi”](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbHhWUWU5bjJPYnVHZUhXNjFvOEc4U0UzaWI1cHpSRERUNWN1MXQyeFRBTjlNb1FQVC1pTU8xaHdfTUotbDJVS3AxX2dVS2lzSUdoNms3ZWxxZEt2VFJUeG9WQ1YzU2htdzNvaVAyMG9DRWNVQkc0a2dmUG51NTdSem9iSmJqSldWZmk3Z0w0a0NNZ1VEc2pqdW56RVF4aWZVOW1sVk8zbkRHeFM0dzJKLUFET2RmSjdEbnk4UVpnVS1PUnc3MHBYdWM3azlEelNhRERSai1BQ3dxVmd1Q2UtOXUxZ1lhemdzYVpFOEQ3Qm15MWkxdFNB?oc=5)
+
+2026-12-04
+
+Bron: [HBVL](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbHhWUWU5bjJPYnVHZUhXNjFvOEc4U0UzaWI1cHpSRERUNWN1MXQyeFRBTjlNb1FQVC1pTU8xaHdfTUotbDJVS3AxX2dVS2lzSUdoNms3ZWxxZEt2VFJUeG9WQ1YzU2htdzNvaVAyMG9DRWNVQkc0a2dmUG51NTdSem9iSmJqSldWZmk3Z0w0a0NNZ1VEc2pqdW56RVF4aWZVOW1sVk8zbkRHeFM0dzJKLUFET2RmSjdEbnk4UVpnVS1PUnc3MHBYdWM3azlEelNhRERSai1BQ3dxVmd1Q2UtOXUxZ1lhemdzYVpFOEQ3Qm15MWkxdFNB?oc=5)
+
+---
 
 ### [Roos Vanotterdijk geeft zich laatste kans op medaille: “Als alles klopt zoals vandaag wordt het mooi”](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPczNPdEZ6VmRJcDRLVV8tR0h2U2hhUE1kdm83S01PSUZ0MXAtbll3MnN3YXdyUWRzWDc1NEx5cjBCd2pRQ3ZxQTdVVXctWk5tWE5hbjNJOUtDWFZtQVFLbGZkSGxZZXF6VGljSVJ0MFZvTWpzTzUtcHBVRktfeEt5OU1BcTlGVnVtT2UybkF0VjZkTXFmVjk2aml0VVFnYnQzMC1SQlVycm53M1MyVHR5U3MwMUJBZlVFUUFUY3FtSFV1ODh3czh5emdvUlN2aDhTVkNycGZqM25SX0d5M0ZGZHlhak1UTG9ITDI1SVNyMjhDQQ?oc=5)
 

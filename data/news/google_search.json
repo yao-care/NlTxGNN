@@ -1,17 +1,8 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-04T15:18:08.269613+00:00",
-  "count": 42,
+  "fetched_at": "2026-12-05T01:18:15.650103+00:00",
+  "count": 37,
   "queries": [
-    "quincke-oedeem",
-    "rectumkanker",
-    "relapsing-remitting MS",
-    "renale osteodystrofie",
-    "renale tubulaire acidose",
-    "respiratoire insufficiëntie",
-    "respiratoire malformatie",
-    "restless legs",
-    "resusantagonisme",
     "resusziekte",
     "reuma",
     "reumatoïde artritis",
@@ -62,62 +53,19 @@
     "strottenhoofdontsteking",
     "syndroom van Gilles de la Tourette",
     "syndroom van Kallmann",
-    "syndroom van Korsakov"
+    "syndroom van Korsakov",
+    "syndroom van Ohdo",
+    "syndroom van Tourette",
+    "syndroom van Wernicke-Korsakoff",
+    "syndroom van Wildervanck",
+    "tandvleesterugtrekking",
+    "te snel werkende schildklier",
+    "telogeen effluvium",
+    "terugtrekkend tandvlees",
+    "testotoxicose"
   ],
   "failed": 0,
   "news": [
-    {
-      "id": "72f159fdc899",
-      "title": "Christophe Roeland heeft een darmstoma - Alles over kanker",
-      "published": "2026-12-03T14:51:01+00:00",
-      "summary": "Christophe Roeland heeft een darmstoma&nbsp;&nbsp;Alles over kanker",
-      "sources": [
-        {
-          "name": "Alles over kanker",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5"
-        }
-      ],
-      "query": "rectumkanker"
-    },
-    {
-      "id": "af81f9531aab",
-      "title": "Eerste hulp bij een blikseminslag - gezondheidenwetenschap.be",
-      "published": "2026-11-30T16:04:38+00:00",
-      "summary": "Eerste hulp bij een blikseminslag&nbsp;&nbsp;gezondheidenwetenschap.be",
-      "sources": [
-        {
-          "name": "gezondheidenwetenschap.be",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR3F4ZGhJdzl0LWt5VGg4RVhCMlhfMFE1VnRrVGU2dG9yNktOZ01pREQtNmpuUnB3NEtoaDl1T241aVNjXzhQbktxekZqOHotSXIxRG5iUDA2MGx3ZVluREcwQTRQenpuanpNMmxneml4N0laWnNWOEhjYUhOUUQ0NnNyVldtUQ?oc=5"
-        }
-      ],
-      "query": "respiratoire insufficiëntie"
-    },
-    {
-      "id": "b003f069db2b",
-      "title": "Het redden van pasgeborenen met longbloedingen en hypoxie-geïnduceerde encefalopathie na de geboorte. - Vietnam.vn",
-      "published": "2026-11-30T12:10:42+00:00",
-      "summary": "Het redden van pasgeborenen met longbloedingen en hypoxie-geïnduceerde encefalopathie na de geboorte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFVveFpPU2I4OGNDU0RsQjhkend3SUV5RmM4SFIwdGxxRk1mNmZycUc5WGZOb1RmS0ljSDkwNGU2QUs1RnBUZGsxanBPZHVRZGFyVVMyX090VXc0WmNXOEtjQUllQzMyQkJNcWZBaE5xSmYyWlg3cnluUUtoc2ktTVdGQ1lPSjdfVnplcEtTNi1FQQ?oc=5"
-        }
-      ],
-      "query": "respiratoire insufficiëntie"
-    },
-    {
-      "id": "0f29712778a7",
-      "title": "Een ontroerende handgeschreven brief van een vader wiens pasgeboren kind door artsen is gered. - Vietnam.vn",
-      "published": "2026-11-30T12:00:42+00:00",
-      "summary": "Een ontroerende handgeschreven brief van een vader wiens pasgeboren kind door artsen is gered.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFp6OHpvZmd1TEtoeU14RHYyVm14TzFIYmc5bVozTGl1OU5SQU5LYm1JLWpqelMyVzg4X3d2aGpURUpULTQ2NGo3QUYybElqRVY5T18yb2tVaHhFazVrX2xFbEt5cFVMZHlnZ0lMN0dHUERRY0JCTi0yQTVSZktHT20yMEdNbGkyWF9FZ21VWTZ5VGQ0Um9qV1o3MA?oc=5"
-        }
-      ],
-      "query": "respiratoire insufficiëntie"
-    },
     {
       "id": "d5d2ac32ba0f",
       "title": "Anita Witzier houdt haar kleindochter voor het eerst vast: ‘Natuurlijk smoorverliefd’ - LINDA.",
@@ -127,19 +75,6 @@
         {
           "name": "LINDA.",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsdXdHSGVrNkhGc0dWdlptRXEzSUxKVTBUWFV6NlpTS0lFNTBPcVM4czVIU2FHUnlHOUFuazVpX2dySmF6VTBJN0hDMm1lQjByT3E3MkgxYlhuaU1zUWY5dVNZdXBvY09LeUM0TG9SZGF3ZmNodHlVZ3d3?oc=5"
-        }
-      ],
-      "query": "reuma"
-    },
-    {
-      "id": "8fe6b564aee1",
-      "title": "Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad",
-      "published": "2026-11-28T18:25:00+00:00",
-      "summary": "Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken&nbsp;&nbsp;Reformatorisch Dagblad",
-      "sources": [
-        {
-          "name": "Reformatorisch Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5"
         }
       ],
       "query": "reuma"
@@ -197,131 +132,131 @@
       "query": "reumatoïde artritis"
     },
     {
-      "id": "1889d2260724",
-      "title": "Roos Vanotterdijk geeft zich laatste kans op medaille: “Als alles klopt zoals vandaag wordt het mooi” - HBVL",
-      "published": "2026-12-04T14:51:20+00:00",
-      "summary": "Roos Vanotterdijk geeft zich laatste kans op medaille: “Als alles klopt zoals vandaag wordt het mooi”&nbsp;&nbsp;HBVL",
+      "id": "8b446e46f4dc",
+      "title": "Nieuwe tik voor Groninger Museum: artistiek directeur Roos Gortzak gedwongen met verlof - DVHN",
+      "published": "2026-12-05T01:03:42+00:00",
+      "summary": "Nieuwe tik voor Groninger Museum: artistiek directeur Roos Gortzak gedwongen met verlof&nbsp;&nbsp;DVHN",
+      "sources": [
+        {
+          "name": "DVHN",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0RLa0laSEJ1bHZqY2lvNld3WEZtNGFjVzB3YlgtSktFMHIxR0tIdmE1M0VfYTFxdXhZbzZ6ME40eGE5eWpPWXd3TkI4aDFTVnVHclNPM3d3aTF2TnpyLVRnbXRvWGVvUEt2Q3k0Z05sdFJSVW10YzVUN3hQV0s5RTRRdHJtX1ZiS3lyY0ZNX3JLdWJZVjEwNDdONkF6MjR4Z1VyeUJoN244YVNLZ3VXQlZlV2xhUV9KbkpyT2dYR0l5QzNidXRuTUxoSl91bmlBZTVNWE12REstQQ?oc=5"
+        }
+      ],
+      "query": "roos"
+    },
+    {
+      "id": "75430d7e1be2",
+      "title": "Roos Vanotterdijk klaar om laatste medaillekans te grijpen: “Als alles klopt zoals op vrijdag, wordt het mooi” - De Standaard",
+      "published": "2026-12-05T00:31:40+00:00",
+      "summary": "Roos Vanotterdijk klaar om laatste medaillekans te grijpen: “Als alles klopt zoals op vrijdag, wordt het mooi”&nbsp;&nbsp;De Standaard",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkRWTXZKRk9ybHY0Sk5RV25XTnZETUIxRnVhWF9CZkxheGZYU0VYNzIzRlFXcEY0ZE9RMVJraVJxODJQN0tmcEdrQWpRaWpKb211MjVDbUxyWVRpQVhNalJzRXNqdjJ3MU50R0IxWTNYV0EwYjR5QVk2cXdtY1RXQ3o4bk9RT0dqUVc3R1VSazN6QTlZMkdldm9PX292WHk0eXo5YzQtNVVpU1g2SVlFZ3JhNlVYSFExQTYzZEg3c1ZjTVdWdzEwQ1FFTjd5M0U1SmN1UmZhZ1V6bUlJN1ZsLTdJRG9wNG8?oc=5"
+        }
+      ],
+      "query": "roos"
+    },
+    {
+      "id": "f503fe49f534",
+      "title": "Twee uur voorbereiding om één minuut te zwemmen: waarom Roos Vanotterdijk nooit opwarmt in het water - De Standaard",
+      "published": "2026-12-05T00:30:22+00:00",
+      "summary": "Twee uur voorbereiding om één minuut te zwemmen: waarom Roos Vanotterdijk nooit opwarmt in het water&nbsp;&nbsp;De Standaard",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTW15VHBWY1c4bjJsXzMzNzBYTzJ0V09ydWUtUU51Zkw2T193TFBMWTdqUWRfTUxWYlBRaWNKTHYyYTZLdDhOcEFTZlhBOU5EeEVzOS1reVV0YTR3SGtNaFFhNDF0c0p1VHRiaWtnX2doS0FkMWxCMlhvcmMtMHM4R083cUZ4ZVlaMmNIVHBaLUFrMXgxN1FTSTE3cTRsSGlHMjdyWW84bFk3SFNDdkJXWjZrZjQ4eG51dGpQckd1TmpQX0JkUVlGS0w1SEdRWFRUOHc5VGRUMC1ERWF2TGc?oc=5"
+        }
+      ],
+      "query": "roos"
+    },
+    {
+      "id": "7304750b37a8",
+      "title": "Koen Roos uit Markelo wint KHMW Jong Talent Prijs Natuurkunde - Maarkelsnieuws",
+      "published": "2026-12-04T21:03:37+00:00",
+      "summary": "Koen Roos uit Markelo wint KHMW Jong Talent Prijs Natuurkunde&nbsp;&nbsp;Maarkelsnieuws",
+      "sources": [
+        {
+          "name": "Maarkelsnieuws",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sQ2lLVlh5d082V0dGaENpN3FLWDN1X3FaYzJVNkVYSkg4U09ScnQ3eTdET0VBZ1ItNl9DUmpCNmRfZVN5NWc1cDdrMlJYYjE5?oc=5"
+        }
+      ],
+      "query": "roos"
+    },
+    {
+      "id": "62412c6bb3d5",
+      "title": "Luuk Ornstein (28) en zijn oma zijn huisgenoten: 'De leukste die ik ooit heb gehad' - Andc.tv",
+      "published": "2026-12-04T19:08:08+00:00",
+      "summary": "Luuk Ornstein (28) en zijn oma zijn huisgenoten: 'De leukste die ik ooit heb gehad'&nbsp;&nbsp;Andc.tv",
+      "sources": [
+        {
+          "name": "Andc.tv",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTEdRb3ZyYllrYUROTVg2X3F1RHd2VVNJR0UtSVB5bjRvcWo3a3NLTGkyZW0ybHhwcnZjVThMY3dnMHl0SlZUbS1pQXNuQWlZUUlOdnNEY25RbkRSWDNNR0hBTmpLZ0NOaUJjbXRiN1lGMC12eDA5WHJMQjBXT3lpNGo2MFBaTmdRUUlsdkc3U0ZpanZIZzZSemJKZlUtTWJuZldzX3dLUWNOVlZ1WjRsZ3JR?oc=5"
+        }
+      ],
+      "query": "roos"
+    },
+    {
+      "id": "b3c3a7b10c3c",
+      "title": "Grethen Walsh is veel te snel maar ook Roos Vanotterdijk presteert sterk op het WK in Peking - sportinantwerpen.be",
+      "published": "2026-12-04T18:03:13+00:00",
+      "summary": "Grethen Walsh is veel te snel maar ook Roos Vanotterdijk presteert sterk op het WK in Peking&nbsp;&nbsp;sportinantwerpen.be",
+      "sources": [
+        {
+          "name": "sportinantwerpen.be",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUldXLUZJOFZKTDQ3ZlBLSTUzN2M1Y0hmYXJGS3NUTnBuN2hQNmQtUVFDT29CU0JOTGxUR1ZiRzBqcGZSQXhla20xM1poa195NXJjR2h2RjYybEdPZUJUWWE0US1CVkVVZ3VMWXUwVTZjcGU1YmdmRWZEVlBNTFJ2SGVDSDIzUEdsWjdyRjRiNWtEeHRZcmJBWWZUUXpiSDhWcXVKVHFtcTR4d2cwQTJldzFVTGZMWEl5NGZnZndjY01hN2M?oc=5"
+        }
+      ],
+      "query": "roos"
+    },
+    {
+      "id": "ed9d24b9c554",
+      "title": "“Als de druk erop komt, wordt Roos nóg beter”: Bilzenaar Erwin Vanspauwen is hoofdcoach in Wallonië - HBVL",
+      "published": "2026-12-04T18:00:00+00:00",
+      "summary": "“Als de druk erop komt, wordt Roos nóg beter”: Bilzenaar Erwin Vanspauwen is hoofdcoach in Wallonië&nbsp;&nbsp;HBVL",
       "sources": [
         {
           "name": "HBVL",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPczNPdEZ6VmRJcDRLVV8tR0h2U2hhUE1kdm83S01PSUZ0MXAtbll3MnN3YXdyUWRzWDc1NEx5cjBCd2pRQ3ZxQTdVVXctWk5tWE5hbjNJOUtDWFZtQVFLbGZkSGxZZXF6VGljSVJ0MFZvTWpzTzUtcHBVRktfeEt5OU1BcTlGVnVtT2UybkF0VjZkTXFmVjk2aml0VVFnYnQzMC1SQlVycm53M1MyVHR5U3MwMUJBZlVFUUFUY3FtSFV1ODh3czh5emdvUlN2aDhTVkNycGZqM25SX0d5M0ZGZHlhak1UTG9ITDI1SVNyMjhDQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUFVXUUNEUTFKT0YxdlB6RmlWZFQyRjVhYmpCRnEwSzdhcGtFa0Zlb1dINElfWFlndDZuUk54RUQ0VUN3d1RUUm1qT3k3Zml3cHRpTi1QQUFiWUpMOVBxTU1mU1F1QzVWUEt4d3RTeHlpMjk5c2tsaVZ1MTRLQ0d6UWtjR3pUQVZxUTQ0QTBzOHYxVmMxNnkxdXNBdVFXbEtpTklxVTlLWTBQa08tSnozOUVhZEVlS0NpcHJKSUdpeG1GQmJ4M3gzSFBzSjBOTEE4RWZzdFpKUWJ2NVlIal8zQm5XVUc4QTVyMDQxREd3?oc=5"
         }
       ],
       "query": "roos"
     },
     {
-      "id": "cc769e222b22",
-      "title": "Hoofdrolspeler Blind Sherlock overleeft zeer risicovolle operatie: ’Revalideren is nu het belangrijkst’ - De Telegraaf",
-      "published": "2026-12-04T13:43:40+00:00",
-      "summary": "Hoofdrolspeler Blind Sherlock overleeft zeer risicovolle operatie: ’Revalideren is nu het belangrijkst’&nbsp;&nbsp;De Telegraaf",
+      "id": "d0855e0c6642",
+      "title": "Twee uur voorbereiding om een minuut te zwemmen: waarom Roos Vanotterdijk nooit opwarmt in het water - Nieuwsblad",
+      "published": "2026-12-04T17:04:35+00:00",
+      "summary": "Twee uur voorbereiding om een minuut te zwemmen: waarom Roos Vanotterdijk nooit opwarmt in het water&nbsp;&nbsp;Nieuwsblad",
       "sources": [
         {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNGJBak9lR2JGYlFLay1RcmM5VUFrdno1MzBaSTFtVlJfZWNtR3N2TWpNdUo5MFNYMXctX2E1NHp1c1B0RUVWanlZOE94X0U2Z3BMVEVndUswamQzUDhmcWw1ejFvV3VNY01wS0lFd1ZGdWNQUHlXNzZsNVY5azYyZUVka1MxMFJpQlhwNlFzQUN0elBIbjV2azQwazY0eXgxQWo5RmxyV0UybUZMT1NQcWxPQVRXYVNucm9SajhBZkIzRkN5bzNEUGNLeGhpampyOEFKal9vdmdVcGIxUk9YYjdqZ2lJVWY2OTQ4ZG5HTlNfeEVp?oc=5"
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORm5GMjZOWTN3aUtXNUFDNmxEUVFsWjltWGY4U2ZOMDlEMlM3eklfRUpyUWJOMTNNaTNRTW9RNE9oR2NDWjFjS1l2VExDR0ZReGtISWdSNll0QzNmaG9lMFVsdHgzMWwybk1QeGxnSnIwTFNycWRxUExKdGVzSUZ6VjV6eW9UOHhhczlVTGlLQ0NCQUY2Q19IZXRURFVjYXFlWXZnN1V2Vi13enJaNFh0bnFqVlpfUkFCdGRqNk90N3NfQnBkNVdDSm5ZSTVSVEdiWGRJNlRCcHM3V24xb25mZVVmemdvb2FlOGZiMHNR?oc=5"
         }
       ],
       "query": "roos"
     },
     {
-      "id": "de5853d87917",
-      "title": "WK zwemmen kortebaan - Roos Vanotterdijk stoot met tweede tijd door naar finale van 100 meter vlinderslag - Starsporttv",
-      "published": "2026-12-04T12:45:06+00:00",
-      "summary": "WK zwemmen kortebaan - Roos Vanotterdijk stoot met tweede tijd door naar finale van 100 meter vlinderslag&nbsp;&nbsp;Starsporttv",
+      "id": "f909b1b2b0f3",
+      "title": "Roos van Rijswijk bewijst dat goede literatuur niet opbeurend hoeft te zijn - Focus Knack",
+      "published": "2026-12-04T16:43:51+00:00",
+      "summary": "Roos van Rijswijk bewijst dat goede literatuur niet opbeurend hoeft te zijn&nbsp;&nbsp;Focus Knack",
       "sources": [
         {
-          "name": "Starsporttv",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlNTbHEzV3dseFNKUWJDVU5jMGVXd0NlYnVuLU5IZVhxYmpNMXM5SHpPektNT19RWU5oeUdUeTE2M0ZwZjNyVXZXLTRVOUNHbWt5d1R3YmpUN3FEQTUyT1ZjQ2VfVEo3YURGZFhTRTRnTkJMOGs0anpmeHYxVHRESkg3dTRwT1c2Z25mR0tleWljeDF5TFExdk95TUdaZzk4eVE2R3BpUDlYQ2ZMN1IwNHVYcUYySnR0SmpNcUdSOC1JMm5fal9wWVNkY3EzdlE?oc=5"
+          "name": "Focus Knack",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0x6LVpPTHB0UVREZ2NvcGtQaUNSSUl0WEFjeEtzRVF2ZXVxOEZ2Tjg2cWc3T3dya09xUldUQVFWNGhtUFRQLW9tMmtLWVd4WDRXMW96OFp6eUdOTnhOZ3ZlWWpxQjY2LUlQMGZUMlZObzVNX1QybkxXVkFVcERxVXpESkMtR2s4Z3pYZ2toSjFNdXNrWUpXNVVXT2tBMzNWN2RyTlQ0OWZlVXBMd1lGb21HWmZraE9wVUE?oc=5"
         }
       ],
       "query": "roos"
     },
     {
-      "id": "184c4e797f9d",
-      "title": "Roos Vanotterdijk met tweede tijd naar WK-finale 100m vlinderslag - TV Limburg",
-      "published": "2026-12-04T12:09:52+00:00",
-      "summary": "Roos Vanotterdijk met tweede tijd naar WK-finale 100m vlinderslag&nbsp;&nbsp;TV Limburg",
-      "sources": [
-        {
-          "name": "TV Limburg",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjEyOEJFYThBb0VxMURjbl8wa1FxclBIN19XMjJPZDBKbHFxNzQ4SERFaGxUQTg4N1VxRHNBWVdqYzhIRVg2NlpGdVRHVUVPX19rYml0VU81SFFJZDlnRS1jSWdUNW9DWnVEWkNFUzNlUURCQjNrbFh6elpmdF9weXBGR1FxMnQ5dEdFWVJpaTdoVFM4LWZxcjRudWg1bm8?oc=5"
-        }
-      ],
-      "query": "roos"
-    },
-    {
-      "id": "e159d201f2fb",
-      "title": "Eerste BRRBQ in Middelkerke werd een schot in de roos - HLN",
-      "published": "2026-12-04T11:09:57+00:00",
-      "summary": "Eerste BRRBQ in Middelkerke werd een schot in de roos&nbsp;&nbsp;HLN",
-      "sources": [
-        {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaExULTZCejFnSzI3TTNZQ0NhYzJjZFZ6eVFwMW5rYklmT3pTX09PT25Ba2tTSWhhNW1wNE9WeFZ1ZnI4WXVRWTJLVHk5RXBNNTd4ejloMHVxMEJGMVROcDRFV2V0NFlHLVFkSXRGbFc0eUdDVHN6X2F5VlgzQTF5VnFiLVRMV2VKLWVYbjBnUXBZMXkwbnZvQmdR?oc=5"
-        }
-      ],
-      "query": "roos"
-    },
-    {
-      "id": "62a60090a513",
-      "title": "Gemeente Medemblik houdt vast aan detaihandelsvisie en bestemmingsplan: winkels en horeca op erf familie Koopman nooit toegestaan - Noordhollands Dagblad",
-      "published": "2026-12-04T10:55:00+00:00",
-      "summary": "Gemeente Medemblik houdt vast aan detaihandelsvisie en bestemmingsplan: winkels en horeca op erf familie Koopman nooit toegestaan&nbsp;&nbsp;Noordhollands Dagblad",
-      "sources": [
-        {
-          "name": "Noordhollands Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxORTZPYzBGUHhabHRHSU9ENUg4bVhMMUVnNVJNX2RBMXZXR1Rxdi0teEwxM0xSbGE2cHhuWTNrNEFZbUhZVU9WZjNuVGZjMXEtTnpCcWhnWl9VTldiZlVKb2xWZjBNMzhjT21GN2h6N0o4VVlJWFlyTDRSLVYwZThPM21kMnA2RnVSak1ubWktaVo1cVVGVUs2QjNQLVJtTWpBUWVrOTJhR0JaVmFfWGVOSlJmeHdGb3hHY0V6UlloQk81NTJra0lOVDJqXzRVOHp2UDJMeDRpdFZkTG9sLUZZVnBPOC14WFFfVjRFUDBvWDhETy1hcjVxVXAxZ2s2N3BpUGhMb1RVcjFhaEdLdlJLOFNhd0t4MnJLcmh5NXlNcGstMGFIcHVR?oc=5"
-        }
-      ],
-      "query": "roos"
-    },
-    {
-      "id": "d13feeb6d92b",
-      "title": "De Bende Van De Witte Roos - Flessenpost uit Egmond",
-      "published": "2026-12-04T08:32:57+00:00",
-      "summary": "De Bende Van De Witte Roos&nbsp;&nbsp;Flessenpost uit Egmond",
-      "sources": [
-        {
-          "name": "Flessenpost uit Egmond",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nSUZYb3BqY1lhMVZnd3lkTWtiSjJfVnJvUVljWWs3X3FleEJMeC1peDRSODBrd0ZxMW9Va0h3LUktUTB0cnhsN0I0Z1ViVE52V29wOWRQeUhTZzJfUFNkZlI5N0lXR1VBM1ZB?oc=5"
-        }
-      ],
-      "query": "roos"
-    },
-    {
-      "id": "287fe31a2d6d",
-      "title": "WK zwemmen kortebaan - Roos Vanotterdijk stoot door naar halve finales van 100 meter vlinderslag - Starsporttv",
-      "published": "2026-12-04T07:39:40+00:00",
-      "summary": "WK zwemmen kortebaan - Roos Vanotterdijk stoot door naar halve finales van 100 meter vlinderslag&nbsp;&nbsp;Starsporttv",
-      "sources": [
-        {
-          "name": "Starsporttv",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0JmZTJudWtDWEJuY2FudGhCY21yLXRvM01ZYWVIZFQ5dFNMTzM3UjdidTV1ZzVtb0dXS3lObVRScVhHN0dBUm1IOUJEblh3ekJIOUxORzFieEhEZlc0V3h4bWdCY1BzQnp1WFNBVzRNdDhsT2NiUERpM2tFWkc4bzMzbGdhOW5uQ2Y5RXZKM0lOaHp5VmZsN09RbER0a05SSzBobkMzN240T1hqRlA5VEF1TnBNRUNvQ0NLTExLeUZ1NHc?oc=5"
-        }
-      ],
-      "query": "roos"
-    },
-    {
-      "id": "470523418357",
-      "title": "Roos Vanotterdijk zwemt naar halve finales op 100 meter vlinderslag - TV Limburg",
-      "published": "2026-12-04T06:41:53+00:00",
-      "summary": "Roos Vanotterdijk zwemt naar halve finales op 100 meter vlinderslag&nbsp;&nbsp;TV Limburg",
-      "sources": [
-        {
-          "name": "TV Limburg",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEppZ05xQm1oendobXAwNzdaRjh5Y09HRkNmdDY3dXY3em1scVA0WGQ0dkRVZXZZZkJEZ3QxQXkwR202a0MydDNhcUZ3clFFb1VnaFpBWlo0OG5tSnV0V09sZXBIMF9BSThvdU82d0Y3a0ZITV9LWW9zQS1ucExrakdZenFnNVFRdkN3V0ZsWGljcG50QnphU0VtLVN1RGFwN2c?oc=5"
-        }
-      ],
-      "query": "roos"
-    },
-    {
-      "id": "a9efcb2faa47",
-      "title": "Haar topvorm volstaat niet: het frustrerende WK van Roos Vanotterdijk - HBVL",
-      "published": "2026-12-04T01:47:31+00:00",
-      "summary": "Haar topvorm volstaat niet: het frustrerende WK van Roos Vanotterdijk&nbsp;&nbsp;HBVL",
+      "id": "c12fb673cfad",
+      "title": "Roos Vanotterdijk geeft zichzelf laatste kans op medaille: “Als alles klopt zoals vandaag, wordt het mooi” - HBVL",
+      "published": "2026-12-04T16:17:10+00:00",
+      "summary": "Roos Vanotterdijk geeft zichzelf laatste kans op medaille: “Als alles klopt zoals vandaag, wordt het mooi”&nbsp;&nbsp;HBVL",
       "sources": [
         {
           "name": "HBVL",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY1JlcFlsWURUMVdwSTBYb3ZuemNoLUx3OTZjbkl0ZkpRQUQ5SFlZcnlnRmRmeFM3WWFqNTAwUWNxLVlFS3A0NDJlNF9QaEtKeFZ0YzRTTmVOeTA2S0ZuWlVSQUphNEpuU2ZZSHdBMzN1REt5NjhrNEh3TVNkX0lHN1VtcEo4RmxqbERnV3ktSU80UmhielJLak9OcjJWRG5NbVhlWlFacE9yVXJnQUx4RlJEaVpyc2t2bTMwcURrMjFvNUl0NV9jbS1R?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbHhWUWU5bjJPYnVHZUhXNjFvOEc4U0UzaWI1cHpSRERUNWN1MXQyeFRBTjlNb1FQVC1pTU8xaHdfTUotbDJVS3AxX2dVS2lzSUdoNms3ZWxxZEt2VFJUeG9WQ1YzU2htdzNvaVAyMG9DRWNVQkc0a2dmUG51NTdSem9iSmJqSldWZmk3Z0w0a0NNZ1VEc2pqdW56RVF4aWZVOW1sVk8zbkRHeFM0dzJKLUFET2RmSjdEbnk4UVpnVS1PUnc3MHBYdWM3azlEelNhRERSai1BQ3dxVmd1Q2UtOXUxZ1lhemdzYVpFOEQ3Qm15MWkxdFNB?oc=5"
         }
       ],
       "query": "roos"
@@ -457,32 +392,6 @@
       "query": "schizofrenie"
     },
     {
-      "id": "fd7d4cc151a9",
-      "title": "Netflix past documentaire over Tyson Fury aan na correctie over geestelijke gezondheid - Newsmonkey -",
-      "published": "2026-11-27T19:37:42+00:00",
-      "summary": "Netflix past documentaire over Tyson Fury aan na correctie over geestelijke gezondheid&nbsp;&nbsp;Newsmonkey -",
-      "sources": [
-        {
-          "name": "Newsmonkey -",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3NJQ0Y4WV9xOXNoSTlyakd0ODVPNlhEN2NJUW1ZaUg0UFBYekJFb0Y5Q01WUnA4QllfWldLU0xudE5VQ2pjY3pyVmFyMzZuRy1LZFVDZktzSW9VcDNjdTFoY3M0a0ZmcDNfVVRMaDgwTVZtdGhZUEV3ZFFMb2pEemJVeWZaNTdFUnloa1F6d3R3bWo5Vmc0d3luUmRWcHpRdjFTVGRwOUN3aTJIZ3c?oc=5"
-        }
-      ],
-      "query": "schizofrenie"
-    },
-    {
-      "id": "aad6f72ba8e9",
-      "title": "Artsen twijfelen aan geestelijke gezondheid Tyson Fury, maar licht staat op groen voor lucratieve partij tegen Anthony Joshua - Nieuwsblad",
-      "published": "2026-11-27T15:30:00+00:00",
-      "summary": "Artsen twijfelen aan geestelijke gezondheid Tyson Fury, maar licht staat op groen voor lucratieve partij tegen Anthony Joshua&nbsp;&nbsp;Nieuwsblad",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNYTVqajV0SVJBM3lxcXg0UU5oclViRHRnYmJPTkYtNU1Za2g3MURkOHM3OXdxeUdmMHRsaFZqaWc2SGxzRklRRmt0aHcxWlJpVlZGN2lpVks1Tjk1dnlUWFB2Sm1qaU9lcFliSlI2eGNiMVdNZWJEV3JxdU9zVEZwX2djTzNlUlNUUmFjZUtsVFFwcy1BNVlNdWVWa3owZUZVVllEblpGdmNqcWZ4ZnhweVNxV3Fva2UteGFraU9LbTFXel9xR3pRTFRmRW03RmM2azV3Wk05S0s2WldfS2N4eTRuUlZKMUIyRzNnc2N0ZXg1T0NVRlhzYzRMRkRPOG83M0Y2TEg1dFJMX0NiVTFZT1NBRS1YdGtVM2U0?oc=5"
-        }
-      ],
-      "query": "schizofrenie"
-    },
-    {
       "id": "b3721c490989",
       "title": "Bij de jonge man werden op 28-jarige leeftijd gelijktijdig twee ziekten vastgesteld. - Vietnam.vn",
       "published": "2026-12-03T00:25:17+00:00",
@@ -574,6 +483,19 @@
       "query": "slapeloosheid"
     },
     {
+      "id": "064b26bbe766",
+      "title": "Celine Dion kondigt, na comeback in Parijs, ook twee concerten in Londen aan - Nieuwsblad",
+      "published": "2026-12-04T13:15:01+00:00",
+      "summary": "Celine Dion kondigt, na comeback in Parijs, ook twee concerten in Londen aan&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWXd4bmJ0ZHl5RjdmM2FhRjlDdjc4VWVCc0d3c25KNWNBWHlLVk8tS0Y0QXl2a1F2Zy1oX1RyTjBtaW9yR3hCT1Rna3owT2ZReUZYYVlPS2VVT29NaFVxdlFKMHlmYnZLWjBqd28wX1hFdGRvMW9NLXJWLWVYMVpTNHRIVzhablhJTlVjU3pGeWt5b1pMdFN5V3BZS0JITWNaemZzYlVDUXRpZ1p0bzRxclVSeFdnTEZiY251TFd2STJ6YmhieHZCLWtPUU9VMjZIX3VkeXdB?oc=5"
+        }
+      ],
+      "query": "stiff person syndroom"
+    },
+    {
       "id": "6b58332bf9c6",
       "title": "Céline Dion staat in juli 2027 twee keer op Londens muziekfestival - NU",
       "published": "2026-12-04T12:42:16+00:00",
@@ -611,6 +533,19 @@
         }
       ],
       "query": "syndroom van Gilles de la Tourette"
+    },
+    {
+      "id": "f3a0e3e91fd1",
+      "title": "Pak uit met een glimlach: hoe oral care de nieuwe beautyobsessie werd - ELLE.be",
+      "published": "2026-12-03T10:54:59+00:00",
+      "summary": "Pak uit met een glimlach: hoe oral care de nieuwe beautyobsessie werd&nbsp;&nbsp;ELLE.be",
+      "sources": [
+        {
+          "name": "ELLE.be",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY2k0Ml9XWjE5Zk5pNS1FdVZQTTZDY1lOMXd6QzA5TEVMMmZUM1oydjY0U050eHRpOVVnclhGT3pZd3owcS1EY3VkYk1WV3ZBUGIxZ0ttazk1RVBxTlpxT0R6SkZQdFR5OUJqRVJrMHZvVWtBcEdIZ1VQLTRZdE95eVg0UmhkcndVUHRFUXdXZ1M?oc=5"
+        }
+      ],
+      "query": "terugtrekkend tandvlees"
     }
   ]
 }

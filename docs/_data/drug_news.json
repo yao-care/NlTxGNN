@@ -82,12 +82,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Nieuws over Baclofen",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/bendamustine/": [
@@ -123,12 +123,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nieuws over Bupropion",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/cefazolin/": [
@@ -207,12 +207,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Nieuws over Clozapine",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -253,12 +253,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Nieuws over Diazepam",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
@@ -299,12 +299,12 @@
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -424,12 +424,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Nieuws over Flavoxate",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/fludarabine/": [
@@ -513,6 +513,18 @@
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/lactulose/": [
+    {
+      "url": "/news/lactulose/",
+      "title": "Nieuws over Lactulose",
+      "count": 1
+    },
+    {
+      "url": "/news/nephrolithiasis/",
+      "title": "Nieuws over nierstenen (nephrolithiasis)",
       "count": 1
     }
   ],
@@ -667,12 +679,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Nieuws over Midodrine",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/modafinil/": [
@@ -703,7 +715,7 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nieuws over Nortriptyline",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -713,7 +725,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/olmesartan/": [
@@ -768,12 +780,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Nieuws over Pimozide",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
@@ -828,12 +840,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nieuws over Ropinirole",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/schizophrenia/",

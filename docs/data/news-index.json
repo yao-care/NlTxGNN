@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T00:31:48.906715+00:00",
-  "count": 78,
+  "generated": "2026-12-06T08:05:07.315630+00:00",
+  "count": 82,
   "news": [
     {
       "id": "9ff223ce2249",
@@ -63,30 +63,70 @@
       ]
     },
     {
-      "id": "2e90cdc97261",
-      "title": "Suriname lanceert nationaal plan voor mentale gezondheid en suïcidepreventie",
-      "published": "2026-12-05T05:00:00+00:00",
+      "id": "b188c1ed6104",
+      "title": "Na meer dan 3000 hersenscans: Onderzoekers doen een opzienbarende ontdekking over de oorzaak van ADHD en autisme",
+      "published": "2026-12-05T08:00:13+00:00",
       "sources": [
         {
-          "name": "Waterkant",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXNfOGpwWGxOdnlZb1JMbmtPSUdqYUhpS2JwMnhYbHpsQXJReUwzci1NV3ZaSnhvWkJwSm1jb2NVNlNOQkJKY3lMT3FDT3VOYUJhY0QySWpGQzVTWnpMZ2l2ZWhkcUlnTUN2N0VvTGRPMGgyMW54NHFfWXNQel92eU5obVZISTVkR3Q2Qm9ud19rdDRLek84YkdZeGVTUWRHNHFSbmRHb1NfWXJMNTdFUTdFMGY3ZDVidC1NQXpPT1E?oc=5"
+          "name": "wibnet.nl",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTVyTTQtb055M2pZNG9FbElmd3hkVXFkUXhBU2RaeW9GMkdpV0hTZUhrNFY3UlU1SkNpMC1XbFY2ZDgwZWZrc1NoQnNSZ24zak1Za0pEczh6ZGZQTzZSN0VBcjRmNlc2Uy1BdkNNb0xoa3JuNkVWWEpPM0Z4TGlRcFlLS0xyZUpNMkxmcnQxaUJqQ1NBZXBKY2s5bV8ydml4SU9KZllpMXNtbUJVYjJMSWhpSnA2Ym1hRWVnUlJnVjZGUEcxWFBidzBqSWNvOFk?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
           "related_drugs": [
             {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
             },
             {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -108,6 +148,101 @@
           "name": "Parkinson disease",
           "keyword": "parkinson",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6ad58b1493bb",
+      "title": "Studenten brengen kennis over ADHD dichter bij jongeren.",
+      "published": "2026-12-04T11:31:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3BTUFdNN0FtUE1SdFl1QV9ScUUtQlMxNElnTXVqWEE1VzFGNHRyYlAwc0RfUm5JdXcxWlFaZlZQSUUtcDBkY0hDWmxrWGxiX1dDLU5iWkVGMkdoRTRXR0F6aFEyeHZzc1ZaWTMxZHRkYzd1YWVHRlljU0RhRUkwUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de1d788a80f0",
+      "title": "Waarom kun je nog steeds nierstenen ontwikkelen, zelfs als je elke dag 2-3 liter water drinkt?",
+      "published": "2026-12-03T18:59:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEEzOFRpZmNsNnk5Sjg5VjJyRXlQaUEtTFBDSWhDUTdLN05xLXl4ODViMlRXZGhfb1RZX3hFYXpNZ1l5S2otODl0Tm52VHlxdzkxcVhnSDM4LTVxc0FnYjVDaXhLTHdDVHRPR1RqaHlwdm4wUDVNQjU3SFVNNGlUbXd5NzFIeDRyT2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "nierstenen",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
         }
       ]
     },
@@ -137,56 +272,70 @@
       ]
     },
     {
-      "id": "8ca9bb988989",
-      "title": "Cereno Scientific krijgt goedkeuring van Argentinië voor fase 2b-onderzoek naar pulmonale hypertensie - MarketScreener Nederland",
-      "published": "2026-12-03T07:08:36+00:00",
+      "id": "bb5788806db8",
+      "title": "Kan een ADHD-medicijn helpen bij crackverslaving?: \"We hebben meerdere voorstellen gedaan\"",
+      "published": "2026-12-03T14:48:41+00:00",
       "sources": [
         {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5"
+          "name": "FunX",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnJNRjgwX21GZGNtaExjN1I2ZzZZd2dtbF9nMTE5dnRZT0JYb2xNSE5SRWpONld1aFVFcTdPUW9raDJaWW5RUk9nS3ZkandvRW5mVXRITE5jVFRhWlBRYnFfcmhsMFlvOUZmR1M0VzdZbnA0UEM3dzhCQTB5cTNFT0ZPUExITWljRWZKVlVXdUlMZHpPc2tRcTMtdnRLNmRBdXJEM1ZrSXJkb0VKbXBzWW5lb1hzR0NteklFTUM1OU1ZdmJkdlJLYmljWHJIX0V3bXB4UHJFZHZ6NVBOaFNmS3MxZHc5NFQ1?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertensie",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "Pulmonale hypertensie",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
           "related_drugs": [
             {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
             },
             {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
             },
             {
-              "slug": "lubiprostone",
-              "name": "Lubiprostone",
-              "url": "/drugs/lubiprostone/"
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
             },
             {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
             },
             {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
             },
             {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -218,62 +367,21 @@
       ]
     },
     {
-      "id": "c1869d3164b2",
-      "title": "Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde",
-      "published": "2026-12-02T05:00:00+00:00",
+      "id": "acd86125df24",
+      "title": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter",
+      "published": "2026-12-01T15:46:00+00:00",
       "sources": [
         {
-          "name": "Nederlands Tijdschrift voor Geneeskunde",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5"
+          "name": "Starnieuws",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZERXOVg1VmZJcjF6VnFRcGhTZWZuSV9EY0dCbG44MVBqMm9qd2tNVnVSRVVuckVfY3FvTEpXcFhrSExVamx3eDBQTkw3QVZZTkxxd28yckF2M2NYdzdkTTZCWUg4THRIUjdCVEVuczN4bF9jNFE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "aangezichtspijn",
-          "related_drugs": [
-            {
-              "slug": "felbamate",
-              "name": "Felbamate",
-              "url": "/drugs/felbamate/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b8f462b3638f",
-      "title": "Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte.",
-      "published": "2026-12-01T17:58:16+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "Obstructieve longziekte",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            }
-          ]
+          "name": "HIV infection",
+          "keyword": "aids",
+          "related_drugs": []
         }
       ]
     },
@@ -340,6 +448,152 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e90cdc97261",
+      "title": "Suriname lanceert nationaal plan voor mentale gezondheid en suïcidepreventie",
+      "published": "2026-12-05T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Waterkant",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXNfOGpwWGxOdnlZb1JMbmtPSUdqYUhpS2JwMnhYbHpsQXJReUwzci1NV3ZaSnhvWkJwSm1jb2NVNlNOQkJKY3lMT3FDT3VOYUJhY0QySWpGQzVTWnpMZ2l2ZWhkcUlnTUN2N0VvTGRPMGgyMW54NHFfWXNQel92eU5obVZISTVkR3Q2Qm9ud19rdDRLek84YkdZeGVTUWRHNHFSbmRHb1NfWXJMNTdFUTdFMGY3ZDVidC1NQXpPT1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ca9bb988989",
+      "title": "Cereno Scientific krijgt goedkeuring van Argentinië voor fase 2b-onderzoek naar pulmonale hypertensie - MarketScreener Nederland",
+      "published": "2026-12-03T07:08:36+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertensie",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "Pulmonale hypertensie",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "lubiprostone",
+              "name": "Lubiprostone",
+              "url": "/drugs/lubiprostone/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1869d3164b2",
+      "title": "Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde",
+      "published": "2026-12-02T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nederlands Tijdschrift voor Geneeskunde",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "aangezichtspijn",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8f462b3638f",
+      "title": "Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte.",
+      "published": "2026-12-01T17:58:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
             }
           ]
         }
@@ -1420,25 +1674,6 @@
               "url": "/drugs/vancomycin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "acd86125df24",
-      "title": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter",
-      "published": "2026-12-01T15:46:00+00:00",
-      "sources": [
-        {
-          "name": "Starnieuws",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZERXOVg1VmZJcjF6VnFRcGhTZWZuSV9EY0dCbG44MVBqMm9qd2tNVnVSRVVuckVfY3FvTEpXcFhrSExVamx3eDBQTkw3QVZZTkxxd28yckF2M2NYdzdkTTZCWUg4THRIUjdCVEVuczN4bF9jNFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "aids",
-          "related_drugs": []
         }
       ]
     },

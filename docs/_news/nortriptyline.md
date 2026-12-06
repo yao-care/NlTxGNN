@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nortriptyline. 2 voorspelde indicaties."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nieuws over Nortriptyline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Nortriptyline?">
-<strong>Nortriptyline</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Nortriptyline</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nortriptyline met h
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (9)
+## Gerelateerd nieuws (12)
 
 ### [Bitcoin verliest 28% door angst voor AI en quantum-bedreigingen - Blockchain Stories](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRxbVlrMDBvUTlRbW9uVlBrczVvY0E1Y0pCU1ZJc1E3TUQwb0lSd0dvdjkwQlVzdmdoVmJ4dDY2QjBPeGx5VV9YTmZVcV9KS1BKemV5TF9CelRaMXVyLThpTDE1Zzd4R1V4QkVOV0psLWdFdnJBUzhfZVB5NlpDZUE4Y1hPLW5OT0wwT0RPbFhKTmpuejJRdjc1YjhJLU5XRzI5akpaQQ?oc=5)
 
@@ -63,6 +63,16 @@ Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmQxb2
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [Drimble](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaTlzQ1UydkM3ZjhhYzRxNkNBNVFkazhhRDZBTU1VYmNfdjJnWHhES1dQMjk0Uml3Wm9EazdmaWM0Sjl1OTljTjJrWXVQcnE4UTBKSTEzWDJmLUk1SVdBTkV2OTktV0M5cFRnV3Bya0tvUS1ZNVBCQTZ3UlNGU0RJVFQ4SVl1aDRmUTZnT2NIQzgwdXdkeXkxVVNpWVNEUzJjb0RXR2c2UTBld3BxQjBGbExLekJZN09EbEVZekpfeTExYWotR2VEdXBwUllhNXhWZ2pwR2p3UW1kSWd3X3YxanF0ZGNzRmM?oc=5)
+
+---
+
+### [Na meer dan 3000 hersenscans: Onderzoekers doen een opzienbarende ontdekking over de oorzaak van ADHD en autisme](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTVyTTQtb055M2pZNG9FbElmd3hkVXFkUXhBU2RaeW9GMkdpV0hTZUhrNFY3UlU1SkNpMC1XbFY2ZDgwZWZrc1NoQnNSZ24zak1Za0pEczh6ZGZQTzZSN0VBcjRmNlc2Uy1BdkNNb0xoa3JuNkVWWEpPM0Z4TGlRcFlLS0xyZUpNMkxmcnQxaUJqQ1NBZXBKY2s5bV8ydml4SU9KZllpMXNtbUJVYjJMSWhpSnA2Ym1hRWVnUlJnVjZGUEcxWFBidzBqSWNvOFk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [wibnet.nl](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTVyTTQtb055M2pZNG9FbElmd3hkVXFkUXhBU2RaeW9GMkdpV0hTZUhrNFY3UlU1SkNpMC1XbFY2ZDgwZWZrc1NoQnNSZ24zak1Za0pEczh6ZGZQTzZSN0VBcjRmNlc2Uy1BdkNNb0xoa3JuNkVWWEpPM0Z4TGlRcFlLS0xyZUpNMkxmcnQxaUJqQ1NBZXBKY2s5bV8ydml4SU9KZllpMXNtbUJVYjJMSWhpSnA2Ym1hRWVnUlJnVjZGUEcxWFBidzBqSWNvOFk?oc=5)
 
 ---
 
@@ -103,6 +113,26 @@ Bron: [25yearslatersite.com](https://news.google.com/rss/articles/CBMioAFBVV95cU
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [pzc.nl](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkdsQldyWG1PRGZkMVpXMWFQTHhIYXJTMEFkdy1rUFlycjNuXzEtSlNaTU8tcGtDamRNV0JKMktDdjNxRTVJUzlXczB1eXc5cW1CY0pNRUYydTFMNW1VeXA1aHJtYkV4ZXFGaVB5TGVGd1hQcVRhN09Ba1FqNm04czNuWGs2RGRiT09jZGNmTEczSTVFMFA4SG9EZDAwYnlvZlRQajNhcmRDWE5BaVljckJfQUIybU9MNjdBVU5wRXF2T2RpRF9VSzdPRHBPN3dtYWk5Nk91R3pXaXZCOHc?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3ZJMHl3TllnYnAtQmxGaVZrWG1EVElEUVExVV8wWklncVd6U3BONFRpYVlQWWpybEV4XzEzTnR1MlB2cUEyeFJNcjNJcTM1MnJtWlZwUUZYWUZ2MENQRWcxSF9BeHdHRm1ZMWtxM3pzMXNhR2I4dHhDU0pPbzhoVTQ0SksyZ2RORV9paGNzRVZBNlUyX19iRzNYNndRcXpZZ2FTRXJrbC1ZZm1LV1hDdHRFME5IaVZOeXEycWQ1aGl0WFp5dzVENXRsSFN0M1BjUkNxNWIxNUxadUNQejhRc2pLaGo?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdHZ0dlJkYnpTRmpHMTdHdU0xdmhUSFd1TFZ2dGg0RmZYVWc2eElCZ1BTYVoteXlqR2Q3TGtpekc0R09VNXNBVUNxR245WXl4cEdNMDRTVHlHZy1kS0Q0YmZmNG5FWmI3a2ttVDV6Nm1fNGVObmtDa2NSMEd2UXJhd1htNXJpeDJMQmViZUpPdl9NZlZzcEJhT3EyRjRZeUdmaVg5OW4xWlRwb2JKQmdPZlY2anRWTXN3QnJzczVLZHBLNC1hZU1qdGszVTBVc2Vvbkp5OGQ1OGQtZUZ0?oc=5)
+
+---
+
+### [Studenten brengen kennis over ADHD dichter bij jongeren.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3BTUFdNN0FtUE1SdFl1QV9ScUUtQlMxNElnTXVqWEE1VzFGNHRyYlAwc0RfUm5JdXcxWlFaZlZQSUUtcDBkY0hDWmxrWGxiX1dDLU5iWkVGMkdoRTRXR0F6aFEyeHZzc1ZaWTMxZHRkYzd1YWVHRlljU0RhRUkwUA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3BTUFdNN0FtUE1SdFl1QV9ScUUtQlMxNElnTXVqWEE1VzFGNHRyYlAwc0RfUm5JdXcxWlFaZlZQSUUtcDBkY0hDWmxrWGxiX1dDLU5iWkVGMkdoRTRXR0F6aFEyeHZzc1ZaWTMxZHRkYzd1YWVHRlljU0RhRUkwUA?oc=5)
+
+---
+
+### [Kan een ADHD-medicijn helpen bij crackverslaving?: "We hebben meerdere voorstellen gedaan"](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnJNRjgwX21GZGNtaExjN1I2ZzZZd2dtbF9nMTE5dnRZT0JYb2xNSE5SRWpONld1aFVFcTdPUW9raDJaWW5RUk9nS3ZkandvRW5mVXRITE5jVFRhWlBRYnFfcmhsMFlvOUZmR1M0VzdZbnA0UEM3dzhCQTB5cTNFT0ZPUExITWljRWZKVlVXdUlMZHpPc2tRcTMtdnRLNmRBdXJEM1ZrSXJkb0VKbXBzWW5lb1hzR0NteklFTUM1OU1ZdmJkdlJLYmljWHJIX0V3bXB4UHJFZHZ6NVBOaFNmS3MxZHc5NFQ1?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [FunX](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnJNRjgwX21GZGNtaExjN1I2ZzZZd2dtbF9nMTE5dnRZT0JYb2xNSE5SRWpONld1aFVFcTdPUW9raDJaWW5RUk9nS3ZkandvRW5mVXRITE5jVFRhWlBRYnFfcmhsMFlvOUZmR1M0VzdZbnA0UEM3dzhCQTB5cTNFT0ZPUExITWljRWZKVlVXdUlMZHpPc2tRcTMtdnRLNmRBdXJEM1ZrSXJkb0VKbXBzWW5lb1hzR0NteklFTUM1OU1ZdmJkdlJLYmljWHJIX0V3bXB4UHJFZHZ6NVBOaFNmS3MxZHc5NFQ1?oc=5)
 
 ---
 

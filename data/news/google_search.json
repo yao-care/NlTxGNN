@@ -1,226 +1,148 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-06T00:30:57.376963+00:00",
-  "count": 20,
+  "fetched_at": "2026-12-06T08:04:19.002126+00:00",
+  "count": 27,
   "queries": [
-    "PPHN",
-    "Paget botziekte",
-    "Paget-Schroetter-syndroom",
-    "Phelan-McDermid-syndroom",
-    "Plasmacelmyeloom",
-    "Plasmodium falciparum-malaria",
-    "Pneumocystose",
-    "Polyklonaal hyperviscositeitssyndroom",
-    "Posner-Schlossman-syndroom",
-    "Postinfectieuze neuralgie",
-    "Primair erfelijk glaucoom",
-    "Primair pulmonaal lymfoom",
-    "Primair pulmonair lymfoom",
-    "Prinzmetal-angina",
-    "Progeria-kleine gestalte-gepigmenteerde naevi-syndroom",
-    "Pulmonale hypertensie",
-    "RRMS",
-    "Rabdomyosarcoom",
-    "Rasmussen-encefalitis",
-    "Raynaud",
-    "Restless legs syndroom",
-    "Reumatoïde artritis",
-    "Reumatoïde nodulose",
-    "Rosacea-conjunctivitis",
-    "Rustelozebenensyndroom",
-    "SA-blok",
-    "SCAD",
-    "Schizoïde persoonlijkheidsstoornis",
-    "Seborroïsche keratose",
-    "Simian immunodeficiency virus-infectie",
-    "Smoldering systemische mastocytose",
-    "Staphylococcus aureus",
-    "Staphylococcus aureus-infectie",
-    "Tepelcarcinoom",
-    "Tourette",
-    "Tourette-syndroom",
-    "Trichotillomanie",
-    "Trigeminuszenuwneoplasma",
-    "Trombotische ziekte",
-    "Variabel proteasegevoelige prionopathie",
-    "Verhoogd zinkgehalte in plasma",
-    "Verouderde vitamine D-deficiëntie",
-    "Vulvaire inverted follicular keratosis",
-    "Vulvovaginale candidiasis",
-    "WHIM-syndroom",
-    "aangeboren kransslagaderafwijking",
-    "aangezichtspijn",
-    "aarskog syndroom",
-    "acne keloidalis nuchae",
-    "acne vulgaris",
-    "acromesomele dysplasie type Hunter-Thompson",
-    "acute bindvliesontsteking",
-    "acute necrotiserende ulceratieve gingivitis",
-    "acute porfyrie",
-    "acute uraatnefropathie",
-    "acuut cor pulmonale",
-    "ademhalingsfalen",
-    "afhankelijke persoonlijkheidsstoornis",
-    "aften",
-    "alcoholontwenningsdelier"
+    "vetnecrose borst",
+    "vetnecrose in de borst",
+    "vitamine D-deficiëntie",
+    "vitamine D-tekort",
+    "voorbijgaande ticstoornis",
+    "voorhoofdsholteontsteking",
+    "vroegtijdige ovariële insufficiëntie",
+    "vulvacarcinoom",
+    "vulvakanker",
+    "waterpokken",
+    "weerwolfsyndroom",
+    "wernicke-korsakoffsyndroom",
+    "windpokken",
+    "xanthogranulomateuze pyelonefritis",
+    "zenuwpijn",
+    "ziekte van Glanzmann",
+    "ziekte van Hodgkin",
+    "ziekte van Kahler",
+    "ziekte van Paget",
+    "ziekte van Raynaud",
+    "zuurstoftekort hartspier",
+    "zwangerschapsgerelateerde osteoporose",
+    "zweer in de twaalfvingerige darm",
+    "zwemmersoor",
+    "16p11.2-deletiesyndroom",
+    "22q13-deletiesyndroom",
+    "ADHD",
+    "ANUG",
+    "Aandoening van de orbitale regio",
+    "Aarskog-Scott syndroom",
+    "Acute intermitterende porfyrie",
+    "Acute pulmonale hartziekte",
+    "Agorafobie",
+    "Alcoholontwenningsdelirium",
+    "Allergische urticaria",
+    "Ambras-type hypertrichosis universalis congenita",
+    "Amenorroe",
+    "Atrofoderma vermiculata",
+    "Auto-immuunziekte van het perifere zenuwstelsel",
+    "BPES",
+    "Benigne paroxismale torticollis van de kindertijd",
+    "Benigne rilaanvallen",
+    "Bilaterale parasagittale pariëto-occipitale polymicrogyrie",
+    "Blootstellingskeratitis",
+    "Botryoïd embryonaal rhabdomyosarcoom van de vagina",
+    "Brachydactylie-syndactylie-syndroom",
+    "CETP-deficiëntie",
+    "CPVT",
+    "CSWS",
+    "Carney-complex",
+    "Catecholaminerge polymorfe ventrikeltachycardie",
+    "Caudaequinasyndroom",
+    "Cholesterylester-transfereiwitdeficiëntie",
+    "Chronische hepatitis B-virusinfectie",
+    "Colobomateuze microftalmie-rizomele dysplasiesyndroom",
+    "Congenitale glycosylatiestoornis met defecte fucosylering",
+    "Congenitale ichthyosiforme erytrodermie",
+    "Congenitale protrombinedeficiëntie",
+    "Duodenale obstructie",
+    "Dyspepsie"
   ],
-  "failed": 9,
+  "failed": 0,
   "news": [
     {
-      "id": "ab87e37fc6cf",
-      "title": "Johnson & Johnson op zevende plaats in Nederlandse R&D Top 50 - Johnson & Johnson",
-      "published": "2026-12-03T20:57:38+00:00",
-      "summary": "Johnson & Johnson op zevende plaats in Nederlandse R&amp;D Top 50&nbsp;&nbsp;Johnson & Johnson",
+      "id": "77fee42945d9",
+      "title": "Onderzoekers ontdekken wat écht samenhangt met je winterdip: 4 tips voor de donkere wintermaanden - Metronieuws.nl",
+      "published": "2026-12-04T08:01:00+00:00",
+      "summary": "Onderzoekers ontdekken wat écht samenhangt met je winterdip: 4 tips voor de donkere wintermaanden&nbsp;&nbsp;Metronieuws.nl",
       "sources": [
         {
-          "name": "Johnson & Johnson",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYk1hQTl4bjdCbS03ck0yNTdwY2ZWZTlobTBHd0l5Y29SZHlTb01UZ3pLSW9uNERmTlgzLTZJaTVobmFzNlh0SDhVakMwR1FZZmFXQ3ZIMlNobXdZUm1Hd2pGSVdEaXBwQU1uODdGWGYtZzVSbXBjdzd0bWZ5UHhHX2xIVXhJQ2RYMWpqc0ZfZW04dlZfU2syVVl4eTk2SVlQUkxJVVhYOEZHdlp4MTZF?oc=5"
+          "name": "Metronieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX2pXSFBDSXA5ek9ObE9hNjZsdS1uc2NNQTE1WXQyNDVzUE5wT29DdzN2cklfSVhKcXR0N3prRWdjVlMtTWZzTHdnRHgwbUh1bUUxQWNwRVRHZ1Qwd2E3Q3JXaklSeUNmcDFZbHpPcDlYZGRpdHRoeEtnMndyMlhrd0FUaHhNR3hIWXRKZmdRVkplXzZmcXg0NjU0WkNLSkZEanBPQ2NNbjFLM0gzT3FYVGVDaEhCZU80SmZ1NngtRG4xc3JVeVE?oc=5"
         }
       ],
-      "query": "Pulmonale hypertensie"
+      "query": "vitamine D-tekort"
     },
     {
-      "id": "8ca9bb988989",
-      "title": "Cereno Scientific krijgt goedkeuring van Argentinië voor fase 2b-onderzoek naar pulmonale hypertensie - MarketScreener Nederland",
-      "published": "2026-12-03T07:08:36+00:00",
-      "summary": "Cereno Scientific krijgt goedkeuring van Argentinië voor fase 2b-onderzoek naar pulmonale hypertensie&nbsp;&nbsp;MarketScreener Nederland",
+      "id": "badbcb3c59c4",
+      "title": "Thomas Karst beleefde zware winter na overlijden vader René Karst - Weekblad Party",
+      "published": "2026-12-03T19:31:56+00:00",
+      "summary": "Thomas Karst beleefde zware winter na overlijden vader René Karst&nbsp;&nbsp;Weekblad Party",
       "sources": [
         {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5"
+          "name": "Weekblad Party",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtPUXkxX3R3MVMyeGc0OFpDMmxLOWIxZXdJdmp3dU42Y1A2azhZSTdXQmhoci01V0ZnN01RV2pZZldwVFFpZkV3RFdTOWw5ZVRmSUF2Tmh4c2dUNU0wb1BCQnphSEhJeC1VVkp4Rmx1MEVEWV96Q2VwSmJINXpRRlNnSVZXMUZKZVYxUXRYcHU0ckVsNFE?oc=5"
         }
       ],
-      "query": "Pulmonale hypertensie"
+      "query": "vitamine D-tekort"
     },
     {
-      "id": "b8d7e6877ee9",
-      "title": "Associate Professor Nguyen Lan Hieu deelde zijn gedachten over het toewijzen van KPI's aan artsen. - Vietnam.vn",
-      "published": "2026-12-02T23:53:15+00:00",
-      "summary": "Associate Professor Nguyen Lan Hieu deelde zijn gedachten over het toewijzen van KPI's aan artsen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4e9ac4f6a7ad",
+      "title": "Uit coma - Medisch Contact",
+      "published": "2026-12-01T08:37:32+00:00",
+      "summary": "Uit coma&nbsp;&nbsp;Medisch Contact",
+      "sources": [
+        {
+          "name": "Medisch Contact",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KM21KOW5YUHBQNTRLLWkzcEk2eldrU1dTMFBHWWNwbHNPTE14dHU3ZnRtUkREMC10UmFJLU9QMGpQTm16Mk5maWhaMmljOVAzTkJRVjZMb1ZTQkxKRFFXSWxjRmxQb3NwNVlxZ1RKcDZqOHByYzJ1Y0xwcw?oc=5"
+        }
+      ],
+      "query": "vitamine D-tekort"
+    },
+    {
+      "id": "4fdc9389cccb",
+      "title": "HPV-vaccinatie kan bijna 12.800 kankerdiagnoses voorkomen - NVDA",
+      "published": "2026-12-01T09:54:21+00:00",
+      "summary": "HPV-vaccinatie kan bijna 12.800 kankerdiagnoses voorkomen&nbsp;&nbsp;NVDA",
+      "sources": [
+        {
+          "name": "NVDA",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQam5PS3l2c1A5THhhbGxjbmlCdEtHbWRlZXJnVy01NWtFcEw4WGF3SjNvR3hSY2pIQk9OOWNXQ0NGWXlVdUxRc1VBeHJJQWY1RmhHMVA3Q0JZUjNmcVNldUVxbTJSMDRUZW1LR09VSk5GSzVhcmIxQW43VnFwTjFBRVNCdjFYSkxzRGxvVzBDMU9ESXZG?oc=5"
+        }
+      ],
+      "query": "vulvakanker"
+    },
+    {
+      "id": "e9d570191950",
+      "title": "Een jonge man in Ho Chi Minh-stad heeft een traumatisch hersenletsel opgelopen na een aanrijding met een zwerfhond. - Vietnam.vn",
+      "published": "2026-12-03T19:12:16+00:00",
+      "summary": "Een jonge man in Ho Chi Minh-stad heeft een traumatisch hersenletsel opgelopen na een aanrijding met een zwerfhond.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbmFpeW9tVEFldUZYMGRXVzdPQ1M2b2ZnNlkzcDFaM21sVWdBTGktemd1am9ZQW5LbTZ5eXhsUWJMNF9Edzg2eUxZYjlwTlBpbk5GMG1UV29mQXczLUlNTEY0TjMxWFhGLW1nZHNEd2wydHVWY2otRjRYX1l4bWJnYnNB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGpBbXo3UmxCNDBmcUlNWmhrSWJMOWl6UkhYM0dYeVMyY1pUUFJNRmRzbXJVOURGYmxUOWtMck1yRnp2Y1VoYXBOYTdMY1VpcGQ0TGFtZTFTNVFGVjRLSV85VXRoNDNublc3Y0lrVW5RNy15YnVNNzVhWXlhZU1OLXNYVlBpaUR3Ynl1bGYxbW9Fak5HaVR3ZzRPUno1YzRD?oc=5"
         }
       ],
-      "query": "Pulmonale hypertensie"
+      "query": "waterpokken"
     },
     {
-      "id": "c8d2d151e24f",
-      "title": "Plotselinge kortademigheid, cyanose, rechterhartfalen: let op een longembolie. - Vietnam.vn",
-      "published": "2026-12-02T11:48:52+00:00",
-      "summary": "Plotselinge kortademigheid, cyanose, rechterhartfalen: let op een longembolie.&nbsp;&nbsp;Vietnam.vn",
+      "id": "de1d788a80f0",
+      "title": "Waarom kun je nog steeds nierstenen ontwikkelen, zelfs als je elke dag 2-3 liter water drinkt? - Vietnam.vn",
+      "published": "2026-12-03T18:59:28+00:00",
+      "summary": "Waarom kun je nog steeds nierstenen ontwikkelen, zelfs als je elke dag 2-3 liter water drinkt?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSDFjS2FUNVNmWnIzcEhVb2VZVERYZFdoRDRGemhxeVhEa1lDR2FEVEpKMFpJZHJxQmRxcnNkZ2hpRlQ1S09lZFBibGhRWnZZU1hOY1A2ODNucnpVVEpFVXBGUG44TTJtbjlwYm8zLVBCRXRVeFdGZy1LbzVZYnJHT2FMYV9GMGJLNVhWZ3hKZk84TFRmY3RjWnVLSm9YMUVn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEEzOFRpZmNsNnk5Sjg5VjJyRXlQaUEtTFBDSWhDUTdLN05xLXl4ODViMlRXZGhfb1RZX3hFYXpNZ1l5S2otODl0Tm52VHlxdzkxcVhnSDM4LTVxc0FnYjVDaXhLTHdDVHRPR1RqaHlwdm4wUDVNQjU3SFVNNGlUbXd5NzFIeDRyT2c?oc=5"
         }
       ],
-      "query": "Pulmonale hypertensie"
-    },
-    {
-      "id": "a11c59999457",
-      "title": "Hoogdividendportefeuille houdt stand in onstuimig beursklimaat - Beleggers Belangen",
-      "published": "2026-12-01T10:30:00+00:00",
-      "summary": "Hoogdividendportefeuille houdt stand in onstuimig beursklimaat&nbsp;&nbsp;Beleggers Belangen",
-      "sources": [
-        {
-          "name": "Beleggers Belangen",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS0JaQk1hMGJjaTA5Z2l6LXhMNTZIWjJoSDQxTThIQWhab3liSUhlaDRNcXBwWGptbGtYYVRBV2tZdU9oNDNUVU9yYWJIbThqLWdVb01KemFSUTBiY1dIMHpYdW01dUJlMXg1c05qYmE2Qm45RWVVM3d2QjYzMEdxOFFuaEg1dDVvOWRSRXFwSmxNeUFxcVJWTU1xVWFQQm9HWlFTUTF0RTNKQnBCTWhn?oc=5"
-        }
-      ],
-      "query": "Pulmonale hypertensie"
-    },
-    {
-      "id": "2124e0ab6a49",
-      "title": "Qureight kiest CoreWeave voor basismodel voor 3D-beeldvorming van de borstkas - Unite.AI",
-      "published": "2026-12-01T10:15:05+00:00",
-      "summary": "Qureight kiest CoreWeave voor basismodel voor 3D-beeldvorming van de borstkas&nbsp;&nbsp;Unite.AI",
-      "sources": [
-        {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHpYOVRiOWpzWHR2YnpCVzNwN0VydFluT2FuMUpneE1UdExhcTYtSWpncDNKOXNtVFBvbU1reUxUbm9DcV9aa3Z2eGdDRktvMjdTVHMxUHR4NmpYMUdNNlFDY29uSlZDbXpQV0tBbXZEZThsNnJsTG1GUUp2aFBPVHNOb3RpVHBwa3lGM3QtcWVNa0k?oc=5"
-        }
-      ],
-      "query": "Pulmonale hypertensie"
-    },
-    {
-      "id": "ff97f23167df",
-      "title": "De bejaarde moeder hoopt geld te ontvangen voor medische behandeling, om de last voor haar kinderen te verlichten. - Vietnam.vn",
-      "published": "2026-12-04T03:17:37+00:00",
-      "summary": "De bejaarde moeder hoopt geld te ontvangen voor medische behandeling, om de last voor haar kinderen te verlichten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR0d2blpoVVdSRFVnQlFHUFZNa2RMLW9IWE5abTVpY1IySzFURlZkei1zalk5dDVXS2hsa3NPMHNVaUlUMFpGREdiX3BVbWNOcy0xSHVocjRPVHp1ekNBbE1oYVdpUVBpVW5Na3hHQ2MtWU9uejUydWh5TmozWUtTXw?oc=5"
-        }
-      ],
-      "query": "Reumatoïde artritis"
-    },
-    {
-      "id": "c194fbaa856e",
-      "title": "Rusland versnelt de lokalisatie van essentiële medische en farmaceutische technologieën. - Vietnam.vn",
-      "published": "2026-12-03T05:52:07+00:00",
-      "summary": "Rusland versnelt de lokalisatie van essentiële medische en farmaceutische technologieën.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb21jeGNKbHEwU2JNT2VmdDB0Z1RQcjUtUGNLclFqSjJURVB6eVJ1V0NiNVRDVW8tcTVKQnR0dEs0QmZnYmJuZmc0bXBsUXdKYWtYby03WjFBa3hxV2IxM0NrYVB2TnV1Wmt0TDNYel9KVmdLRTRXRGYtOUNFN0w5RVJ4NGVRSUl0Y0FSQ0xPSnhTQQ?oc=5"
-        }
-      ],
-      "query": "Reumatoïde artritis"
-    },
-    {
-      "id": "0e0f8e30d4bd",
-      "title": "Het eten van spinazie drie keer per dag gedurende een week leverde verrassende resultaten op voor de 52-jarige man. - Vietnam.vn",
-      "published": "2026-12-02T18:33:32+00:00",
-      "summary": "Het eten van spinazie drie keer per dag gedurende een week leverde verrassende resultaten op voor de 52-jarige man.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1Z5Sm12a2hZejZ3OGhiYndIeV9GU1hEMGZncjVVUzNhenR4UzRRal9LblpyVTdNWE5GQi1mRV9ybzB0VWs3OGkyTW5zYjhTcTdLd1dSTnlFdG51eHRza2tPYTdYbWU3RjZpdEhjWjZrVm1XZWhqUE94RzdHUm9kLXdWRkYtZC1OTzZHclhvX2MwdDh6bEdaU01WbVlkR0hPbDZXUWpfekg4Zw?oc=5"
-        }
-      ],
-      "query": "Reumatoïde artritis"
-    },
-    {
-      "id": "516c97c678b8",
-      "title": "Het vaststellen van nationale technische normen voor verse rijstnoedels en pho-noedels. - Vietnam.vn",
-      "published": "2026-12-01T03:08:41+00:00",
-      "summary": "Het vaststellen van nationale technische normen voor verse rijstnoedels en pho-noedels.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUDdmY05DNWI2NDktUzhlQ0p1ZUVXNWwwUS1kUGVJMDYwYVg1TkNsZmlZY3d4U2k5TzRyOFVpbTJLTFVMLUpVcUo0cUlHUnhzZzV0Y1ZHcHhSNXpIRkFYb05XU2dHRDdxMGtmRXhyRDVLTUJZUkY2MkFuNmlmVFFCckNhaW85cTdNZjNF?oc=5"
-        }
-      ],
-      "query": "Staphylococcus aureus"
-    },
-    {
-      "id": "c1869d3164b2",
-      "title": "Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "Een vrouw met hoofd- en aangezichtspijn&nbsp;&nbsp;Nederlands Tijdschrift voor Geneeskunde",
-      "sources": [
-        {
-          "name": "Nederlands Tijdschrift voor Geneeskunde",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5"
-        }
-      ],
-      "query": "aangezichtspijn"
-    },
-    {
-      "id": "ed511b67d8ed",
-      "title": "Twee opeenvolgende ernstige gevallen van tetanus: een waarschuwing voor de risico's van kleine verwondingen. - Vietnam.vn",
-      "published": "2026-12-04T04:11:53+00:00",
-      "summary": "Twee opeenvolgende ernstige gevallen van tetanus: een waarschuwing voor de risico's van kleine verwondingen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2lkRG9YTDVOb29jTFFKMElPZjk5aEdQTU82WUhKV1BKZzN0NXF5WkV5cWgyWURYVzBZaVQ2VFpFa1pHbUwxNDF4WHM4QXc3NHBzZE1XV1VsaEEyMldwYUdDaWIxMm1FSnppZ0hrUFlFSC1xWnJBRV9fOGptSVFuYXNQcUxzcVNEM2E2QVdfd29rUWJLTGs4c3FGWQ?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
+      "query": "waterpokken"
     },
     {
       "id": "75e1b2d9d4fb",
@@ -233,7 +155,20 @@
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5"
         }
       ],
-      "query": "ademhalingsfalen"
+      "query": "waterpokken"
+    },
+    {
+      "id": "584b547cc453",
+      "title": "Lao Cai: Preventieve vaccinatie ter voorkoming van ziekte-uitbraken. - Vietnam.vn",
+      "published": "2026-12-02T17:19:30+00:00",
+      "summary": "Lao Cai: Preventieve vaccinatie ter voorkoming van ziekte-uitbraken.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzlxcVdoczJTZEF6MmMzSG5EQTdXc0N5RVdsajBsU0p5U2M3UUh3Y0lnbHp5T1hhVkhlSUI2YnNKZW13QS1YekVkQ1VHdEhkQy16N0hvVURxX3pnQkk1cHNVT1BjZXhQdW5UenBLbzlCWXAwZHdaS2tWX2VUSTdLVlJPMA?oc=5"
+        }
+      ],
+      "query": "waterpokken"
     },
     {
       "id": "1767d4bfc57c",
@@ -246,33 +181,7 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5"
         }
       ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "b8f462b3638f",
-      "title": "Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte. - Vietnam.vn",
-      "published": "2026-12-01T17:58:16+00:00",
-      "summary": "Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "d86e6a33fa51",
-      "title": "Influenza A en B in de winter en lente: waarschuwingssignalen die onmiddellijke medische aandacht vereisen om gevaarlijke complicaties te voorkomen. - Vietnam.vn",
-      "published": "2026-11-30T14:47:40+00:00",
-      "summary": "Influenza A en B in de winter en lente: waarschuwingssignalen die onmiddellijke medische aandacht vereisen om gevaarlijke complicaties te voorkomen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYjg1Y25hWUVBUGdrZ3MzT3BzY0YxRFdMUGI5M1dBTDlnWk4xYmxGbE4yUzRkcTlJSlV4bnJOdzVxRDBtRXJxNzVIamtoRHd1Ym8zSGNpRmJJSVVjaEVjSzlnYXRFMlRvOHFneW56UGNDYl9QUG16R25OcDdKeU9UMzI5NEhGQ0Zlc0VrWTZuanFDQzltS1hnVURwbUk5V0dCUDZxc2hmQWd1OVdtR1lwNmpRMnpHQWpVZHQw?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
+      "query": "waterpokken"
     },
     {
       "id": "e739a5e35e9f",
@@ -285,20 +194,7 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5"
         }
       ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "b003f069db2b",
-      "title": "Het redden van pasgeborenen met longbloedingen en hypoxie-geïnduceerde encefalopathie na de geboorte. - Vietnam.vn",
-      "published": "2026-11-30T12:10:42+00:00",
-      "summary": "Het redden van pasgeborenen met longbloedingen en hypoxie-geïnduceerde encefalopathie na de geboorte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFVveFpPU2I4OGNDU0RsQjhkend3SUV5RmM4SFIwdGxxRk1mNmZycUc5WGZOb1RmS0ljSDkwNGU2QUs1RnBUZGsxanBPZHVRZGFyVVMyX090VXc0WmNXOEtjQUllQzMyQkJNcWZBaE5xSmYyWlg3cnluUUtoc2ktTVdGQ1lPSjdfVnplcEtTNi1FQQ?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
+      "query": "waterpokken"
     },
     {
       "id": "31736433c0fc",
@@ -311,20 +207,215 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5"
         }
       ],
-      "query": "ademhalingsfalen"
+      "query": "waterpokken"
     },
     {
-      "id": "bebbbb11d25a",
-      "title": "Een maandlange strijd om het leven te redden van een jongen met denguekoorts. - Vietnam.vn",
-      "published": "2026-11-29T15:36:29+00:00",
-      "summary": "Een maandlange strijd om het leven te redden van een jongen met denguekoorts.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3ccbea71c844",
+      "title": "“Sommige lijven zijn moeilijk bewoonbaar”: kunstenaar Paul Van Hees (72) overleden - Nieuwsblad",
+      "published": "2026-12-02T18:17:00+00:00",
+      "summary": "“Sommige lijven zijn moeilijk bewoonbaar”: kunstenaar Paul Van Hees (72) overleden&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZGd2VjZfSU8yc3lTV3YwblhwbW5YLVpXQjRaZDFVVE5fYXIzZnB5N3NQQThkMm02STI0LUtVY00yd1RySnlFVG9FRnpQak5uV04ySW5QV29RcFgyeXJPYXgtcUJna1BvdF9icnBtMDlCdU9kS3p4el9xTDN2UHNQbnV5UGp5TExFelNnS25nZEYyMWtDZjJTZnlYMEtRQWsyRmxhOTZOc1E1MnhSSlRmVmNWN2xRTlo5LWhnZ05uVG04SXpZVTFnNnBnVnk1Tl9kT2tKRFlJeUV1dm9QNlAxT1JxaWk?oc=5"
+        }
+      ],
+      "query": "zenuwpijn"
+    },
+    {
+      "id": "287210688db6",
+      "title": "Julie (37) zoekt na jaren van pijn oplossing voor haar MS-klachten: “Ik wil weer meer mama zijn” - Nieuwsblad",
+      "published": "2026-12-01T12:32:00+00:00",
+      "summary": "Julie (37) zoekt na jaren van pijn oplossing voor haar MS-klachten: “Ik wil weer meer mama zijn”&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTWFuME5COU9adkJ1WktfdDNZUmRtM3VLOGN3UVd3Ym12TFZHT1E3MHF0a3Fjdl9WSmRDS0RWU3VadzBUdXAwWVdMMDl2WE9xbDNqRWozMi1Hc1J1QndGdnF2QS1BOG13cm9HT0NCcnBwenpubzdRWWt5czlFYWVfSzF3NkI4c1oxV3VPVXBVdG84V2F0cm9UaTJXMnVuM3ZueHdmZHhlbU1naVAzT0N2ZEN0ZUtpSFFueGlMVnhfaURxakRmOUM0aDJ2Rlk5M2FPWUJ2UEdEay1CY1pCcHAwVTJkV3pENGVtMzdWU2ZodFNZazdEQlRJQTVtb1dBRW41NTRqdg?oc=5"
+        }
+      ],
+      "query": "zenuwpijn"
+    },
+    {
+      "id": "08b5aad68d10",
+      "title": "Jolanda vraagt u hulp voor medische behandelingen - Steunactie",
+      "published": "2026-12-04T19:57:12+00:00",
+      "summary": "Jolanda vraagt u hulp voor medische behandelingen&nbsp;&nbsp;Steunactie",
+      "sources": [
+        {
+          "name": "Steunactie",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTZ6MVJpYS03cXdmc29CNW1wSmJ6dnROTkVHN2NGLTBFS3YyQVpzLTUwYldGMnR1cUo3ZDdnakswMnpBRkNsQlJRRG1WSUM5R0dfcWFmRFJCVTJxMjE0VktJaE9VUkZodXVIUGZMTGVlZTJsVTlLdXRGeTdhbTJNOURkSzRhTHpkY1k4Wg?oc=5"
+        }
+      ],
+      "query": "ziekte van Kahler"
+    },
+    {
+      "id": "566266e00f98",
+      "title": "’Ik zie nieuw driesterren-restaurant in Nederland komen’ voorspelt oud-hoofdinspecteur Michelin - De Telegraaf",
+      "published": "2026-12-02T12:18:50+00:00",
+      "summary": "’Ik zie nieuw driesterren-restaurant in Nederland komen’ voorspelt oud-hoofdinspecteur Michelin&nbsp;&nbsp;De Telegraaf",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUnljeTZ3RU5PdnkxQVJIaVRjd2ZQRGJYSER5OE9Wb2xjWjNYZ2ttWXpDOFp6WVJmMEM3ZUFfNmVLdm9fdkdiNmRQYlQ5TzRHU0JFRUl2ZHVQcFdBZDdMUFFPOU96elhsZzZvQnBxb2w0TnR0VXFDTk5BbmI3NmM1Rk5tSjI0NV8wd1BRZTNTNUlxb3JRMU5TQnNFTTM1UHB2ZHVkN04zcDdoSXpna0RENVZRTmYyRWxkUTZJNGNIZFczSk1GQVN0UEtOTUlDTVloSVhlTXJfX0JVZUJPaTA1M0N4UFhFN3dv?oc=5"
+        }
+      ],
+      "query": "ziekte van Kahler"
+    },
+    {
+      "id": "4d80df6b098d",
+      "title": "Mathias Sercu wil film maken, geïnspireerd door overleden zoon Tore: “Dit zal me voor de rest van mijn dagen bezighouden” - Nieuwsblad",
+      "published": "2026-12-01T17:20:40+00:00",
+      "summary": "Mathias Sercu wil film maken, geïnspireerd door overleden zoon Tore: “Dit zal me voor de rest van mijn dagen bezighouden”&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbHE2WEhPOXlFUFhKRF9VcjFxWTJlaHBYZlVCdVBncUF0RVdldnFaYkJvQm5idGF1T2k2Y0p5bG5qUU5zSmRhekxnX2dfWGk2dGdOLXppXzdBeTNaclBxbHppc0VJVzhIbndBOF9fY05FQzNBb3FNS1FpWWZwd3BmeldSTlROWXlKbFk2V3BNWUVaX2h2dHdtejJvSzB2R19pVGZPNF9fZTM0ZjRrVktWeWlTa3FoN3M4VmZCOC0xWnNHR29jWFd1QXhCMmRadlU3Tk1lWnJHZHlTSEg3RGZSSVpfQXpVcUVFdExJMGdmb2ZDVmdpZ3BaM0lCbnFPZkJrM0YzcEtOTlYwS2Jkanpudg?oc=5"
+        }
+      ],
+      "query": "ziekte van Kahler"
+    },
+    {
+      "id": "5d45bda57015",
+      "title": "Bouke Pitstra 1949-2026. ’Er zijn twee goede lopers met dezelfde voornaam. En volgens mij zijn die naar hem vernoemd’ - Noordhollands Dagblad",
+      "published": "2026-11-30T11:01:00+00:00",
+      "summary": "Bouke Pitstra 1949-2026. ’Er zijn twee goede lopers met dezelfde voornaam. En volgens mij zijn die naar hem vernoemd’&nbsp;&nbsp;Noordhollands Dagblad",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOU9LM0JjU3ZDNDJKbEVTYlY4ZWhpODZ3aU4tUm4ydU00S253Ry1PWUQtdUhad1U4WEdPQWhEa2ZyN0dmUmwxWW9NVnR3OHJ3WkVZTmdBZW1sVkhONmNhZlVFdjBDWWdlWXM3dlUtQ1JtRjB4WHRzSHNFaDRVRlBzb3Z1Y2h4N3pRWi1xZ2dYaHdsVS13ZFlZMUtmcDFOU0V0dDRMUllWRGtYZzhjZV9ham9ydk0wbjJFS1lVa193Rk9YSFJwYTlBTGxBX0YtTVBWVnNNaHRUZXFEVkdqRkRtRU5odlRMNUYtRWg4SXlKUUdZUGktczZoVmF1VV8weF8tTHBJRk9jLVRUQThIU3F5WkcxNGhYdw?oc=5"
+        }
+      ],
+      "query": "ziekte van Kahler"
+    },
+    {
+      "id": "447e58580a7d",
+      "title": "Karen Damen: “Dan voel ik me vaak schuldig” - Showbizzsite",
+      "published": "2026-12-05T21:25:51+00:00",
+      "summary": "Karen Damen: “Dan voel ik me vaak schuldig”&nbsp;&nbsp;Showbizzsite",
+      "sources": [
+        {
+          "name": "Showbizzsite",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd1lsUzVxZkVhQWNPRmtiNWExaEE0NzczUFQwQ3BUTjVWNWdfOEFaLWFrVXRITkJWWUxiQlhGUlVtQUE4b19fZnk1RFdKbEN1QkpNY3N1bXpOM0Q1VFh3cUdPd0otVUJjTzU3YlduUEVUM0tSOWtlRlR1LV9fRlptNXV5ZnFXR002TVc0?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "897acf049713",
+      "title": "Vincent Karremans lacht Jetten uit met zijn eigen belofte: ‘Ja, Rob’ - pzc.nl",
+      "published": "2026-12-05T20:00:00+00:00",
+      "summary": "Vincent Karremans lacht Jetten uit met zijn eigen belofte: ‘Ja, Rob’&nbsp;&nbsp;pzc.nl",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0hfYzh0QTFHcEx1RnNCVkJnaFRHMTVPRE1ldVVUWnU0UXc0Z2xXM09uWjFBT3lKeEJnUmdNY0lmeDRHQXZDdktrakQ5SmZxMVEzZ1Bsb0NTUko4VmJPUlp4VU1xNE1TVzN4TGZCQTRCZGxmeHlScmtLa2hYRHhETlk2MkJWU2dZYl9xV1hpR2l3ZUtJaktQYnhaM2JTTHc0Nzgxbw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "a40584a7ff68",
+      "title": "Vincent Karremans lacht Jetten uit met zijn eigen belofte: ‘Ja, Rob’ - BN DeStem",
+      "published": "2026-12-05T20:00:00+00:00",
+      "summary": "Vincent Karremans lacht Jetten uit met zijn eigen belofte: ‘Ja, Rob’&nbsp;&nbsp;BN DeStem",
+      "sources": [
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTBIMFMxT2ppbG5kanBaZHVqZmloU0JYSHR2WFgwQkx5S2pSc0U0dDRNVEgxMzZrcnNEMjBhbkJ1MnR6bDhnOTdkYThEOHcyRU1FN0g5Yy13LVdpU2NDMnkyRnRUcVlJdk9GUWJoVG5uSUFtMEZvUVdxVDR5RWl6ckNfOFF0UVN4MXlTRE5Ra0xSUlVlMVRFczNKM0FHX2dsT3ZIOGs2VlR0T3c?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "f055cfc6332b",
+      "title": "Wie Mona Keijzers nieuwe partij wil snappen, moet weten wat er gebeurde in haar jeugd én in september 2021 - de Stentor",
+      "published": "2026-12-05T10:30:00+00:00",
+      "summary": "Wie Mona Keijzers nieuwe partij wil snappen, moet weten wat er gebeurde in haar jeugd én in september 2021&nbsp;&nbsp;de Stentor",
+      "sources": [
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUXo0Q2g3U1dLWHZVUVE3OS1pbm02VFEwWjl2c0tLVW14c0w1VzBaaThKaVN4WlAxNmxiWjRoOEktNUs5RWY4dXM5MFFNN2lpa3Q2clhzampGb2F2TmYxQVdLN1p2TTdUb1plN191ZTNuN0Y0Y05fOGZ6TkMycFZvNXE4Z2hiVW9tXzNVR1dISi1aY1AydW9zTlVIRVhtYWVablVwcVNXSHM3WXZDTmpDaUhfcjNWLW5FVGRCMHZ2VGh0c0xG?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "b188c1ed6104",
+      "title": "Na meer dan 3000 hersenscans: Onderzoekers doen een opzienbarende ontdekking over de oorzaak van ADHD en autisme - wibnet.nl",
+      "published": "2026-12-05T08:00:13+00:00",
+      "summary": "Na meer dan 3000 hersenscans: Onderzoekers doen een opzienbarende ontdekking over de oorzaak van ADHD en autisme&nbsp;&nbsp;wibnet.nl",
+      "sources": [
+        {
+          "name": "wibnet.nl",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTVyTTQtb055M2pZNG9FbElmd3hkVXFkUXhBU2RaeW9GMkdpV0hTZUhrNFY3UlU1SkNpMC1XbFY2ZDgwZWZrc1NoQnNSZ24zak1Za0pEczh6ZGZQTzZSN0VBcjRmNlc2Uy1BdkNNb0xoa3JuNkVWWEpPM0Z4TGlRcFlLS0xyZUpNMkxmcnQxaUJqQ1NBZXBKY2s5bV8ydml4SU9KZllpMXNtbUJVYjJMSWhpSnA2Ym1hRWVnUlJnVjZGUEcxWFBidzBqSWNvOFk?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "37064d80f17a",
+      "title": "Noah Mavuela: “Dan kan iemand me nog redden” - Showbizzsite",
+      "published": "2026-12-04T13:22:57+00:00",
+      "summary": "Noah Mavuela: “Dan kan iemand me nog redden”&nbsp;&nbsp;Showbizzsite",
+      "sources": [
+        {
+          "name": "Showbizzsite",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWNwWGVhcnpLb29IWVlnWFhNdmh2TldvbHRpT0pJOUFfejR3RENQN19fczFScFpsM2dXdDJmSWx6VnlObFdvODNxWmxfMHdmdFduSE9pQWR5cF9KYlZsaG5yVkFnYkY5dU9MczRmYkpzTmxqZjdOUUVua3JpQjNWVVk1OXFBS0Z0RzlmSg?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "6ad58b1493bb",
+      "title": "Studenten brengen kennis over ADHD dichter bij jongeren. - Vietnam.vn",
+      "published": "2026-12-04T11:31:47+00:00",
+      "summary": "Studenten brengen kennis over ADHD dichter bij jongeren.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWpvM2ZadXpfeGdqc0N4anB4d0ZxZ1IzbS1sZnk5eURyVUd1X0VCci1xSVV4c2FlQW1JUURlak1zeU9reW1aN3JFY1piZUFBczdHSzk0RmphUnZ6QlhzM09ORGk0ZzV6alVFM1oxSTdUUmdVUlBtRXp0MVJpaE4yby0wMjItUmJEbGlyYQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3BTUFdNN0FtUE1SdFl1QV9ScUUtQlMxNElnTXVqWEE1VzFGNHRyYlAwc0RfUm5JdXcxWlFaZlZQSUUtcDBkY0hDWmxrWGxiX1dDLU5iWkVGMkdoRTRXR0F6aFEyeHZzc1ZaWTMxZHRkYzd1YWVHRlljU0RhRUkwUA?oc=5"
         }
       ],
-      "query": "ademhalingsfalen"
+      "query": "ADHD"
+    },
+    {
+      "id": "086a8bf091d0",
+      "title": "Mona Keijzer lanceert maandag haar nieuwe partij, déze mensen zitten in de Monasfeer - De Gelderlander",
+      "published": "2026-12-03T17:30:00+00:00",
+      "summary": "Mona Keijzer lanceert maandag haar nieuwe partij, déze mensen zitten in de Monasfeer&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOekZ1bzdXb1pTT2FjVTNPSlhLUzZZcU02VzZCMGYtRTQ5X2h3UTBYTUladzMyaURLS3pQekxwNjF5NElscG5laU1kQTVQRUo4MVA1bG5hcVVjZEZjVW56bXI5eHVjcHVkeEd4Zzl1RENHbW1BY0V1UFhDVGQ1RkYyZkhqMjk3ek5Zb1dWN3N2eWI3bEc0aUJBMFZQalQydXRfQVREMjVmNjg?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "46e35659645d",
+      "title": "Julie Van den Steen ergert zich aan mensen die haar onderbreken: \"Ik kan daar echt woest van worden\" (video) - ZITA – Nieuws",
+      "published": "2026-12-03T14:58:57+00:00",
+      "summary": "Julie Van den Steen ergert zich aan mensen die haar onderbreken: \"Ik kan daar echt woest van worden\" (video)&nbsp;&nbsp;ZITA – Nieuws",
+      "sources": [
+        {
+          "name": "ZITA – Nieuws",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUWI5WkFPYlJnWk4xSm8tMzRYbFNxX3FxeEd1NE0yX19ULUh0ZHZGMXVPSWN3WE5mRU1ubnlTdnFyaVRYTmxLQmQwME03TEpQN0NaSlRjanF1N1lsZEUzNTZ2ckdwdDJVZS15RW5yZUpuaDJnVldzcHFEYlo2UVVPejdTZkFjdGZKbHNRRjRGREdDRlRTVE5BOEZSMHg1blE0d3BMUGExX3ZCRU1CTWpidVFUa28ycWIyZnAwcmI0Z1M0WlVEM3lnZlRIaTRCS1owRnh3b25CUkJaNWZD?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "bb5788806db8",
+      "title": "Kan een ADHD-medicijn helpen bij crackverslaving?: \"We hebben meerdere voorstellen gedaan\" - FunX",
+      "published": "2026-12-03T14:48:41+00:00",
+      "summary": "Kan een ADHD-medicijn helpen bij crackverslaving?: \"We hebben meerdere voorstellen gedaan\"&nbsp;&nbsp;FunX",
+      "sources": [
+        {
+          "name": "FunX",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnJNRjgwX21GZGNtaExjN1I2ZzZZd2dtbF9nMTE5dnRZT0JYb2xNSE5SRWpONld1aFVFcTdPUW9raDJaWW5RUk9nS3ZkandvRW5mVXRITE5jVFRhWlBRYnFfcmhsMFlvOUZmR1M0VzdZbnA0UEM3dzhCQTB5cTNFT0ZPUExITWljRWZKVlVXdUlMZHpPc2tRcTMtdnRLNmRBdXJEM1ZrSXJkb0VKbXBzWW5lb1hzR0NteklFTUM1OU1ZdmJkdlJLYmljWHJIX0V3bXB4UHJFZHZ6NVBOaFNmS3MxZHc5NFQ1?oc=5"
+        }
+      ],
+      "query": "ADHD"
     }
   ]
 }

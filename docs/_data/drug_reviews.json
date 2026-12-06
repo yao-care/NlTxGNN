@@ -26315,24 +26315,53 @@
    "file": "benzydamine.md",
    "action": "correct",
    "claim": "Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigtablet voor lokaal gebruik in de mond- en keelholte, wat niet vanzelfsprekend geschikt is voor een prostaatindicatie.",
-   "replacement": "Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd voor lokaal gebruik (crème; de registratie als zuigtablet komt niet voor in de actuele Geneesmiddeleninformatiebank), wat niet vanzelfsprekend geschikt is voor een prostaatindicatie.",
-   "note": "Gecorrigeerd: de vermelding over de farmaceutische vorm was gebaseerd op een oudere, onvolledige versie van de gegevens en klopt niet volgens de actuele registratiegegevens van het CBG (metadata.csv, 2026-11-24); de farmaceutische vorm per registratie staat in de vergunningstabel bij de marktinformatie.",
-   "finding": "2026-11-24 第二輪：另寫的寬偵測（正文單數／全稱／註銷／劑型說法）全量掃出、正文句（依 10-31 前舊證據包 1～5 張寫的單數／全稱／註銷／劑型說法），對照證據包（Release data-20261123-162625）與快照事實層：2 張：RVG 06636 crème 有效、RVG 117651 zuigtabletten Niet geregistreerd；「登記為 zuigtablet」不成立，待辦內容不動；更正文字不寫死張數，指向概覽表與程式表",
+   "replacement": "Beoordeling van de toedieningsroute: de registraties van benzydamine in deze gegevens betreffen lokaal gebruik (crème en zuigtabletten; de actuele status per registratie staat in het snelle overzicht en in de vergunningstabel bij de marktinformatie), wat niet vanzelfsprekend geschikt is voor een prostaatindicatie.",
+   "note": "Gecorrigeerd: de vermelding over de farmaceutische vorm en registratiestatus was gebaseerd op een oudere versie van de gegevens. Volgens de actuele registratiegegevens van het CBG (metadata.csv, 2026-12-06) komt geen van beide registraties (crème, zuigtabletten) nog voor; de status per registratie staat in het snelle overzicht en in de vergunningstabel bij de marktinformatie.",
+   "finding": "2026-11-24 第二輪：另寫的寬偵測（正文單數／全稱／註銷／劑型說法）全量掃出、正文句（依 10-31 前舊證據包 1～5 張寫的單數／全稱／註銷／劑型說法），對照證據包（Release data-20261123-162625）與快照事實層：2 張：RVG 06636 crème 有效、RVG 117651 zuigtabletten Niet geregistreerd；「登記為 zuigtablet」不成立，待辦內容不動；更正文字不寫死張數，指向概覽表與程式表；2026-12-06 同 id 重發：11-30 排程起 RVG 06636 crème 也不在 CBG metadata.csv（12-06 下載 19,565 筆，依成分 benzydamine 0 筆），更正文字不再寫死「以乳膏登記」",
    "sources": [
     {
      "title": "CBG-MEB – Geneesmiddeleninformatiebank (metadata)",
      "url": "https://www.geneesmiddeleninformatiebank.nl/metadata.csv",
-     "accessed": "2026-11-24"
+     "accessed": "2026-12-06"
     },
     {
      "title": "Geneesmiddeleninformatiebank",
      "url": "https://www.geneesmiddeleninformatiebank.nl/",
-     "accessed": "2026-11-24"
+     "accessed": "2026-12-06"
     }
    ],
-   "checked": "2026-11-24",
-   "summary": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de toedieningsroute: benzydamine is hier ger”",
-   "method": "2026-11-24 第二輪人工查核（待查清單的正文許可證句逐句對照證據包與快照事實層；用戶 2026-11-24 決定）"
+   "checked": "2026-12-06",
+   "summary": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de toedieningsroute: de registraties van benzydamine in deze gegeve”",
+   "method": "2026-11-24 第二輪人工查核（待查清單的正文許可證句逐句對照證據包與快照事實層；用戶 2026-11-24 決定）",
+   "history": [
+    {
+     "id": "nl-lic-20261124b-benzydamine-2",
+     "drug": "benzydamine",
+     "file": "benzydamine.md",
+     "action": "correct",
+     "claim": "Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigtablet voor lokaal gebruik in de mond- en keelholte, wat niet vanzelfsprekend geschikt is voor een prostaatindicatie.",
+     "replacement": "Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd voor lokaal gebruik (crème; de registratie als zuigtablet komt niet voor in de actuele Geneesmiddeleninformatiebank), wat niet vanzelfsprekend geschikt is voor een prostaatindicatie.",
+     "note": "Gecorrigeerd: de vermelding over de farmaceutische vorm was gebaseerd op een oudere, onvolledige versie van de gegevens en klopt niet volgens de actuele registratiegegevens van het CBG (metadata.csv, 2026-11-24); de farmaceutische vorm per registratie staat in de vergunningstabel bij de marktinformatie.",
+     "finding": "2026-11-24 第二輪：另寫的寬偵測（正文單數／全稱／註銷／劑型說法）全量掃出、正文句（依 10-31 前舊證據包 1～5 張寫的單數／全稱／註銷／劑型說法），對照證據包（Release data-20261123-162625）與快照事實層：2 張：RVG 06636 crème 有效、RVG 117651 zuigtabletten Niet geregistreerd；「登記為 zuigtablet」不成立，待辦內容不動；更正文字不寫死張數，指向概覽表與程式表",
+     "sources": [
+      {
+       "title": "CBG-MEB – Geneesmiddeleninformatiebank (metadata)",
+       "url": "https://www.geneesmiddeleninformatiebank.nl/metadata.csv",
+       "accessed": "2026-11-24"
+      },
+      {
+       "title": "Geneesmiddeleninformatiebank",
+       "url": "https://www.geneesmiddeleninformatiebank.nl/",
+       "accessed": "2026-11-24"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de toedieningsroute: benzydamine is hier ger”",
+     "method": "2026-11-24 第二輪人工查核（待查清單的正文許可證句逐句對照證據包與快照事實層；用戶 2026-11-24 決定）",
+     "retired": "2026-12-06",
+     "reason": "更正文字寫「在荷蘭以乳膏登記」，2026-11-30 起乳膏 RVG 06636 也不在 CBG 現行清單；改成不寫死狀態"
+    }
+   ]
   },
   {
    "id": "nl-lic-20261124b-allopurinol-1",

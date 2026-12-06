@@ -260,6 +260,12 @@
  },
  "recent_reviews": [
   {
+   "t": "Benzydamine",
+   "u": "/drugs/benzydamine/",
+   "s": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de…",
+   "d": "2026-12-06"
+  },
+  {
    "t": "Bendamustine",
    "u": "/drugs/bendamustine/",
    "s": "Resultaat herbeoordeling Hodgkin-lymfoom",
@@ -396,15 +402,15 @@
    "u": "/drugs/palonosetron/",
    "s": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning geannuleerd.”",
    "d": "2026-11-24"
-  },
-  {
-   "t": "Olodaterol",
-   "u": "/drugs/olodaterol/",
-   "s": "“Alle drie de vergunningen hebben de status \"geldig\".” → “Aantallen en de status per registratie staan in het…",
-   "d": "2026-11-24"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Benzydamine",
+   "u": "/drugs/benzydamine/",
+   "s": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de…",
+   "d": "2026-12-06"
+  },
   {
    "t": "Vinblastine",
    "u": "/drugs/vinblastine/",
@@ -445,12 +451,6 @@
    "t": "Lubiprostone",
    "u": "/drugs/lubiprostone/",
    "s": "“aangezien de vergunning is doorgehaald.” → “aangezien de registratie niet voorkomt in de actuele Geneesm”",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ambroxol",
-   "u": "/drugs/ambroxol/",
-   "s": "“De enige Nederlandse vergunning is bovendien doorgehaald.” → “Bovendien komt de enige bekende Nederlandse…",
    "d": "2026-12-01"
   }
  ],

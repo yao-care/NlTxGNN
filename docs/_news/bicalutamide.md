@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (12)
+## Gerelateerd nieuws (13)
 
 ### [Alice had borstkanker: ‘Dankzij de tattoo accepteer ik mezelf weer zoals ik ben, ga ik weer naar de sauna en het zwembad’ - De Gelderlander](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3pFaFc3OWdIN01GTjNkSThlOVdPTl96N0tPcDFpNU9TWGRtSzZVVVdfSTB3bDdObERzRkZzU2ItSFhpdTVmTVhsVFdSSXBSVHdRR2pxcDZhU2VPamFoX0doT05hcFhmMGRpV2R5U3BkTkRIb2FUWmVIMnREWUtScDFCX2RHdzlPaWpDRjhCZHplVDVVNW5UOWZIVkx0QU5DQnZ3Qjd3RVRfRkc1U3NNXzJ2MTEtMTFjNUZqTGNiR0RUU2tIMTh4d1dmYkRpVEE0SVI5TllkX0VCMlctR0gzWWdqSnJKUTZ4UVZfWkVpOURxNGM?oc=5)
 
@@ -91,6 +91,16 @@ Bron: [Omroep Brabant](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2k5
 <span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
 
 Bron: [pzc.nl](https://news.google.com/rss/articles/CBMikgJBVV95cUxQbFJfUkt5TER2WGNfRTUyR0tFeTFpbXcwTWxnb1BwRGpsWVZpcUxDd21VeG0zdnV1UHlRM0JYWXNnTUg3eE0yLUc3RzNLalVXWmdtVC15TEFyb25BakVueVhfVHoyWnU5eTN5eFNlY2FVYk9XdkhnV1VYNHc5SjNjbFpEYnQ5MmdqRWlWS3NLekQ1YWl0Zm41ZTJqVXJTMkpRRzNxMTlrMGk3TUpseXo1RjQ4cGRjMlkxTDY0WVQyWHZYSXQwbXBqN3kydm8zRXFyVGNLMUVsYWczRk1yUHI4eUs4Zjl2SzVPRUFWblRkamVyNHk1QjJIOVdyTnlnRnkwV0NBTUIwSVpXZmhYSFJtNWFR?oc=5)
+
+---
+
+### [Cereno Scientific krijgt goedkeuring van Argentinië voor fase 2b-onderzoek naar pulmonale hypertensie - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hypertensie</span> <span class="news-indication-tag">Pulmonale hypertensie</span>
+
+<span class="news-basis">Verband: “Pulmonale hypertensie” → voorspelde indicatie “Pulmonale hypertensie (pulmonary hypertension)” (L5)</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5)
 
 ---
 

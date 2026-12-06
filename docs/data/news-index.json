@@ -1,7 +1,350 @@
 {
-  "generated": "2026-12-05T15:55:25.646956+00:00",
-  "count": 75,
+  "generated": "2026-12-06T00:31:48.906715+00:00",
+  "count": 78,
   "news": [
+    {
+      "id": "9ff223ce2249",
+      "title": "Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO",
+      "published": "2026-12-05T10:00:27+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e90cdc97261",
+      "title": "Suriname lanceert nationaal plan voor mentale gezondheid en suïcidepreventie",
+      "published": "2026-12-05T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Waterkant",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXNfOGpwWGxOdnlZb1JMbmtPSUdqYUhpS2JwMnhYbHpsQXJReUwzci1NV3ZaSnhvWkJwSm1jb2NVNlNOQkJKY3lMT3FDT3VOYUJhY0QySWpGQzVTWnpMZ2l2ZWhkcUlnTUN2N0VvTGRPMGgyMW54NHFfWXNQel92eU5obVZISTVkR3Q2Qm9ud19rdDRLek84YkdZeGVTUWRHNHFSbmRHb1NfWXJMNTdFUTdFMGY3ZDVidC1NQXpPT1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9085a82f4ac",
+      "title": "De Parkinson-diagnose raakte Monique (56) hard: ‘Mijn eigen vrienden begrepen me niet’",
+      "published": "2026-12-04T12:56:28+00:00",
+      "sources": [
+        {
+          "name": "Libelle",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkpCeGYyNXd1eFBMN3BhMWIzRHVSYkZRN0J2c1k3ekhRSmdLU2FIZGVQc2dncGk2NW1xYlBlWFptUjRCSXlxem5rY1oxX05lVlRfYVo5MzRjX0tPYXZoeVozd1FuLTJLbWhERGgyNnp4OXVGRFBOZlB6SGQxQW1ORlI1UjFqaFAzY1NicEIxd3N6cUlXM2w4R3oyb0lrTlE4SEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Parkinson disease",
+          "keyword": "parkinson",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "75e1b2d9d4fb",
+      "title": "Waterpokken bij volwassenen: onderschat het risico op ernstige complicaties niet.",
+      "published": "2026-12-03T17:49:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ca9bb988989",
+      "title": "Cereno Scientific krijgt goedkeuring van Argentinië voor fase 2b-onderzoek naar pulmonale hypertensie - MarketScreener Nederland",
+      "published": "2026-12-03T07:08:36+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertensie",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "Pulmonale hypertensie",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "lubiprostone",
+              "name": "Lubiprostone",
+              "url": "/drugs/lubiprostone/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1767d4bfc57c",
+      "title": "Waterpokken bij volwassenen: zelfs met weinig blaasjes kan er nog steeds ernstige ademhalingsproblemen ontstaan.",
+      "published": "2026-12-02T11:48:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1869d3164b2",
+      "title": "Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde",
+      "published": "2026-12-02T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nederlands Tijdschrift voor Geneeskunde",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "aangezichtspijn",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8f462b3638f",
+      "title": "Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte.",
+      "published": "2026-12-01T17:58:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e739a5e35e9f",
+      "title": "Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.",
+      "published": "2026-11-30T14:13:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "longontsteking",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31736433c0fc",
+      "title": "Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.",
+      "published": "2026-11-30T09:04:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "52bbc5d17136",
       "title": "Bitcoin verliest 28% door angst voor AI en quantum-bedreigingen - Blockchain Stories",
@@ -159,66 +502,6 @@
               "slug": "topotecan",
               "name": "Topotecan",
               "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9ff223ce2249",
-      "title": "Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO",
-      "published": "2026-12-05T10:00:27+00:00",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -451,25 +734,6 @@
       ]
     },
     {
-      "id": "e9085a82f4ac",
-      "title": "De Parkinson-diagnose raakte Monique (56) hard: ‘Mijn eigen vrienden begrepen me niet’",
-      "published": "2026-12-04T12:56:28+00:00",
-      "sources": [
-        {
-          "name": "Libelle",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkpCeGYyNXd1eFBMN3BhMWIzRHVSYkZRN0J2c1k3ekhRSmdLU2FIZGVQc2dncGk2NW1xYlBlWFptUjRCSXlxem5rY1oxX05lVlRfYVo5MzRjX0tPYXZoeVozd1FuLTJLbWhERGgyNnp4OXVGRFBOZlB6SGQxQW1ORlI1UjFqaFAzY1NicEIxd3N6cUlXM2w4R3oyb0lrTlE4SEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Parkinson disease",
-          "keyword": "parkinson",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "c16f5368f660",
       "title": "Vader van zieke Amanda (39) werd niet getest op erfelijke kanker: nu vreest zij ook voor haar 2 kinderen",
       "published": "2026-12-04T07:02:58+00:00",
@@ -530,31 +794,6 @@
       ]
     },
     {
-      "id": "75e1b2d9d4fb",
-      "title": "Waterpokken bij volwassenen: onderschat het risico op ernstige complicaties niet.",
-      "published": "2026-12-03T17:49:17+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "waterpokken",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "732d89e379e5",
       "title": "Een man uit Turkmenistan, die al tien jaar aan artrose leed, reisde naar Vietnam voor een operatie.",
       "published": "2026-12-03T09:16:37+00:00",
@@ -594,31 +833,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1767d4bfc57c",
-      "title": "Waterpokken bij volwassenen: zelfs met weinig blaasjes kan er nog steeds ernstige ademhalingsproblemen ontstaan.",
-      "published": "2026-12-02T11:48:52+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "waterpokken",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -777,31 +991,6 @@
       ]
     },
     {
-      "id": "b8f462b3638f",
-      "title": "Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte.",
-      "published": "2026-12-01T17:58:16+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "Obstructieve longziekte",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2414206db246",
       "title": "Er is meer dan 330 miljoen VND gedoneerd ter ondersteuning van een mannelijke student uit de provincie Nghe An die aan leukemie lijdt.",
       "published": "2026-12-01T16:04:43+00:00",
@@ -852,37 +1041,6 @@
         }
       ],
       "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "waterpokken",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e739a5e35e9f",
-      "title": "Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.",
-      "published": "2026-11-30T14:13:23+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "longontsteking",
-          "related_drugs": []
-        },
         {
           "type": "indication",
           "name": "chickenpox",
@@ -997,43 +1155,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31736433c0fc",
-      "title": "Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.",
-      "published": "2026-11-30T09:04:07+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "waterpokken",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }

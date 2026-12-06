@@ -23,6 +23,18 @@
       "count": 1
     }
   ],
+  "/drugs/amantadine/": [
+    {
+      "url": "/news/amantadine/",
+      "title": "Nieuws over Amantadine",
+      "count": 1
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
+      "count": 1
+    }
+  ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
@@ -94,12 +106,17 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
       "count": 12
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nieuws over Pulmonale hypertensie (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/bupropion/": [
@@ -312,6 +329,18 @@
       "count": 1
     }
   ],
+  "/drugs/entacapone/": [
+    {
+      "url": "/news/entacapone/",
+      "title": "Nieuws over Entacapone",
+      "count": 1
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
+      "count": 1
+    }
+  ],
   "/drugs/epinephrine/": [
     {
       "url": "/news/epinephrine/",
@@ -336,6 +365,18 @@
       "count": 2
     }
   ],
+  "/drugs/etoricoxib/": [
+    {
+      "url": "/news/etoricoxib/",
+      "title": "Nieuws over Etoricoxib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nieuws over Pulmonale hypertensie (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
@@ -358,6 +399,18 @@
       "url": "/news/chickenpox/",
       "title": "Nieuws over waterpokken (chickenpox)",
       "count": 5
+    }
+  ],
+  "/drugs/felbamate/": [
+    {
+      "url": "/news/felbamate/",
+      "title": "Nieuws over Felbamate",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
+      "count": 1
     }
   ],
   "/drugs/fentanyl/": [
@@ -467,12 +520,17 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
       "count": 15
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
+      "count": 1
     }
   ],
   "/drugs/levocarnitine/": [
@@ -523,6 +581,18 @@
       "count": 8
     }
   ],
+  "/drugs/lubiprostone/": [
+    {
+      "url": "/news/lubiprostone/",
+      "title": "Nieuws over Lubiprostone",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nieuws over Pulmonale hypertensie (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/lynestrenol/": [
     {
       "url": "/news/lynestrenol/",
@@ -532,6 +602,18 @@
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/memantine/": [
+    {
+      "url": "/news/memantine/",
+      "title": "Nieuws over Memantine",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nieuws over Pulmonale hypertensie (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -605,6 +687,18 @@
       "count": 1
     }
   ],
+  "/drugs/nitroglycerin/": [
+    {
+      "url": "/news/nitroglycerin/",
+      "title": "Nieuws over Nitroglycerin",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nieuws over Pulmonale hypertensie (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/nortriptyline/": [
     {
       "url": "/news/nortriptyline/",
@@ -619,6 +713,18 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/olmesartan/": [
+    {
+      "url": "/news/olmesartan/",
+      "title": "Nieuws over Olmesartan",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nieuws over Pulmonale hypertensie (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -687,6 +793,18 @@
       "count": 8
     }
   ],
+  "/drugs/primidone/": [
+    {
+      "url": "/news/primidone/",
+      "title": "Nieuws over Primidone",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
+      "count": 1
+    }
+  ],
   "/drugs/propofol/": [
     {
       "url": "/news/tourette-syndrome/",
@@ -732,6 +850,18 @@
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/spironolactone/": [
+    {
+      "url": "/news/spironolactone/",
+      "title": "Nieuws over Spironolactone",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nieuws over hypertensie (hypertension)",
       "count": 1
     }
   ],

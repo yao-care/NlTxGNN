@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lamotrigine. 2 voorspelde indicaties."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nieuws over Lamotrigine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lamotrigine?">
-<strong>Lamotrigine</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Lamotrigine</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,13 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lamotrigine met het
 <li><strong>Bewijsniveau</strong>: L2</li>
 <li><strong>Voorspelde indicaties (2)</strong>:<ul>
 <li>Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)</li>
-<li>trigeminal neuralgia</li>
+<li class="indication-matched">trigeminal neuralgia<span class="indication-tag">📰 aangezichtspijn</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (15)
+## Gerelateerd nieuws (16)
 
 ### [Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
 
@@ -63,6 +63,16 @@ Bron: [Metronieuws.nl](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pF
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
 
 Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5)
+
+---
+
+### [Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde](https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">aangezichtspijn</span>
+
+<span class="news-basis">Verband: “aangezichtspijn” → voorspelde indicatie “trigeminal neuralgia” (L5)</span>
+
+Bron: [Nederlands Tijdschrift voor Geneeskunde](https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5)
 
 ---
 

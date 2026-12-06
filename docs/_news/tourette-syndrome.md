@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Tourette (tourette syndrome). 1 berichten, 11 gerelateerde geneesmiddelen."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nieuws over Tourette (tourette syndrome)
@@ -42,11 +42,11 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “Tourette” en toont a
 
 ## Gerelateerd nieuws (1)
 
-### [Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1AwV21XUTkzR1p6QjdCWk5ReWhkTlRpN0FmVnA5WDRqay1IU2JfeW1fcTJrV3RjbUVSOHZpT3ZtdE1tZ2E1M0lEVzZ4TWNnZm5sNi1tRHUtcWJkSElOdkkyUWdPQXdxNkphM3VGOHdZSEFqVzRpRmZJVWh0aU1ELTR3YV9RSGxwNXB4cTFCOEcxU21WaHhtcUZ3?oc=5)
+### [Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - RTV Oost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5)
 
 2026-12-04
 
-Bron: [Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1AwV21XUTkzR1p6QjdCWk5ReWhkTlRpN0FmVnA5WDRqay1IU2JfeW1fcTJrV3RjbUVSOHZpT3ZtdE1tZ2E1M0lEVzZ4TWNnZm5sNi1tRHUtcWJkSElOdkkyUWdPQXdxNkphM3VGOHdZSEFqVzRpRmZJVWh0aU1ELTR3YV9RSGxwNXB4cTFCOEcxU21WaHhtcUZ3?oc=5) · [RTV Oost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5)
+Bron: [RTV Oost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5)
 
 ---
 

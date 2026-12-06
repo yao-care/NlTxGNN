@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Flunitrazepam. 8 voorspelde indicaties."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nieuws over Flunitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Flunitrazepam?">
-<strong>Flunitrazepam</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Flunitrazepam</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Deze pagina combineert de door AI voorspelde indicaties voor Flunitrazepam met h
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (14)
+
+### [Daan Schuurmans openhartig over angst: 'Enorm hypochondrisch'](https://news.google.com/rss/articles/CBMioAFBVV95cUxNdW1VOW9xanR2OHBESFh6ODF5WFdBVXNOWjloTTBpSVU2WUg1NVVrM1F6MjZlbHpnNVU3MXlzVHRiY0F0cW9oa0R6QVJKNnVBYS1WaktIZDRBMWRKWXQ5cF9vQTNURHE4bGhxZ3puX2JJQWVnWldBN0ZQdE5hVGRQa1htT3BLSWU2akh3YU5STWFTak15a3pqV3AyWEYxaUhz?oc=5)
+
+2026-12-06 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → voorspelde indicatie “anxiety disorder” (L5)</span>
+
+Bron: [Shownieuws](https://news.google.com/rss/articles/CBMioAFBVV95cUxNdW1VOW9xanR2OHBESFh6ODF5WFdBVXNOWjloTTBpSVU2WUg1NVVrM1F6MjZlbHpnNVU3MXlzVHRiY0F0cW9oa0R6QVJKNnVBYS1WaktIZDRBMWRKWXQ5cF9vQTNURHE4bGhxZ3puX2JJQWVnWldBN0ZQdE5hVGRQa1htT3BLSWU2akh3YU5STWFTak15a3pqV3AyWEYxaUhz?oc=5)
+
+---
+
+### [Bitcoin-angst zakt onder FTX-crashniveaus: is de bodem bereikt?](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oQy1wSjNDLWF2N2JXUlFac1BYN2xTVmRQcllWSFBDUDBKUUlDV1JHVDdzdGJMWTIyVEQzQUtyVklIb3FXVzA3c3dlSFVQMlJCMzFJSzk4OHdPTWphcHd1dGhPMUF3ZTFLSWdlQ2V3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → voorspelde indicatie “anxiety disorder” (L5)</span>
+
+Bron: [BeInCrypto](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oQy1wSjNDLWF2N2JXUlFac1BYN2xTVmRQcllWSFBDUDBKUUlDV1JHVDdzdGJMWTIyVEQzQUtyVklIb3FXVzA3c3dlSFVQMlJCMzFJSzk4OHdPTWphcHd1dGhPMUF3ZTFLSWdlQ2V3?oc=5)
+
+---
+
+### [Hypnose is geen podiumtruc: dit kan het doen bij pijn, angst en verslaving](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW5oYlVZajFqTGRNdnczMjhVZmRWRG45emx4T1NraUg3Sjg5XzNzaHVHRmpqOG1leS1IR3FneHFSZ2dOTVlsM0xnZ0tVNmhUQm41U3FhWGh4TTJxdnU2MUFwellfdXdPdDVYOWROYXJ2WVNMZi1ValV5UXpVLUNycmV0YjJQb3BNNnYxSlpDM2pKYkVCbGxOMDZ6QnFQSC05T1BNaWVzLWtWUDA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">angst</span> <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “angst” → voorspelde indicatie “anxiety disorder” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW5oYlVZajFqTGRNdnczMjhVZmRWRG45emx4T1NraUg3Sjg5XzNzaHVHRmpqOG1leS1IR3FneHFSZ2dOTVlsM0xnZ0tVNmhUQm41U3FhWGh4TTJxdnU2MUFwellfdXdPdDVYOWROYXJ2WVNMZi1ValV5UXpVLUNycmV0YjJQb3BNNnYxSlpDM2pKYkVCbGxOMDZ6QnFQSC05T1BNaWVzLWtWUDA?oc=5) · [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJfalJYazY0dUY3V2FaYk9GeDVIM0sxUzFkaUdRRHF4ZVFFdk81ZlVBbWtwTG5Md1F5NVZ5NTVOQnNtbnA1ZVpISmtzZE5fQTZ3YVZmQU03UXU5QldXM0xHSEZPSi0zYkY1UGlvSWxEdEhBdGJDMm9LQU9DLXpYajRmanJXMlBYck9ZSGhuSllqMkxXOERqUUN3MThYbU8zcHh0UXZRVFhBNU0?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDJQenY3Yy05ZzNWZnktRmZTczNXeVFVS3VfVmhKTk5MTlpfSlFYUGJJQ0c2NFZHSGd1eVdmcUl0dXZxQ3Znak9vSGZrRDlKa2hiUVF0NTlhVnJhZkFMcXB2NURnbTdSSmF4NVFqdktsdElQa3p2Q2dCMHRlMGpVbFFqREJMbk44UnJGZV9ENjdoaVdZbWNCWXhSWTVWUktKOG03YldFdktQV1FIRmtXajRubw?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQlA0aDJ1eUNKdkp3aHZiQ3g5bnNITURnbWFaNVZtRHBYYmpHRlh0UUZucDhtQjVNYVF2M0JMbWhRbkl2eTRSYjdva0xJTFJkVkhnbFIwSHVCc2xpam42WTR0OGw2TUFzWW1Yb29BSHZLYW5vLXM4QlktVWtuZXBzbFFPMGRIeFFBY3pmUFZfTFlUOWxTQlRhWnhYUVZQWDdVWDFSUG44LVlGZTg?oc=5)
+
+---
+
+### [Robert Kiyosaki zegt dat hij al zijn crypto verkocht uit angst voor AI](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ05hNE14NlUwTkdXZDFCMi1raDNJdDVZbU9uTnFFdW9Vc3gtNE8tX0ZZcG5UR081NE96Qk4zdHBPNzBuLU1mMmZ1d3J1QnF4RndZcllkU1FiZG9CNFVjUWJndFNWSGF0QlZTcnJaQVkwdHVwZGpzN0VYQVNRSDBHVWlKdHhWMTN6bmk1RzFR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → voorspelde indicatie “anxiety disorder” (L5)</span>
+
+Bron: [www.debelegger.nl](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ05hNE14NlUwTkdXZDFCMi1raDNJdDVZbU9uTnFFdW9Vc3gtNE8tX0ZZcG5UR081NE96Qk4zdHBPNzBuLU1mMmZ1d3J1QnF4RndZcllkU1FiZG9CNFVjUWJndFNWSGF0QlZTcnJaQVkwdHVwZGpzN0VYQVNRSDBHVWlKdHhWMTN6bmk1RzFR?oc=5)
+
+---
+
+### [Nisha Tara overwint angst: ‘Vandaag is dus die dag’](https://news.google.com/rss/articles/CBMifEFVX3lxTE5IQ0VzaFF3anQ2MGNvbWtsZGFBbzZyQUZubTVILVV3YTA1WFZmZk96UGNrel9NOGNDd1BteXplU2t0bFFSRjhmbzBHZnRtN0FqN0V5UDg1Y3R5dDFGMzJYREFuYTkxNVM1a1I1SU8xX1pLbTAwWHlZZDRYV2o?oc=5)
+
+2026-12-06 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → voorspelde indicatie “anxiety disorder” (L5)</span>
+
+Bron: [LoveReality](https://news.google.com/rss/articles/CBMifEFVX3lxTE5IQ0VzaFF3anQ2MGNvbWtsZGFBbzZyQUZubTVILVV3YTA1WFZmZk96UGNrel9NOGNDd1BteXplU2t0bFFSRjhmbzBHZnRtN0FqN0V5UDg1Y3R5dDFGMzJYREFuYTkxNVM1a1I1SU8xX1pLbTAwWHlZZDRYV2o?oc=5)
+
+---
+
+### [Koers bitcoin maakt zoveelste duikvlucht, wat verklaart de eeuwige schommelingen? ‘Angst regeert’](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTlVWWnVJN2dxWkFJTzNxdlBCWDRybC1ROHdtNVhvWXltdHg1VGR1MGl0X2tXeEpqZENVamhpRko0RGFvZWdYNWJhcHZDeTFHeHZXdVhSQWNXczNyOTBWX19VMU5ibVI1bmlOOE5vWlFHOUVOYkhOVGpET1RVOG9pY0poSlh2Q2ZuZnRUZ0E0V0hYazBlYnBFMEVCZFpveUdfOVhYekN4Wkx0WkxWZnZKaFByWmxCeWExdjJ0N1Z6ajJhVVpUUUhfZlhB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → voorspelde indicatie “anxiety disorder” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTlVWWnVJN2dxWkFJTzNxdlBCWDRybC1ROHdtNVhvWXltdHg1VGR1MGl0X2tXeEpqZENVamhpRko0RGFvZWdYNWJhcHZDeTFHeHZXdVhSQWNXczNyOTBWX19VMU5ibVI1bmlOOE5vWlFHOUVOYkhOVGpET1RVOG9pY0poSlh2Q2ZuZnRUZ0E0V0hYazBlYnBFMEVCZFpveUdfOVhYekN4Wkx0WkxWZnZKaFByWmxCeWExdjJ0N1Z6ajJhVVpUUUhfZlhB?oc=5) · [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3FUc2MtbWZyX08yQ2lXOTNqdEV0T0tuLXlwbFJ4bzE4OWtzeHJPbDd2S3Y2LW1sbXJSRWJyQWxWQlZMQlVVQTAtcTBaZUx3cURRYURKSDJPWmVaYXBmQ2dfLWd3YktXNUp5RVhFNEVuV2phaEJGUHhId181OE1QRk1BT2hDR3hBX0UzNFVJYUxpM05sN0taNTVnY2laWHRyMlFubGk5LWpOd0FtNWYxSzhmeXpSQWxPQTRCMGVaVnljUGs2SVc2STJn?oc=5)
+
+---
 
 ### [Bitcoin verliest 28% door angst voor AI en quantum-bedreigingen - Blockchain Stories](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRxbVlrMDBvUTlRbW9uVlBrczVvY0E1Y0pCU1ZJc1E3TUQwb0lSd0dvdjkwQlVzdmdoVmJ4dDY2QjBPeGx5VV9YTmZVcV9KS1BKemV5TF9CelRaMXVyLThpTDE1Zzd4R1V4QkVOV0psLWdFdnJBUzhfZVB5NlpDZUE4Y1hPLW5OT0wwT0RPbFhKTmpuejJRdjc1YjhJLU5XRzI5akpaQQ?oc=5)
 

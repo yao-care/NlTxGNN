@@ -1,7 +1,452 @@
 {
-  "generated": "2026-12-06T08:05:07.315630+00:00",
-  "count": 82,
+  "generated": "2026-12-06T20:53:28.381450+00:00",
+  "count": 89,
   "news": [
+    {
+      "id": "d2046b4207e2",
+      "title": "Daan Schuurmans openhartig over angst: 'Enorm hypochondrisch'",
+      "published": "2026-12-06T19:17:53+00:00",
+      "sources": [
+        {
+          "name": "Shownieuws",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdW1VOW9xanR2OHBESFh6ODF5WFdBVXNOWjloTTBpSVU2WUg1NVVrM1F6MjZlbHpnNVU3MXlzVHRiY0F0cW9oa0R6QVJKNnVBYS1WaktIZDRBMWRKWXQ5cF9vQTNURHE4bGhxZ3puX2JJQWVnWldBN0ZQdE5hVGRQa1htT3BLSWU2akh3YU5STWFTak15a3pqV3AyWEYxaUhz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "245e6e22da74",
+      "title": "Bitcoin-angst zakt onder FTX-crashniveaus: is de bodem bereikt?",
+      "published": "2026-12-06T18:39:00+00:00",
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oQy1wSjNDLWF2N2JXUlFac1BYN2xTVmRQcllWSFBDUDBKUUlDV1JHVDdzdGJMWTIyVEQzQUtyVklIb3FXVzA3c3dlSFVQMlJCMzFJSzk4OHdPTWphcHd1dGhPMUF3ZTFLSWdlQ2V3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b0bd0cf231a",
+      "title": "Hypnose is geen podiumtruc: dit kan het doen bij pijn, angst en verslaving",
+      "published": "2026-12-06T18:15:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW5oYlVZajFqTGRNdnczMjhVZmRWRG45emx4T1NraUg3Sjg5XzNzaHVHRmpqOG1leS1IR3FneHFSZ2dOTVlsM0xnZ0tVNmhUQm41U3FhWGh4TTJxdnU2MUFwellfdXdPdDVYOWROYXJ2WVNMZi1ValV5UXpVLUNycmV0YjJQb3BNNnYxSlpDM2pKYkVCbGxOMDZ6QnFQSC05T1BNaWVzLWtWUDA?oc=5"
+        },
+        {
+          "name": "Eindhovens Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJfalJYazY0dUY3V2FaYk9GeDVIM0sxUzFkaUdRRHF4ZVFFdk81ZlVBbWtwTG5Md1F5NVZ5NTVOQnNtbnA1ZVpISmtzZE5fQTZ3YVZmQU03UXU5QldXM0xHSEZPSi0zYkY1UGlvSWxEdEhBdGJDMm9LQU9DLXpYajRmanJXMlBYck9ZSGhuSllqMkxXOERqUUN3MThYbU8zcHh0UXZRVFhBNU0?oc=5"
+        },
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDJQenY3Yy05ZzNWZnktRmZTczNXeVFVS3VfVmhKTk5MTlpfSlFYUGJJQ0c2NFZHSGd1eVdmcUl0dXZxQ3Znak9vSGZrRDlKa2hiUVF0NTlhVnJhZkFMcXB2NURnbTdSSmF4NVFqdktsdElQa3p2Q2dCMHRlMGpVbFFqREJMbk44UnJGZV9ENjdoaVdZbWNCWXhSWTVWUktKOG03YldFdktQV1FIRmtXajRubw?oc=5"
+        },
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQlA0aDJ1eUNKdkp3aHZiQ3g5bnNITURnbWFaNVZtRHBYYmpHRlh0UUZucDhtQjVNYVF2M0JMbWhRbkl2eTRSYjdva0xJTFJkVkhnbFIwSHVCc2xpam42WTR0OGw2TUFzWW1Yb29BSHZLYW5vLXM4QlktVWtuZXBzbFFPMGRIeFFBY3pmUFZfTFlUOWxTQlRhWnhYUVZQWDdVWDFSUG44LVlGZTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1915ffe37d8",
+      "title": "Robert Kiyosaki zegt dat hij al zijn crypto verkocht uit angst voor AI",
+      "published": "2026-12-06T16:59:52+00:00",
+      "sources": [
+        {
+          "name": "www.debelegger.nl",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ05hNE14NlUwTkdXZDFCMi1raDNJdDVZbU9uTnFFdW9Vc3gtNE8tX0ZZcG5UR081NE96Qk4zdHBPNzBuLU1mMmZ1d3J1QnF4RndZcllkU1FiZG9CNFVjUWJndFNWSGF0QlZTcnJaQVkwdHVwZGpzN0VYQVNRSDBHVWlKdHhWMTN6bmk1RzFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab322cd5be97",
+      "title": "Nisha Tara overwint angst: ‘Vandaag is dus die dag’",
+      "published": "2026-12-06T15:12:41+00:00",
+      "sources": [
+        {
+          "name": "LoveReality",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IQ0VzaFF3anQ2MGNvbWtsZGFBbzZyQUZubTVILVV3YTA1WFZmZk96UGNrel9NOGNDd1BteXplU2t0bFFSRjhmbzBHZnRtN0FqN0V5UDg1Y3R5dDFGMzJYREFuYTkxNVM1a1I1SU8xX1pLbTAwWHlZZDRYV2o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be6065d48c7e",
+      "title": "Koers bitcoin maakt zoveelste duikvlucht, wat verklaart de eeuwige schommelingen? ‘Angst regeert’",
+      "published": "2026-12-06T14:47:12+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTlVWWnVJN2dxWkFJTzNxdlBCWDRybC1ROHdtNVhvWXltdHg1VGR1MGl0X2tXeEpqZENVamhpRko0RGFvZWdYNWJhcHZDeTFHeHZXdVhSQWNXczNyOTBWX19VMU5ibVI1bmlOOE5vWlFHOUVOYkhOVGpET1RVOG9pY0poSlh2Q2ZuZnRUZ0E0V0hYazBlYnBFMEVCZFpveUdfOVhYekN4Wkx0WkxWZnZKaFByWmxCeWExdjJ0N1Z6ajJhVVpUUUhfZlhB?oc=5"
+        },
+        {
+          "name": "Eindhovens Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3FUc2MtbWZyX08yQ2lXOTNqdEV0T0tuLXlwbFJ4bzE4OWtzeHJPbDd2S3Y2LW1sbXJSRWJyQWxWQlZMQlVVQTAtcTBaZUx3cURRYURKSDJPWmVaYXBmQ2dfLWd3YktXNUp5RVhFNEVuV2phaEJGUHhId181OE1QRk1BT2hDR3hBX0UzNFVJYUxpM05sN0taNTVnY2laWHRyMlFubGk5LWpOd0FtNWYxSzhmeXpSQWxPQTRCMGVaVnljUGs2SVc2STJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
+      "published": "2026-12-05T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fb1bd6b9e60",
+      "title": "Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - RTV Oost",
+      "published": "2026-12-04T10:11:36+00:00",
+      "sources": [
+        {
+          "name": "RTV Oost",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75e1b2d9d4fb",
+      "title": "Waterpokken bij volwassenen: onderschat het risico op ernstige complicaties niet.",
+      "published": "2026-12-03T17:49:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1767d4bfc57c",
+      "title": "Waterpokken bij volwassenen: zelfs met weinig blaasjes kan er nog steeds ernstige ademhalingsproblemen ontstaan.",
+      "published": "2026-12-02T11:48:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a90516b4750d",
+      "title": "Angst verhoogt het risico op een beroerte met 71%: hartpatiënten mogen niet zelfgenoegzaam zijn.",
+      "published": "2026-12-02T11:26:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmFEbHlhTzllbGo4Qkl5LUw1WFhMSUFNcVdCd2doOVdOQ3BCZklMXzI5NzJhOXdnb1NQeVl0VXVoT0JVRVNRUjNCbHRnY1VJcFRpanI2ODFfUkpGTUJsWUtOUFAyV0V6REdIU2Vwc3pBODFqc3JJN3VjSG01R1ZqVzRfMmVnNG5lS3p3dVBaXzM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1869d3164b2",
+      "title": "Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde",
+      "published": "2026-12-02T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nederlands Tijdschrift voor Geneeskunde",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "aangezichtspijn",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31736433c0fc",
+      "title": "Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.",
+      "published": "2026-11-30T09:04:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9ff223ce2249",
       "title": "Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO",
@@ -247,31 +692,6 @@
       ]
     },
     {
-      "id": "75e1b2d9d4fb",
-      "title": "Waterpokken bij volwassenen: onderschat het risico op ernstige complicaties niet.",
-      "published": "2026-12-03T17:49:17+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "waterpokken",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bb5788806db8",
       "title": "Kan een ADHD-medicijn helpen bij crackverslaving?: \"We hebben meerdere voorstellen gedaan\"",
       "published": "2026-12-03T14:48:41+00:00",
@@ -342,31 +762,6 @@
       ]
     },
     {
-      "id": "1767d4bfc57c",
-      "title": "Waterpokken bij volwassenen: zelfs met weinig blaasjes kan er nog steeds ernstige ademhalingsproblemen ontstaan.",
-      "published": "2026-12-02T11:48:52+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "waterpokken",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "acd86125df24",
       "title": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter",
       "published": "2026-12-01T15:46:00+00:00",
@@ -401,43 +796,6 @@
           "name": "pneumonia",
           "keyword": "longontsteking",
           "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "waterpokken",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31736433c0fc",
-      "title": "Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.",
-      "published": "2026-11-30T09:04:07+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
         },
         {
           "type": "indication",
@@ -534,41 +892,6 @@
               "slug": "olmesartan",
               "name": "Olmesartan",
               "url": "/drugs/olmesartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c1869d3164b2",
-      "title": "Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde",
-      "published": "2026-12-02T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nederlands Tijdschrift voor Geneeskunde",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "aangezichtspijn",
-          "related_drugs": [
-            {
-              "slug": "felbamate",
-              "name": "Felbamate",
-              "url": "/drugs/felbamate/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
             }
           ]
         }
@@ -1093,36 +1416,6 @@
       ]
     },
     {
-      "id": "a90516b4750d",
-      "title": "Angst verhoogt het risico op een beroerte met 71%: hartpatiënten mogen niet zelfgenoegzaam zijn.",
-      "published": "2026-12-02T11:26:31+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmFEbHlhTzllbGo4Qkl5LUw1WFhMSUFNcVdCd2doOVdOQ3BCZklMXzI5NzJhOXdnb1NQeVl0VXVoT0JVRVNRUjNCbHRnY1VJcFRpanI2ODFfUkpGTUJsWUtOUFAyV0V6REdIU2Vwc3pBODFqc3JJN3VjSG01R1ZqVzRfMmVnNG5lS3p3dVBaXzM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "angst",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c213dfa0cbd2",
       "title": "Alan Ritchson opent zijn hart: diagnose bipolaire stoornis en ADHD na crisis in 2019",
       "published": "2026-12-02T10:02:07+00:00",
@@ -1613,35 +1906,6 @@
               "slug": "pimecrolimus",
               "name": "Pimecrolimus",
               "url": "/drugs/pimecrolimus/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "51ea4e8f81f7",
-      "title": "Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - Head Topics",
-      "published": "2026-12-04T10:11:36+00:00",
-      "sources": [
-        {
-          "name": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1AwV21XUTkzR1p6QjdCWk5ReWhkTlRpN0FmVnA5WDRqay1IU2JfeW1fcTJrV3RjbUVSOHZpT3ZtdE1tZ2E1M0lEVzZ4TWNnZm5sNi1tRHUtcWJkSElOdkkyUWdPQXdxNkphM3VGOHdZSEFqVzRpRmZJVWh0aU1ELTR3YV9RSGxwNXB4cTFCOEcxU21WaHhtcUZ3?oc=5"
-        },
-        {
-          "name": "RTV Oost",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
             }
           ]
         }

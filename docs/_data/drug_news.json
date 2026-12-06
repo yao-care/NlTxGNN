@@ -94,12 +94,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/bicalutamide/": [
@@ -215,13 +215,13 @@
       "count": 4
     },
     {
-      "url": "/news/bipolar-disorder/",
-      "title": "Nieuws over bipolaire stoornis (bipolar disorder)",
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     },
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
+      "url": "/news/bipolar-disorder/",
+      "title": "Nieuws over bipolaire stoornis (bipolar disorder)",
       "count": 1
     }
   ],
@@ -229,12 +229,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -282,12 +282,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -381,12 +381,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/famciclovir/": [
@@ -436,24 +436,24 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/flunitrazepam/": [
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/fulvestrant/": [
@@ -532,12 +532,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -585,12 +585,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/lubiprostone/": [
@@ -715,12 +715,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nieuws over Nortriptyline",
-      "count": 12
+      "count": 18
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -744,12 +744,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/oxazepam/": [
@@ -797,12 +797,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/primidone/": [
@@ -890,6 +890,16 @@
     }
   ],
   "/drugs/thiopental/": [
+    {
+      "url": "/news/thiopental/",
+      "title": "Nieuws over Thiopental",
+      "count": 1
+    },
+    {
+      "url": "/news/substance-abusedependence/",
+      "title": "Nieuws over verslaving (substance abuse/dependence)",
+      "count": 1
+    },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
@@ -979,12 +989,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",

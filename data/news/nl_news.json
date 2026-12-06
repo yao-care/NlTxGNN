@@ -1,17 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-06T08:04:16.851049+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-06T20:52:34.698523+00:00",
+  "count": 8,
   "news": [
     {
-      "id": "9ff223ce2249",
-      "title": "Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO - AD.nl",
-      "published": "2026-12-05T10:00:27+00:00",
-      "summary": "Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO&nbsp;&nbsp;AD.nlCannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNDe WHO waarschuwt dat het roken van marihuana kanker kan veroorzaken.&nbsp;&nbsp;Vietnam.vnWHO-kankeragentschap classificeert roken van cannabis als waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nl",
+      "id": "efce45bef2d4",
+      "title": "Snelst groeiende hiv-epidemie ter wereld op eilandstaat Fiji - NOS",
+      "published": "2026-12-05T19:55:04+00:00",
+      "summary": "Snelst groeiende hiv-epidemie ter wereld op eilandstaat Fiji&nbsp;&nbsp;NOSHiv-epidemie Fiji: een op de 60 volwassenen heeft hiv&nbsp;&nbsp;TPO.NLEen deel van de drugs die via Fiji worden gesmokkeld blijft er achter. Besmette naalden leiden tot de snelst groeiende hiv-epidemie ter wereld&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "sources": [
+        {
+          "name": "NOS",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnd3WEN3cFRHUFJ2TkNad29KVDdrM1M3NkJDcTFMbVRTMkl0VzJ5bFdFWkdPbGJEbGREZFBlUzh6dnBzbWNnU2U0TEp1QnY4M0RheU1KY1JBQTQxRllWQkJFWDVKQk5XaDZ4aVByOW93LUdzVVBiV01vMVFhYlBocDY4WFBUb2psMFY4dUZfLWxxYi1XVmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
+      "published": "2026-12-05T10:00:00+00:00",
+      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNWHO-kankeragentschap classificeert roken van cannabis als waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nlDe WHO waarschuwt: het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vnCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actu",
       "sources": [
         {
           "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
         }
       ]
     },
@@ -28,50 +40,26 @@
       ]
     },
     {
+      "id": "e496bc91e6f6",
+      "title": "Hoe beleven toeristen Amsterdam? Een blik op de stad door de ogen van Facebook, Google Maps, Instagram en TikTok - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "published": "2026-12-05T19:55:00+00:00",
+      "summary": "Hoe beleven toeristen Amsterdam? Een blik op de stad door de ogen van Facebook, Google Maps, Instagram en TikTok&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "sources": [
+        {
+          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOd1g5SVJSTV9CRmZSQzhjTHBLU0xLQnVqRlFWUHB4empwemZwMDZaU3NoMExnb0Y0eUhXZTh5SVhOSnhsdWlxOTZqRWFwSDJBUFhqLThkWG1ySnJ6NmxRVGIxelVKNm9MWlVnNmc4VXUtaERQeFEyNmpHcXV6T2Vibkk5V1ZnVGJwQ3ZkWTNsWkQ4NTAtaWhHTExtTklkNFE4MVB2THpxVzAtbmxrUXp5enFMNW5SZHVfRWtLTkF6YWhDemtubE9kLWtIMzVlSG90d0paTmEzejQ1Y3psZHdneEJSUHdJVDNnV0l2ejlDcDJkSGNORkZSV05mR1NEc0pTODc5WEhDT2pYYzhpRHNhMktKOGVCWEJMaFNCSS1BVmZnV09VamhZ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "d94b31bd4968",
       "title": "Twee schoolkinderen in Emmen hebben hepatitis A: 'Aantal zal oplopen' - Hart van Nederland",
-      "published": "2026-12-04T12:34:36+00:00",
+      "published": "2026-12-04T12:31:15+00:00",
       "summary": "Twee schoolkinderen in Emmen hebben hepatitis A: 'Aantal zal oplopen'&nbsp;&nbsp;Hart van NederlandMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
           "name": "Hart van Nederland",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWFFdHAtZE4tVndORExwWmdpYTRPdjFSSVpkSGpZdGptOFBCWFNiLWxpWHF2emU1NE95b3AwRUVPUHQ3aU9Dd0stY0ZiWWVkRFlkVElnazJ2WHlVRi0wYUhUNWd2TWJlU2t6NVJ6ZjNRcEVLeV9tX0VZZEZXeFRoX3htUnd2Q3VNVWlZUjhXMGplUEtWTEFPUVk5ZmlQbmp3REtjeW5tSEM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "00aabb419add",
-      "title": "Dat de VS niet meer ‘mazelenvrij’ zijn is een afgang, maar niet alleen aan ‘RFK’ te wijten - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "published": "2026-12-03T16:50:02+00:00",
-      "summary": "Dat de VS niet meer ‘mazelenvrij’ zijn is een afgang, maar niet alleen aan ‘RFK’ te wijten&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekDe mazelen rukken op in de VS, vooral onder de strenggelovige amish in Pennsylvania. ‘Het is hartverscheurend’&nbsp;&nbsp;TrouwMazelen is terug: waarom is het belangrijk om groepsimmuniteit te behouden?&nbsp;&nbsp;Vietnam.vnVerenigde Staten verliezen strijd tegen mazelen: ‘Het is hartverscheurend’&nbsp;&nbsp;Het Financieele DagbladPennsylvani",
-      "sources": [
-        {
-          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMk5uWUpucUpWOXVlRzhReG4wQzQzVTlLWHZsQ0stTEFNbWdPREM4ZTUwWVo1WTRTWjJnWFFrWmR3bGFBTTBWNFg4YWVXUG5JUmZmMEVKbG1mNUtEQXRUTjJDMm5IVFlpNmZwWGwtVVFhOWRXSVo1bGNWSmZMU1pWaFNna3pKWmlNRG54aFBPSUNsT0RkRk0xTTF2M2hEdGZBNWZ1XzVkTDczSnE3TTRRZ3d4WHpleGd6bFBMWlppeGJvZV9wTGY1cDVrYw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "66ae37de9af6",
-      "title": "Corona is terug met naar schatting 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat - pzc.nl",
-      "published": "2026-12-05T11:13:01+00:00",
-      "summary": "Corona is terug met naar schatting 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat&nbsp;&nbsp;pzc.nlMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "pzc.nl",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWVLemk2NzE5QnE2dUtxcmUtZTI4LUJaX3FNbi1Za1VPT0VHeVo4YmQ2WWp3UjVERmxkYXBtQnZsemlJNlVzbXRvVmI1VGNSbDAyeTZsdU5BaWMwX0k4M1B0ZzJuRXhMRkh6VE9VUFA0UC1Nb1dTR2p1ZEY5c01zeDBFUTdxZDFrdmxSWnpGMjNrcFhqa0FVcmNBVXA5SDNGcFJYOUJQUHByNU1FYmJYV01wOUwyd0o0UWtqV2JEaTBBV1JRRDhMeDhNbTBDREdnc2RQaE9LcFJScTdCeGc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "acd86125df24",
-      "title": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter - Starnieuws",
-      "published": "2026-12-01T15:46:00+00:00",
-      "summary": "Hiv-bestrijding in Caribisch gebied boekt vooruitgang, maar zorg blijft achter&nbsp;&nbsp;StarnieuwsHIV onderwerp tijdens Almeerse talkshow dokter in de zaal&nbsp;&nbsp;Omroep FlevolandPer jaar sterven nog 570.000 mensen aan aids, directeur Aidsfonds kent de redenen: 'Medicijnen zijn er echter wél'&nbsp;&nbsp;Metronieuws.nlAHF viert Wereldaidsdag 2026 met evenementen in 46 landen&nbsp;&nbsp;Business WireGardeners maakt medicijnkloof tastbaar voor Aidsfonds&nbsp;&nbsp;Marketing Report",
-      "sources": [
-        {
-          "name": "Starnieuws",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZERXOVg1VmZJcjF6VnFRcGhTZWZuSV9EY0dCbG44MVBqMm9qd2tNVnVSRVVuckVfY3FvTEpXcFhrSExVamx3eDBQTkw3QVZZTkxxd28yckF2M2NYdzdkTTZCWUg4THRIUjdCVEVuczN4bF9jNFE?oc=5"
         }
       ]
     },
@@ -90,36 +78,12 @@
     {
       "id": "b12c537a5f98",
       "title": "Huisartsenpost dicht na mogelijke mazelenbesmetting - Omroep West",
-      "published": "2026-12-05T12:26:05+00:00",
+      "published": "2026-12-05T13:57:00+00:00",
       "summary": "Huisartsenpost dicht na mogelijke mazelenbesmetting&nbsp;&nbsp;Omroep West",
       "sources": [
         {
           "name": "Omroep West",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWk1RllWWC1uUzVLaE1QN3FJNUZCUHppOE1VVWpValBESm92NXFOTENjajk3WlVWRnU1dklzVC0wMlpweDcxSVFjYjBjY0ZDOHotTjBkU3czc1hTak5kYXFYeXZjc3ZNVzNYZ0xyZUJWWm1FeEwzbXozblRHdVdsZXJVVmV1cDdUXzlHUUhrRUUyRW1r?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4c5143ab98e6",
-      "title": "Over de Sensoa-campagne ‘Ik ben hiv positief’ valt werkelijk niets positiefs te zeggen - De Standaard",
-      "published": "2026-12-04T16:01:00+00:00",
-      "summary": "Over de Sensoa-campagne ‘Ik ben hiv positief’ valt werkelijk niets positiefs te zeggen&nbsp;&nbsp;De StandaardAZ Sint-Jan sen­si­bi­li­seert op Werel­daids­dag: zie­ken­huis volgt 800 hiv-pati­ën­ten op&nbsp;&nbsp;Focus en WTVFoto’s vragen aandacht voor vooroordelen waarmee je met hiv nog altijd te maken krijgt&nbsp;&nbsp;Oost-Online - AmsterdamVooroordelen wegen zwaar op mensen met hiv&nbsp;&nbsp;gezondheidenwetenschap.beRegenbooghuis aan Zee vraagt aandacht voor mensen met hiv op Wereldaidsdag",
-      "sources": [
-        {
-          "name": "De Standaard",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkFTamZ5enMzN0c4VjMyWjVpeFczcGFlUzQ5amthOXcwNkNvZjB1SlFjbW1sMkhkMURPUUhNRm5EdWtzR0wwMTNTZjRMOVZld0lKRHh1RXloV0N3bmxFY21xclRuYVB2ZUFXQkxRZVltN1BYazI3VDg0N2JhZGtMa2lZZTRIbkszWXN2V1U5QUdLNm5odXUxX0pSSzRDTzdnR1UyaDVWbkpWMjcxbnhHQXNxVE9IeWJ5WmlxRkw2N0NFdnU1aVdCeURwMU4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e9085a82f4ac",
-      "title": "De Parkinson-diagnose raakte Monique (56) hard: ‘Mijn eigen vrienden begrepen me niet’ - Libelle",
-      "published": "2026-12-04T12:56:28+00:00",
-      "summary": "De Parkinson-diagnose raakte Monique (56) hard: ‘Mijn eigen vrienden begrepen me niet’&nbsp;&nbsp;Libelle",
-      "sources": [
-        {
-          "name": "Libelle",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkpCeGYyNXd1eFBMN3BhMWIzRHVSYkZRN0J2c1k3ekhRSmdLU2FIZGVQc2dncGk2NW1xYlBlWFptUjRCSXlxem5rY1oxX05lVlRfYVo5MzRjX0tPYXZoeVozd1FuLTJLbWhERGgyNnp4OXVGRFBOZlB6SGQxQW1ORlI1UjFqaFAzY1NicEIxd3N6cUlXM2w4R3oyb0lrTlE4SEE?oc=5"
         }
       ]
     },

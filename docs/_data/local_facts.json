@@ -13,12 +13,12 @@
  "licence_snapshot": "nl_licenses.json.gz",
  "licence": {
   "drugs_with_data": 334,
-  "drugs_with_current": 325,
-  "drugs_none_current": 9,
+  "drugs_with_current": 324,
+  "drugs_none_current": 10,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 8882,
-  "items_current": 8564
+  "items_total": 8890,
+  "items_current": 8546
  },
  "reviews": {
   "records": 706,
@@ -49,8 +49,8 @@
    "t": "Valsartan",
    "u": "/drugs/valsartan/",
    "l": "L5",
-   "lt": 234,
-   "lv": 234,
+   "lt": 237,
+   "lv": 237,
    "r": 1,
    "i": "Maligne hypertensieve nierziekte"
   },
@@ -86,7 +86,7 @@
    "u": "/drugs/ibuprofen/",
    "l": "L5",
    "lt": 177,
-   "lv": 176,
+   "lv": 175,
    "r": 2,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },
@@ -181,6 +181,15 @@
    "lv": 0,
    "r": 6,
    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
+  },
+  {
+   "t": "Ranitidine",
+   "u": "/drugs/ranitidine/",
+   "l": "L4",
+   "lt": 5,
+   "lv": 0,
+   "r": 5,
+   "i": "peptic ulcer perforation"
   },
   {
    "t": "Tiapride",
@@ -473,7 +482,7 @@
   },
   "L4": {
    "n": 25,
-   "current": 25
+   "current": 24
   },
   "L5": {
    "n": 259,

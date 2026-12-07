@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 307
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Tadalafil: voorspelde nieuwe indicatie Ambras-type hypertrichosis universalis congenita (bewijsniveau L5). Oorspronkelijke indicatie: Goedaardige prostaathyperplasie, pulmonale hypertensie…"
 monitor_inn: "Tadalafil"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
@@ -50,8 +50,8 @@ Tadalafil is een PDE5-remmer die oorspronkelijk wordt gebruikt voor goedaardige 
 | Voorspelde nieuwe indicatie | Ambras-type hypertrichosis universalis congenita |
 | TxGNN-voorspellingsscore | 0,9998 |
 | Evidentieniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 90 van 91) |
-| Aantal vergunningen | 91 (geldig: 90) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 89 van 91) |
+| Aantal vergunningen | 91 (geldig: 89) |
 | Aanbevolen besluit | Hold |
 
 ---

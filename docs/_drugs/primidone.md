@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 280
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "primidone"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
-description: "Primidone: voorspelde nieuwe indicatie Trigeminuszenuwneoplasma (trigeminal nerve neoplasm) (bewijsniveau L5). In Nederland, CBG-vergunningen: 3 (geldig: 2)"
+description: "Primidone: voorspelde nieuwe indicatie Trigeminuszenuwneoplasma (trigeminal nerve neoplasm) (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 3)"
 ---
 
 # Primidone
@@ -50,8 +50,8 @@ Primidon is een anti-epilepticum dat oorspronkelijk wordt gebruikt bij epilepsie
 | Voorspelde nieuwe indicatie | Trigeminuszenuwneoplasma (trigeminal nerve neoplasm) |
 | TxGNN-voorspellingsscore | 0.9999 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 2 van 3) |
-| Aantal vergunningen | 3 (geldig: 2) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 3 van 4) |
+| Aantal vergunningen | 4 (geldig: 3) |
 | Aanbevolen beslissing | Hold (aanhouden) |
 
 ---
@@ -89,6 +89,7 @@ Er is momenteel geen gerelateerde literatuur beschikbaar.
 |------|------|------|------|------|------|
 | RVG 00379 | Mysoline, tabletten 250 mg | PRIMIDON | Tablet | Serb S.A.S | Geldig |
 | RVG 125811//00379 | Mysoline tabletten 250 mg | PRIMIDON | Tablet | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 137211//00379 | Mysoline 250 mg, tabletten | PRIMIDON | Tablet | Euro Registratie Collectief B.V. | Geldig |
 | RVG 114828//00379 | Mysoline, tabletten 250 mg | PRIMIDON | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

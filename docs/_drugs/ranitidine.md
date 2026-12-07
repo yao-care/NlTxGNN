@@ -5,10 +5,10 @@ parent: Matig bewijs (L3-L4)
 nav_order: 288
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 monitor_inn: "ranitidine"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "gastroduodenitis", "Smouldering systemic mastocytosis", "abnormality of glucagon secretion", "lymphoadenopathic mastocytosis with eosinophilia"]
-description: "Ranitidine: voorspelde nieuwe indicatie Peptic ulcer perforation (bewijsniveau L4). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
+description: "Ranitidine: voorspelde nieuwe indicatie Peptic ulcer perforation (bewijsniveau L4). In Nederland, CBG-vergunningen: 5 (geldig: 0)"
 ---
 
 # Ranitidine
@@ -48,8 +48,8 @@ Ranitidine is een H2-receptorantagonist (zuurremmer) die oorspronkelijk wordt ge
 | Voorspelde nieuwe indicatie | Peptic ulcer perforation |
 | TxGNN-voorspellingsscore | 0.9988 |
 | Bewijsniveau | L4 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 4 van 5) |
-| Aantal vergunningen | 5 (geldig: 4) |
+| Marktstatus in Nederland | Niet in de handel (niet geregistreerd: 5 van 5) |
+| Aantal vergunningen | 5 (geldig: 0) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -93,10 +93,10 @@ Veel van onderstaande publicaties gaan over andere middelen dan ranitidine (bijv
 
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
-| RVG 25004 | Ranitidine Accord 150 mg, filmomhulde tabletten | RANITIDINEHYDROCHLORIDE | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
-| RVG 25005 | Ranitidine Accord 300 mg, filmomhulde tabletten | RANITIDINEHYDROCHLORIDE | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
-| RVG 101659 | Ranitidine Accord 150 mg bruistabletten | RANITIDINEHYDROCHLORIDE | Bruistablet | Accord Healthcare B.V. | Geldig |
-| RVG 101660 | Ranitidine Accord 300 mg bruistabletten | RANITIDINEHYDROCHLORIDE | Bruistablet | Accord Healthcare B.V. | Geldig |
+| RVG 25004 | Ranitidine Accord 150 mg, filmomhulde tabletten | RANITIDINEHYDROCHLORIDE | Filmomhulde tablet | Accord Healthcare B.V. | Niet geregistreerd |
+| RVG 25005 | Ranitidine Accord 300 mg, filmomhulde tabletten | RANITIDINEHYDROCHLORIDE | Filmomhulde tablet | Accord Healthcare B.V. | Niet geregistreerd |
+| RVG 101659 | Ranitidine Accord 150 mg bruistabletten | RANITIDINEHYDROCHLORIDE | Bruistablet | Accord Healthcare B.V. | Niet geregistreerd |
+| RVG 101660 | Ranitidine Accord 300 mg bruistabletten | RANITIDINEHYDROCHLORIDE | Bruistablet | Accord Healthcare B.V. | Niet geregistreerd |
 | RVG 113857//13064 | Zantac 150 mg/10 ml, drank | RANITIDINEHYDROCHLORIDE | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

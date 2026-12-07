@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Abacavir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
-description: "Abacavir: voorspelde nieuwe indicatie Simian immunodeficiency virus-infectie (simian immunodeficiency virus infection) (bewijsniveau L5). In Nederland, CBG-vergunningen: 17 (geldig: 16)"
+last_modified_at: 2026-12-08
+description: "Abacavir: voorspelde nieuwe indicatie Simian immunodeficiency virus-infectie (simian immunodeficiency virus infection) (bewijsniveau L5). In Nederland, CBG-vergunningen: 17 (geldig: 15)"
 ---
 
 # Abacavir
@@ -48,8 +48,8 @@ Abacavir is een antivirale remmer van het reverse transcriptase-enzym (NRTI). He
 | Voorspelde nieuwe indicatie | Simian immunodeficiency virus-infectie (simian immunodeficiency virus infection) |
 | TxGNN-voorspellingsscore | 0,9979 |
 | Evidentieniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 16 van 17) |
-| Aantal vergunningen | 17 (geldig: 16) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 15 van 17) |
+| Aantal vergunningen | 17 (geldig: 15) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -81,7 +81,6 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd.
 | EU/1/99/112 | Ziagen 300 mg, filmomhulde tabletten | ABACAVIRSULFAAT | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
 | RVG 117120 | Abacavir Accord 300 mg, filmomhulde tabletten | ABACAVIR | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
 | RVG 117142 | Abacavir Sandoz 300 mg, filmomhulde tabletten | ABACAVIR | Filmomhulde tablet | Sandoz B.V. | Geldig |
-| EU/1/00/156 | Trizivir filmomhulde tabletten, filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
 | EU/1/04/298 | Kivexa 600/300 mg, filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
 | EU/1/14/940 | Triumeq 50 mg/600 mg/300 mg filmomhulde tabletten | ABACAVIRSULFAAT, DOLUTEGRAVIR NATRIUM, LAMIVUDINE 0-WATER | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
 | RVG 113105 | Abacavir/Lamivudine/Zidovudine Mylan 300 mg/150 mg/300 mg filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | Mylan Pharmaceuticals Limited | Geldig |
@@ -95,6 +94,7 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd.
 | RVG 120980 | Varistren 600 mg/300 mg, filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER | Filmomhulde tablet | Vocate Pharmaceuticals SA | Geldig |
 | RVG 125871 | Abacavir/Lamivudine Macleods 600 mg/300mg filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER | Filmomhulde tablet | Macleods Pharma Espana S.L.U. | Geldig |
 | RVG 117143 | Abacavir Hexal 300 mg, filmomhulde tabletten | ABACAVIR | – | – | Niet geregistreerd |
+| EU/1/00/156 | Trizivir filmomhulde tabletten, filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | ViiV healthcare B.V. | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

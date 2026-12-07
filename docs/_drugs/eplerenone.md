@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "eplerenone"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Eplerenone: voorspelde nieuwe indicatie pulmonale hypertensie door longziekte en/of hypoxie (pulmonary hypertension owing to lung disease and/or hypoxia) (bewijsniveau L5). Oorspronkelijke indicatie:…"
 ---
 
@@ -48,8 +48,8 @@ Eplerenon is een selectieve mineralocorticoïdreceptorantagonist. Het TxGNN-mode
 | Voorspelde nieuwe indicatie | pulmonale hypertensie door longziekte en/of hypoxie (pulmonary hypertension owing to lung disease and/or hypoxia) |
 | TxGNN-voorspellingsscore | 0,9950 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 23 van 24) |
-| Aantal vergunningen | 24 (geldig: 23) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 24 van 25) |
+| Aantal vergunningen | 25 (geldig: 24) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -108,7 +108,7 @@ Geen van onderstaande publicaties onderzoekt eplerenon direct bij pulmonale hype
 | RVG 122778 | Eplerenon Vivanta 25 mg filmomhulde tabletten | EPLERENON | Filmomhulde tablet | Vivanta Generics s.r.o. | Geldig |
 | RVG 122779 | Eplerenon Vivanta 50 mg filmomhulde tabletten | EPLERENON | Filmomhulde tablet | Vivanta Generics s.r.o. | Geldig |
 
-Getoond worden 20 van de 24 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 25 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

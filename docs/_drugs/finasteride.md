@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 152
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "Finasteride"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly"]
 description: "Finasteride: voorspelde nieuwe indicatie Ambras-type hypertrichosis universalis congenita (Ambras type hypertrichosis universalis congenita) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld…"
@@ -50,8 +50,8 @@ Finasteride is een 5-alfa-reductaseremmer die oorspronkelijk wordt gebruikt voor
 | Voorspelde nieuwe indicatie | Ambras-type hypertrichosis universalis congenita (Ambras type hypertrichosis universalis congenita) |
 | TxGNN-voorspellingsscore | 0.9999 |
 | Bewijsniveau | L5 (alleen modelvoorspelling) |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 14 van 15) |
-| Aantal vergunningen | 15 (geldig: 14) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 13 van 15) |
+| Aantal vergunningen | 15 (geldig: 13) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -110,10 +110,10 @@ Alle vier de publicaties zijn Duitstalige of Franstalige narratieve overzichten 
 | RVG 117861 | Finasteride Aurobindo 1 mg, filmomhulde tabletten | FINASTERIDE | Filmomhulde tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 123614 | Finasteride Amarox 5 mg filmomhulde tabletten | FINASTERIDE | Filmomhulde tablet | Amarox Pharma B.V. | Geldig |
 | RVG 128073//15482 | Proscar 5 mg, filmomhulde tabletten | FINASTERIDE | Filmomhulde tablet | Euro Registratie Collectief B.V. | Geldig |
-| RVG 129166 | Finasteride Aristo 5 mg filmomhulde tabletten | FINASTERIDE | Filmomhulde tablet | Aristo Pharma GmbH | Geldig |
 | RVG 134309 | Finasteride Mylan 1 mg, filmomhulde tabletten | FINASTERIDE | Filmomhulde tablet | Mylan Pharmaceuticals Limited | Geldig |
 | RVG 134310 | Finasteride Mylan 5 mg, filmomhulde tabletten | FINASTERIDE | Filmomhulde tablet | Mylan Pharmaceuticals Limited | Geldig |
 | RVG 119270//27397 | Propecia 1 mg filmomhulde tabletten | FINASTERIDE | – | – | Niet geregistreerd |
+| RVG 129166 | Finasteride Aristo 5 mg filmomhulde tabletten | FINASTERIDE | Filmomhulde tablet | Aristo Pharma GmbH | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

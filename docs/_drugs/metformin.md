@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 223
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "metformin"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy"]
-description: "Metformin: voorspelde nieuwe indicatie Focal stiff limb syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 123 (geldig: 120)"
+description: "Metformin: voorspelde nieuwe indicatie Focal stiff limb syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 123 (geldig: 110)"
 ---
 
 # Metformin
@@ -50,8 +50,8 @@ Metformine is een bloedsuikerverlagend middel dat oorspronkelijk wordt gebruikt 
 | Voorspelde nieuwe indicatie | Focal stiff limb syndrome |
 | TxGNN-voorspellingsscore | 0.9945 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 120 van 123) |
-| Aantal vergunningen | 123 (geldig: 120) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 110 van 123) |
+| Aantal vergunningen | 123 (geldig: 110) |
 | Aanbevolen beslissing | Hold |
 
 ---

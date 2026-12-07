@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 338
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "Valsartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "Prinzmetal angina"]
-description: "Valsartan: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 234 (geldig: 234)"
+description: "Valsartan: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 237 (geldig: 237)"
 ---
 
 # Valsartan
@@ -50,8 +50,8 @@ Valsartan is een angiotensine-II-receptorblokker die wordt gebruikt bij de behan
 | Voorspelde nieuwe indicatie | Maligne hypertensieve nierziekte (malignant hypertensive renal disease) |
 | TxGNN-voorspellingsscore | 0.9997 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 234 van 234) |
-| Aantal vergunningen | 234 (geldig: 234) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 237 van 237) |
+| Aantal vergunningen | 237 (geldig: 237) |
 | Aanbevolen beslissing | Hold (aanhouden) |
 
 ---
@@ -107,7 +107,7 @@ De enige gevonden publicatie betreft een ander geneesmiddel en een preklinisch m
 | RVG 104965 | Valsartan Sandoz 80 mg, filmomhulde tabletten | VALSARTAN | Filmomhulde tablet | Sandoz B.V. | Geldig |
 | RVG 104967 | Valsartan Sandoz 160 mg, filmomhulde tabletten | VALSARTAN | Filmomhulde tablet | Sandoz B.V. | Geldig |
 
-Getoond worden 20 van de 234 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 237 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

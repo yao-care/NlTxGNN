@@ -5,10 +5,10 @@ parent: Matig bewijs (L3-L4)
 nav_order: 267
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "phenylephrine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
-description: "Phenylephrine: voorspelde nieuwe indicatie Aandoening van de neusholte (nasal cavity disease) (bewijsniveau L4). In Nederland, CBG-vergunningen: 15 (geldig: 15)"
+description: "Phenylephrine: voorspelde nieuwe indicatie Aandoening van de neusholte (nasal cavity disease) (bewijsniveau L4). In Nederland, CBG-vergunningen: 15 (geldig: 14)"
 ---
 
 # Phenylephrine
@@ -52,8 +52,8 @@ Hiervoor zijn **geen geregistreerde klinische studies** en **5 publicaties** bes
 | Voorspelde nieuwe indicatie | Aandoening van de neusholte (nasal cavity disease) |
 | TxGNN-voorspellingsscore | 0.9997 |
 | Bewijsniveau | L4 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 15 van 15) |
-| Aantal vergunningen | 15 (geldig: 15) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 14 van 15) |
+| Aantal vergunningen | 15 (geldig: 14) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -92,7 +92,6 @@ Momenteel geen gerelateerde klinische studies geregistreerd.
 
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
-| RVG 01728 | Monofree Fenylefrine HCl 5%, oogdruppels 50 mg/ml | FENYLEFRINEHYDROCHLORIDE | Oogdruppels, oplossing | Laboratoires Théa | Geldig |
 | RVG 09366 | Minims Fenylefrinehydrochloride 100 mg/ml, oogdruppels, oplossing | FENYLEFRINEHYDROCHLORIDE | Oogdruppels, oplossing | Bausch + Lomb Ireland Limited | Geldig |
 | RVG 14872 | Minims Fenylefrinehydrochloride 25 mg/ml, oogdruppels, oplossing | FENYLEFRINEHYDROCHLORIDE | Oogdruppels, oplossing | Bausch + Lomb Ireland Limited | Geldig |
 | RVG 115929 | Fenylefrine Aguettant 50 microgram/ml, oplossing voor injectie in voorgevulde s… | FENYLEFRINEHYDROCHLORIDE | Oplossing voor injectie | Laboratoire Aguettant | Geldig |
@@ -107,6 +106,7 @@ Momenteel geen gerelateerde klinische studies geregistreerd.
 | RVG 135130//115295 | Mydrane 0,2 mg/ml + 3,1 mg/ml + 10 mg/ml, oplossing voor injectie | FENYLEFRINEHYDROCHLORIDE, LIDOCAINEHYDROCHLORIDE 1-WATER, TROPICAMIDE | Oplossing voor injectie | Euro Registratie Collectief b.v. | Geldig |
 | RVG 136928//115295 | Mydrane 0,2 mg/ml + 3,1 mg/ml + 10 mg/ml oplossing voor injectie | FENYLEFRINEHYDROCHLORIDE, LIDOCAINEHYDROCHLORIDE 1-WATER, TROPICAMIDE | Oplossing voor injectie | BModesto B.V. | Geldig |
 | RVG 136929//33701 | Mydriasert, ooginsert 0,28 mg en 5,4 mg | FENYLEFRINEHYDROCHLORIDE, TROPICAMIDE | Ooginsert | BModesto B.V. | Geldig |
+| RVG 01728 | Monofree Fenylefrine HCl 5%, oogdruppels 50 mg/ml | FENYLEFRINEHYDROCHLORIDE | Oogdruppels, oplossing | Laboratoires Théa | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

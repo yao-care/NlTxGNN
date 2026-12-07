@@ -50,7 +50,7 @@
     "l": "L2",
     "i": "trombotische aandoening",
     "lt": 53,
-    "lv": 49,
+    "lv": 48,
     "r": 2,
     "rs": "“Het CBG-MEB heeft in de lokale gegevens één vergunning vastgelegd. Deze is geldi” → “Het CBG-MEB heeft in de…",
     "x": 0
@@ -286,8 +286,8 @@
    "L3": 15,
    "L4": 25
   },
-  "with_current": 40,
-  "none_current": 0,
+  "with_current": 39,
+  "none_current": 1,
   "without_data": 0,
   "with_reviews": 40,
   "rows": [
@@ -517,7 +517,7 @@
     "l": "L4",
     "i": "Simian immunodeficiëntievirus-infectie",
     "lt": 31,
-    "lv": 31,
+    "lv": 30,
     "r": 2,
     "rs": "Verwijderd: “De enige Nederlandse registratie is doorgehaald”",
     "x": 0
@@ -627,7 +627,7 @@
     "l": "L4",
     "i": "Aandoening van de neusholte",
     "lt": 15,
-    "lv": 15,
+    "lv": 14,
     "r": 4,
     "rs": "“Beoordeling van toedieningsroute en formulering (de vergunningen betreffen allee” → “Beoordeling van…",
     "x": 0
@@ -671,7 +671,7 @@
     "l": "L4",
     "i": "peptic ulcer perforation",
     "lt": 5,
-    "lv": 4,
+    "lv": 0,
     "r": 5,
     "rs": "“Besluit over de relevantie van de ingetrokken vergunning,” → “Besluit over de relevantie van de niet meer…",
     "x": 0
@@ -732,7 +732,12 @@
     "x": 0
    }
   ],
-  "none_current_list": [],
+  "none_current_list": [
+   {
+    "t": "Ranitidine",
+    "u": "/drugs/ranitidine/"
+   }
+  ],
   "cross": {
    "median_share": 9.2,
    "unique_drugs": 0
@@ -757,8 +762,8 @@
     "u": "/drugs/valsartan/",
     "l": "L5",
     "i": "Maligne hypertensieve nierziekte",
-    "lt": 234,
-    "lv": 234,
+    "lt": 237,
+    "lv": 237,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
@@ -791,7 +796,7 @@
     "l": "L5",
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 177,
-    "lv": 176,
+    "lv": 175,
     "r": 2,
     "rs": "Verwijderd: “De enige Nederlandse registratie is vervallen, en g”",
     "x": 0
@@ -835,7 +840,7 @@
     "l": "L5",
     "i": "focal stiff limb syndrome",
     "lt": 123,
-    "lv": 120,
+    "lv": 110,
     "r": 1,
     "rs": "Verwijderd: “Het middel is in Nederland op de markt: 3 van de 3 vergunningen zijn geldig”",
     "x": 0
@@ -923,7 +928,7 @@
     "l": "L5",
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 91,
-    "lv": 90,
+    "lv": 89,
     "r": 3,
     "rs": "Verwijderd: “De enige Nederlandse vergunning (RVG 118514) is doorgehaald”",
     "x": 0
@@ -995,17 +1000,6 @@
     "x": 0
    },
    {
-    "t": "Candesartan Cilexetil",
-    "u": "/drugs/candesartan-cilexetil/",
-    "l": "L5",
-    "i": "Maligne hypertensieve nierziekte",
-    "lt": 73,
-    "lv": 71,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
     "t": "Irbesartan",
     "u": "/drugs/irbesartan/",
     "l": "L5",
@@ -1014,6 +1008,17 @@
     "lv": 70,
     "r": 4,
     "rs": "Verwijderd: “Verduidelijking van de vergunningsstatus in Nederland, aangezien de enige vergunning is…",
+    "x": 0
+   },
+   {
+    "t": "Candesartan Cilexetil",
+    "u": "/drugs/candesartan-cilexetil/",
+    "l": "L5",
+    "i": "Maligne hypertensieve nierziekte",
+    "lt": 73,
+    "lv": 69,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
    },
    {
@@ -1198,7 +1203,7 @@
     "l": "L5",
     "i": "duodenal obstruction",
     "lt": 51,
-    "lv": 50,
+    "lv": 49,
     "r": 4,
     "rs": "Verwijderd: “De Nederlandse vergunningen zijn doorgehaald en veiligheidsgegevens uit de productinformatie…",
     "x": 0
@@ -1296,7 +1301,7 @@
     "u": "/drugs/emtricitabine/",
     "l": "L5",
     "i": "feline acquired immunodeficiency syndrome",
-    "lt": 42,
+    "lt": 43,
     "lv": 41,
     "r": 3,
     "rs": "Verwijderd: “Dit middel is in Nederland geregistreerd en op de markt: 1 geldige vergunning van de 1…",
@@ -1567,6 +1572,17 @@
     "x": 0
    },
    {
+    "t": "Eplerenone",
+    "u": "/drugs/eplerenone/",
+    "l": "L5",
+    "i": "pulmonale hypertensie door longziekte en/of hypoxie",
+    "lt": 25,
+    "lv": 24,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "x": 0
+   },
+   {
     "t": "Allopurinol",
     "u": "/drugs/allopurinol/",
     "l": "L5",
@@ -1582,17 +1598,6 @@
     "u": "/drugs/benzylpenicillin/",
     "l": "L5",
     "i": "pericoronitis",
-    "lt": 24,
-    "lv": 23,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
-    "t": "Eplerenone",
-    "u": "/drugs/eplerenone/",
-    "l": "L5",
-    "i": "pulmonale hypertensie door longziekte en/of hypoxie",
     "lt": 24,
     "lv": 23,
     "r": 1,
@@ -1897,17 +1902,6 @@
     "x": 0
    },
    {
-    "t": "Abacavir",
-    "u": "/drugs/abacavir/",
-    "l": "L5",
-    "i": "Simian immunodeficiency virus-infectie",
-    "lt": 17,
-    "lv": 16,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
-    "x": 0
-   },
-   {
     "t": "Cyclosporine",
     "u": "/drugs/cyclosporine/",
     "l": "L5",
@@ -1949,6 +1943,17 @@
     "lv": 16,
     "r": 3,
     "rs": "Verwijderd: “Bovendien is het enige Nederlandse product doorgehaald en ontbreekt de veiligheidsinformatie uit…",
+    "x": 0
+   },
+   {
+    "t": "Abacavir",
+    "u": "/drugs/abacavir/",
+    "l": "L5",
+    "i": "Simian immunodeficiency virus-infectie",
+    "lt": 17,
+    "lv": 15,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
     "x": 0
    },
    {
@@ -2018,17 +2023,6 @@
     "x": 0
    },
    {
-    "t": "Finasteride",
-    "u": "/drugs/finasteride/",
-    "l": "L5",
-    "i": "Ambras-type hypertrichosis universalis congenita",
-    "lt": 15,
-    "lv": 14,
-    "r": 4,
-    "rs": "Verwijderd: “er is momenteel 1 geldige vergunning van 1 in de data die voor dit report zijn samengesteld”",
-    "x": 0
-   },
-   {
     "t": "Misoprostol",
     "u": "/drugs/misoprostol/",
     "l": "L5",
@@ -2048,6 +2042,17 @@
     "lv": 14,
     "r": 4,
     "rs": "Verwijderd: “Bevestiging van de marktstatus in Nederland: het middel is in de handel, met 1 geldige…",
+    "x": 0
+   },
+   {
+    "t": "Rocuronium",
+    "u": "/drugs/rocuronium/",
+    "l": "L5",
+    "i": "Migraine",
+    "lt": 15,
+    "lv": 14,
+    "r": 3,
+    "rs": "“Het middel is in Nederland op de markt; de enige Nederlandse registratie is geld” → “Het middel is in…",
     "x": 0
    },
    {
@@ -2095,6 +2100,17 @@
     "x": 0
    },
    {
+    "t": "Finasteride",
+    "u": "/drugs/finasteride/",
+    "l": "L5",
+    "i": "Ambras-type hypertrichosis universalis congenita",
+    "lt": 15,
+    "lv": 13,
+    "r": 4,
+    "rs": "Verwijderd: “er is momenteel 1 geldige vergunning van 1 in de data die voor dit report zijn samengesteld”",
+    "x": 0
+   },
+   {
     "t": "Haloperidol",
     "u": "/drugs/haloperidol/",
     "l": "L5",
@@ -2125,17 +2141,6 @@
     "lv": 13,
     "r": 2,
     "rs": "Verwijderd: “De enige Nederlandse vergunning is bovendien doorgehaald”",
-    "x": 0
-   },
-   {
-    "t": "Rocuronium",
-    "u": "/drugs/rocuronium/",
-    "l": "L5",
-    "i": "Migraine",
-    "lt": 14,
-    "lv": 13,
-    "r": 3,
-    "rs": "“Het middel is in Nederland op de markt; de enige Nederlandse registratie is geld” → “Het middel is in…",
     "x": 0
    },
    {
@@ -2180,6 +2185,17 @@
     "lv": 12,
     "r": 4,
     "rs": "“Beoordelen of er een toedieningsroute beschikbaar is die past bij de beoogde ind” → “Beoordelen of er een…",
+    "x": 0
+   },
+   {
+    "t": "Pioglitazone",
+    "u": "/drugs/pioglitazone/",
+    "l": "L5",
+    "i": "Opsismodysplasie",
+    "lt": 12,
+    "lv": 12,
+    "r": 2,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
    },
    {
@@ -2271,17 +2287,6 @@
     "x": 0
    },
    {
-    "t": "Clobazam",
-    "u": "/drugs/clobazam/",
-    "l": "L5",
-    "i": "Febrile infection-related epilepsy syndroom",
-    "lt": 11,
-    "lv": 10,
-    "r": 2,
-    "rs": "Verwijderd: “De lokale gegevens bevatten één registratie, die als ingetrokken staat vermeld”",
-    "x": 0
-   },
-   {
     "t": "Flurbiprofen",
     "u": "/drugs/flurbiprofen/",
     "l": "L5",
@@ -2304,17 +2309,6 @@
     "x": 0
    },
    {
-    "t": "Pioglitazone",
-    "u": "/drugs/pioglitazone/",
-    "l": "L5",
-    "i": "Opsismodysplasie",
-    "lt": 11,
-    "lv": 10,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
     "t": "Tropicamide",
     "u": "/drugs/tropicamide/",
     "l": "L5",
@@ -2334,6 +2328,17 @@
     "lv": 10,
     "r": 3,
     "rs": "“Duidelijkheid over de beschikbaarheid van het middel in Nederland, aangezien de ” → “Duidelijkheid over de…",
+    "x": 0
+   },
+   {
+    "t": "Clobazam",
+    "u": "/drugs/clobazam/",
+    "l": "L5",
+    "i": "Febrile infection-related epilepsy syndroom",
+    "lt": 11,
+    "lv": 9,
+    "r": 2,
+    "rs": "Verwijderd: “De lokale gegevens bevatten één registratie, die als ingetrokken staat vermeld”",
     "x": 0
    },
    {
@@ -2502,17 +2507,6 @@
     "x": 0
    },
    {
-    "t": "Zidovudine",
-    "u": "/drugs/zidovudine/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 11,
-    "lv": 8,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
     "t": "Zonisamide",
     "u": "/drugs/zonisamide/",
     "l": "L5",
@@ -2675,6 +2669,17 @@
     "lv": 7,
     "r": 2,
     "rs": "“Deze vergunning is doorgehaald. Bij een eventuele vervolgsta” → “Dit registratienummer komt niet voor in de…",
+    "x": 0
+   },
+   {
+    "t": "Zidovudine",
+    "u": "/drugs/zidovudine/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 11,
+    "lv": 7,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
    },
    {
@@ -3272,6 +3277,17 @@
     "x": 0
    },
    {
+    "t": "Primidone",
+    "u": "/drugs/primidone/",
+    "l": "L5",
+    "i": "Trigeminuszenuwneoplasma",
+    "lt": 4,
+    "lv": 3,
+    "r": 1,
+    "rs": "Verwijderd: “Beoordeling van de regelgevende status: het middel is in Nederland in de handel met 1 geldige…",
+    "x": 0
+   },
+   {
     "t": "Pyridostigmine",
     "u": "/drugs/pyridostigmine/",
     "l": "L5",
@@ -3368,17 +3384,6 @@
     "lv": 2,
     "r": 2,
     "rs": "“Het mechanistische verband is speculatief, het gebruik bij zuigelingen is zorgwe” → “Het mechanistische…",
-    "x": 0
-   },
-   {
-    "t": "Primidone",
-    "u": "/drugs/primidone/",
-    "l": "L5",
-    "i": "Trigeminuszenuwneoplasma",
-    "lt": 3,
-    "lv": 2,
-    "r": 1,
-    "rs": "Verwijderd: “Beoordeling van de regelgevende status: het middel is in Nederland in de handel met 1 geldige…",
     "x": 0
    },
    {

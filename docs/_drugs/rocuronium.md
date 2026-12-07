@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 296
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Rocuronium: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens van het CBG-MEB (rocuronium wordt van…"
 monitor_inn: "rocuronium"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "atrophoderma vermiculata", "ulerythema ophryogenesis", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "sciatic neuropathy", "headache disorder"]
@@ -50,8 +50,8 @@ Rocuronium is een niet-depolariserend spierverslappend middel dat in de anesthes
 | Voorspelde nieuwe indicatie | Migraine (migraine disorder) |
 | TxGNN-voorspellingsscore | 0,9990 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 13 van 14) |
-| Aantal vergunningen | 14 (geldig: 13) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 14 van 15) |
+| Aantal vergunningen | 15 (geldig: 14) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -105,6 +105,7 @@ Voor de verwante voorspelde indicatie *hoofdpijnaandoening* zijn twee publicatie
 | RVG 128904//100154 | Rocuroniumbromide ERC 10 mg/ml, oplossing voor injectie/infusie | ROCURONIUMBROMIDE | Oplossing voor injectie, Oplossing voor infusie | Euro Registratie Collectief B.V. | Geldig |
 | RVG 129496//100154 | Rocuroniumbromide Medcor 10 mg/ml oplossing voor injectie/infusie | ROCURONIUMBROMIDE | Oplossing voor injectie of infusie | Medcor Pharmaceuticals B.V. | Geldig |
 | RVG 129706 | Rocuroniumbromide Aguettant 10 mg/ml oplossing voor injectie in een voorgevulde… | ROCURONIUMBROMIDE | Oplossing voor injectie | Laboratoire Aguettant | Geldig |
+| RVG 135391 | Rocuroniumbromide Amarox 10 mg/ml oplossing voor injectie/infusie | ROCURONIUMBROMIDE | Oplossing voor injectie, Oplossing voor infusie | Amarox Pharma B.V. | Geldig |
 | RVG 136718//100154 | Rocuroniumbromide Medcor 10 mg/ml oplossing voor injectie/infusie | ROCURONIUMBROMIDE | Oplossing voor injectie, Oplossing voor infusie | Medcor Pharmaceuticals B.V. | Geldig |
 | RVG 113094 | Rocuroniumbromide Hospira 10mg/ml, oplossing voor injectie/infusie | ROCURONIUMBROMIDE | – | – | Niet geregistreerd |
 

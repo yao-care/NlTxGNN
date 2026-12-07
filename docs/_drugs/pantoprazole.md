@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 265
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 monitor_inn: "pantoprazole"
 predicted_indications: ["duodenal obstruction"]
-description: "Pantoprazole: voorspelde nieuwe indicatie Duodenal obstruction (bewijsniveau L5). In Nederland, CBG-vergunningen: 51 (geldig: 50)"
+description: "Pantoprazole: voorspelde nieuwe indicatie Duodenal obstruction (bewijsniveau L5). In Nederland, CBG-vergunningen: 51 (geldig: 49)"
 ---
 
 # Pantoprazole
@@ -50,8 +50,8 @@ Pantoprazol is een protonpompremmer die oorspronkelijk wordt gebruikt bij zuurge
 | Voorspelde nieuwe indicatie | Duodenal obstruction |
 | TxGNN-voorspellingsscore | 0.9921 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 50 van 51) |
-| Aantal vergunningen | 51 (geldig: 50) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 49 van 51) |
+| Aantal vergunningen | 51 (geldig: 49) |
 | Aanbevolen beslissing | Proceed with Guardrails (doorgaan met waarborgen) |
 
 ---

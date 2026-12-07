@@ -5,10 +5,10 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 17
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 monitor_inn: "acetylcysteine"
 predicted_indications: ["thrombotic disease", "closed-angle glaucoma", "nasal cavity disease", "dry eye syndrome", "pharyngitis", "acute laryngopharyngitis", "tracheal disease", "transient ischemic attack (disease)", "laryngotracheitis", "angle-closure glaucoma"]
-description: "Acetylcysteine: voorspelde nieuwe indicatie trombotische aandoening (thrombotic disease) (bewijsniveau L2). In Nederland, CBG-vergunningen: 53 (geldig: 49)"
+description: "Acetylcysteine: voorspelde nieuwe indicatie trombotische aandoening (thrombotic disease) (bewijsniveau L2). In Nederland, CBG-vergunningen: 53 (geldig: 48)"
 ---
 
 # Acetylcysteine
@@ -48,8 +48,8 @@ Acetylcysteïne is een slijmoplossend en antioxiderend middel dat wordt gebruikt
 | Voorspelde nieuwe indicatie | trombotische aandoening (thrombotic disease) |
 | TxGNN-voorspellingsscore | 0.9996 |
 | Bewijsniveau | L2 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 49 van 53) |
-| Aantal vergunningen | 53 (geldig: 49) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 48 van 53) |
+| Aantal vergunningen | 53 (geldig: 48) |
 | Aanbevolen besluit | Doorgaan met randvoorwaarden |
 
 ## Waarom is deze voorspelling redelijk?
@@ -96,7 +96,6 @@ Het bewijs beperkt zich tot trombotische microangiopathie en immuun-trombocytope
 | RVG 12151 | Fluimucil 600 mg bruistabletten | ACETYLCYSTEÏNE | Bruistablet | Zambon Nederland B.V. | Geldig |
 | RVG 12777 | Acetylcysteïne Teva 200 mg, poeder voor oraal gebruik | ACETYLCYSTEÏNE | Poeder voor oraal gebruik | Teva Nederland B.V. | Geldig |
 | RVG 13521 | Acetylcysteïne Teva 600 mg, poeder voor oraal gebruik | ACETYLCYSTEÏNE | Poeder voor oraal gebruik | Teva Nederland B.V. | Geldig |
-| RVG 16493 | RXT acetylcysteïne 200 mg hoesttabletten bruistabletten | ACETYLCYSTEÏNE | Bruistablet | RXT | Geldig |
 | RVG 17414 | Hoestbruistabletten HTP Acetylcysteïne 600 mg, bruistabletten | ACETYLCYSTEÏNE | Bruistablet | Healthypharm B.V. | Geldig |
 | RVG 19211=13521 | Acetylcysteïne Sanias 600 mg, poeder in sachets | ACETYLCYSTEÏNE | Poeder voor oraal gebruik | Aurobindo Pharma B.V. | Geldig |
 | RVG 20515 | Acetylcysteïne Sandoz Bruis 600 mg, bruistabletten | ACETYLCYSTEÏNE | Bruistablet | Sandoz B.V. | Geldig |
@@ -111,6 +110,7 @@ Het bewijs beperkt zich tot trombotische microangiopathie en immuun-trombocytope
 | RVG 29360 | Fluimucil 40 mg/ml Drank Forte | ACETYLCYSTEÏNE | Drank | Zambon Nederland B.V. | Geldig |
 | RVG 34891 | Acetylcysteïne SAM 600 mg, bruistabletten | ACETYLCYSTEÏNE | Bruistablet | Mosadex Services B.V. | Geldig |
 | RVG 57486 | Acetylcysteine bruis Teva 200 mg, bruistabletten | ACETYLCYSTEÏNE | Bruistablet | Teva Nederland B.V. | Geldig |
+| RVG 57487 | Acetylcysteine bruis Teva 600 mg, bruistabletten | ACETYLCYSTEÏNE | Bruistablet | Teva Nederland B.V. | Geldig |
 
 Getoond worden 20 van de 53 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

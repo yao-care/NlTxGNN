@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 202
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "Levetiracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 75 (geldig: 75)"
@@ -95,7 +95,7 @@ Selectie van de meest relevante publicaties (alle algemene aanvalspopulaties):
 
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
-| EU/1/00/146 | Keppra 750 mg filmomhulde tabletten | LEVETIRACETAM | Filmomhulde tablet | UCB Pharma S.A. | Geldig |
+| EU/1/00/146 | Keppra 750 mg filmomhulde tabletten | LEVETIRACETAM | Oplossing voor infusie | UCB Pharma S.A. | Geldig |
 | EU/1/11/702 | Levetiracetam ratiopharm 1000 mg, filmomhulde tabletten | LEVETIRACETAM | Filmomhulde tablet | ratiopharm GmbH | Geldig |
 | EU/1/11/711 | Matever 100 mg/ml concentraat voor oplossing voor infusie | LEVETIRACETAM | Concentraat voor oplossing voor infusie | Pharmathen S.A. | Geldig |
 | EU/1/11/712 | Levetiracetam Accord 750 mg, filmomhulde tablet | LEVETIRACETAM | Filmomhulde tablet | Accord Healthcare S.L.U. | Geldig |

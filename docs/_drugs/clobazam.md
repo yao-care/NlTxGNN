@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Clobazam"
 predicted_indications: ["febrile infection-related epilepsy syndrome", "perioral myoclonia with absences", "atypical childhood epilepsy with centrotemporal spikes", "photosensitive occipital lobe epilepsy", "cryptogenic late-onset epileptic spasms", "childhood onset epileptic encephalopathy", "benign occipital epilepsy", "early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation", "restless legs syndrome", "polymicrogyria with optic nerve hypoplasia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Clobazam: voorspelde nieuwe indicatie Febrile infection-related epilepsy syndroom (febrile infection-related epilepsy syndrome) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lokale…"
 ---
 
@@ -48,8 +48,8 @@ Clobazam is een benzodiazepine dat werkt als positieve allosterische modulator v
 | Voorspelde nieuwe indicatie | Febrile infection-related epilepsy syndroom (febrile infection-related epilepsy syndrome) |
 | TxGNN-voorspellingsscore | 0,9982 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 10 van 11) |
-| Aantal vergunningen | 11 (geldig: 10) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 9 van 11) |
+| Aantal vergunningen | 11 (geldig: 9) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -90,12 +90,12 @@ De marktstatus volgens de lokale gegevens is "In de handel".
 | RVG 126114 | Epaclob 1 mg/ml, suspensie voor oraal gebruik | CLOBAZAM | Suspensie voor oraal gebruik | Ethypharm | Geldig |
 | RVG 126115 | Epaclob 2 mg/ml, suspensie voor oraal gebruik | CLOBAZAM | Suspensie voor oraal gebruik | Ethypharm | Geldig |
 | RVG 126160 | Clobazam Essential Pharmaceuticals 1 mg/ml, suspensie voor oraal gebruik | CLOBAZAM | Suspensie voor oraal gebruik | Essential Pharmaceuticals Limited | Geldig |
-| RVG 127539 | Clobazam Sandoz tablet 10 mg, tabletten | CLOBAZAM | Tablet | Sandoz B.V. | Geldig |
 | RVG 129895 | Clobazam Aurobindo 10 mg, tabletten | CLOBAZAM | Tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 129896 | Clobazam Aurobindo 20 mg, tabletten | CLOBAZAM | Tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 133355 | Clobazam Burk 10 mg, tabletten | CLOBAZAM | Tablet | Brown & Burk IR Limited | Geldig |
 | RVG 133356 | Clobazam Burk 20 mg, tabletten | CLOBAZAM | Tablet | Brown & Burk IR Limited | Geldig |
 | RVG 109861 | Clobazam Sandoz 10 mg, tabletten | CLOBAZAM | – | – | Niet geregistreerd |
+| RVG 127539 | Clobazam Sandoz tablet 10 mg, tabletten | CLOBAZAM | Tablet | Sandoz B.V. | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

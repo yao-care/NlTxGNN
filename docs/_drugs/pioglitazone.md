@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 271
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "pioglitazone"
 predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-description: "Pioglitazone: voorspelde nieuwe indicatie Opsismodysplasie (opsismodysplasia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 10)"
+description: "Pioglitazone: voorspelde nieuwe indicatie Opsismodysplasie (opsismodysplasia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 12 (geldig: 12)"
 ---
 
 # Pioglitazone
@@ -48,8 +48,8 @@ Pioglitazon is een insulinesensitizer die oorspronkelijk wordt gebruikt voor de 
 | Voorspelde nieuwe indicatie | Opsismodysplasie (opsismodysplasia) |
 | TxGNN-voorspellingsscore | 0.9959 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 10 van 11) |
-| Aantal vergunningen | 11 (geldig: 10) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 12 van 12) |
+| Aantal vergunningen | 12 (geldig: 12) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -81,10 +81,11 @@ Momenteel is er geen gerelateerde literatuur beschikbaar voor opsismodysplasie.
 | EU/1/12/756 | Glidipion 30 mg tabletten | PIOGLITAZONHYDROCHLORIDE | Tablet | Actavis Group PTC ehf | Geldig |
 | RVG 108655 | Pioglitazon Aurobindo 30 mg tabletten | PIOGLITAZONHYDROCHLORIDE | Tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 108656 | Pioglitazon Aurobindo 45 mg tabletten | PIOGLITAZONHYDROCHLORIDE | Tablet | Aurobindo Pharma B.V. | Geldig |
+| RVG 108790 | Pioglitazon Sanovel 30 mg tabletten | PIOGLITAZONHYDROCHLORIDE | Tablet | Sanovel Holding B.V. | Geldig |
+| RVG 108791 | Pioglitazon Sanovel 45 mg tabletten | PIOGLITAZONHYDROCHLORIDE | Tablet | – | Geldig |
 | EU/1/06/354 | Competact 15 mg/850 mg, tabletten | METFORMINEHYDROCHLORIDE, PIOGLITAZONHYDROCHLORIDE | Filmomhulde tablet | CHEPLAPHARM Arzneimittel GmbH | Geldig |
 | EU/1/06/366 | Tandemact 30 mg/4 mg, tabletten | GLIMEPIRIDE, PIOGLITAZONHYDROCHLORIDE | Tablet | CHEPLAPHARM Arzneimittel GmbH | Geldig |
 | EU/1/13/842 | Incresync 25 mg/30 mg filmomhulde tablet | ALOGLIPTINEBENZOAAT, PIOGLITAZONHYDROCHLORIDE | Filmomhulde tablet | Takeda Pharma A/S | Geldig |
-| RVG 108791 | Pioglitazon Sanovel 45 mg tabletten | PIOGLITAZONHYDROCHLORIDE | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

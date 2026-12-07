@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 345
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "zidovudine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-description: "Zidovudine: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 8)"
+description: "Zidovudine: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 7)"
 ---
 
 # Zidovudine
@@ -50,8 +50,8 @@ Voor deze voorspelling zijn **geen klinische studies** geregistreerd. Er zijn **
 | Voorspelde nieuwe indicatie | Feline acquired immunodeficiency syndrome |
 | TxGNN-voorspellingsscore | 0.9996 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 8 van 11) |
-| Aantal vergunningen | 11 (geldig: 8) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 7 van 11) |
+| Aantal vergunningen | 11 (geldig: 7) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -92,11 +92,11 @@ Gegevens over de goedgekeurde indicatie zijn niet beschikbaar in de samengesteld
 | RVG 12639 | Retrovir 100 mg capsules, hard | ZIDOVUDINE | Capsule, hard | ViiV Healthcare B.V. | Geldig |
 | RVG 15118 | Retrovir 100 mg/10 ml, drank | ZIDOVUDINE | Drank | ViiV Healthcare B.V. | Geldig |
 | RVG 16389 | Retrovir Infuus 10 mg/ml, concentraat voor oplossing voor infusie | ZIDOVUDINE | Concentraat voor oplossing voor infusie | ViiV Healthcare B.V. | Geldig |
-| EU/1/00/156 | Trizivir filmomhulde tabletten, filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
 | EU/1/98/058 | Combivir, tabletten 150/300 mg | LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
 | RVG 107779 | Lamivudine/Zidovudine Viatris 150/300 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | Viatris Limited | Geldig |
 | RVG 111576 | Lamivudine/Zidovudine Aurobindo 150/300 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 113105 | Abacavir/Lamivudine/Zidovudine Mylan 300 mg/150 mg/300 mg filmomhulde tabletten | ZIDOVUDINE, LAMIVUDINE 0-WATER, ABACAVIRSULFAAT | Filmomhulde tablet | – | Geldig |
+| EU/1/00/156 | Trizivir filmomhulde tabletten, filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | ViiV healthcare B.V. | Niet geregistreerd |
 | RVG 108919 | Lamivudine/Zidovudine Hexal 150/300 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER, ZIDOVUDINE | – | – | Niet geregistreerd |
 | RVG 110864 | Abacavir/Lamivudine/Zidovudine 300/150/300 mg Teva, filmomhulde tabletten | ZIDOVUDINE, ABACAVIR, LAMIVUDINE 0-WATER | – | – | Niet geregistreerd |
 | RVG 112406 | Lamivudine/Zidovudine Hetero Europe 150 mg/300 mg, filmomhulde tabletten | ZIDOVUDINE, LAMIVUDINE 0-WATER | – | – | Niet geregistreerd |

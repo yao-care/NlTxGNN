@@ -1,7 +1,141 @@
 {
-  "generated": "2026-12-06T20:53:28.381450+00:00",
-  "count": 89,
+  "generated": "2026-12-07T08:52:35.465279+00:00",
+  "count": 92,
   "news": [
+    {
+      "id": "03224f798e3b",
+      "title": "Een 35-jarige man ontdekte dat hij complicaties had door diabetes, veroorzaakt door een symptoom dat veel mensen over het hoofd zien.",
+      "published": "2026-12-06T01:21:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtBdFpVVDAyZzFKc0hnM05xa28wTWpTaHpUbEhzdW5kQnJVcFlUQ3VLV1plV1pkSHlLWkQtT1Jqam1FRlBFbVdkVEt2bGhLdWdUWmRRZFJKLUxYajNEZDcxUGJpd0JFdGN6UFJPSDJmUG1TQm1VT3NyZ2JCTVhmak5JcWNicHZnbW9aRGJmdEZVQmdubGdrOHVVcTNoeE5YSnVZYzJ0TThQcGVRV3pV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
+      "published": "2026-12-05T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b1fa891403c",
+      "title": "Kan hogere dosis bestraling patiënten met teruggekeerde darmkanker langer klachtenvrij houden? - Catharina Ziekenhuis",
+      "published": "2026-12-02T09:21:43+00:00",
+      "sources": [
+        {
+          "name": "Catharina Ziekenhuis",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVA1ajlZNVM4ZTdDajYwZXBUdm5WVG83N0E2d0V3TzFiNVo1dVFUSDdmcC1KZEphaXYySkJGV2RmZ0R3VklZbWpXRDRDSmxvNEJxV3U2NjRKSVZwdnNjSWJ4Rm96bDlOc0Rkb21GTXE2RDRrUTVFelZvYmpzUzJ4SXpYaDd0UC1YbTd6SFdSQmtMTU8yaEp0UG5sOGlhR3hIUERhanFWeWl1cExTN1pWRHFhRUtheTQtSXpIRmR3TGwtQnNGenF4VTBldkt0SHNLbEdQQ1J3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c0e052d7a3d",
+      "title": "Diabetische retinopathie: verborgen schade, zelfs wanneer het zicht helder blijft.",
+      "published": "2026-12-02T08:03:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWxTQ0I3alNMbzlSTGdMY0c5Sm9fYWtyMVROSHVYVHg1d0p5WWFRQTJXY3FCbDZrdURYc3BucExuQ3RoT2RQc3psdGVsdlhXWXgxRm1iOE51ekF6YmZ4U2VaLWhDaGFnRnBaaUJNYnNsdXVRclY0QkJiVlphRzhhVmZVMmFLTFNZWWdScmxjcHA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetische retinopathie",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d2046b4207e2",
       "title": "Daan Schuurmans openhartig over angst: 'Enorm hypochondrisch'",
@@ -205,66 +339,6 @@
               "slug": "lormetazepam",
               "name": "Lormetazepam",
               "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3792c6543243",
-      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
-      "published": "2026-12-05T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }

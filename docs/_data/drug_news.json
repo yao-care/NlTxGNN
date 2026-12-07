@@ -131,6 +131,18 @@
       "count": 4
     }
   ],
+  "/drugs/carboplatin/": [
+    {
+      "url": "/news/carboplatin/",
+      "title": "Nieuws over Carboplatin",
+      "count": 1
+    },
+    {
+      "url": "/news/colonic-neoplasm/",
+      "title": "Nieuws over darmkanker (colonic neoplasm)",
+      "count": 1
+    }
+  ],
   "/drugs/cefazolin/": [
     {
       "url": "/news/cefazolin/",
@@ -468,22 +480,46 @@
       "count": 1
     }
   ],
+  "/drugs/gemcitabine/": [
+    {
+      "url": "/news/gemcitabine/",
+      "title": "Nieuws over Gemcitabine",
+      "count": 1
+    },
+    {
+      "url": "/news/colonic-neoplasm/",
+      "title": "Nieuws over darmkanker (colonic neoplasm)",
+      "count": 1
+    }
+  ],
   "/drugs/glimepiride/": [
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/granisetron/": [
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/hyaluronidase/": [
+    {
+      "url": "/news/hyaluronidase/",
+      "title": "Nieuws over Hyaluronidase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nieuws over diabetische retinopathie (diabetic retinopathy)",
       "count": 1
     }
   ],

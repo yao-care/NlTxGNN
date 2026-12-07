@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Glimepiride. 9 voorspelde indicaties."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # Nieuws over Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Glimepiride?">
-<strong>Glimepiride</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Glimepiride</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Glimepiride met het
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Een 35-jarige man ontdekte dat hij complicaties had door diabetes, veroorzaakt door een symptoom dat veel mensen over het hoofd zien.](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtBdFpVVDAyZzFKc0hnM05xa28wTWpTaHpUbEhzdW5kQnJVcFlUQ3VLV1plV1pkSHlLWkQtT1Jqam1FRlBFbVdkVEt2bGhLdWdUWmRRZFJKLUxYajNEZDcxUGJpd0JFdGN6UFJPSDJmUG1TQm1VT3NyZ2JCTVhmak5JcWNicHZnbW9aRGJmdEZVQmdubGdrOHVVcTNoeE5YSnVZYzJ0TThQcGVRV3pV?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Verband: “diabetes” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtBdFpVVDAyZzFKc0hnM05xa28wTWpTaHpUbEhzdW5kQnJVcFlUQ3VLV1plV1pkSHlLWkQtT1Jqam1FRlBFbVdkVEt2bGhLdWdUWmRRZFJKLUxYajNEZDcxUGJpd0JFdGN6UFJPSDJmUG1TQm1VT3NyZ2JCTVhmak5JcWNicHZnbW9aRGJmdEZVQmdubGdrOHVVcTNoeE5YSnVZYzJ0TThQcGVRV3pV?oc=5)
+
+---
 
 ### [Experts van het Bach Mai Ziekenhuis: 4 manieren om diabetes vast te stellen](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWZMa3hkbGNYb3h4Qlh6dHFjMnVVU3ltYnJOS0xENkU2Qks0Rnl1Zm5IVUJVSGtaOHp2bE9aUWZudE1Oa25XV0Jzdm1MQWdQNEdiNzdFRVc4dlltY3BUYVVHOGRsNFVyMFQ2MGRKSWVUV0taZDl6SUUzeUptVUxHNXZsc1BTNDNnblg3MHRXbGJEa0k?oc=5)
 

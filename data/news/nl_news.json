@@ -1,8 +1,20 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-06T20:52:34.698523+00:00",
+  "fetched_at": "2026-12-07T08:51:42.553279+00:00",
   "count": 8,
   "news": [
+    {
+      "id": "f0bda09f47fe",
+      "title": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’ - De Telegraaf",
+      "published": "2026-12-07T08:31:05+00:00",
+      "summary": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’&nbsp;&nbsp;De Telegraaf",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUFFhY1NTbFBRc3pCTFdWeFFwZjB5cGozWmI4SVFiazV6T2c5RnZVbm9HTlBNTFYwZDdnTlVJenczQzh3djBvRjB2Sk44NG9LcXZ6Yk9URDhsZ29jUjRMSGJobkV1T09rTzRGd19DSW9aZnB4NDZnaFhjV1RBM2J1V253TTZXOHJLME5IOTR0V29MMndXRTdWN1hpWnhJM0w5a0VScG1fU0NTYkRjQ0o1cldvSEZLbHE1cGJLamxZQUZGVV9kUzdYT2NZN0pkZXVIeThoeFU2dUozbWRsa1oydTZzNV9kOG9kZjNLdg?oc=5"
+        }
+      ]
+    },
     {
       "id": "efce45bef2d4",
       "title": "Snelst groeiende hiv-epidemie ter wereld op eilandstaat Fiji - NOS",
@@ -19,7 +31,7 @@
       "id": "3792c6543243",
       "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
       "published": "2026-12-05T10:00:00+00:00",
-      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNWHO-kankeragentschap classificeert roken van cannabis als waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nlDe WHO waarschuwt: het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vnCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actu",
+      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNEerste internationale beoordeling wijst op kankerrisico van gerookte cannabis&nbsp;&nbsp;MAROKKO.nlWHO-kankeragentschap classificeert roken van cannabis als waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nlCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actu",
       "sources": [
         {
           "name": "AD.nl",
@@ -40,18 +52,6 @@
       ]
     },
     {
-      "id": "e496bc91e6f6",
-      "title": "Hoe beleven toeristen Amsterdam? Een blik op de stad door de ogen van Facebook, Google Maps, Instagram en TikTok - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "published": "2026-12-05T19:55:00+00:00",
-      "summary": "Hoe beleven toeristen Amsterdam? Een blik op de stad door de ogen van Facebook, Google Maps, Instagram en TikTok&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "sources": [
-        {
-          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOd1g5SVJSTV9CRmZSQzhjTHBLU0xLQnVqRlFWUHB4empwemZwMDZaU3NoMExnb0Y0eUhXZTh5SVhOSnhsdWlxOTZqRWFwSDJBUFhqLThkWG1ySnJ6NmxRVGIxelVKNm9MWlVnNmc4VXUtaERQeFEyNmpHcXV6T2Vibkk5V1ZnVGJwQ3ZkWTNsWkQ4NTAtaWhHTExtTklkNFE4MVB2THpxVzAtbmxrUXp5enFMNW5SZHVfRWtLTkF6YWhDemtubE9kLWtIMzVlSG90d0paTmEzejQ1Y3psZHdneEJSUHdJVDNnV0l2ejlDcDJkSGNORkZSV05mR1NEc0pTODc5WEhDT2pYYzhpRHNhMktKOGVCWEJMaFNCSS1BVmZnV09VamhZ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d94b31bd4968",
       "title": "Twee schoolkinderen in Emmen hebben hepatitis A: 'Aantal zal oplopen' - Hart van Nederland",
       "published": "2026-12-04T12:31:15+00:00",
@@ -60,6 +60,18 @@
         {
           "name": "Hart van Nederland",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWFFdHAtZE4tVndORExwWmdpYTRPdjFSSVpkSGpZdGptOFBCWFNiLWxpWHF2emU1NE95b3AwRUVPUHQ3aU9Dd0stY0ZiWWVkRFlkVElnazJ2WHlVRi0wYUhUNWd2TWJlU2t6NVJ6ZjNRcEVLeV9tX0VZZEZXeFRoX3htUnd2Q3VNVWlZUjhXMGplUEtWTEFPUVk5ZmlQbmp3REtjeW5tSEM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e496bc91e6f6",
+      "title": "Hoe beleven toeristen Amsterdam? Een blik op de stad door de ogen van Facebook, Google Maps, Instagram en TikTok - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "published": "2026-12-05T19:55:00+00:00",
+      "summary": "Hoe beleven toeristen Amsterdam? Een blik op de stad door de ogen van Facebook, Google Maps, Instagram en TikTok&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "sources": [
+        {
+          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOd1g5SVJSTV9CRmZSQzhjTHBLU0xLQnVqRlFWUHB4empwemZwMDZaU3NoMExnb0Y0eUhXZTh5SVhOSnhsdWlxOTZqRWFwSDJBUFhqLThkWG1ySnJ6NmxRVGIxelVKNm9MWlVnNmc4VXUtaERQeFEyNmpHcXV6T2Vibkk5V1ZnVGJwQ3ZkWTNsWkQ4NTAtaWhHTExtTklkNFE4MVB2THpxVzAtbmxrUXp5enFMNW5SZHVfRWtLTkF6YWhDemtubE9kLWtIMzVlSG90d0paTmEzejQ1Y3psZHdneEJSUHdJVDNnV0l2ejlDcDJkSGNORkZSV05mR1NEc0pTODc5WEhDT2pYYzhpRHNhMktKOGVCWEJMaFNCSS1BVmZnV09VamhZ?oc=5"
         }
       ]
     },
@@ -84,18 +96,6 @@
         {
           "name": "Omroep West",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWk1RllWWC1uUzVLaE1QN3FJNUZCUHppOE1VVWpValBESm92NXFOTENjajk3WlVWRnU1dklzVC0wMlpweDcxSVFjYjBjY0ZDOHotTjBkU3czc1hTak5kYXFYeXZjc3ZNVzNYZ0xyZUJWWm1FeEwzbXozblRHdVdsZXJVVmV1cDdUXzlHUUhrRUUyRW1r?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f2e1f08fb3d7",
-      "title": "Patiënt wijt hersenbloeding aan val uit bed en eist schadevergoeding - Medisch Contact",
-      "published": "2026-12-01T07:00:00+00:00",
-      "summary": "Patiënt wijt hersenbloeding aan val uit bed en eist schadevergoeding&nbsp;&nbsp;Medisch Contact",
-      "sources": [
-        {
-          "name": "Medisch Contact",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjgwbDZoSEVXeWxWWi1oVkxRTi11QVF4SS00Mm9xZHpCZnFWdXNPdlFDZXV1ZGNUOEFKb2ROOHJPbHlFakV2R0oxeDhCUGxmMzVaTmxFNURVbVZLZnBkQ2M3bmhST1doa1JOcmdlWUtwWmZMdWE4WWpIOGtDekt5elJodHhSeE9IN3BXWVRtZEhsN3lpWmpDdlhKNUJWT1dyRGc3eFp4MGU0V2J2eWtqbERORlNsakUzY0FPTVpwQ2tSYW1E?oc=5"
         }
       ]
     }

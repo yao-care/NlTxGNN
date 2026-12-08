@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fludarabine?">
-<strong>Fludarabine</strong> heeft momenteel <strong>18 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fludarabine</strong> heeft momenteel <strong>21 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (18)
+## Gerelateerd nieuws (21)
+
+### [Twee ziekenhuizen werkten samen om een ​​tumor in de buurt van het ooglid van een 18-jarig meisje te verwijderen.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
+
+---
+
+### [Twee grote ziekenhuizen in Ho Chi Minh-stad hebben een operatie uitgevoerd om de tumor te verwijderen, waarbij het gezichtsvermogen en het uiterlijk van het meisje behouden zijn gebleven.](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRZRWpDM0h4aEMyeEVGZ0x3NU5pWWNLZVNIMFQ4c0w1ZGJRSzVqa1Uzc0NHWG1FQXV2UUMwLXRmQzZjVEJXUUtfUV9SdkYwWHhKN3J6VmJFTTdWcmVqOWhZLVZBaVpXa2JSWWkxZ0pHSXVHaHJmUlYzbjExdnFGRnVyb2JxV2x4eThEcXpZMFZTYnhvQk9TZzNpNmtxSE9lNzloaG5n?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRZRWpDM0h4aEMyeEVGZ0x3NU5pWWNLZVNIMFQ4c0w1ZGJRSzVqa1Uzc0NHWG1FQXV2UUMwLXRmQzZjVEJXUUtfUV9SdkYwWHhKN3J6VmJFTTdWcmVqOWhZLVZBaVpXa2JSWWkxZ0pHSXVHaHJmUlYzbjExdnFGRnVyb2JxV2x4eThEcXpZMFZTYnhvQk9TZzNpNmtxSE9lNzloaG5n?oc=5)
+
+---
+
+### [Een vreemde tumor teisterde het jonge meisje jarenlang.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdkdTJWdDlFTHNwekhxRGlsV0pxN0I3Mk9vTDROblk4UzdCak1UMXdIbXVyQll3V0RMSDFfMnZwOEdOQUVFNHMwZXJtcW1wNEpOTWlISzVKZ1pZYTJtbXdKemQtNllROHlTZVB0bkxzZkE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdkdTJWdDlFTHNwekhxRGlsV0pxN0I3Mk9vTDROblk4UzdCak1UMXdIbXVyQll3V0RMSDFfMnZwOEdOQUVFNHMwZXJtcW1wNEpOTWlISzVKZ1pZYTJtbXdKemQtNllROHlTZVB0bkxzZkE?oc=5)
+
+---
 
 ### [Je krijgt kanker, en dan? Drie verhalen, één boodschap](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnlRaFA4RUNLMWE0VmI0MlRQU29EVm56aHBteW9XNkJhV0U5aUo2MUpNSlRiX3ZTejdtaEtVSjZQTDFfb3V6X1hNVzBGMTduemt4NWZHclFhNGgxa0tiSTJiY3VKc3RSMWxzZUVGS3ZUZ0pWb0c0YlVEWEl5c2c3NHFsejlLTmpVM3owcHFtYzNaSXFlemhZbDdHNFJ6bmphSk9zOU1Qejc?oc=5)
 
@@ -64,16 +94,6 @@ Bron: [AD.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vN
 
 ---
 
-### [Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
-
-2026-12-05 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
-
----
-
 ### [Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5)
 
 2026-12-05 <span class="news-indication-tag">kanker</span>
@@ -81,6 +101,16 @@ Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5)
+
+---
+
+### [Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
+
+2026-12-05 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
 
 ---
 

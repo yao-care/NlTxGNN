@@ -1,7 +1,387 @@
 {
-  "generated": "2026-12-08T02:31:57.481373+00:00",
-  "count": 108,
+  "generated": "2026-12-08T18:59:52.233124+00:00",
+  "count": 115,
   "news": [
+    {
+      "id": "359823c40738",
+      "title": "Twee ziekenhuizen werkten samen om een ​​tumor in de buurt van het ooglid van een 18-jarig meisje te verwijderen.",
+      "published": "2026-12-08T13:38:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3d09107aec3",
+      "title": "Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven”",
+      "published": "2026-12-08T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ec2467dc12e",
+      "title": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”",
+      "published": "2026-12-08T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ccc139e3029",
+      "title": "Twee grote ziekenhuizen in Ho Chi Minh-stad hebben een operatie uitgevoerd om de tumor te verwijderen, waarbij het gezichtsvermogen en het uiterlijk van het meisje behouden zijn gebleven.",
+      "published": "2026-12-08T04:33:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRZRWpDM0h4aEMyeEVGZ0x3NU5pWWNLZVNIMFQ4c0w1ZGJRSzVqa1Uzc0NHWG1FQXV2UUMwLXRmQzZjVEJXUUtfUV9SdkYwWHhKN3J6VmJFTTdWcmVqOWhZLVZBaVpXa2JSWWkxZ0pHSXVHaHJmUlYzbjExdnFGRnVyb2JxV2x4eThEcXpZMFZTYnhvQk9TZzNpNmtxSE9lNzloaG5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39a8dbcc1491",
+      "title": "Een vreemde tumor teisterde het jonge meisje jarenlang.",
+      "published": "2026-12-08T03:45:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdkdTJWdDlFTHNwekhxRGlsV0pxN0I3Mk9vTDROblk4UzdCak1UMXdIbXVyQll3V0RMSDFfMnZwOEdOQUVFNHMwZXJtcW1wNEpOTWlISzVKZ1pZYTJtbXdKemQtNllROHlTZVB0bkxzZkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10b2b80a06e4",
+      "title": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen”",
+      "published": "2026-12-08T02:03:31+00:00",
+      "sources": [
+        {
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRGtfQXJnRVg0TnhsUDVJX3V0RGZTTFpxcXZZTzEzMEdwdGd5Wjd5bks4UXVCcEhacEJTSjBMdDdOMlVRZkM5dXF3WHUzS1VZamRLMS1VVXR1djJsU2hyQV9QbTY3ek5tcUdMN0Z4VmJxVEJGZWRVSVRTSGQ1WDZOazFseVlMSU9HMUFkYTI3M3RXbG1IdjNzNXc1YjYzZGdXaTdvdS1RU1lPUEw3WHZodERiT2I4RlUxRk9uM1dhX3hsQ0otdUhLQXdBMGJKdVFtbHB0WWI5c21wenRLVUgtTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
+      "published": "2026-12-05T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ee43bc93640",
+      "title": "Nieuwe podcastserie over syndroom van Korsakov - Streekomroep Walcheren",
+      "published": "2026-12-04T12:24:20+00:00",
+      "sources": [
+        {
+          "name": "Streekomroep Walcheren",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tYU9seWl1R2dfZk15N1g5VGdOcTJJcDBPdVptSU9ad1Zrb2VDMVNxV2Q5c0ZjbHdhRF9DYnRoTE1MeUZVRXpyQWstRndBWlgwejVRTFpCdEpSTW1wX0U5X1lRNDRPdkZIV2hkUGI2dFgtUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "wernicke-korsakoff syndrome",
+          "keyword": "korsakov",
+          "related_drugs": [
+            {
+              "slug": "nitrazepam",
+              "name": "Nitrazepam",
+              "url": "/drugs/nitrazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fb1bd6b9e60",
+      "title": "Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - RTV Oost",
+      "published": "2026-12-04T10:10:57+00:00",
+      "sources": [
+        {
+          "name": "RTV Oost",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "fd06db730e99",
       "title": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen”",
@@ -727,66 +1107,6 @@
       ]
     },
     {
-      "id": "3792c6543243",
-      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
-      "published": "2026-12-05T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1b1fa891403c",
       "title": "Kan hogere dosis bestraling patiënten met teruggekeerde darmkanker langer klachtenvrij houden? - Catharina Ziekenhuis",
       "published": "2026-12-02T09:21:43+00:00",
@@ -1044,31 +1364,6 @@
               "slug": "lormetazepam",
               "name": "Lormetazepam",
               "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1fb1bd6b9e60",
-      "title": "Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - RTV Oost",
-      "published": "2026-12-04T10:11:36+00:00",
-      "sources": [
-        {
-          "name": "RTV Oost",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
             }
           ]
         }

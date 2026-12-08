@@ -94,24 +94,24 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     }
   ],
   "/drugs/bicalutamide/": [
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -227,13 +227,13 @@
       "count": 4
     },
     {
-      "url": "/news/bipolar-disorder/",
-      "title": "Nieuws over bipolaire stoornis (bipolar disorder)",
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     },
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
+      "url": "/news/bipolar-disorder/",
+      "title": "Nieuws over bipolaire stoornis (bipolar disorder)",
       "count": 1
     }
   ],
@@ -241,12 +241,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -294,12 +294,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -393,12 +393,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     }
   ],
   "/drugs/famciclovir/": [
@@ -448,12 +448,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -568,12 +568,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -735,6 +735,18 @@
       "count": 1
     }
   ],
+  "/drugs/nitrazepam/": [
+    {
+      "url": "/news/nitrazepam/",
+      "title": "Nieuws over Nitrazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/wernicke-korsakoff-syndrome/",
+      "title": "Nieuws over korsakov (wernicke-korsakoff syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/nitroglycerin/": [
     {
       "url": "/news/nitroglycerin/",
@@ -780,12 +792,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     }
   ],
   "/drugs/oxazepam/": [
@@ -932,13 +944,13 @@
       "count": 1
     },
     {
-      "url": "/news/substance-abusedependence/",
-      "title": "Nieuws over verslaving (substance abuse/dependence)",
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 1
     },
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
+      "url": "/news/substance-abusedependence/",
+      "title": "Nieuws over verslaving (substance abuse/dependence)",
       "count": 1
     }
   ],
@@ -953,12 +965,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 16
+      "count": 19
     }
   ],
   "/drugs/tramadol/": [
@@ -1025,12 +1037,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
-      "count": 18
+      "title": "Nieuws over tumor",
+      "count": 21
     },
     {
       "url": "/news/myeloid-leukemia/",

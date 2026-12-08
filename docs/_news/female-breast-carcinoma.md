@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over borstkanker (female breast carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 16 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 19 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over borstkanker (female breast carcinoma)?">
-<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>19 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “borstkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (16)
+## Gerelateerd nieuws (19)
+
+### [Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven”](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5)
+
+2026-12-08
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5)
+
+---
+
+### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5)
+
+2026-12-08
+
+Bron: [HBVL](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5)
+
+---
+
+### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen”](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRGtfQXJnRVg0TnhsUDVJX3V0RGZTTFpxcXZZTzEzMEdwdGd5Wjd5bks4UXVCcEhacEJTSjBMdDdOMlVRZkM5dXF3WHUzS1VZamRLMS1VVXR1djJsU2hyQV9QbTY3ek5tcUdMN0Z4VmJxVEJGZWRVSVRTSGQ1WDZOazFseVlMSU9HMUFkYTI3M3RXbG1IdjNzNXc1YjYzZGdXaTdvdS1RU1lPUEw3WHZodERiT2I4RlUxRk9uM1dhX3hsQ0otdUhLQXdBMGJKdVFtbHB0WWI5c21wenRLVUgtTQ?oc=5)
+
+2026-12-08
+
+Bron: [HBVL](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRGtfQXJnRVg0TnhsUDVJX3V0RGZTTFpxcXZZTzEzMEdwdGd5Wjd5bks4UXVCcEhacEJTSjBMdDdOMlVRZkM5dXF3WHUzS1VZamRLMS1VVXR1djJsU2hyQV9QbTY3ek5tcUdMN0Z4VmJxVEJGZWRVSVRTSGQ1WDZOazFseVlMSU9HMUFkYTI3M3RXbG1IdjNzNXc1YjYzZGdXaTdvdS1RU1lPUEw3WHZodERiT2I4RlUxRk9uM1dhX3hsQ0otdUhLQXdBMGJKdVFtbHB0WWI5c21wenRLVUgtTQ?oc=5)
+
+---
 
 ### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen”](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5)
 

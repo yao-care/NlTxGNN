@@ -1,8 +1,32 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-08T02:31:03.245336+00:00",
+  "fetched_at": "2026-12-08T18:58:59.213873+00:00",
   "count": 9,
   "news": [
+    {
+      "id": "1fe035f68aa4",
+      "title": "Buikgriep grijpt om zich heen: zo zorg je ervoor dat het gevreesde norovirus jou bespaard blijft - De Telegraaf",
+      "published": "2026-12-08T17:28:39+00:00",
+      "summary": "Buikgriep grijpt om zich heen: zo zorg je ervoor dat het gevreesde norovirus jou bespaard blijft&nbsp;&nbsp;De TelegraafMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYjdkRHN2NFViVlFZQnhmWlV4b3RlQ0hmN2xGcjB4OWZ6VFRmM29ibzRlOEpDTFpRdGNpTEgxODdqaXEyTXNxaDJEQVRuQURJYkt0UjRYOWh5NUpISWdaUVJCRjVvaDAwLXc5S01wdTYycUhKSU45WkNIdDJhU2hUeUVCRmNKSHkwRUlmWnFKS0dtR3hOY2YwVVU1Q2owNFYwN2g0bm5wZGVUSnQ3TnRuSU9vOEQwN3ZtSG1DUURKNWRoU3hxZ3RMT2tENEFsUVZKUFdzVGNERGRLeU9CWTlhYUZId2M1UWdRZ3NJRA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e0ab4fa1d43c",
+      "title": "Winterslaap bij mens: Nederlandse vrouw (57) geeft raadsel prijs - De Telegraaf",
+      "published": "2026-12-08T17:17:51+00:00",
+      "summary": "Winterslaap bij mens: Nederlandse vrouw (57) geeft raadsel prijs&nbsp;&nbsp;De TelegraafNederlandse vrouw belandde ruim 30 jaar lang elke winter in soort winterslaap: mysterie mogelijk opgelost&nbsp;&nbsp;HLNNederlandse vrouw (57) belandt elk jaar in soort winterslaap: onderzoekers uit Groningen helpen dat raadsel oplossen&nbsp;&nbsp;DVHNNederlandse vrouw belandde elk jaar in soort winterslaap: onderzoekers vinden na haar dood mogelijke verklaring in hersenen&nbsp;&nbsp;NieuwsbladRuim dertig jaa",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTEZybnRhT2pXbGxTZFRqSDJnSVgtOUFMb0dhQ1RtcG1YOTNzN3lqTnlxZUNsa2s2cWJzTWNqOHlQdUJBYkxlOEZfS2h3dVZwRkZhVnZucHFTdl9ZZFcwMVRJSlNRYm5BUWFWS21oUnhvNWZEcFhJQk9HYkJoMTZxNVN1OWpocmxrN1Q5YUhZWjBSS0c5bmh6QnZWeWZYSXB3OVNLeUlRdlJIQkMxdXA4blltTUQwY2hNME9QbXhGSlNjRENVOTBaZDFHUUtGR1lBNnhVNzZQamJCRW5yYXhGeVhETlZlS2hRSzZ1bGszdG1od3lwX2VubGx2R19uYVJNSlhjNlQ5R3dTVkVoN0E?oc=5"
+        }
+      ]
+    },
     {
       "id": "09a562cb71cd",
       "title": "Corona of griep tijdens de feestdagen? Huisarts stelt gerust - Hart van Nederland",
@@ -16,45 +40,21 @@
       ]
     },
     {
-      "id": "45a0b3189a55",
-      "title": "In de wintermaanden krijg je sneller te maken met buikgriep: ‘Je krijgt het bijvoorbeeld door besmet object vast te houden’ - AD.nl",
-      "published": "2026-12-07T12:15:00+00:00",
-      "summary": "In de wintermaanden krijg je sneller te maken met buikgriep: ‘Je krijgt het bijvoorbeeld door besmet object vast te houden’&nbsp;&nbsp;AD.nl",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN1pRaDBaUzg3OGRIQk4tS1FoUmVIOVlBT1BOSWpkRERqdEliRERwTDVZSHg2NlFhaUhYU0thcEI4T2pDMFJMNXV0QkZMcVdFWHdkS053ZVplSHIwNEJpS1JraVdPWnNuMHhBaGJsbnN1RHNtWWszeXJDMWVnZEszZEhHT1VHRGFPMFpvcGt5WFctWUVrRUpsVnk5RE9EbzFMZlNxLUstZXpGRzJhcVBSTm5EZHB6U2tNWGlSMlNBQUl5TnpqWm5OeHFYZkNkcUNUSDNIaUE3S1hfd0szNkFrVC1FdWxxX09wa1Vtag?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d67823449e40",
-      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - De Gelderlander",
-      "published": "2026-12-05T10:00:00+00:00",
-      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;De GelderlanderMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "b373344d61c0",
+      "title": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat - De Gelderlander",
+      "published": "2026-12-04T14:03:00+00:00",
+      "summary": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat&nbsp;&nbsp;De GelderlanderMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
           "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "00aabb419add",
-      "title": "Dat de VS niet meer ‘mazelenvrij’ zijn is een afgang, maar niet alleen aan ‘RFK’ te wijten - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "published": "2026-12-03T16:50:02+00:00",
-      "summary": "Dat de VS niet meer ‘mazelenvrij’ zijn is een afgang, maar niet alleen aan ‘RFK’ te wijten&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekDe mazelen rukken op in de VS, vooral onder de strenggelovige amish in Pennsylvania. ‘Het is hartverscheurend’&nbsp;&nbsp;TrouwHet verkleinen van de immuniteitskloof voorkomt het risico op nieuwe mazelenuitbraken.&nbsp;&nbsp;Vietnam.vnMazelen is terug: waarom is het belangrijk om groepsimmuniteit te behouden?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMk5uWUpucUpWOXVlRzhReG4wQzQzVTlLWHZsQ0stTEFNbWdPREM4ZTUwWVo1WTRTWjJnWFFrWmR3bGFBTTBWNFg4YWVXUG5JUmZmMEVKbG1mNUtEQXRUTjJDMm5IVFlpNmZwWGwtVVFhOWRXSVo1bGNWSmZMU1pWaFNna3pKWmlNRG54aFBPSUNsT0RkRk0xTTF2M2hEdGZBNWZ1XzVkTDczSnE3TTRRZ3d4WHpleGd6bFBMWlppeGJvZV9wTGY1cDVrYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbW0xZzFBbTBnT2g2NzBjOTJWdmd4aFVBT0Rqd3lhS2ZubThkRDRaeV8tMTYwWTZCNHFTSVRhMjU5d2U4VlozRzFsNWdkNzBBZkRIMmRoSGhIRmpSZENyRVdoUEpLdDZIOWZsV3pyN3FJcF9jenZzY1ZGM1ZFSzNPX3AyNkUwZE8xSURWYjJONzNFV1RPZW1JUXY1amZlM2hjU0VoSHIySnpYM0Z5dlNzZ3FIQUVvaElfMUs5bUNXQXhOZ2VDYkFLOU1TZEp0WG51?oc=5"
         }
       ]
     },
     {
       "id": "f0bda09f47fe",
       "title": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’ - De Telegraaf",
-      "published": "2026-12-07T06:30:00+00:00",
+      "published": "2026-12-07T14:30:00+00:00",
       "summary": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’&nbsp;&nbsp;De Telegraaf",
       "sources": [
         {
@@ -64,14 +64,14 @@
       ]
     },
     {
-      "id": "828572c85e49",
-      "title": "Zo herken je of je corona hebt: dit zijn de klachten die huisartsen nu veel zien - De Gelderlander",
-      "published": "2026-12-04T14:03:53+00:00",
-      "summary": "Zo herken je of je corona hebt: dit zijn de klachten die huisartsen nu veel zien&nbsp;&nbsp;De Gelderlander",
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
+      "published": "2026-12-05T10:00:00+00:00",
+      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNSlecht nieuws voor mensen die van een jointje houden&nbsp;&nbsp;TAGMAGDe WHO waarschuwt: het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vnCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actueel365",
       "sources": [
         {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbTlOZWNUWVppOHpQMVJtdmh1YVBEYW93cVZqMWxIVTdGdGpjTjlaZWFDTFZMU2hncHdGd2lFbU5rOTlJMVVneEhlalROTkRzX1ZiSXZsQml1NE5CRi1iVEJ0bmh2dUdTU25oTElDWDJPdXF0TjFTOUtZRlZpSmhhNFNKYTN5X1phcWpRblBoRFlCTm5ubTFqQzFYVFpDN1UxaGQwRVRTM1ZybDhhUENfWmdlbEJESnk5THlUbG14cHhCZw?oc=5"
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
         }
       ]
     },
@@ -103,7 +103,7 @@
       "id": "b8e845121073",
       "title": "RSV-epidemie is officieel begonnen, ook covid en griep in stijgende lijn - De Morgen",
       "published": "2026-12-02T20:48:15+00:00",
-      "summary": "RSV-epidemie is officieel begonnen, ook covid en griep in stijgende lijn&nbsp;&nbsp;De MorgenMeer koppen en standpunten bekijken via Google Nieuws",
+      "summary": "RSV-epidemie is officieel begonnen, ook covid en griep in stijgende lijn&nbsp;&nbsp;De MorgenJaarlijks leiden duizenden RSV-gevallen tot ziekenhuisopname, met een hoog risico voor kinderen jonger dan 6 maanden.&nbsp;&nbsp;Vietnam.vnHet RSV-virus vormt een bedreiging voor de gezondheid van baby's in de eerste maanden van hun leven.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "De Morgen",

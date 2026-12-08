@@ -1,41 +1,65 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-07T08:51:42.553279+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-08T02:31:03.245336+00:00",
+  "count": 9,
   "news": [
+    {
+      "id": "09a562cb71cd",
+      "title": "Corona of griep tijdens de feestdagen? Huisarts stelt gerust - Hart van Nederland",
+      "published": "2026-12-07T13:47:27+00:00",
+      "summary": "Corona of griep tijdens de feestdagen? Huisarts stelt gerust&nbsp;&nbsp;Hart van NederlandMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "Hart van Nederland",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3lwX2dXT0FMSFlSRUhnTDdiVkV0RjRydG1PTVNQLXgySFV1XzlPV0pPOVczeTZLOENOYnozRUJ2UWNpNDh6eEFRenZYS1NxYnQwb1JjNVRDcVpFNmRSeDNyR1dOMWhNWDhTcHl4QU1nNWMwMXh2WldsMEpuSDQ0UFFCZkpBcmFFSnRyc0paOXRzN3dtallCcHlXTTg1RWlySS0xaVpHaw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "45a0b3189a55",
+      "title": "In de wintermaanden krijg je sneller te maken met buikgriep: ‘Je krijgt het bijvoorbeeld door besmet object vast te houden’ - AD.nl",
+      "published": "2026-12-07T12:15:00+00:00",
+      "summary": "In de wintermaanden krijg je sneller te maken met buikgriep: ‘Je krijgt het bijvoorbeeld door besmet object vast te houden’&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN1pRaDBaUzg3OGRIQk4tS1FoUmVIOVlBT1BOSWpkRERqdEliRERwTDVZSHg2NlFhaUhYU0thcEI4T2pDMFJMNXV0QkZMcVdFWHdkS053ZVplSHIwNEJpS1JraVdPWnNuMHhBaGJsbnN1RHNtWWszeXJDMWVnZEszZEhHT1VHRGFPMFpvcGt5WFctWUVrRUpsVnk5RE9EbzFMZlNxLUstZXpGRzJhcVBSTm5EZHB6U2tNWGlSMlNBQUl5TnpqWm5OeHFYZkNkcUNUSDNIaUE3S1hfd0szNkFrVC1FdWxxX09wa1Vtag?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d67823449e40",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - De Gelderlander",
+      "published": "2026-12-05T10:00:00+00:00",
+      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;De GelderlanderMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "00aabb419add",
+      "title": "Dat de VS niet meer ‘mazelenvrij’ zijn is een afgang, maar niet alleen aan ‘RFK’ te wijten - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "published": "2026-12-03T16:50:02+00:00",
+      "summary": "Dat de VS niet meer ‘mazelenvrij’ zijn is een afgang, maar niet alleen aan ‘RFK’ te wijten&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekDe mazelen rukken op in de VS, vooral onder de strenggelovige amish in Pennsylvania. ‘Het is hartverscheurend’&nbsp;&nbsp;TrouwHet verkleinen van de immuniteitskloof voorkomt het risico op nieuwe mazelenuitbraken.&nbsp;&nbsp;Vietnam.vnMazelen is terug: waarom is het belangrijk om groepsimmuniteit te behouden?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMk5uWUpucUpWOXVlRzhReG4wQzQzVTlLWHZsQ0stTEFNbWdPREM4ZTUwWVo1WTRTWjJnWFFrWmR3bGFBTTBWNFg4YWVXUG5JUmZmMEVKbG1mNUtEQXRUTjJDMm5IVFlpNmZwWGwtVVFhOWRXSVo1bGNWSmZMU1pWaFNna3pKWmlNRG54aFBPSUNsT0RkRk0xTTF2M2hEdGZBNWZ1XzVkTDczSnE3TTRRZ3d4WHpleGd6bFBMWlppeGJvZV9wTGY1cDVrYw?oc=5"
+        }
+      ]
+    },
     {
       "id": "f0bda09f47fe",
       "title": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’ - De Telegraaf",
-      "published": "2026-12-07T08:31:05+00:00",
+      "published": "2026-12-07T06:30:00+00:00",
       "summary": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’&nbsp;&nbsp;De Telegraaf",
       "sources": [
         {
           "name": "De Telegraaf",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUFFhY1NTbFBRc3pCTFdWeFFwZjB5cGozWmI4SVFiazV6T2c5RnZVbm9HTlBNTFYwZDdnTlVJenczQzh3djBvRjB2Sk44NG9LcXZ6Yk9URDhsZ29jUjRMSGJobkV1T09rTzRGd19DSW9aZnB4NDZnaFhjV1RBM2J1V253TTZXOHJLME5IOTR0V29MMndXRTdWN1hpWnhJM0w5a0VScG1fU0NTYkRjQ0o1cldvSEZLbHE1cGJLamxZQUZGVV9kUzdYT2NZN0pkZXVIeThoeFU2dUozbWRsa1oydTZzNV9kOG9kZjNLdg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "efce45bef2d4",
-      "title": "Snelst groeiende hiv-epidemie ter wereld op eilandstaat Fiji - NOS",
-      "published": "2026-12-05T19:55:04+00:00",
-      "summary": "Snelst groeiende hiv-epidemie ter wereld op eilandstaat Fiji&nbsp;&nbsp;NOSHiv-epidemie Fiji: een op de 60 volwassenen heeft hiv&nbsp;&nbsp;TPO.NLEen deel van de drugs die via Fiji worden gesmokkeld blijft er achter. Besmette naalden leiden tot de snelst groeiende hiv-epidemie ter wereld&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "sources": [
-        {
-          "name": "NOS",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnd3WEN3cFRHUFJ2TkNad29KVDdrM1M3NkJDcTFMbVRTMkl0VzJ5bFdFWkdPbGJEbGREZFBlUzh6dnBzbWNnU2U0TEp1QnY4M0RheU1KY1JBQTQxRllWQkJFWDVKQk5XaDZ4aVByOW93LUdzVVBiV01vMVFhYlBocDY4WFBUb2psMFY4dUZfLWxxYi1XVmc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3792c6543243",
-      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
-      "published": "2026-12-05T10:00:00+00:00",
-      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNEerste internationale beoordeling wijst op kankerrisico van gerookte cannabis&nbsp;&nbsp;MAROKKO.nlWHO-kankeragentschap classificeert roken van cannabis als waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nlCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actu",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
         }
       ]
     },
@@ -48,18 +72,6 @@
         {
           "name": "De Gelderlander",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbTlOZWNUWVppOHpQMVJtdmh1YVBEYW93cVZqMWxIVTdGdGpjTjlaZWFDTFZMU2hncHdGd2lFbU5rOTlJMVVneEhlalROTkRzX1ZiSXZsQml1NE5CRi1iVEJ0bmh2dUdTU25oTElDWDJPdXF0TjFTOUtZRlZpSmhhNFNKYTN5X1phcWpRblBoRFlCTm5ubTFqQzFYVFpDN1UxaGQwRVRTM1ZybDhhUENfWmdlbEJESnk5THlUbG14cHhCZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d94b31bd4968",
-      "title": "Twee schoolkinderen in Emmen hebben hepatitis A: 'Aantal zal oplopen' - Hart van Nederland",
-      "published": "2026-12-04T12:31:15+00:00",
-      "summary": "Twee schoolkinderen in Emmen hebben hepatitis A: 'Aantal zal oplopen'&nbsp;&nbsp;Hart van NederlandMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "Hart van Nederland",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWFFdHAtZE4tVndORExwWmdpYTRPdjFSSVpkSGpZdGptOFBCWFNiLWxpWHF2emU1NE95b3AwRUVPUHQ3aU9Dd0stY0ZiWWVkRFlkVElnazJ2WHlVRi0wYUhUNWd2TWJlU2t6NVJ6ZjNRcEVLeV9tX0VZZEZXeFRoX3htUnd2Q3VNVWlZUjhXMGplUEtWTEFPUVk5ZmlQbmp3REtjeW5tSEM?oc=5"
         }
       ]
     },
@@ -88,14 +100,14 @@
       ]
     },
     {
-      "id": "b12c537a5f98",
-      "title": "Huisartsenpost dicht na mogelijke mazelenbesmetting - Omroep West",
-      "published": "2026-12-05T13:57:00+00:00",
-      "summary": "Huisartsenpost dicht na mogelijke mazelenbesmetting&nbsp;&nbsp;Omroep West",
+      "id": "b8e845121073",
+      "title": "RSV-epidemie is officieel begonnen, ook covid en griep in stijgende lijn - De Morgen",
+      "published": "2026-12-02T20:48:15+00:00",
+      "summary": "RSV-epidemie is officieel begonnen, ook covid en griep in stijgende lijn&nbsp;&nbsp;De MorgenMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "Omroep West",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWk1RllWWC1uUzVLaE1QN3FJNUZCUHppOE1VVWpValBESm92NXFOTENjajk3WlVWRnU1dklzVC0wMlpweDcxSVFjYjBjY0ZDOHotTjBkU3czc1hTak5kYXFYeXZjc3ZNVzNYZ0xyZUJWWm1FeEwzbXozblRHdVdsZXJVVmV1cDdUXzlHUUhrRUUyRW1r?oc=5"
+          "name": "De Morgen",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkZPVUFfaHF6SGlNOHhQSEtCWXNxWEwwT1FkY1BUdVl5WFRaeWZTb3ppZnFCOHNaSmZGU0w2d0ZoRHNQclNuTjQ1N0hwbTNqRGNWQjVwcnN1dnpkWlpNRXNBQTFPbUs2X010WDltYUVWb3RPNTN6X1VIaGFaWC1nSUppOXpscWtST0puMExYWWlIWFpZbXQ1VU1xQTB6N0pOUVl3ZDl5cmxBYVN6UXhXMzdB?oc=5"
         }
       ]
     }

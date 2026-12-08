@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Anastrozole. 5 voorspelde indicaties."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nieuws over Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Anastrozole?">
-<strong>Anastrozole</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Anastrozole</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5)
+
+---
 
 ### [Een 15-jarig meisje met een zeldzame vorm van leukemie ontsnapt ternauwernood aan de dood; artsen wezen slechts op de symptomen.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlo5NW12RDJtWjJWQjVobWVPcEdMN0dvZ3FFT1ppeDJ6WkJyNXRhdHRwVVR5MUF4VXNCbFFCeDZ2cVdVQlBFR19qbTMtLVVKQXRhSEZsSDdpZ05Va3d2R01qLUctMEdRdFB4dm9ISkg4czZZNVlodFpfcGpXaXE5QnZiQWlvQVJJNDBfb09ER091cC1HUGxTVy1R?oc=5)
 

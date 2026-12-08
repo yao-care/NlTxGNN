@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vinblastine. 10 voorspelde indicaties."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nieuws over Vinblastine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Vinblastine?">
-<strong>Vinblastine</strong> heeft momenteel <strong>18 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Vinblastine</strong> heeft momenteel <strong>21 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (18)
+## Gerelateerd nieuws (21)
+
+### [Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5)
+
+---
+
+### [Je krijgt kanker, en dan? Drie verhalen, één boodschap](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnlRaFA4RUNLMWE0VmI0MlRQU29EVm56aHBteW9XNkJhV0U5aUo2MUpNSlRiX3ZTejdtaEtVSjZQTDFfb3V6X1hNVzBGMTduemt4NWZHclFhNGgxa0tiSTJiY3VKc3RSMWxzZUVGS3ZUZ0pWb0c0YlVEWEl5c2c3NHFsejlLTmpVM3owcHFtYzNaSXFlemhZbDdHNFJ6bmphSk9zOU1Qejc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [DeMooiSonenBreugelKrant](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnlRaFA4RUNLMWE0VmI0MlRQU29EVm56aHBteW9XNkJhV0U5aUo2MUpNSlRiX3ZTejdtaEtVSjZQTDFfb3V6X1hNVzBGMTduemt4NWZHclFhNGgxa0tiSTJiY3VKc3RSMWxzZUVGS3ZUZ0pWb0c0YlVEWEl5c2c3NHFsejlLTmpVM3owcHFtYzNaSXFlemhZbDdHNFJ6bmphSk9zOU1Qejc?oc=5)
+
+---
 
 ### [Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
 
@@ -51,6 +71,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
+
+---
+
+### [Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
+
+2026-12-05 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
 
 ---
 

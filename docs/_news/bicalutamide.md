@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (17)
+
+### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen”](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5)
+
+2026-12-07 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5) · [Nieuwsblad](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQWF1UlFwNUcxeDRTYWV4LUJSWjZSVFFhMTdkelJIUXBBT2FOV3RaV2plU1MzZDYtRWdUU1RIbFAzR0RVYzAtZXlMT3d2YVRxRHY4WVpKbjR5eXVIakowV3Q5UXBkRElIUkVGbWtCMkVIYmZ4Y1ROMTYtc3lsWDd1aWx0MnJnaElrcWlEVlVwcUIwdG9fVHZsMjJrS2FZR1V6dVpYbXl0eGJQZGswNWZZNHUyOUVKTWZoYUFLZElzQWt0bXBUNmlMMzNrcnVjczc2UXA1eDg0cGdHRlMzSE5XWUlhbHo1cHRDeERRa0Nrbm9Rc3M?oc=5)
+
+---
+
+### [“Je vrienden kopen een huis en krijgen kindjes en jij zit in de zetel te bekomen van de chemo”: Michelle (28) kreeg net als Melanie Peetermans (25) borstkanker op jonge leeftijd](https://news.google.com/rss/articles/CBMitAJBVV95cUxPZFpTMjF3cXRsVy1Qa3hwU0FZWU4wREtTSlQtbC1GbDNwZ1oxZ2xvLURWdEN4U1o1TmVoRlhvMHV5dGFhdjZrNHdPZlNjREtfYTl6ZE14ZmgyeklqbEVRR2RxQUo1eDJTSG9xLVRsUzhoMlZhbGRpMUphS2pvLWtjZjB1UGNuSjRqX1p1VGxyTHpvSlBMcDhKOWk3Q2xIZmxyYWtxTHgtYnJfaFM1SFdCVGxtMVdrYjJTbmdnQWgtaTA3WWdZdUhzLTNZOXMtRVhibUQ2TlZERVZ0RjM1MkdTc192UEJnVnE0XzVCSmRZNTV4Sk9PNzRBSG5Wc0FoZVZPTl9ObVd4RmpiakxhRFBfVFlPRHpuWmJ2eEZ0VUJtUHZDR2gxV09wdm5FckhSWUhLN2tiQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMitAJBVV95cUxPZFpTMjF3cXRsVy1Qa3hwU0FZWU4wREtTSlQtbC1GbDNwZ1oxZ2xvLURWdEN4U1o1TmVoRlhvMHV5dGFhdjZrNHdPZlNjREtfYTl6ZE14ZmgyeklqbEVRR2RxQUo1eDJTSG9xLVRsUzhoMlZhbGRpMUphS2pvLWtjZjB1UGNuSjRqX1p1VGxyTHpvSlBMcDhKOWk3Q2xIZmxyYWtxTHgtYnJfaFM1SFdCVGxtMVdrYjJTbmdnQWgtaTA3WWdZdUhzLTNZOXMtRVhibUQ2TlZERVZ0RjM1MkdTc192UEJnVnE0XzVCSmRZNTV4Sk9PNzRBSG5Wc0FoZVZPTl9ObVd4RmpiakxhRFBfVFlPRHpuWmJ2eEZ0VUJtUHZDR2gxV09wdm5FckhSWUhLN2tiQQ?oc=5)
+
+---
+
+### [Krijgen meer jonge vrouwen zoals Melanie, vriendin van Jasper Philipsen, borstkanker? “Ik screen vaak al vóór 50, al is dat niet de officiële richtlijn”](https://news.google.com/rss/articles/CBMilgJBVV95cUxQYVpLYnNPQVJPWkZ6UmJxLW5MWUUtS3RLYXczbkRSOW5wVnZ3eDRrZGFic01qT2U2WXhmTkRlLXZLcU1KTG1iazVBYUhFR0lYdHVDTTVBb01aMEI4NHNsemRzRnZ0UDUyZG9sVkRGVDh3NmJMc29JWnNFUEpaaFlHcnlnMGhOekpZNktVSDZEY0VDLW1DT0NtTzZVX3ItMVROZmNzMVR5TkdxUGdneUpHVVVwdWtXUGhIZFE5UWxPTnhydGt2akpuZ2dsRThaNENUWTRvV0gxYmNMLXhSSWZBYWtQU0NkOGkyOW1tNUVPa2hQbmJpTE1fa3QybkM4bUwwYTdKLUtwNTBxaGRLNmwxbTdGTDFvZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMilgJBVV95cUxQYVpLYnNPQVJPWkZ6UmJxLW5MWUUtS3RLYXczbkRSOW5wVnZ3eDRrZGFic01qT2U2WXhmTkRlLXZLcU1KTG1iazVBYUhFR0lYdHVDTTVBb01aMEI4NHNsemRzRnZ0UDUyZG9sVkRGVDh3NmJMc29JWnNFUEpaaFlHcnlnMGhOekpZNktVSDZEY0VDLW1DT0NtTzZVX3ItMVROZmNzMVR5TkdxUGdneUpHVVVwdWtXUGhIZFE5UWxPTnhydGt2akpuZ2dsRThaNENUWTRvV0gxYmNMLXhSSWZBYWtQU0NkOGkyOW1tNUVPa2hQbmJpTE1fa3QybkM4bUwwYTdKLUtwNTBxaGRLNmwxbTdGTDFvZw?oc=5)
+
+---
+
+### [Krijgen meer jonge vrouwen zoals Melanie, vriendin van Jasper Philipsen, borstkanker? “Levensstijl speelt grotere rol dan gedacht”](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaGx2VzJpU2t0b3VhMmQ3NEZXMnVoa0RDcVZHcElTSnN3WlJ0RUJHMHZxVlRlaXptNm1LdFdhM3ZCRG5vTE1Pb3JhTkxfdG04WW9ISTlWc1Z1TkpBTHp0OHV3NEF2RTV2LUNhcElfdFBUZk5ldXRCcWxUMVc5Zy1OV3FsM29ZTm1ldkVub2Jmcmsya2R3dkZTVWdBSHE4TzFsdEdkUTBmWnBjYWtidGNZSF9qNUJHc3o3YVo0WGhJSVZCTWgyeHBnWTl6ZEVGakREQjdvcWczbXc0bGh6ZzI2cTBMYmlmVnV4ZVZYMXJHaDZvaVh4WDlKNmF3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaGx2VzJpU2t0b3VhMmQ3NEZXMnVoa0RDcVZHcElTSnN3WlJ0RUJHMHZxVlRlaXptNm1LdFdhM3ZCRG5vTE1Pb3JhTkxfdG04WW9ISTlWc1Z1TkpBTHp0OHV3NEF2RTV2LUNhcElfdFBUZk5ldXRCcWxUMVc5Zy1OV3FsM29ZTm1ldkVub2Jmcmsya2R3dkZTVWdBSHE4TzFsdEdkUTBmWnBjYWtidGNZSF9qNUJHc3o3YVo0WGhJSVZCTWgyeHBnWTl6ZEVGakREQjdvcWczbXc0bGh6ZzI2cTBMYmlmVnV4ZVZYMXJHaDZvaVh4WDlKNmF3?oc=5)
+
+---
 
 ### [Alice had borstkanker: ‘Dankzij de tattoo accepteer ik mezelf weer zoals ik ben, ga ik weer naar de sauna en het zwembad’ - De Gelderlander](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3pFaFc3OWdIN01GTjNkSThlOVdPTl96N0tPcDFpNU9TWGRtSzZVVVdfSTB3bDdObERzRkZzU2ItSFhpdTVmTVhsVFdSSXBSVHdRR2pxcDZhU2VPamFoX0doT05hcFhmMGRpV2R5U3BkTkRIb2FUWmVIMnREWUtScDFCX2RHdzlPaWpDRjhCZHplVDVVNW5UOWZIVkx0QU5DQnZ3Qjd3RVRfRkc1U3NNXzJ2MTEtMTFjNUZqTGNiR0RUU2tIMTh4d1dmYkRpVEE0SVI5TllkX0VCMlctR0gzWWdqSnJKUTZ4UVZfWkVpOURxNGM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bendamustine. 10 voorspelde indicaties."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Bendamustine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bendamustine?">
-<strong>Bendamustine</strong> heeft momenteel <strong>21 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bendamustine</strong> heeft momenteel <strong>24 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bendamustine met he
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (21)
+## Gerelateerd nieuws (24)
 
 ### [Twee ziekenhuizen werkten samen om een ​​tumor in de buurt van het ooglid van een 18-jarig meisje te verwijderen.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
 
@@ -84,6 +84,16 @@ Bron: [DeMooiSonenBreugelKrant](https://news.google.com/rss/articles/CBMiqAFBVV9
 
 ---
 
+### [Verwoest door kanker.](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5)
+
+---
+
 ### [Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
 
 2026-12-05 <span class="news-indication-tag">kanker</span>
@@ -114,6 +124,16 @@ Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV
 
 ---
 
+### [Kanker treft steeds jongere mensen, en veel Vietnamese patiënten krijgen de diagnose pas in een laat stadium.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWdCSWphd0paTGpXaDZKOXFOOE1fdGNmVHFUcC1Hd0RDT0FoOFdOOTltZDYxNnNYTy1INDRNS2dNaThHTkRaMXlRWE1ZUzhwcXhLQTFwZ1ppeHRmQmtmQThSVkJjdGFTbzVxVXJ6Z0tOMTBiNlR5ZWlmbGpiT0tWZWRDSGJLODFUVFpQbUt2ZnJpN3pJN2NlZDkyNWlsVzF1?oc=5)
+
+2026-12-05 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWdCSWphd0paTGpXaDZKOXFOOE1fdGNmVHFUcC1Hd0RDT0FoOFdOOTltZDYxNnNYTy1INDRNS2dNaThHTkRaMXlRWE1ZUzhwcXhLQTFwZ1ppeHRmQmtmQThSVkJjdGFTbzVxVXJ6Z0tOMTBiNlR5ZWlmbGpiT0tWZWRDSGJLODFUVFpQbUt2ZnJpN3pJN2NlZDkyNWlsVzF1?oc=5)
+
+---
+
 ### [Vader van zieke Amanda (39) werd niet getest op erfelijke kanker: nu vreest zij ook voor haar 2 kinderen](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pFMmE2M3ZSeUsxNzl2U1JOQllqYS1lOTJLdXJNd0kzd0p6SGtTeXF1SzcwQ0lLU1dWNDR6SlVjOXVlRGlDbnhOR1lzLUhsRHlGV2lZdUw1eWN3UXhFMmllQTRxYnZnczMzQ1ZUMVE3aGoyYjRqX1QwRjhacy1XZjRobmdVbXdlQTJGdVN3c2lseDRrX180Uno4OC1pV1JsQ3FtQTBrVHZfeTBOLUoxNHdaWk9jbXl3Rk5kaW5rVQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">kanker</span>
@@ -131,6 +151,16 @@ Bron: [Metronieuws.nl](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pF
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
 
 Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5)
+
+---
+
+### [Ochtend of namiddag: tijdstip van immuuntherapie blijkt cruciaal voor overlevingskansen kanker](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkhqVUYwQVFid3g2eHp4RDVndU9BNG5NazA3SDBXNnl3NWVWbmYtdGlWZkRFMlo5QXVhSks4M0dabmNaeWk4bWtRMnEyN1dkZ1RkR01qcmFhMGhoLWU3VjRLTmJ1dnFZY2g2alNVMWhaaVpNelFuSUJJdFVkeFRyTkN1OE0ta1lHMnRBMGQ5OWtJLXpSNFE4eXBleW1zaW1DV2JTcVpoM0U?oc=5)
+
+2026-12-03 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [VRT](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkhqVUYwQVFid3g2eHp4RDVndU9BNG5NazA3SDBXNnl3NWVWbmYtdGlWZkRFMlo5QXVhSks4M0dabmNaeWk4bWtRMnEyN1dkZ1RkR01qcmFhMGhoLWU3VjRLTmJ1dnFZY2g2alNVMWhaaVpNelFuSUJJdFVkeFRyTkN1OE0ta1lHMnRBMGQ5OWtJLXpSNFE4eXBleW1zaW1DV2JTcVpoM0U?oc=5)
 
 ---
 

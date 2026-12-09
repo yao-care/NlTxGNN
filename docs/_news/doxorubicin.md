@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Doxorubicin. 8 voorspelde indicaties."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Doxorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Doxorubicin?">
-<strong>Doxorubicin</strong> heeft momenteel <strong>24 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Doxorubicin</strong> heeft momenteel <strong>35 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Doxorubicin met het
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (24)
+## Gerelateerd nieuws (35)
+
+### [Veel jongeren ontwikkelen leukemie: artsen wijzen op vroege waarschuwingssignalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5)
+
+---
+
+### [Artsen beantwoorden vragen over de vraag of het verven van haar en laat opblijven leukemie veroorzaken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0tzUHBKQ1gxMi1nQW9NZlBPdjRadU9ZVFdsM0RSc0xUZXRWS09TRVZQYUdzaWlEal9hTExQbUl4WFJWVjBCS0J1bnFvTUp2UUdjd1F1UG5xZ29VTFY1Vjhod1lUX09qcmtJQVkyUEw5c1RzMW1JOWhPQlBaZllfNFBtOE41TEVkRm43N0ZVOUc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0tzUHBKQ1gxMi1nQW9NZlBPdjRadU9ZVFdsM0RSc0xUZXRWS09TRVZQYUdzaWlEal9hTExQbUl4WFJWVjBCS0J1bnFvTUp2UUdjd1F1UG5xZ29VTFY1Vjhod1lUX09qcmtJQVkyUEw5c1RzMW1JOWhPQlBaZllfNFBtOE41TEVkRm43N0ZVOUc?oc=5)
+
+---
 
 ### [Twee ziekenhuizen werkten samen om een ​​tumor in de buurt van het ooglid van een 18-jarig meisje te verwijderen.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
 
@@ -49,6 +69,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Doxorubicin met het
 <span class="news-basis">Verband: “tumor” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
+
+---
+
+### [Hoe Lindsey (37) ondanks chronische leukemie topprestatie neerzette in marathon van Valencia: “Aan kilometer 35 zakte mijn hartslag plots fel”](https://news.google.com/rss/articles/CBMiggJBVV95cUxPV3RKbUxFbnY1TU5ESzBLUGVBZU9hd0RlMHd2OXhRMWJNcTVKYXZHb1kxRmU0NC1qazNoamRLU2FJdWpqX1hRVkp5bTRDcG1KdGpacU5qQmNRaGhicEJWWUtJN21Rc0pyTGVta3dPNUNka09TZjUzWDlmNmMzZ19yanN1SDEtejVjYm9BdmJXM2V2WE9yMHltVXJReVJlc3Fnc202Y29HWHIxWEZGdVNrLTN4M3k2bzdVZlhzWVU3R2xhTjNiWlZNeEIzU0dGVm5Nb2t2al8xZHIzRlZDU21tMHdtc0VybkJrQTZpaklITmw3dk5NQklKeUZSN1p0M0tFUFE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMiggJBVV95cUxPV3RKbUxFbnY1TU5ESzBLUGVBZU9hd0RlMHd2OXhRMWJNcTVKYXZHb1kxRmU0NC1qazNoamRLU2FJdWpqX1hRVkp5bTRDcG1KdGpacU5qQmNRaGhicEJWWUtJN21Rc0pyTGVta3dPNUNka09TZjUzWDlmNmMzZ19yanN1SDEtejVjYm9BdmJXM2V2WE9yMHltVXJReVJlc3Fnc202Y29HWHIxWEZGdVNrLTN4M3k2bzdVZlhzWVU3R2xhTjNiWlZNeEIzU0dGVm5Nb2t2al8xZHIzRlZDU21tMHdtc0VybkJrQTZpaklITmw3dk5NQklKeUZSN1p0M0tFUFE?oc=5)
 
 ---
 
@@ -72,6 +102,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdk
 
 ---
 
+### ['Achttien jaar geleden werd bij mij leukemie vastgesteld, en nu heb ik een prachtig nieuw leven.'](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3Jyell4SEoyc0k5U0lFTTRlNnJ5RDRCSklrX0NMXzRsY1VKVWtmRE5vdGZIaExzVTctbUU3b0VidUNza05Ed3VzV2FHODU1aEJLOVlEdGQ0OGRzQlBVc3AwelgzcHJSQWtNUUhGekFoUkgxMC1pUFpKR3BPbHRVZEcyU2pWTjAxcjQ3SHBBWHBJUWRkSnRF?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3Jyell4SEoyc0k5U0lFTTRlNnJ5RDRCSklrX0NMXzRsY1VKVWtmRE5vdGZIaExzVTctbUU3b0VidUNza05Ed3VzV2FHODU1aEJLOVlEdGQ0OGRzQlBVc3AwelgzcHJSQWtNUUhGekFoUkgxMC1pUFpKR3BPbHRVZEcyU2pWTjAxcjQ3SHBBWHBJUWRkSnRF?oc=5)
+
+---
+
 ### [Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5)
 
 2026-12-07 <span class="news-indication-tag">leukemie</span>
@@ -89,6 +129,56 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtf
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [DeMooiSonenBreugelKrant](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnlRaFA4RUNLMWE0VmI0MlRQU29EVm56aHBteW9XNkJhV0U5aUo2MUpNSlRiX3ZTejdtaEtVSjZQTDFfb3V6X1hNVzBGMTduemt4NWZHclFhNGgxa0tiSTJiY3VKc3RSMWxzZUVGS3ZUZ0pWb0c0YlVEWEl5c2c3NHFsejlLTmpVM3owcHFtYzNaSXFlemhZbDdHNFJ6bmphSk9zOU1Qejc?oc=5)
+
+---
+
+### [Kindjes met leukemie kunnen alsnog Sinterklaas ontmoeten via digitale verbinding met WNTR Brasschaat](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0pnQkxQTU1kNzVpZzBSYnhhc1dodUN4cHU2Z2NaLU1ZTzBWRkdHYUhwMUQxV0JkVi1NM0g3djZBY0YzN2JyOVJZWFoxaGJfRVJkSTBBb3puVGgxbUczc1Y4SzBIdi13c2ZsR1pQMGFleTNzSnFpZTNNYW9xUjczN0xETFBKUEpHRGlTZ1czTnJoZnItZUlBNHNrVUtFcVVVcW9TVTByVm4zaHp6YnNTcVVfaDJrMXVWRTYtQkk2REJYQTFrVmY0R2VpN3ZvQTRzNmZ4ZzZpVQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0pnQkxQTU1kNzVpZzBSYnhhc1dodUN4cHU2Z2NaLU1ZTzBWRkdHYUhwMUQxV0JkVi1NM0g3djZBY0YzN2JyOVJZWFoxaGJfRVJkSTBBb3puVGgxbUczc1Y4SzBIdi13c2ZsR1pQMGFleTNzSnFpZTNNYW9xUjczN0xETFBKUEpHRGlTZ1czTnJoZnItZUlBNHNrVUtFcVVVcW9TVTByVm4zaHp6YnNTcVVfaDJrMXVWRTYtQkk2REJYQTFrVmY0R2VpN3ZvQTRzNmZ4ZzZpVQ?oc=5)
+
+---
+
+### [Hau Hoang, die tijdens haar behandeling voor leukemie veel beledigende opmerkingen te verduren kreeg, spreekt zich uit.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUNnRlBGQjdDZndOX0hiSmh0SDhOX3l3ZzFmbXlQYlVCbW11QjJ2aVhmd0NhOTN5NFJIenJiR3JmdUpBTFJRX0dhaXpPV0tDakFUVVFXVjk4QnZFTGdJdFF5Qmp3alhJYlE2ZDdRQXVGTE5FbGx4S3YtMG5zX0pzcXVBTDhkZVE5MmlVdnpHZjlTQzBwYXlZWlJwTW0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUNnRlBGQjdDZndOX0hiSmh0SDhOX3l3ZzFmbXlQYlVCbW11QjJ2aVhmd0NhOTN5NFJIenJiR3JmdUpBTFJRX0dhaXpPV0tDakFUVVFXVjk4QnZFTGdJdFF5Qmp3alhJYlE2ZDdRQXVGTE5FbGx4S3YtMG5zX0pzcXVBTDhkZVE5MmlVdnpHZjlTQzBwYXlZWlJwTW0?oc=5)
+
+---
+
+### [Pageant Aficionado meldt dat TikToker Dan Thy op 23-jarige leeftijd is overleden na een strijd tegen leukemie.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5)
+
+---
+
+### [TikToker Dan Thy overleed op 23-jarige leeftijd aan leukemie: Gemakkelijk over het hoofd geziene tekenen op de huid.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzh0WlV3ZHVjcEE5ZlBsQjg1UFhiY25sNERxNnJoNkxJNXpiZkNTMUtzdVptVEFtdm4xMUo4MWRzdGl4WjBWSzBhcG12bktWN1RFdG92MWNINFd0dDl1S29oMk9fZWJUVGluMkZNWUVuOENXOTRfQnZoSm5jZHZVbnRxZUpJMzNoandTb05SbjkxY0ZZWG93a3BLZVVKQ3c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzh0WlV3ZHVjcEE5ZlBsQjg1UFhiY25sNERxNnJoNkxJNXpiZkNTMUtzdVptVEFtdm4xMUo4MWRzdGl4WjBWSzBhcG12bktWN1RFdG92MWNINFd0dDl1S29oMk9fZWJUVGluMkZNWUVuOENXOTRfQnZoSm5jZHZVbnRxZUpJMzNoandTb05SbjkxY0ZZWG93a3BLZVVKQ3c?oc=5)
+
+---
+
+### [Verwoest door kanker.](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5)
 
 ---
 
@@ -122,6 +212,16 @@ Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV
 
 ---
 
+### [Kanker treft steeds jongere mensen, en veel Vietnamese patiënten krijgen de diagnose pas in een laat stadium.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWdCSWphd0paTGpXaDZKOXFOOE1fdGNmVHFUcC1Hd0RDT0FoOFdOOTltZDYxNnNYTy1INDRNS2dNaThHTkRaMXlRWE1ZUzhwcXhLQTFwZ1ppeHRmQmtmQThSVkJjdGFTbzVxVXJ6Z0tOMTBiNlR5ZWlmbGpiT0tWZWRDSGJLODFUVFpQbUt2ZnJpN3pJN2NlZDkyNWlsVzF1?oc=5)
+
+2026-12-05 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWdCSWphd0paTGpXaDZKOXFOOE1fdGNmVHFUcC1Hd0RDT0FoOFdOOTltZDYxNnNYTy1INDRNS2dNaThHTkRaMXlRWE1ZUzhwcXhLQTFwZ1ppeHRmQmtmQThSVkJjdGFTbzVxVXJ6Z0tOMTBiNlR5ZWlmbGpiT0tWZWRDSGJLODFUVFpQbUt2ZnJpN3pJN2NlZDkyNWlsVzF1?oc=5)
+
+---
+
 ### [Vader van zieke Amanda (39) werd niet getest op erfelijke kanker: nu vreest zij ook voor haar 2 kinderen](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pFMmE2M3ZSeUsxNzl2U1JOQllqYS1lOTJLdXJNd0kzd0p6SGtTeXF1SzcwQ0lLU1dWNDR6SlVjOXVlRGlDbnhOR1lzLUhsRHlGV2lZdUw1eWN3UXhFMmllQTRxYnZnczMzQ1ZUMVE3aGoyYjRqX1QwRjhacy1XZjRobmdVbXdlQTJGdVN3c2lseDRrX180Uno4OC1pV1JsQ3FtQTBrVHZfeTBOLUoxNHdaWk9jbXl3Rk5kaW5rVQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">kanker</span>
@@ -139,6 +239,16 @@ Bron: [Metronieuws.nl](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pF
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY09wYWhRWWQ5YWFIUVNKYTI0OG9QdjllblJQTEdXQms1VHRHNmotcDVhQ3JFc0RRY0xtU0ttbVZCOWM5Z3pJVHhNdWFkckM1c2M2V182TnQxLUVVel8wZGNvX2JMU3d2Y3pKUXZiWmVRSkN0ZE5mRkZHQzlfamRwRkpwejQ?oc=5)
+
+---
+
+### [Ochtend of namiddag: tijdstip van immuuntherapie blijkt cruciaal voor overlevingskansen kanker](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkhqVUYwQVFid3g2eHp4RDVndU9BNG5NazA3SDBXNnl3NWVWbmYtdGlWZkRFMlo5QXVhSks4M0dabmNaeWk4bWtRMnEyN1dkZ1RkR01qcmFhMGhoLWU3VjRLTmJ1dnFZY2g2alNVMWhaaVpNelFuSUJJdFVkeFRyTkN1OE0ta1lHMnRBMGQ5OWtJLXpSNFE4eXBleW1zaW1DV2JTcVpoM0U?oc=5)
+
+2026-12-03 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [VRT](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkhqVUYwQVFid3g2eHp4RDVndU9BNG5NazA3SDBXNnl3NWVWbmYtdGlWZkRFMlo5QXVhSks4M0dabmNaeWk4bWtRMnEyN1dkZ1RkR01qcmFhMGhoLWU3VjRLTmJ1dnFZY2g2alNVMWhaaVpNelFuSUJJdFVkeFRyTkN1OE0ta1lHMnRBMGQ5OWtJLXpSNFE4eXBleW1zaW1DV2JTcVpoM0U?oc=5)
 
 ---
 

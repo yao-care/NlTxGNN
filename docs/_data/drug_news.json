@@ -11,6 +11,18 @@
       "count": 1
     }
   ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Nieuws over Acyclovir",
+      "count": 2
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Nieuws over long covid (sequela of covid-19)",
+      "count": 2
+    }
+  ],
   "/drugs/alprazolam/": [
     {
       "url": "/news/alprazolam/",
@@ -27,12 +39,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amiodarone/": [
@@ -51,12 +63,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 3
+      "count": 11
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 3
+      "count": 11
     }
   ],
   "/drugs/atomoxetine/": [
@@ -94,24 +106,29 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
     }
   ],
   "/drugs/bicalutamide/": [
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
       "count": 19
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nieuws over lepra (leprosy)",
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -153,6 +170,18 @@
       "url": "/news/pneumonia/",
       "title": "Nieuws over longontsteking (pneumonia)",
       "count": 1
+    }
+  ],
+  "/drugs/chlorambucil/": [
+    {
+      "url": "/news/chlorambucil/",
+      "title": "Nieuws over Chlorambucil",
+      "count": 3
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nieuws over longkanker (small cell lung carcinoma)",
+      "count": 3
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -241,12 +270,17 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 21
+      "count": 27
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nieuws over longkanker (small cell lung carcinoma)",
+      "count": 3
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -294,17 +328,17 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 24
+      "count": 35
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 3
+      "count": 11
     }
   ],
   "/drugs/droperidol/": [
@@ -345,12 +379,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/epinephrine/": [
@@ -369,12 +403,29 @@
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 3
+      "count": 14
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 11
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nieuws over longkanker (small cell lung carcinoma)",
       "count": 3
+    }
+  ],
+  "/drugs/ethambutol/": [
+    {
+      "url": "/news/ethambutol/",
+      "title": "Nieuws over Ethambutol",
+      "count": 2
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
+      "count": 2
     }
   ],
   "/drugs/etoricoxib/": [
@@ -393,24 +444,29 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
     }
   ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/chickenpox/",
       "title": "Nieuws over waterpokken (chickenpox)",
       "count": 5
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Nieuws over long covid (sequela of covid-19)",
+      "count": 2
     }
   ],
   "/drugs/felbamate/": [
@@ -436,24 +492,29 @@
     {
       "url": "/news/flavoxate/",
       "title": "Nieuws over Flavoxate",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
       "count": 4
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Nieuws over maagzweren (peptic ulcer disease)",
+      "count": 1
     }
   ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -466,6 +527,18 @@
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
       "count": 23
+    }
+  ],
+  "/drugs/fluorouracil/": [
+    {
+      "url": "/news/fluorouracil/",
+      "title": "Nieuws over Fluorouracil",
+      "count": 4
+    },
+    {
+      "url": "/news/liver-sarcoma/",
+      "title": "Nieuws over leverkanker (liver sarcoma)",
+      "count": 4
     }
   ],
   "/drugs/fulvestrant/": [
@@ -568,12 +641,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -645,11 +718,28 @@
     {
       "url": "/news/lynestrenol/",
       "title": "Nieuws over Lynestrenol",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nieuws over lepra (leprosy)",
+      "count": 2
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/mannitol/": [
+    {
+      "url": "/news/mannitol/",
+      "title": "Nieuws over Mannitol",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-failure/",
+      "title": "Nieuws over hartfalen (heart failure)",
       "count": 1
     }
   ],
@@ -792,12 +882,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
     }
   ],
   "/drugs/oxazepam/": [
@@ -809,6 +899,18 @@
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxybutynin/": [
+    {
+      "url": "/news/oxybutynin/",
+      "title": "Nieuws over Oxybutynin",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Nieuws over maagzweren (peptic ulcer disease)",
       "count": 1
     }
   ],
@@ -872,6 +974,18 @@
       "count": 1
     }
   ],
+  "/drugs/ribavirin/": [
+    {
+      "url": "/news/ribavirin/",
+      "title": "Nieuws over Ribavirin",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-hepatitis-b-virus-infection/",
+      "title": "Nieuws over chronische hepatitis B (chronic hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
   "/drugs/rifampicin/": [
     {
       "url": "/news/rifampicin/",
@@ -917,6 +1031,11 @@
     {
       "url": "/news/spironolactone/",
       "title": "Nieuws over Spironolactone",
+      "count": 2
+    },
+    {
+      "url": "/news/heart-failure/",
+      "title": "Nieuws over hartfalen (heart failure)",
       "count": 1
     },
     {
@@ -1037,17 +1156,22 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 24
+      "count": 39
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 3
+      "count": 11
+    },
+    {
+      "url": "/news/liver-sarcoma/",
+      "title": "Nieuws over leverkanker (liver sarcoma)",
+      "count": 4
     }
   ],
   "/drugs/zonisamide/": [

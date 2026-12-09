@@ -1,0 +1,54 @@
+---
+layout: default
+title: "Nieuws over meningokokkenziekte (meningococcal infection)"
+parent: Gezondheidsnieuws
+nav_exclude: true
+description: "Gezondheidsnieuws over meningokokkenziekte (meningococcal infection). 2 berichten, 1 gerelateerde geneesmiddelen."
+permalink: /news/meningococcal-infection/
+last_modified_at: 2026-12-09
+---
+
+# Nieuws over meningokokkenziekte (meningococcal infection)
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over meningokokkenziekte (meningococcal infection)?">
+<strong>meningokokkenziekte (meningococcal infection)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+</p>
+
+<div class="key-takeaway">
+Deze pagina bundelt het laatste gezondheidsnieuws over “meningokokkenziekte” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Geneesmiddelen met een gerelateerde voorspelde indicatie</strong>
+<p>De door AI voorspelde indicaties van de volgende geneesmiddelen omvatten deze ziekte. De voorspellingen zijn niet klinisch gevalideerd:</p>
+<ul>
+<li><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ethambutol</a></li>
+</ul>
+</div>
+
+## Gerelateerd nieuws (2)
+
+### [Voorkom proactief de verspreiding van meningokokkenziekte in de gemeenschap.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnVseG9ieE9xdm51T3Zla1ZlSXRONWNpY2lpSi05Q2VlWFd3ZHI1eTJuOGtqUTBSZ2I4a0lvYURnd1Q3MFBMRlFrcXVISENHd05Hc0lEam05NDZJVFUxS0VJS2dBS1EwTGpwdE05ZzhmMklhdVE0QVFfMzlVdmFCbzZLWEJaRmFQOWNPLTBHSzRfSlQx?oc=5)
+
+2026-12-08
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnVseG9ieE9xdm51T3Zla1ZlSXRONWNpY2lpSi05Q2VlWFd3ZHI1eTJuOGtqUTBSZ2I4a0lvYURnd1Q3MFBMRlFrcXVISENHd05Hc0lEam05NDZJVFUxS0VJS2dBS1EwTGpwdE05ZzhmMklhdVE0QVFfMzlVdmFCbzZLWEJaRmFQOWNPLTBHSzRfSlQx?oc=5)
+
+---
+
+### [Honderden mensen moeten preventief antibiotica slikken om meningokokkenziekte te voorkomen, wat zorgen baart over het risico op infectie.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1hPZnJENE9sS2JrSXVVQ0luYzhMOVR5WDJrYzlibWhiMldyY25Gam5FaEhNaEtZcEFtT21pMF9BSjl0dkZDbGZVUWtrNnRfSGY0S0VzUU56cGFoNFFGd0dRRmN1QnZRQjU3cXhmckhLd2dqR3p5UVdtYW15eEQybFVQa3ppcl81RE1sVWcxM1A1R0ZFQnA4QTJjVlFicUYzTE5xV1VxVGRIdzdBMWlVNi1CMmQ?oc=5)
+
+2026-12-05
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1hPZnJENE9sS2JrSXVVQ0luYzhMOVR5WDJrYzlibWhiMldyY25Gam5FaEhNaEtZcEFtT21pMF9BSjl0dkZDbGZVUWtrNnRfSGY0S0VzUU56cGFoNFFGd0dRRmN1QnZRQjU3cXhmckhLd2dqR3p5UVdtYW15eEQybFVQa3ppcl81RE1sVWcxM1A1R0ZFQnA4QTJjVlFicUYzTE5xV1VxVGRIdzdBMWlVNi1CMmQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>

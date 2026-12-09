@@ -1,7 +1,1110 @@
 {
-  "generated": "2026-12-08T18:59:52.233124+00:00",
-  "count": 115,
+  "generated": "2026-12-09T11:56:22.745033+00:00",
+  "count": 141,
   "news": [
+    {
+      "id": "ee631dbb29cb",
+      "title": "Gezondheidsnieuwsupdate 9 december: Waarschuwing over het risico op leverkanker bij mensen met chronische hepatitis B.",
+      "published": "2026-12-09T04:17:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkpBQklCTjQ5a0dVT19qWUNPZHJxd2NqeXBSTjFnT3dwbHE5UUNWZm1sY2NWUXhiU1Rnbm5wSG9aTGNaWlY2dTNnNzNDeFlkaGE0NzV1b0tOX3c5UmhKNmZRR0UtV1FZc01HeFI4RnVrRG5pcUUxZ0NQbkpmSElHbjdzTVJFdkV6MEJhNHg4djQ5VU9sVWVHX0puRDNfbG0yazl5YmR1VXJxVlgzMHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis b virus infection",
+          "keyword": "chronische hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "ribavirin",
+              "name": "Ribavirin",
+              "url": "/drugs/ribavirin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "603a2d7786ca",
+      "title": "Veel jongeren ontwikkelen leukemie: artsen wijzen op vroege waarschuwingssignalen.",
+      "published": "2026-12-09T03:08:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0c66f60502f",
+      "title": "Longkanker en leverkanker zijn de belangrijkste doodsoorzaken in Vietnam.",
+      "published": "2026-12-09T02:44:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPai1ldHVPb2xnOUhWUVlmZVdkVE50YzdVQ1pfR2pqTGVVdzFWMTV1dXRZRnY1TVN5WlVWLXFTVC11ME11aGVQbkwyY19uSWdkQ3dVbENNbDM3TURaWDdORkp2NWk3M2IxcHk0VEk5dTR3VjN1dFBiZ3BIX0NTbDdoOUphNU43SExkMzVfZXRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "979919dc9901",
+      "title": "Artsen beantwoorden vragen over de vraag of het verven van haar en laat opblijven leukemie veroorzaken.",
+      "published": "2026-12-09T01:23:58+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0tzUHBKQ1gxMi1nQW9NZlBPdjRadU9ZVFdsM0RSc0xUZXRWS09TRVZQYUdzaWlEal9hTExQbUl4WFJWVjBCS0J1bnFvTUp2UUdjd1F1UG5xZ29VTFY1Vjhod1lUX09qcmtJQVkyUEw5c1RzMW1JOWhPQlBaZllfNFBtOE41TEVkRm43N0ZVOUc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa326944bc4f",
+      "title": "Een 48-jarige man ontdekte dat hij leverkanker had als gevolg van een veelgemaakte fout onder Vietnamezen.",
+      "published": "2026-12-08T19:03:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHhEVVVIaDU3cHV6VExDangtSW9Ob0tOcWxuV0x1Nm1FYVdKSlJveFhSQVZzRjViZGp2NFl5V0J5aVFKbk52TV9XR2Y3blZFRkg1cFpaZEdvWERjYU1nUktiMzZqSUV2dmRtX1F4R0JhRzJMZUFUR1FQbUNTMDlrbWlDNG9UNHlUZEdod05hWHYtRld2S205SU9pRWwxVnp6S1RZU0ZnaS1qQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8078a2b77154",
+      "title": "Hoe Lindsey (37) ondanks chronische leukemie topprestatie neerzette in marathon van Valencia: “Aan kilometer 35 zakte mijn hartslag plots fel”",
+      "published": "2026-12-08T11:27:00+00:00",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPV3RKbUxFbnY1TU5ESzBLUGVBZU9hd0RlMHd2OXhRMWJNcTVKYXZHb1kxRmU0NC1qazNoamRLU2FJdWpqX1hRVkp5bTRDcG1KdGpacU5qQmNRaGhicEJWWUtJN21Rc0pyTGVta3dPNUNka09TZjUzWDlmNmMzZ19yanN1SDEtejVjYm9BdmJXM2V2WE9yMHltVXJReVJlc3Fnc202Y29HWHIxWEZGdVNrLTN4M3k2bzdVZlhzWVU3R2xhTjNiWlZNeEIzU0dGVm5Nb2t2al8xZHIzRlZDU21tMHdtc0VybkJrQTZpaklITmw3dk5NQklKeUZSN1p0M0tFUFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3d09107aec3",
+      "title": "Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven”",
+      "published": "2026-12-08T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d890ddffcb4a",
+      "title": "Nadat de man meer dan 20 jaar geleden was gestopt met zijn antivirale medicatie tegen hepatitis B en regelmatig alcohol dronk, ontdekte hij dat hij leverkanker had.",
+      "published": "2026-12-08T08:04:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGdxajBnZWZuUGJySDN0RFZKOGUyZ0ZPTGRWMnNJdkRtQkZtc1A1XzE3S2R2VHdwdkxtcEI4U0M4TFpzT0ZzRXRSUkFtM1VuMFY5ZVRnVXRKdDdCNi1aQlVqZlF2YlV5SndBSTR0ZmhEMUVsUTdmRWlkXzFlbHdweFN5Z1VTV3NVSDhtSVpUQUFRLTFUVzMxdl9rV01NN3o2SkdLV01kUWhGTXRTaWtVS1hhZVFuU1JpcmRWTnlyRFlOTVBSMWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dbcbe8e4219d",
+      "title": "Ho Chi Minh-stad is van plan om artsen, verpleegkundigen en ander personeel van het Ben San-ziekenhuis en het Nhan Ai-ziekenhuis te ondersteunen met bedragen variërend van 500.000 tot 7 miljoen VND.",
+      "published": "2026-12-08T04:53:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZyS0J4MFVyTnJhMEZVWTkxS1RLR2xZUE03X3RTRzFMdjNKcjZvdDI2NkVBaDNxNjFOVVM0a0xlM0kxbjR0VkZoZUpQcE0zQzFuaVpqMndFZWpzRUR2TEM0aGVrYUNJQzkya3BMS1NUSjQwRldaMmZzaXBsdFIyUmk5TXdiMnIxVGpISG9OejA1QXkwNGdCc2J0WnNPb3BoRlBndlBQTVQ0bExSRHZDT19oSDAxekQ1bmxEdGxURGlrYW9OR1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33b03be7c45f",
+      "title": "Voorkom proactief de verspreiding van meningokokkenziekte in de gemeenschap.",
+      "published": "2026-12-08T04:35:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnVseG9ieE9xdm51T3Zla1ZlSXRONWNpY2lpSi05Q2VlWFd3ZHI1eTJuOGtqUTBSZ2I4a0lvYURnd1Q3MFBMRlFrcXVISENHd05Hc0lEam05NDZJVFUxS0VJS2dBS1EwTGpwdE05ZzhmMklhdVE0QVFfMzlVdmFCbzZLWEJaRmFQOWNPLTBHSzRfSlQx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningokokkenziekte",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f2cce5b248e",
+      "title": "'Achttien jaar geleden werd bij mij leukemie vastgesteld, en nu heb ik een prachtig nieuw leven.'",
+      "published": "2026-12-08T00:30:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3Jyell4SEoyc0k5U0lFTTRlNnJ5RDRCSklrX0NMXzRsY1VKVWtmRE5vdGZIaExzVTctbUU3b0VidUNza05Ed3VzV2FHODU1aEJLOVlEdGQ0OGRzQlBVc3AwelgzcHJSQWtNUUhGekFoUkgxMC1pUFpKR3BPbHRVZEcyU2pWTjAxcjQ3SHBBWHBJUWRkSnRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f18f67912016",
+      "title": "‘Mijn man en ik zijn de geluksvogels onder de long covid-patiënten’",
+      "published": "2026-12-07T16:32:42+00:00",
+      "sources": [
+        {
+          "name": "Rodi.nl",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblVxN0FhdEpYOTdneFdwTWM0ZHBCeldZNmtIRG80TFB1UG5RNXRkQWVmbzlGZ0t1QnNzRGJRV2U4RjNKNVJELTZIUlpXdkhUclhnODgtWUp3dXh4Sjl1RzF3Z3U4RTBOWEJXYzJURGQxQ1lfLXZwbkV0OGJuZXhFNkVDSkNNcFE4RW9kZ1R4b2J2VnFSczc0T3loSUJ6MURoQ0ZaRm5UMm9Sa29QWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc197373e4f0",
+      "title": "Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?",
+      "published": "2026-12-07T12:48:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e17078f97e95",
+      "title": "Kindjes met leukemie kunnen alsnog Sinterklaas ontmoeten via digitale verbinding met WNTR Brasschaat",
+      "published": "2026-12-07T10:17:00+00:00",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0pnQkxQTU1kNzVpZzBSYnhhc1dodUN4cHU2Z2NaLU1ZTzBWRkdHYUhwMUQxV0JkVi1NM0g3djZBY0YzN2JyOVJZWFoxaGJfRVJkSTBBb3puVGgxbUczc1Y4SzBIdi13c2ZsR1pQMGFleTNzSnFpZTNNYW9xUjczN0xETFBKUEpHRGlTZ1czTnJoZnItZUlBNHNrVUtFcVVVcW9TVTByVm4zaHp6YnNTcVVfaDJrMXVWRTYtQkk2REJYQTFrVmY0R2VpN3ZvQTRzNmZ4ZzZpVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4b42f4e0e7c",
+      "title": "Hau Hoang, die tijdens haar behandeling voor leukemie veel beledigende opmerkingen te verduren kreeg, spreekt zich uit.",
+      "published": "2026-12-07T09:41:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUNnRlBGQjdDZndOX0hiSmh0SDhOX3l3ZzFmbXlQYlVCbW11QjJ2aVhmd0NhOTN5NFJIenJiR3JmdUpBTFJRX0dhaXpPV0tDakFUVVFXVjk4QnZFTGdJdFF5Qmp3alhJYlE2ZDdRQXVGTE5FbGx4S3YtMG5zX0pzcXVBTDhkZVE5MmlVdnpHZjlTQzBwYXlZWlJwTW0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "424d494fc92d",
+      "title": "Nationale Vrijwilligersdag: dank jullie wel, vrijwilligers! - Longkanker Nederland",
+      "published": "2026-12-07T08:54:00+00:00",
+      "sources": [
+        {
+          "name": "Longkanker Nederland",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3JYbjNNM2J3UUMwNlFRSmNXdTVqeDVsbnE5LWh2NThyWThwMVdXQ2JHRjNYb09oX0t5RnRKT1ctTldpY3JzVzF3eDNzb0FEcnNKSGlJVnVQLV84QVNCeDhEQ19iNGl0WERIZTdQcEFKV3FnMVF5RDFwSUZCQmlSSWhzWTNXTDk1dWJJMlpqU1dJdFZTcHVsWXRGRkZXNVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffba7accc551",
+      "title": "Pageant Aficionado meldt dat TikToker Dan Thy op 23-jarige leeftijd is overleden na een strijd tegen leukemie.",
+      "published": "2026-12-07T05:04:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40e9aea0e2a8",
+      "title": "TikToker Dan Thy overleed op 23-jarige leeftijd aan leukemie: Gemakkelijk over het hoofd geziene tekenen op de huid.",
+      "published": "2026-12-07T02:08:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzh0WlV3ZHVjcEE5ZlBsQjg1UFhiY25sNERxNnJoNkxJNXpiZkNTMUtzdVptVEFtdm4xMUo4MWRzdGl4WjBWSzBhcG12bktWN1RFdG92MWNINFd0dDl1S29oMk9fZWJUVGluMkZNWUVuOENXOTRfQnZoSm5jZHZVbnRxZUpJMzNoandTb05SbjkxY0ZZWG93a3BLZVVKQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a3ed56ded0b",
+      "title": "Verwoest door kanker.",
+      "published": "2026-12-06T02:54:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
+      "published": "2026-12-05T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e092dc468cfd",
+      "title": "Honderden mensen moeten preventief antibiotica slikken om meningokokkenziekte te voorkomen, wat zorgen baart over het risico op infectie.",
+      "published": "2026-12-05T09:50:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1hPZnJENE9sS2JrSXVVQ0luYzhMOVR5WDJrYzlibWhiMldyY25Gam5FaEhNaEtZcEFtT21pMF9BSjl0dkZDbGZVUWtrNnRfSGY0S0VzUU56cGFoNFFGd0dRRmN1QnZRQjU3cXhmckhLd2dqR3p5UVdtYW15eEQybFVQa3ppcl81RE1sVWcxM1A1R0ZFQnA4QTJjVlFicUYzTE5xV1VxVGRIdzdBMWlVNi1CMmQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningokokkenziekte",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a34abedacdd6",
+      "title": "Kanker treft steeds jongere mensen, en veel Vietnamese patiënten krijgen de diagnose pas in een laat stadium.",
+      "published": "2026-12-05T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWdCSWphd0paTGpXaDZKOXFOOE1fdGNmVHFUcC1Hd0RDT0FoOFdOOTltZDYxNnNYTy1INDRNS2dNaThHTkRaMXlRWE1ZUzhwcXhLQTFwZ1ppeHRmQmtmQThSVkJjdGFTbzVxVXJ6Z0tOMTBiNlR5ZWlmbGpiT0tWZWRDSGJLODFUVFpQbUt2ZnJpN3pJN2NlZDkyNWlsVzF1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "081c47ecddb2",
+      "title": "De man liep lepra op na bijna twee jaar aanhoudende huidlaesies.",
+      "published": "2026-12-04T05:18:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjBaTjF0R2Zkc3R0V2ppVHRmNjljMVpCcTRmWkgxUFhBQXYxWWpMYlJWaEdHV0g4ZE9GN0d2QlNnMzliblg5UGZpTUw4bGZJTkEzTzluSHNDU1cwN3Ayc20wcEtRSGJtUmlmS0ZHRjNndFVONUxXN2ZJenBIdHkyQ3daNFdvVFpSWHpVamxsbkFfRkNaVU9tUXRDbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bc066fa90d1",
+      "title": "Alleen al in Nederland tobben een half miljoen mensen met postcovid. Hoe verloopt het onderzoek naar genezing? En waarom is dat zo ingewikkeld? - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "published": "2026-12-04T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVU0yTVBsQnlBdHNqUGV3YnNXT1BENTJXSzBIUGpJRHVrQ1I2TDNqRzdySTJyQVRuZExITTZnNndvR0FZRUJnV3hpdGxxZGF2YXpZSUpLbm1SSDJkbk5vUzk2S1QteTMxWEhvMHpmQjFreHhZRUh4NmpGUVBIQ2daNDVCYlAyaWc5aWFzMWRoSTgtTDBWOElUUHlXS0RUaGlKU3B6M1lLQlVlYVFnNDU3X1ZpaFh1bGFocmJuNlhNSEswbjBzc1FRNFBHekZsb0k3cWV2WjA0MGwtTm91V3ktQlVTY2VmdUwzX0ZvRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c6f5897b8043",
+      "title": "De man verwarde het met gewone huiduitslag en liep daardoor gedurende twee jaar lepra op.",
+      "published": "2026-12-03T19:53:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFxNUNVUU16NVhocTNaaFFVanA5ZGFmd3dkV0o5SXhHOTFJZEg0bGhYaFFRTDF4OHNPODVpbnUtdGw0MXgxVWJ4MXIyekYweGhrNDF2bFBCU0hnVklUd1pCYlZ4SE5qd3FSLXlqT2dseTIwQWlqbjVvbk5GRGlUSVc0QnRnMTZXQXpsSXVlU204UklGd0dlVERB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "lepra",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15aa22f1bd51",
+      "title": "Nieuwe richtlijn betere zorg bij hartfalen - UMC Utrecht",
+      "published": "2026-12-03T14:30:52+00:00",
+      "sources": [
+        {
+          "name": "UMC Utrecht",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWZVb3I4VGZFMVdWbkdBXy1OZ19JZjdobGZXTjBFdktsSzJpM0dmdEthVmFfd2lRMVdxcWMxeENtZWpSSURZTi1iZE8xRk9HTHVJNF9kNEdLVWhFVDFLdXVDZFB1U0ZaR0k5Y1ZrWU5DTi1kSEstUmx3TGpLNkZmMHI1ekloMUJuRm9F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "hartfalen",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "36fc589250e8",
+      "title": "FDA verleent Fast Track-status aan JNJ-1900 voor longkanker Door Investing.com",
+      "published": "2026-12-03T08:54:22+00:00",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHowWkdvUEJnTjVRZ0xhWUlKRVpOdTFsWHhCQ2tONEdwblRtOHJuaF9LZzVxNHJXNXlFLWZjVDNlMWpKMXJaYXp3VG94WlI4QTZQVXBkdlRseUFKLUlPcy0zajZaWlJkS0FJWDJ6WHQwSWFwZDh2WTR0VnlsSGJDbVkxcWM1ZkNZVVJiNXlmLXF6OGl0dWRLRUhyVUdMd0FiOWpCWnQ3WEV2QmdkNm91Ti1JQkxFcmw2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8f7f32c79dd",
+      "title": "Ochtend of namiddag: tijdstip van immuuntherapie blijkt cruciaal voor overlevingskansen kanker",
+      "published": "2026-12-03T08:15:34+00:00",
+      "sources": [
+        {
+          "name": "VRT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkhqVUYwQVFid3g2eHp4RDVndU9BNG5NazA3SDBXNnl3NWVWbmYtdGlWZkRFMlo5QXVhSks4M0dabmNaeWk4bWtRMnEyN1dkZ1RkR01qcmFhMGhoLWU3VjRLTmJ1dnFZY2g2alNVMWhaaVpNelFuSUJJdFVkeFRyTkN1OE0ta1lHMnRBMGQ5OWtJLXpSNFE4eXBleW1zaW1DV2JTcVpoM0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a72b0c507adb",
+      "title": "Maagzweren bij paarden: meer dan alleen omeprazol - Bit & Cap",
+      "published": "2026-12-02T12:35:00+00:00",
+      "sources": [
+        {
+          "name": "Bit & Cap",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWF1aGhVdzdrT2I2VlZDVXp3QWtFN2xWNGotOTZBRDRub183VngwNVpVYjJpYl9TUVdtalVOV1N2d1FzbGJzT2loSjBZelMwUWJIZTFoSVB3dEIzTXZ1dHhMN2lSbWZuc3hwZFdLMnRuY053MlN6WG5ZYkpPcTZ4VzVza0c0b2htRmtHQjhCNERZTFFaWUNKWEFFR0xmRGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "maagzweren",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "359823c40738",
       "title": "Twee ziekenhuizen werkten samen om een ​​tumor in de buurt van het ooglid van een 18-jarig meisje te verwijderen.",
@@ -57,36 +1160,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c3d09107aec3",
-      "title": "Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven”",
-      "published": "2026-12-08T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "borstkanker",
-          "related_drugs": [
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "topotecan",
-              "name": "Topotecan",
-              "url": "/drugs/topotecan/"
             }
           ]
         }
@@ -267,66 +1340,6 @@
               "slug": "topotecan",
               "name": "Topotecan",
               "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3792c6543243",
-      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
-      "published": "2026-12-05T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -625,46 +1638,6 @@
               "slug": "topotecan",
               "name": "Topotecan",
               "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cc197373e4f0",
-      "title": "Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?",
-      "published": "2026-12-07T12:48:32+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leukemie",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over PLAN (pla2g6-associated neurodegeneration)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over PLAN (pla2g6-associated neurodegeneration). 1 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over PLAN (pla2g6-associated neurodegeneration). 2 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “PLAN” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Ho Chi Minh-stad is van plan om artsen, verpleegkundigen en ander personeel van het Ben San-ziekenhuis en het Nhan Ai-ziekenhuis te ondersteunen met bedragen variërend van 500.000 tot 7 miljoen VND.](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZyS0J4MFVyTnJhMEZVWTkxS1RLR2xZUE03X3RTRzFMdjNKcjZvdDI2NkVBaDNxNjFOVVM0a0xlM0kxbjR0VkZoZUpQcE0zQzFuaVpqMndFZWpzRUR2TEM0aGVrYUNJQzkya3BMS1NUSjQwRldaMmZzaXBsdFIyUmk5TXdiMnIxVGpISG9OejA1QXkwNGdCc2J0WnNPb3BoRlBndlBQTVQ0bExSRHZDT19oSDAxekQ1bmxEdGxURGlrYW9OR1E?oc=5)
+
+2026-12-08
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZyS0J4MFVyTnJhMEZVWTkxS1RLR2xZUE03X3RTRzFMdjNKcjZvdDI2NkVBaDNxNjFOVVM0a0xlM0kxbjR0VkZoZUpQcE0zQzFuaVpqMndFZWpzRUR2TEM0aGVrYUNJQzkya3BMS1NUSjQwRldaMmZzaXBsdFIyUmk5TXdiMnIxVGpISG9OejA1QXkwNGdCc2J0WnNPb3BoRlBndlBQTVQ0bExSRHZDT19oSDAxekQ1bmxEdGxURGlrYW9OR1E?oc=5)
+
+---
 
 ### [Suriname lanceert nationaal plan voor mentale gezondheid en suïcidepreventie](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXNfOGpwWGxOdnlZb1JMbmtPSUdqYUhpS2JwMnhYbHpsQXJReUwzci1NV3ZaSnhvWkJwSm1jb2NVNlNOQkJKY3lMT3FDT3VOYUJhY0QySWpGQzVTWnpMZ2l2ZWhkcUlnTUN2N0VvTGRPMGgyMW54NHFfWXNQel92eU5obVZISTVkR3Q2Qm9ud19rdDRLek84YkdZeGVTUWRHNHFSbmRHb1NfWXJMNTdFUTdFMGY3ZDVidC1NQXpPT1E?oc=5)
 

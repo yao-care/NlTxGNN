@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>20 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <li>Ambras-type hypertrichosis universalis congenita (Ambras type hypertrichosis universalis congenita)</li>
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
 <li>isolated genetic hair shaft abnormality</li>
-<li>leprosy</li>
+<li class="indication-matched">leprosy<span class="indication-tag">📰 lepra</span></li>
 <li>multiple endocrine neoplasia</li>
 <li>Pulmonale hypertensie (pulmonary hypertension)</li>
 <li>Mammacarcinoom (female breast carcinoma)</li>
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (20)
+## Gerelateerd nieuws (22)
 
 ### [Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven”](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5)
 
@@ -161,6 +161,26 @@ Bron: [Omroep Brabant](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2k5
 <span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
 
 Bron: [pzc.nl](https://news.google.com/rss/articles/CBMikgJBVV95cUxQbFJfUkt5TER2WGNfRTUyR0tFeTFpbXcwTWxnb1BwRGpsWVZpcUxDd21VeG0zdnV1UHlRM0JYWXNnTUg3eE0yLUc3RzNLalVXWmdtVC15TEFyb25BakVueVhfVHoyWnU5eTN5eFNlY2FVYk9XdkhnV1VYNHc5SjNjbFpEYnQ5MmdqRWlWS3NLekQ1YWl0Zm41ZTJqVXJTMkpRRzNxMTlrMGk3TUpseXo1RjQ4cGRjMlkxTDY0WVQyWHZYSXQwbXBqN3kydm8zRXFyVGNLMUVsYWczRk1yUHI4eUs4Zjl2SzVPRUFWblRkamVyNHk1QjJIOVdyTnlnRnkwV0NBTUIwSVpXZmhYSFJtNWFR?oc=5)
+
+---
+
+### [De man liep lepra op na bijna twee jaar aanhoudende huidlaesies.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjBaTjF0R2Zkc3R0V2ppVHRmNjljMVpCcTRmWkgxUFhBQXYxWWpMYlJWaEdHV0g4ZE9GN0d2QlNnMzliblg5UGZpTUw4bGZJTkEzTzluSHNDU1cwN3Ayc20wcEtRSGJtUmlmS0ZHRjNndFVONUxXN2ZJenBIdHkyQ3daNFdvVFpSWHpVamxsbkFfRkNaVU9tUXRDbw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjBaTjF0R2Zkc3R0V2ppVHRmNjljMVpCcTRmWkgxUFhBQXYxWWpMYlJWaEdHV0g4ZE9GN0d2QlNnMzliblg5UGZpTUw4bGZJTkEzTzluSHNDU1cwN3Ayc20wcEtRSGJtUmlmS0ZHRjNndFVONUxXN2ZJenBIdHkyQ3daNFdvVFpSWHpVamxsbkFfRkNaVU9tUXRDbw?oc=5)
+
+---
+
+### [De man verwarde het met gewone huiduitslag en liep daardoor gedurende twee jaar lepra op.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFxNUNVUU16NVhocTNaaFFVanA5ZGFmd3dkV0o5SXhHOTFJZEg0bGhYaFFRTDF4OHNPODVpbnUtdGw0MXgxVWJ4MXIyekYweGhrNDF2bFBCU0hnVklUd1pCYlZ4SE5qd3FSLXlqT2dseTIwQWlqbjVvbk5GRGlUSVc0QnRnMTZXQXpsSXVlU204UklGd0dlVERB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFxNUNVUU16NVhocTNaaFFVanA5ZGFmd3dkV0o5SXhHOTFJZEg0bGhYaFFRTDF4OHNPODVpbnUtdGw0MXgxVWJ4MXIyekYweGhrNDF2bFBCU0hnVklUd1pCYlZ4SE5qd3FSLXlqT2dseTIwQWlqbjVvbk5GRGlUSVc0QnRnMTZXQXpsSXVlU204UklGd0dlVERB?oc=5)
 
 ---
 

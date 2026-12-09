@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Entacapone. 10 voorspelde indicaties."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Entacapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Entacapone?">
-<strong>Entacapone</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Entacapone</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Entacapone met het 
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Ho Chi Minh-stad is van plan om artsen, verpleegkundigen en ander personeel van het Ben San-ziekenhuis en het Nhan Ai-ziekenhuis te ondersteunen met bedragen variërend van 500.000 tot 7 miljoen VND.](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZyS0J4MFVyTnJhMEZVWTkxS1RLR2xZUE03X3RTRzFMdjNKcjZvdDI2NkVBaDNxNjFOVVM0a0xlM0kxbjR0VkZoZUpQcE0zQzFuaVpqMndFZWpzRUR2TEM0aGVrYUNJQzkya3BMS1NUSjQwRldaMmZzaXBsdFIyUmk5TXdiMnIxVGpISG9OejA1QXkwNGdCc2J0WnNPb3BoRlBndlBQTVQ0bExSRHZDT19oSDAxekQ1bmxEdGxURGlrYW9OR1E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZyS0J4MFVyTnJhMEZVWTkxS1RLR2xZUE03X3RTRzFMdjNKcjZvdDI2NkVBaDNxNjFOVVM0a0xlM0kxbjR0VkZoZUpQcE0zQzFuaVpqMndFZWpzRUR2TEM0aGVrYUNJQzkya3BMS1NUSjQwRldaMmZzaXBsdFIyUmk5TXdiMnIxVGpISG9OejA1QXkwNGdCc2J0WnNPb3BoRlBndlBQTVQ0bExSRHZDT19oSDAxekQ1bmxEdGxURGlrYW9OR1E?oc=5)
+
+---
 
 ### [Suriname lanceert nationaal plan voor mentale gezondheid en suïcidepreventie](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXNfOGpwWGxOdnlZb1JMbmtPSUdqYUhpS2JwMnhYbHpsQXJReUwzci1NV3ZaSnhvWkJwSm1jb2NVNlNOQkJKY3lMT3FDT3VOYUJhY0QySWpGQzVTWnpMZ2l2ZWhkcUlnTUN2N0VvTGRPMGgyMW54NHFfWXNQel92eU5obVZISTVkR3Q2Qm9ud19rdDRLek84YkdZeGVTUWRHNHFSbmRHb1NfWXJMNTdFUTdFMGY3ZDVidC1NQXpPT1E?oc=5)
 

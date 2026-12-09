@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (7)
+
+### [‘Mijn man en ik zijn de geluksvogels onder de long covid-patiënten’](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblVxN0FhdEpYOTdneFdwTWM0ZHBCeldZNmtIRG80TFB1UG5RNXRkQWVmbzlGZ0t1QnNzRGJRV2U4RjNKNVJELTZIUlpXdkhUclhnODgtWUp3dXh4Sjl1RzF3Z3U4RTBOWEJXYzJURGQxQ1lfLXZwbkV0OGJuZXhFNkVDSkNNcFE4RW9kZ1R4b2J2VnFSczc0T3loSUJ6MURoQ0ZaRm5UMm9Sa29QWmc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [Rodi.nl](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblVxN0FhdEpYOTdneFdwTWM0ZHBCeldZNmtIRG80TFB1UG5RNXRkQWVmbzlGZ0t1QnNzRGJRV2U4RjNKNVJELTZIUlpXdkhUclhnODgtWUp3dXh4Sjl1RzF3Z3U4RTBOWEJXYzJURGQxQ1lfLXZwbkV0OGJuZXhFNkVDSkNNcFE4RW9kZ1R4b2J2VnFSczc0T3loSUJ6MURoQ0ZaRm5UMm9Sa29QWmc?oc=5)
+
+---
+
+### [Alleen al in Nederland tobben een half miljoen mensen met postcovid. Hoe verloopt het onderzoek naar genezing? En waarom is dat zo ingewikkeld? - NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVU0yTVBsQnlBdHNqUGV3YnNXT1BENTJXSzBIUGpJRHVrQ1I2TDNqRzdySTJyQVRuZExITTZnNndvR0FZRUJnV3hpdGxxZGF2YXpZSUpLbm1SSDJkbk5vUzk2S1QteTMxWEhvMHpmQjFreHhZRUh4NmpGUVBIQ2daNDVCYlAyaWc5aWFzMWRoSTgtTDBWOElUUHlXS0RUaGlKU3B6M1lLQlVlYVFnNDU3X1ZpaFh1bGFocmJuNlhNSEswbjBzc1FRNFBHekZsb0k3cWV2WjA0MGwtTm91V3ktQlVTY2VmdUwzX0ZvRQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Verband: “postcovid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVU0yTVBsQnlBdHNqUGV3YnNXT1BENTJXSzBIUGpJRHVrQ1I2TDNqRzdySTJyQVRuZExITTZnNndvR0FZRUJnV3hpdGxxZGF2YXpZSUpLbm1SSDJkbk5vUzk2S1QteTMxWEhvMHpmQjFreHhZRUh4NmpGUVBIQ2daNDVCYlAyaWc5aWFzMWRoSTgtTDBWOElUUHlXS0RUaGlKU3B6M1lLQlVlYVFnNDU3X1ZpaFh1bGFocmJuNlhNSEswbjBzc1FRNFBHekZsb0k3cWV2WjA0MGwtTm91V3ktQlVTY2VmdUwzX0ZvRQ?oc=5)
+
+---
 
 ### [Waterpokken bij volwassenen: onderschat het risico op ernstige complicaties niet.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5)
 

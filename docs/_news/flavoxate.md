@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Flavoxate. 8 voorspelde indicaties."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Flavoxate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Flavoxate?">
-<strong>Flavoxate</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Flavoxate</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,13 @@ Deze pagina combineert de door AI voorspelde indicaties voor Flavoxate met het l
 <li>Caudaequinasyndroom (cauda equina syndrome)</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>gastroduodenitis</li>
-<li>peptic ulcer disease</li>
+<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 maagzweren</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
 
 ### [Na meer dan 3000 hersenscans: Onderzoekers doen een opzienbarende ontdekking over de oorzaak van ADHD en autisme](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTVyTTQtb055M2pZNG9FbElmd3hkVXFkUXhBU2RaeW9GMkdpV0hTZUhrNFY3UlU1SkNpMC1XbFY2ZDgwZWZrc1NoQnNSZ24zak1Za0pEczh6ZGZQTzZSN0VBcjRmNlc2Uy1BdkNNb0xoa3JuNkVWWEpPM0Z4TGlRcFlLS0xyZUpNMkxmcnQxaUJqQ1NBZXBKY2s5bV8ydml4SU9KZllpMXNtbUJVYjJMSWhpSnA2Ym1hRWVnUlJnVjZGUEcxWFBidzBqSWNvOFk?oc=5)
 
@@ -69,6 +69,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3BTUFdN
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Bron: [FunX](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnJNRjgwX21GZGNtaExjN1I2ZzZZd2dtbF9nMTE5dnRZT0JYb2xNSE5SRWpONld1aFVFcTdPUW9raDJaWW5RUk9nS3ZkandvRW5mVXRITE5jVFRhWlBRYnFfcmhsMFlvOUZmR1M0VzdZbnA0UEM3dzhCQTB5cTNFT0ZPUExITWljRWZKVlVXdUlMZHpPc2tRcTMtdnRLNmRBdXJEM1ZrSXJkb0VKbXBzWW5lb1hzR0NteklFTUM1OU1ZdmJkdlJLYmljWHJIX0V3bXB4UHJFZHZ6NVBOaFNmS3MxZHc5NFQ1?oc=5)
+
+---
+
+### [Maagzweren bij paarden: meer dan alleen omeprazol - Bit & Cap](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWF1aGhVdzdrT2I2VlZDVXp3QWtFN2xWNGotOTZBRDRub183VngwNVpVYjJpYl9TUVdtalVOV1N2d1FzbGJzT2loSjBZelMwUWJIZTFoSVB3dEIzTXZ1dHhMN2lSbWZuc3hwZFdLMnRuY053MlN6WG5ZYkpPcTZ4VzVza0c0b2htRmtHQjhCNERZTFFaWUNKWEFFR0xmRGs?oc=5)
+
+2026-12-02 <span class="news-indication-tag">maagzweren</span>
+
+<span class="news-basis">Verband: “maagzweren” → voorspelde indicatie “peptic ulcer disease” (L5)</span>
+
+Bron: [Bit & Cap](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWF1aGhVdzdrT2I2VlZDVXp3QWtFN2xWNGotOTZBRDRub183VngwNVpVYjJpYl9TUVdtalVOV1N2d1FzbGJzT2loSjBZelMwUWJIZTFoSVB3dEIzTXZ1dHhMN2lSbWZuc3hwZFdLMnRuY053MlN6WG5ZYkpPcTZ4VzVza0c0b2htRmtHQjhCNERZTFFaWUNKWEFFR0xmRGs?oc=5)
 
 ---
 

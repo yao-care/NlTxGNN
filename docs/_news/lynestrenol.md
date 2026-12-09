@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lynestrenol. 4 voorspelde indicaties."
 permalink: /news/lynestrenol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Lynestrenol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lynestrenol?">
-<strong>Lynestrenol</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Lynestrenol</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,33 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lynestrenol met het
 <li>Migraine (migraine disorder)</li>
 <li>migraine met hersenstamaura (migraine with brainstem aura)</li>
 <li>Insomnia (insomnia (disease))</li>
-<li>leprosy</li>
+<li class="indication-matched">leprosy<span class="indication-tag">📰 lepra</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lynestrenol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [De man liep lepra op na bijna twee jaar aanhoudende huidlaesies.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjBaTjF0R2Zkc3R0V2ppVHRmNjljMVpCcTRmWkgxUFhBQXYxWWpMYlJWaEdHV0g4ZE9GN0d2QlNnMzliblg5UGZpTUw4bGZJTkEzTzluSHNDU1cwN3Ayc20wcEtRSGJtUmlmS0ZHRjNndFVONUxXN2ZJenBIdHkyQ3daNFdvVFpSWHpVamxsbkFfRkNaVU9tUXRDbw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjBaTjF0R2Zkc3R0V2ppVHRmNjljMVpCcTRmWkgxUFhBQXYxWWpMYlJWaEdHV0g4ZE9GN0d2QlNnMzliblg5UGZpTUw4bGZJTkEzTzluSHNDU1cwN3Ayc20wcEtRSGJtUmlmS0ZHRjNndFVONUxXN2ZJenBIdHkyQ3daNFdvVFpSWHpVamxsbkFfRkNaVU9tUXRDbw?oc=5)
+
+---
+
+### [De man verwarde het met gewone huiduitslag en liep daardoor gedurende twee jaar lepra op.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFxNUNVUU16NVhocTNaaFFVanA5ZGFmd3dkV0o5SXhHOTFJZEg0bGhYaFFRTDF4OHNPODVpbnUtdGw0MXgxVWJ4MXIyekYweGhrNDF2bFBCU0hnVklUd1pCYlZ4SE5qd3FSLXlqT2dseTIwQWlqbjVvbk5GRGlUSVc0QnRnMTZXQXpsSXVlU204UklGd0dlVERB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFxNUNVUU16NVhocTNaaFFVanA5ZGFmd3dkV0o5SXhHOTFJZEg0bGhYaFFRTDF4OHNPODVpbnUtdGw0MXgxVWJ4MXIyekYweGhrNDF2bFBCU0hnVklUd1pCYlZ4SE5qd3FSLXlqT2dseTIwQWlqbjVvbk5GRGlUSVc0QnRnMTZXQXpsSXVlU204UklGd0dlVERB?oc=5)
+
+---
 
 ### [Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
 

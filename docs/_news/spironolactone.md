@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Spironolactone. 2 voorspelde indicaties."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Nieuws over Spironolactone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Spironolactone?">
-<strong>Spironolactone</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Spironolactone</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Nieuwe richtlijn betere zorg bij hartfalen - UMC Utrecht](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWZVb3I4VGZFMVdWbkdBXy1OZ19JZjdobGZXTjBFdktsSzJpM0dmdEthVmFfd2lRMVdxcWMxeENtZWpSSURZTi1iZE8xRk9HTHVJNF9kNEdLVWhFVDFLdXVDZFB1U0ZaR0k5Y1ZrWU5DTi1kSEstUmx3TGpLNkZmMHI1ekloMUJuRm9F?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hartfalen</span>
+
+<span class="news-basis">Verband: “hartfalen” → oorspronkelijke indicatie</span>
+
+Bron: [UMC Utrecht](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWZVb3I4VGZFMVdWbkdBXy1OZ19JZjdobGZXTjBFdktsSzJpM0dmdEthVmFfd2lRMVdxcWMxeENtZWpSSURZTi1iZE8xRk9HTHVJNF9kNEdLVWhFVDFLdXVDZFB1U0ZaR0k5Y1ZrWU5DTi1kSEstUmx3TGpLNkZmMHI1ekloMUJuRm9F?oc=5)
+
+---
 
 ### [Cereno Scientific krijgt goedkeuring van Argentinië voor fase 2b-onderzoek naar pulmonale hypertensie - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5)
 

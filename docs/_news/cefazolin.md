@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cefazolin. 8 voorspelde indicaties."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cefazolin?">
-<strong>Cefazolin</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Cefazolin</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cefazolin met het l
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Wees je bewust van het risico op complicaties door longontsteking als je seizoensgriep hebt.](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5)
+
+2026-12-07 <span class="news-indication-tag">longontsteking</span>
+
+<span class="news-basis">Verband: “longontsteking” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5)
+
+---
 
 ### [Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
 

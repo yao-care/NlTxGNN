@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Clopidogrel. 7 voorspelde indicaties."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Clopidogrel?">
-<strong>Clopidogrel</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Clopidogrel</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Clopidogrel met het
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [Landelijke Poly-Artrose Lotgenoten Vereniging inloopmiddag in het Reinier de Graaf Gasthuis - Delft op zondag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0dxc3Y4WDZmZUFDa2VfNDJQWlZvNjFLQ1hSTDhzQXBRUjRaRmwzZGhXY3pwcFR4dlNOY3NJb3NYX3hpVWlXMVN0aWc2QkZyZTZQME5FV0xKNGloV3JrWkZBbEJELUhheWtMSDRpOHF5ZU9JeHZ2RFlZeVk5ejNQc2pOZUZla3c1Zm9ZU1RfMGRmeE5kc1JTZUMwME5rQTVnRnVnZjZLNDVqeldqRXN4bVRHUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [Delft op zondag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0dxc3Y4WDZmZUFDa2VfNDJQWlZvNjFLQ1hSTDhzQXBRUjRaRmwzZGhXY3pwcFR4dlNOY3NJb3NYX3hpVWlXMVN0aWc2QkZyZTZQME5FV0xKNGloV3JrWkZBbEJELUhheWtMSDRpOHF5ZU9JeHZ2RFlZeVk5ejNQc2pOZUZla3c1Zm9ZU1RfMGRmeE5kc1JTZUMwME5rQTVnRnVnZjZLNDVqeldqRXN4bVRHUQ?oc=5)
+
+---
 
 ### [Een man uit Turkmenistan, die al tien jaar aan artrose leed, reisde naar Vietnam voor een operatie.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
 

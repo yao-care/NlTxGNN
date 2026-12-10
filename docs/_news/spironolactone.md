@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Spironolactone. 2 voorspelde indicaties."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over Spironolactone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Spironolactone?">
-<strong>Spironolactone</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Spironolactone</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk.](https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hoge bloeddruk</span>
+
+<span class="news-basis">Verband: “hoge bloeddruk” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5)
+
+---
 
 ### [Nieuwe richtlijn betere zorg bij hartfalen - UMC Utrecht](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWZVb3I4VGZFMVdWbkdBXy1OZ19JZjdobGZXTjBFdktsSzJpM0dmdEthVmFfd2lRMVdxcWMxeENtZWpSSURZTi1iZE8xRk9HTHVJNF9kNEdLVWhFVDFLdXVDZFB1U0ZaR0k5Y1ZrWU5DTi1kSEstUmx3TGpLNkZmMHI1ekloMUJuRm9F?oc=5)
 

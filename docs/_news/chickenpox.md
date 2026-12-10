@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over waterpokken (chickenpox)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over waterpokken (chickenpox). 5 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over waterpokken (chickenpox). 6 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over waterpokken (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over waterpokken (chickenpox)?">
-<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “waterpokken” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (6)
+
+### [Waterpokken bij volwassenen: wees niet zelfgenoegzaam.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1bGhXZnd1RC1rQ2xyNmdvOTJjLU1VYTlrRGwtRS1tSHZFTVVyb0lWaU5lZDhEWE5fTGVBRVVqbjBRcmZDUmRuLVIzR3JqeUZqQVllTGJlYzlzdHFaTGROS0JMMTJuZG5sY296RDA?oc=5)
+
+2026-12-09
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1bGhXZnd1RC1rQ2xyNmdvOTJjLU1VYTlrRGwtRS1tSHZFTVVyb0lWaU5lZDhEWE5fTGVBRVVqbjBRcmZDUmRuLVIzR3JqeUZqQVllTGJlYzlzdHFaTGROS0JMMTJuZG5sY296RDA?oc=5)
+
+---
 
 ### [Waterpokken bij volwassenen: onderschat het risico op ernstige complicaties niet.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5)
 

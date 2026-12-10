@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lamotrigine. 2 voorspelde indicaties."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over Lamotrigine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lamotrigine?">
-<strong>Lamotrigine</strong> heeft momenteel <strong>25 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Lamotrigine</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lamotrigine met het
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (25)
+## Gerelateerd nieuws (26)
+
+### [Een vrouw met hoofd- en aangezichtspijn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">aangezichtspijn</span>
+
+<span class="news-basis">Verband: “aangezichtspijn” → voorspelde indicatie “trigeminal neuralgia” (L5)</span>
+
+Bron: [NTVG](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
+
+---
 
 ### [Twee ziekenhuizen werkten samen om een ​​tumor in de buurt van het ooglid van een 18-jarig meisje te verwijderen.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
 

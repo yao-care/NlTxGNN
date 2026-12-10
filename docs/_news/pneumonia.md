@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over longontsteking (pneumonia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over longontsteking (pneumonia). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over longontsteking (pneumonia). 2 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over longontsteking (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over longontsteking (pneumonia)?">
-<strong>longontsteking (pneumonia)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>longontsteking (pneumonia)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “longontsteking” en t
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Wees je bewust van het risico op complicaties door longontsteking als je seizoensgriep hebt.](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5)
+
+2026-12-07
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5)
+
+---
 
 ### [Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
 

@@ -1,7 +1,431 @@
 {
-  "generated": "2026-12-09T11:56:22.745033+00:00",
-  "count": 141,
+  "generated": "2026-12-10T03:34:05.028082+00:00",
+  "count": 152,
   "news": [
+    {
+      "id": "c9e406fd9b11",
+      "title": "Paulina (22) na winkelbezoek hersenschudding geslagen door jongeren op fatbike: “Sindsdien leef ik in angst en verkeert mijn lichaam in shock”",
+      "published": "2026-12-10T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNEFXcjZwNjZWS3I4M3kzb3lJNWpRQ1FMbm9tUzh5NW9BNWNKel9DT0laY2U3WXQ3MzhrQ0x2U3dlSUkyV0hXMTRTaGVTZE80QnVYMEhJY2pXT1p4VWpoRVk0RWlBaDYxYjFjRVhkVEhRMFktZVZYeE1aMnZoUzY1ejRpakdaT3JGcDVhRHVBNnAwUzMwLUx4V01UZjgzNTZpdTFJeHVndmFXbzh2SWxBV3FkbVp6b0tESjYyQVRPYnlWcmFnM2NwRmsyVlRyUHZMYVBxb2lZRjJyV1VFWW9ZUXNzbzRwZlVwbGprS3FMelF1d29waTUybGlKa1BaQklRVlpJa2tjRTBNSTduQVJpSWV2emtqUExDN0pFRnNIN0dTbGN1THBVc3pyaHRoNkpGVi1raUtteHJRTklIaGNQc3BQNFZadmsxenlueWs5bEgwQVZ6elpYOS1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a50e1806abbb",
+      "title": "Ze hielden hun liefde anderhalf jaar geheim, uit angst voor Feline: ‘Alsof ik mijn beste vriendin verraadde’",
+      "published": "2026-12-09T19:45:29+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUhqRFpLWVYyOVhtQ2NRcDhPQmozWC1pU202SU1fRXZZRGNLalBhajNYV0VjeHQ2NWl1c1RlWmZHNUpCSjFpeWgxbHNiZGk2RmJ5czVIcE5QSVpaLVY2TkZQTDQtOG1IaTBDaTZRaTVEMklsc3FDNzBLODY5UVhrRE5Wcm9RNER6aWZwbDVaU2wwZGVhZjBvOG1qbHpzQ3FPUU1CTy1KODZvek9lMHFEa0xPcXZkUmFEd1NCNXJXYTZmYkxkY2tMczg0bDB2WnYtcUY1UA?oc=5"
+        },
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdW9Lb01qbFBpaVI5STdLTFVvb0VEb0t0bWc2NEtmUlpOU3NYd2dsemd3VWJWdzF3YjJMT1RjNDlleTRISHEzRGx4c1Y4Wm13WjFWVFVHSFNVWDNNYUVmYS1QNzJIU0tDdDdYOWVzMFFsZW4yc1FZa3JadWpkbTlmY05CTU80bFpGQnlpb25aRWlfeDdKOWtzd1d6RUpqZ2ZrcnNhbGFqN2pNOGFnN1hnanFaanA0SFdIc0lhMzdGQVl1YkFPQndlRUFMN3lYQmF3dHI0SFByVGhuRC10UXJCbHp3?oc=5"
+        },
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMkVhNUdINU1kRFhmcGJCVldqYnIxSWNjUVZlYlZHbVdudmlDVFFOVmo2RkduZ2ZkcF9RaE5JZ0kySnVYY2dOQnQ0N1JIanFBbW1JUFJkSHVjWUNwRVp5Nm40YXZMcDBsakZ2bEdGaFEwY2JtSGRycVNoWDNvQnhTTzhudDh0c2VjQ0U4emtFWWdqOTRUbWd2ZFJneURYNUFVbmxVdUFRUkdmNDlINUdkZzBqTDdTN1g5VFdQT1dzN1dvSDU5aU94cFNYT3N4bVdpZVpORHhkWXpxVjRIYnc?oc=5"
+        },
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSllZUk81QWV6eW5uUnVINmhrR3hFUUxud095SnBoakxWUE9aeEhiNUZrMFlDUThUOHdmbllDTVpxWTRKWWh1cmVoODBGdDJnMTZWQWt3YTFYa0pwajJ6UWFHcG1ydDNIQl81UmpDZVNJdlFoQjBTalRZZmEwakwwek8ydG4tcWZtdGFyaFpDa2k5V3BhWTlZODJoWHNRaXQya3ZrSHZ0SF9jdXFnRkVzMmF5UUpjQm40OEFwaUJUSzRLZVEwUUxnX3ZRbS1nS0dVWVpQaVVB?oc=5"
+        },
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3RLVXVWN1ZCeUh4dzdyT2QxcGxqSDJSZWpqdTI1MFM4amd5YnNjbUk4SWd3V1Y5WmFfMHhHcExNYTJMQ2JyazVOaVFlSjREWnk5dG4xM2tpMExHTXQ5akRZR2hVa0ozWXZqMTZZdFJrR2FiZVNMeUtPQXhPZkFsSEo5UThOSVc3WE9ONVRlSzdGM1VJUE9iRjJmcW9OYUlnUjhsQk5Bby0yMnk3QjFqZGpKbVhDWTNtc19ZaDVBazMyUkloTmdLTWJiUVpKQVgtLXFuQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8198c4b6a0f",
+      "title": "Hayes vermoedt dat OpenAI en Anthropic angst rond Bitcoin aanwakkerden - BLOX | Nieuws",
+      "published": "2026-12-09T14:35:53+00:00",
+      "sources": [
+        {
+          "name": "BLOX | Nieuws",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlYydVV0RHlPbWx6NGtFRzNfYWFsakEwdU1aZG9SU0RBU3E1OEduSU54N1BJNDN6VHFhUVdpUGRBOHpqSVhoN2xZdUpoSzFJdXlNQlJxV0stdTF2YzMwQzhfOHg4M3hhcFRuSzlHZW83NFlHUmUwWGRTYlAxb2ZVOXhhN3dPR01fWWhRdHZwX3pHRmlPT2lETGtIM0xrTEVL?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "687826366a6a",
+      "title": "Video | Verdachte bestuurder in zaak-Overasselt: 'Zag de angst op hun gezichten'",
+      "published": "2026-12-09T13:13:16+00:00",
+      "sources": [
+        {
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMldYRXozUWpjdnBldTNkY05Zb3FZbjBQMkI1bVBjaXZ6RzQ5Qmozdm5BSVRVMWhSOS1kWm84VFp0M1p3VXRwV1dSc0Y0aW1VMHNDZTljcEhsS3F5LU5QUHdwNXl2eWpDeWhhWl96VWdLVHBSLUFwS19VQTFEZTFOZXRyU1hWbmJZU3BGOXdJcVZDNzZFbWlFcDAxbGZUUlVsTkpCMllKMlM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e39669abcb22",
+      "title": "Wanneer gaat veiligheid ten koste van menselijkheid? Uit angst dat er iets misgaat, beperken we de vrijheid van mensen met dementie. Maar wat doet dat met hun kwaliteit van leven? Volgens Teun Toebes moeten we in de zorg meer oog hebben voor de we",
+      "published": "2026-12-09T11:31:30+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZEJIVFIzLWNzUDAyZEhVenN5d0wwekwtMTFhT1RGSUZQMlgzMEF5UWdSOVpVS1o4YU4xWUNlZ2tvaGp5QkVaZlZaU0p2VHA1SGpCNVFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "270bf328327d",
+      "title": "Wanneer gaat veiligheid ten koste van menselijkheid?\n\nUit angst dat er iets misgaat, beperken we de vrijheid van mensen met dementie. Maar wat doet dat met hun kwaliteit van leven?\n\nVolgens Teun Toebes moeten we in de zorg meer oog hebben voor de wensen van mensen zelf. Als twintiger ging hij vrijwillig op een gesloten afdeling van een verpleeghuis wonen. Sindsdien zet hij zich in voor een menselijkere samenleving.\n\nIn BNR's Big Five vertelt Toebes waarom we anders moeten omgaan met de risico's in de zorg en waarom vrijheid voor hem zo belangrijk is.\n\nLuister de volledige aflevering in de BNR-app of je favoriete podcastapp!",
+      "published": "2026-12-09T11:30:51+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUnE1M1A1NDFQY2pRQ0pOMnRRYnQ0OVU5REhtUEttSGRTY3pOSXdaRU5HZVdwNmN5U3ZTZFFGalNPOEFFNEdmZHhIRGlBUFJVNmt4MnRYdXRKYmFSczZjLVVZOVRnR0x4Z2FyZUIzOXE5dWd2VExJYllXcVRlVjNYVmlYME5WZzlpXzE2U2piZXhpckpkN0t5aTdmek9yNG8tTnpBeUJBd25rUmJrNUFpR1JTT3ZxaUgyRTd2VzR0Um5scG1WMXdRanMtRzBDdGlPXzRUMGtpbV9UdFJ5OGN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e524fb153b4",
+      "title": "Een vrouw met hoofd- en aangezichtspijn",
+      "published": "2026-12-09T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "NTVG",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "aangezichtspijn",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d785128f72d2",
+      "title": "Waterpokken bij volwassenen: wees niet zelfgenoegzaam.",
+      "published": "2026-12-09T01:23:56+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1bGhXZnd1RC1rQ2xyNmdvOTJjLU1VYTlrRGwtRS1tSHZFTVVyb0lWaU5lZDhEWE5fTGVBRVVqbjBRcmZDUmRuLVIzR3JqeUZqQVllTGJlYzlzdHFaTGROS0JMMTJuZG5sY296RDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "waterpokken",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e34df13c25a9",
+      "title": "Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk.",
+      "published": "2026-12-08T16:01:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hoge bloeddruk",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f9046c3d1a36",
+      "title": "Wees je bewust van het risico op complicaties door longontsteking als je seizoensgriep hebt.",
+      "published": "2026-12-07T13:51:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "longontsteking",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e48a87814f6d",
+      "title": "Landelijke Poly-Artrose Lotgenoten Vereniging inloopmiddag in het Reinier de Graaf Gasthuis - Delft op zondag",
+      "published": "2026-12-06T08:30:00+00:00",
+      "sources": [
+        {
+          "name": "Delft op zondag",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0dxc3Y4WDZmZUFDa2VfNDJQWlZvNjFLQ1hSTDhzQXBRUjRaRmwzZGhXY3pwcFR4dlNOY3NJb3NYX3hpVWlXMVN0aWc2QkZyZTZQME5FV0xKNGloV3JrWkZBbEJELUhheWtMSDRpOHF5ZU9JeHZ2RFlZeVk5ejNQc2pOZUZla3c1Zm9ZU1RfMGRmeE5kc1JTZUMwME5rQTVnRnVnZjZLNDVqeldqRXN4bVRHUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
+      "published": "2026-12-05T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fb1bd6b9e60",
+      "title": "Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - RTV Oost",
+      "published": "2026-12-04T10:10:57+00:00",
+      "sources": [
+        {
+          "name": "RTV Oost",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ee631dbb29cb",
       "title": "Gezondheidsnieuwsupdate 9 december: Waarschuwing over het risico op leverkanker bij mensen met chronische hepatitis B.",
@@ -727,66 +1151,6 @@
       ]
     },
     {
-      "id": "3792c6543243",
-      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO",
-      "published": "2026-12-05T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e092dc468cfd",
       "title": "Honderden mensen moeten preventief antibiotica slikken om meningokokkenziekte te voorkomen, wat zorgen baart over het risico op infectie.",
       "published": "2026-12-05T09:50:13+00:00",
@@ -1365,31 +1729,6 @@
               "slug": "nitrazepam",
               "name": "Nitrazepam",
               "url": "/drugs/nitrazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1fb1bd6b9e60",
-      "title": "Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - RTV Oost",
-      "published": "2026-12-04T10:10:57+00:00",
-      "sources": [
-        {
-          "name": "RTV Oost",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
             }
           ]
         }

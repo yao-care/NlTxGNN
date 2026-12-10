@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nortriptyline. 2 voorspelde indicaties."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over Nortriptyline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Nortriptyline?">
-<strong>Nortriptyline</strong> heeft momenteel <strong>27 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Nortriptyline</strong> heeft momenteel <strong>33 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,75 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nortriptyline met h
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (27)
+## Gerelateerd nieuws (33)
+
+### [Paulina (22) na winkelbezoek hersenschudding geslagen door jongeren op fatbike: “Sindsdien leef ik in angst en verkeert mijn lichaam in shock”](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNEFXcjZwNjZWS3I4M3kzb3lJNWpRQ1FMbm9tUzh5NW9BNWNKel9DT0laY2U3WXQ3MzhrQ0x2U3dlSUkyV0hXMTRTaGVTZE80QnVYMEhJY2pXT1p4VWpoRVk0RWlBaDYxYjFjRVhkVEhRMFktZVZYeE1aMnZoUzY1ejRpakdaT3JGcDVhRHVBNnAwUzMwLUx4V01UZjgzNTZpdTFJeHVndmFXbzh2SWxBV3FkbVp6b0tESjYyQVRPYnlWcmFnM2NwRmsyVlRyUHZMYVBxb2lZRjJyV1VFWW9ZUXNzbzRwZlVwbGprS3FMelF1d29waTUybGlKa1BaQklRVlpJa2tjRTBNSTduQVJpSWV2emtqUExDN0pFRnNIN0dTbGN1THBVc3pyaHRoNkpGVi1raUtteHJRTklIaGNQc3BQNFZadmsxenlueWs5bEgwQVZ6elpYOS1n?oc=5)
+
+2026-12-10 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNEFXcjZwNjZWS3I4M3kzb3lJNWpRQ1FMbm9tUzh5NW9BNWNKel9DT0laY2U3WXQ3MzhrQ0x2U3dlSUkyV0hXMTRTaGVTZE80QnVYMEhJY2pXT1p4VWpoRVk0RWlBaDYxYjFjRVhkVEhRMFktZVZYeE1aMnZoUzY1ejRpakdaT3JGcDVhRHVBNnAwUzMwLUx4V01UZjgzNTZpdTFJeHVndmFXbzh2SWxBV3FkbVp6b0tESjYyQVRPYnlWcmFnM2NwRmsyVlRyUHZMYVBxb2lZRjJyV1VFWW9ZUXNzbzRwZlVwbGprS3FMelF1d29waTUybGlKa1BaQklRVlpJa2tjRTBNSTduQVJpSWV2emtqUExDN0pFRnNIN0dTbGN1THBVc3pyaHRoNkpGVi1raUtteHJRTklIaGNQc3BQNFZadmsxenlueWs5bEgwQVZ6elpYOS1n?oc=5)
+
+---
+
+### [Ze hielden hun liefde anderhalf jaar geheim, uit angst voor Feline: ‘Alsof ik mijn beste vriendin verraadde’](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUhqRFpLWVYyOVhtQ2NRcDhPQmozWC1pU202SU1fRXZZRGNLalBhajNYV0VjeHQ2NWl1c1RlWmZHNUpCSjFpeWgxbHNiZGk2RmJ5czVIcE5QSVpaLVY2TkZQTDQtOG1IaTBDaTZRaTVEMklsc3FDNzBLODY5UVhrRE5Wcm9RNER6aWZwbDVaU2wwZGVhZjBvOG1qbHpzQ3FPUU1CTy1KODZvek9lMHFEa0xPcXZkUmFEd1NCNXJXYTZmYkxkY2tMczg0bDB2WnYtcUY1UA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUhqRFpLWVYyOVhtQ2NRcDhPQmozWC1pU202SU1fRXZZRGNLalBhajNYV0VjeHQ2NWl1c1RlWmZHNUpCSjFpeWgxbHNiZGk2RmJ5czVIcE5QSVpaLVY2TkZQTDQtOG1IaTBDaTZRaTVEMklsc3FDNzBLODY5UVhrRE5Wcm9RNER6aWZwbDVaU2wwZGVhZjBvOG1qbHpzQ3FPUU1CTy1KODZvek9lMHFEa0xPcXZkUmFEd1NCNXJXYTZmYkxkY2tMczg0bDB2WnYtcUY1UA?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdW9Lb01qbFBpaVI5STdLTFVvb0VEb0t0bWc2NEtmUlpOU3NYd2dsemd3VWJWdzF3YjJMT1RjNDlleTRISHEzRGx4c1Y4Wm13WjFWVFVHSFNVWDNNYUVmYS1QNzJIU0tDdDdYOWVzMFFsZW4yc1FZa3JadWpkbTlmY05CTU80bFpGQnlpb25aRWlfeDdKOWtzd1d6RUpqZ2ZrcnNhbGFqN2pNOGFnN1hnanFaanA0SFdIc0lhMzdGQVl1YkFPQndlRUFMN3lYQmF3dHI0SFByVGhuRC10UXJCbHp3?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMkVhNUdINU1kRFhmcGJCVldqYnIxSWNjUVZlYlZHbVdudmlDVFFOVmo2RkduZ2ZkcF9RaE5JZ0kySnVYY2dOQnQ0N1JIanFBbW1JUFJkSHVjWUNwRVp5Nm40YXZMcDBsakZ2bEdGaFEwY2JtSGRycVNoWDNvQnhTTzhudDh0c2VjQ0U4emtFWWdqOTRUbWd2ZFJneURYNUFVbmxVdUFRUkdmNDlINUdkZzBqTDdTN1g5VFdQT1dzN1dvSDU5aU94cFNYT3N4bVdpZVpORHhkWXpxVjRIYnc?oc=5) · [pzc.nl](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSllZUk81QWV6eW5uUnVINmhrR3hFUUxud095SnBoakxWUE9aeEhiNUZrMFlDUThUOHdmbllDTVpxWTRKWWh1cmVoODBGdDJnMTZWQWt3YTFYa0pwajJ6UWFHcG1ydDNIQl81UmpDZVNJdlFoQjBTalRZZmEwakwwek8ydG4tcWZtdGFyaFpDa2k5V3BhWTlZODJoWHNRaXQya3ZrSHZ0SF9jdXFnRkVzMmF5UUpjQm40OEFwaUJUSzRLZVEwUUxnX3ZRbS1nS0dVWVpQaVVB?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3RLVXVWN1ZCeUh4dzdyT2QxcGxqSDJSZWpqdTI1MFM4amd5YnNjbUk4SWd3V1Y5WmFfMHhHcExNYTJMQ2JyazVOaVFlSjREWnk5dG4xM2tpMExHTXQ5akRZR2hVa0ozWXZqMTZZdFJrR2FiZVNMeUtPQXhPZkFsSEo5UThOSVc3WE9ONVRlSzdGM1VJUE9iRjJmcW9OYUlnUjhsQk5Bby0yMnk3QjFqZGpKbVhDWTNtc19ZaDVBazMyUkloTmdLTWJiUVpKQVgtLXFuQw?oc=5)
+
+---
+
+### [Hayes vermoedt dat OpenAI en Anthropic angst rond Bitcoin aanwakkerden - BLOX | Nieuws](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlYydVV0RHlPbWx6NGtFRzNfYWFsakEwdU1aZG9SU0RBU3E1OEduSU54N1BJNDN6VHFhUVdpUGRBOHpqSVhoN2xZdUpoSzFJdXlNQlJxV0stdTF2YzMwQzhfOHg4M3hhcFRuSzlHZW83NFlHUmUwWGRTYlAxb2ZVOXhhN3dPR01fWWhRdHZwX3pHRmlPT2lETGtIM0xrTEVL?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [BLOX | Nieuws](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlYydVV0RHlPbWx6NGtFRzNfYWFsakEwdU1aZG9SU0RBU3E1OEduSU54N1BJNDN6VHFhUVdpUGRBOHpqSVhoN2xZdUpoSzFJdXlNQlJxV0stdTF2YzMwQzhfOHg4M3hhcFRuSzlHZW83NFlHUmUwWGRTYlAxb2ZVOXhhN3dPR01fWWhRdHZwX3pHRmlPT2lETGtIM0xrTEVL?oc=5)
+
+---
+
+### [Video | Verdachte bestuurder in zaak-Overasselt: 'Zag de angst op hun gezichten'](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMldYRXozUWpjdnBldTNkY05Zb3FZbjBQMkI1bVBjaXZ6RzQ5Qmozdm5BSVRVMWhSOS1kWm84VFp0M1p3VXRwV1dSc0Y0aW1VMHNDZTljcEhsS3F5LU5QUHdwNXl2eWpDeWhhWl96VWdLVHBSLUFwS19VQTFEZTFOZXRyU1hWbmJZU3BGOXdJcVZDNzZFbWlFcDAxbGZUUlVsTkpCMllKMlM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [NU](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMldYRXozUWpjdnBldTNkY05Zb3FZbjBQMkI1bVBjaXZ6RzQ5Qmozdm5BSVRVMWhSOS1kWm84VFp0M1p3VXRwV1dSc0Y0aW1VMHNDZTljcEhsS3F5LU5QUHdwNXl2eWpDeWhhWl96VWdLVHBSLUFwS19VQTFEZTFOZXRyU1hWbmJZU3BGOXdJcVZDNzZFbWlFcDAxbGZUUlVsTkpCMllKMlM?oc=5)
+
+---
+
+### [Wanneer gaat veiligheid ten koste van menselijkheid? Uit angst dat er iets misgaat, beperken we de vrijheid van mensen met dementie. Maar wat doet dat met hun kwaliteit van leven? Volgens Teun Toebes moeten we in de zorg meer oog hebben voor de we](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZEJIVFIzLWNzUDAyZEhVenN5d0wwekwtMTFhT1RGSUZQMlgzMEF5UWdSOVpVS1o4YU4xWUNlZ2tvaGp5QkVaZlZaU0p2VHA1SGpCNVFR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZEJIVFIzLWNzUDAyZEhVenN5d0wwekwtMTFhT1RGSUZQMlgzMEF5UWdSOVpVS1o4YU4xWUNlZ2tvaGp5QkVaZlZaU0p2VHA1SGpCNVFR?oc=5)
+
+---
+
+### [Wanneer gaat veiligheid ten koste van menselijkheid?
+
+Uit angst dat er iets misgaat, beperken we de vrijheid van mensen met dementie. Maar wat doet dat met hun kwaliteit van leven?
+
+Volgens Teun Toebes moeten we in de zorg meer oog hebben voor de wensen van mensen zelf. Als twintiger ging hij vrijwillig op een gesloten afdeling van een verpleeghuis wonen. Sindsdien zet hij zich in voor een menselijkere samenleving.
+
+In BNR's Big Five vertelt Toebes waarom we anders moeten omgaan met de risico's in de zorg en waarom vrijheid voor hem zo belangrijk is.
+
+Luister de volledige aflevering in de BNR-app of je favoriete podcastapp!](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUnE1M1A1NDFQY2pRQ0pOMnRRYnQ0OVU5REhtUEttSGRTY3pOSXdaRU5HZVdwNmN5U3ZTZFFGalNPOEFFNEdmZHhIRGlBUFJVNmt4MnRYdXRKYmFSczZjLVVZOVRnR0x4Z2FyZUIzOXE5dWd2VExJYllXcVRlVjNYVmlYME5WZzlpXzE2U2piZXhpckpkN0t5aTdmek9yNG8tTnpBeUJBd25rUmJrNUFpR1JTT3ZxaUgyRTd2VzR0Um5scG1WMXdRanMtRzBDdGlPXzRUMGtpbV9UdFJ5OGN3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUnE1M1A1NDFQY2pRQ0pOMnRRYnQ0OVU5REhtUEttSGRTY3pOSXdaRU5HZVdwNmN5U3ZTZFFGalNPOEFFNEdmZHhIRGlBUFJVNmt4MnRYdXRKYmFSczZjLVVZOVRnR0x4Z2FyZUIzOXE5dWd2VExJYllXcVRlVjNYVmlYME5WZzlpXzE2U2piZXhpckpkN0t5aTdmek9yNG8tTnpBeUJBd25rUmJrNUFpR1JTT3ZxaUgyRTd2VzR0Um5scG1WMXdRanMtRzBDdGlPXzRUMGtpbV9UdFJ5OGN3?oc=5)
+
+---
 
 ### [Kimberly overwoog uit angst opnieuw relatie aan te gaan met stalker in Zeeman Confronteert](https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3UzdmR4X2g1NW0zNVZ4Q2p6ZkpxVTJqdkJycm84ejlubUVlVy0tcE5zSlo4TGlnVkNSMzJfMHZOUWZkdGZMVHVmaDJKNTFyejVSX1h0alVuclhmdkVvN2dLNXlRaVBnU0NFTXVtQnNtM3ljVnRNRzBzbnQ1akNEeVBIeDFkcEExZHNldDFxMGl5WldNVTA5aHNrc2Jydld0U2Zpbl93QnloR3ZfcTNKVkpHTQ?oc=5)
 

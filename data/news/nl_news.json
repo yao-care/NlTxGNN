@@ -1,8 +1,32 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-09T11:55:25.943251+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-10T03:33:06.270881+00:00",
+  "count": 8,
   "news": [
+    {
+      "id": "c8cc285f5cef",
+      "title": "Golf van luchtweginfecties in Nederland, vooral griep en corona heersen - NU",
+      "published": "2026-12-09T16:30:51+00:00",
+      "summary": "Golf van luchtweginfecties in Nederland, vooral griep en corona heersen&nbsp;&nbsp;NUMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPejQxcl9sMmNzenBJaG5wSkVmWU1hSnhqa2tqYU1GTG5vekhXa3lTMVdFMlV1UHBWTVhNYmdjbG5XQVRzS1ZoaEhYQmdfRktmV3NjTTBkTVhfX3pEeGFpWTFReS0zb3pSZFlfbWlUclcwY0Y5d0tjbVR6aENBLV9CU3dBUDFWUW5zNXY0WGtwWjNhZV9mcDlMUjVqVjlYLS1vU0FFN3ZtTFpHcjZOWVAzQ3Z3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9c0e7e0c6558",
+      "title": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie - Reformatorisch Dagblad",
+      "published": "2026-12-09T10:52:46+00:00",
+      "summary": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie&nbsp;&nbsp;Reformatorisch DagbladMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "Reformatorisch Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1M4SkszU3hFbVlKcUljR3F2d0lDWkdheV90Z210WEs1cXdMZHgxdVFnenpwY2hFWHhrd1pfdVhfVjhtY0l0cTVkaC1lYWszY3lJVDZIX1JBbmU4R2dLTlY0dWg0SW9QWEg5RTFabUtRUU9wSW14Q055U0JFZGJUNzI5SnRvVWJETi1fUzNkMA?oc=5"
+        }
+      ]
+    },
     {
       "id": "9639538feb80",
       "title": "Buikgriep grijpt om zich heen: zo zorg je ervoor dat het gevreesde norovirus jou bespaard blijft - De Telegraaf",
@@ -16,14 +40,14 @@
       ]
     },
     {
-      "id": "b373344d61c0",
-      "title": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat - De Gelderlander",
-      "published": "2026-12-04T14:03:00+00:00",
-      "summary": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat&nbsp;&nbsp;De GelderlanderMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "6d58ab5af812",
+      "title": "Glucosamine slikken? Onderzoekers zien verband met dementie - Welingelichte Kringen",
+      "published": "2026-12-08T14:43:00+00:00",
+      "summary": "Glucosamine slikken? Onderzoekers zien verband met dementie&nbsp;&nbsp;Welingelichte Kringen",
       "sources": [
         {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbW0xZzFBbTBnT2g2NzBjOTJWdmd4aFVBT0Rqd3lhS2ZubThkRDRaeV8tMTYwWTZCNHFTSVRhMjU5d2U4VlozRzFsNWdkNzBBZkRIMmRoSGhIRmpSZENyRVdoUEpLdDZIOWZsV3pyN3FJcF9jenZzY1ZGM1ZFSzNPX3AyNkUwZE8xSURWYjJONzNFV1RPZW1JUXY1amZlM2hjU0VoSHIySnpYM0Z5dlNzZ3FIQUVvaElfMUs5bUNXQXhOZ2VDYkFLOU1TZEp0WG51?oc=5"
+          "name": "Welingelichte Kringen",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTlUYlJSbHcyZXh3aG5QOGUyYlpuTUdVQk5RejBhYTdPQkZSdGh4UFlIaDFmem9BTVdwR0RHSHZLLXhvNnIzUzBpdjYxVnJ6SkVTbFNwTHZETjFaV1gwVkU4eDBFajJ2X3d6emF5S1BQRGdYM0tTY1pOTmNhZG10Nmp3?oc=5"
         }
       ]
     },
@@ -40,14 +64,14 @@
       ]
     },
     {
-      "id": "58bcb0fdf7fd",
-      "title": "Cardioloog Leonard Hofstra: ‘20 minuten zon is al goed voor je hart’ - Quest NL",
-      "published": "2026-12-07T05:10:55+00:00",
-      "summary": "Cardioloog Leonard Hofstra: ‘20 minuten zon is al goed voor je hart’&nbsp;&nbsp;Quest NL",
+      "id": "a232c50ed82c",
+      "title": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten - Waterkant",
+      "published": "2026-12-09T06:00:00+00:00",
+      "summary": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten&nbsp;&nbsp;WaterkantWereldwijde goudkoorts leidt tot dodelijke ziekte-uitbraken&nbsp;&nbsp;bnr.nl",
       "sources": [
         {
-          "name": "Quest NL",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY01nUmJxenBQdjlMaXFqeTlxSk5IQ2QyS0hkQlVyTFdKMW9zclQ0Nm82VmRXUXhrOEVXSUFlZUw3T3N1X3UzVFRkOUlsVkZVcUhNZ19tNDFXZUxaMDd0MXNKWWtIdW10SjdOLXpwWG01Y0I0V3dkUU1OMXN0cFdZb3U2Wl81czR5OEo5MmpaYUNDUF83NG00MEMxX19vT2lT?oc=5"
+          "name": "Waterkant",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRTktUEw4ZXc4Z1hoeEU0ajRyQWt4eEpzTTcxYTJPMGZabDlfOFhRVUxZVFFKV3ppQ25qV281QlJVbEptWnpKWThjWFRnVWxYejUwZ1hVV1BsaTNBOHU2bmJtb01IOUh2N2dvRndQMFE0RFQzTjBqaW0yRFk0SVZycUNhTW54bjJzZzRhUkNXTGJTVm56cFB5aHp2ZkY3M2xXSVQ5UENUMElUSGNxQjAwaUxzelhtZGlSQjFrWDB4VXhId0p2UmZrdzNCeU92QQ?oc=5"
         }
       ]
     },
@@ -55,23 +79,11 @@
       "id": "3792c6543243",
       "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
       "published": "2026-12-05T10:00:00+00:00",
-      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nlCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actueel365WHO: roken van cannabis waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nlSlecht nieuws voor mensen die van een jointje houden&nbsp;&nbsp;TAGMAGDe WHO waarschuwt: het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nlWHO-kankeragentschap classificeert roken van cannabis als waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nlCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actueel365Slecht nieuws voor mensen die van een jointje houden&nbsp;&nbsp;TAGMAGWHO: Het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6d58ab5af812",
-      "title": "Glucosamine slikken? Onderzoekers zien verband met dementie - Welingelichte Kringen",
-      "published": "2026-12-08T14:43:00+00:00",
-      "summary": "Glucosamine slikken? Onderzoekers zien verband met dementie&nbsp;&nbsp;Welingelichte Kringen",
-      "sources": [
-        {
-          "name": "Welingelichte Kringen",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTlUYlJSbHcyZXh3aG5QOGUyYlpuTUdVQk5RejBhYTdPQkZSdGh4UFlIaDFmem9BTVdwR0RHSHZLLXhvNnIzUzBpdjYxVnJ6SkVTbFNwTHZETjFaV1gwVkU4eDBFajJ2X3d6emF5S1BQRGdYM0tTY1pOTmNhZG10Nmp3?oc=5"
         }
       ]
     },

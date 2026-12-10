@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over aangezichtspijn (trigeminal neuralgia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over aangezichtspijn (trigeminal neuralgia). 1 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over aangezichtspijn (trigeminal neuralgia). 2 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/trigeminal-neuralgia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over aangezichtspijn (trigeminal neuralgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over aangezichtspijn (trigeminal neuralgia)?">
-<strong>aangezichtspijn (trigeminal neuralgia)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>aangezichtspijn (trigeminal neuralgia)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “aangezichtspijn” en 
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Een vrouw met hoofd- en aangezichtspijn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
+
+2026-12-09
+
+Bron: [NTVG](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
+
+---
 
 ### [Een vrouw met hoofd- en aangezichtspijn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNckdWdlo1UVdPWE9fcjE4MXJLcl9NZVlFbXgwVnJaZGhnSDVRa011NDVZTEJVZmpFWFptN2pJVWxwTkp4ZkxNTE9MTHZTTzZ0b0tXb2VZNXgyRDZPOVdORERzUnpuT3NqV3Noend6UzY4VjBDLU56RWVUenh5bk5jSVR0NA?oc=5)
 

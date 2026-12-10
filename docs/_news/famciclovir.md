@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
+
+### [Waterpokken bij volwassenen: wees niet zelfgenoegzaam.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1bGhXZnd1RC1rQ2xyNmdvOTJjLU1VYTlrRGwtRS1tSHZFTVVyb0lWaU5lZDhEWE5fTGVBRVVqbjBRcmZDUmRuLVIzR3JqeUZqQVllTGJlYzlzdHFaTGROS0JMMTJuZG5sY296RDA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">waterpokken</span>
+
+<span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1bGhXZnd1RC1rQ2xyNmdvOTJjLU1VYTlrRGwtRS1tSHZFTVVyb0lWaU5lZDhEWE5fTGVBRVVqbjBRcmZDUmRuLVIzR3JqeUZqQVllTGJlYzlzdHFaTGROS0JMMTJuZG5sY296RDA?oc=5)
+
+---
 
 ### [‘Mijn man en ik zijn de geluksvogels onder de long covid-patiënten’](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblVxN0FhdEpYOTdneFdwTWM0ZHBCeldZNmtIRG80TFB1UG5RNXRkQWVmbzlGZ0t1QnNzRGJRV2U4RjNKNVJELTZIUlpXdkhUclhnODgtWUp3dXh4Sjl1RzF3Z3U4RTBOWEJXYzJURGQxQ1lfLXZwbkV0OGJuZXhFNkVDSkNNcFE4RW9kZ1R4b2J2VnFSczc0T3loSUJ6MURoQ0ZaRm5UMm9Sa29QWmc?oc=5)
 

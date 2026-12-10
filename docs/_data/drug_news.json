@@ -63,12 +63,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 11
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 13
     }
   ],
   "/drugs/atomoxetine/": [
@@ -82,12 +82,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Nieuws over Azathioprine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/baclofen/": [
@@ -118,12 +118,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/leprosy/",
@@ -231,12 +231,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nieuws over Clopidogrel",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -328,7 +328,7 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 35
+      "count": 37
     },
     {
       "url": "/news/generic-cancer/",
@@ -337,8 +337,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 11
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 13
     }
   ],
   "/drugs/droperidol/": [
@@ -360,6 +360,18 @@
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/duloxetine/": [
+    {
+      "url": "/news/duloxetine/",
+      "title": "Nieuws over Duloxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/depression/",
+      "title": "Nieuws over depressie (depression)",
       "count": 1
     }
   ],
@@ -403,12 +415,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 11
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 13
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -521,12 +533,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 29
+      "count": 38
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 29
+      "count": 38
     }
   ],
   "/drugs/fluorouracil/": [
@@ -600,12 +612,12 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nieuws over Ibuprofen",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -694,12 +706,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 29
+      "count": 38
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 29
+      "count": 38
     }
   ],
   "/drugs/lubiprostone/": [
@@ -759,12 +771,12 @@
     {
       "url": "/news/mesalazine/",
       "title": "Nieuws over Mesalazine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -853,12 +865,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nieuws over Nortriptyline",
-      "count": 33
+      "count": 42
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 29
+      "count": 38
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -947,12 +959,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 29
+      "count": 38
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 29
+      "count": 38
     }
   ],
   "/drugs/primidone/": [
@@ -971,6 +983,13 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/quetiapine/": [
+    {
+      "url": "/news/quetiapine/",
+      "title": "Nieuws over Quetiapine",
       "count": 1
     }
   ],
@@ -1048,12 +1067,12 @@
     {
       "url": "/news/sulfasalazine/",
       "title": "Nieuws over Sulfasalazine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/thiopental/": [
@@ -1084,36 +1103,36 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 19
+      "count": 23
     }
   ],
   "/drugs/tramadol/": [
     {
       "url": "/news/tramadol/",
       "title": "Nieuws over Tramadol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tretinoin/": [
     {
       "url": "/news/tretinoin/",
       "title": "Nieuws over Tretinoin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tryptophan/": [
@@ -1156,7 +1175,7 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/generic-cancer/",
@@ -1165,8 +1184,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 11
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 13
     },
     {
       "url": "/news/liver-sarcoma/",

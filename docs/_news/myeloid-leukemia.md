@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over leukemie (myeloid leukemia)"
+title: "Nieuws over bloedkanker (myeloid leukemia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over leukemie (myeloid leukemia). 11 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over bloedkanker (myeloid leukemia). 13 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# Nieuws over leukemie (myeloid leukemia)
+# Nieuws over bloedkanker (myeloid leukemia)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over leukemie (myeloid leukemia)?">
-<strong>leukemie (myeloid leukemia)</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over bloedkanker (myeloid leukemia)?">
+<strong>bloedkanker (myeloid leukemia)</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “leukemie” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “bloedkanker” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “leukemie” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (13)
+
+### [Bristol Myers Squibb zou volgens de Financial Times dicht bij een deal van 2 miljard dollar voor biotechnologiebedrijf Halia Therapeutics staan, dat geneesmiddelen tegen bloedkanker ontwikkelt - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmhRODA5VG1HVTdxSEpwb0p3UFlrVFZBT3N4eTd4QnhKdkFUX1h4NzNEa01PaHFFQkpXYklWYWh0Y2VVbWxHUnRpaG5fLU1EX1NiaGlYNlNybTBSY203eW9tcmF3ak9wZkZmQ3V1LXk3OUNzbGdBcEZpeEt2dVF0dnl3bUlZcXNycjNzUWRRbHVwVlJqaVdVcWFVdTJrRHJ2RE9Zek93bGFPWVUzTkEwalpvd2Z5eUVqZ2VCcHpJd1lIWlJ0d1ZKdFFXNzI1NjI2dGU2LWRFTWZ6eS1NZmdlSmVQM3hlWW9ueXZNRVYzdWs?oc=5)
+
+2026-12-10
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmhRODA5VG1HVTdxSEpwb0p3UFlrVFZBT3N4eTd4QnhKdkFUX1h4NzNEa01PaHFFQkpXYklWYWh0Y2VVbWxHUnRpaG5fLU1EX1NiaGlYNlNybTBSY203eW9tcmF3ak9wZkZmQ3V1LXk3OUNzbGdBcEZpeEt2dVF0dnl3bUlZcXNycjNzUWRRbHVwVlJqaVdVcWFVdTJrRHJ2RE9Zek93bGFPWVUzTkEwalpvd2Z5eUVqZ2VCcHpJd1lIWlJ0d1ZKdFFXNzI1NjI2dGU2LWRFTWZ6eS1NZmdlSmVQM3hlWW9ueXZNRVYzdWs?oc=5)
+
+---
 
 ### [Veel jongeren ontwikkelen leukemie: artsen wijzen op vroege waarschuwingssignalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5)
 
@@ -72,6 +80,14 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3Jyell4
 2026-12-07
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5)
+
+---
+
+### [Autolus Therapeutics meldt dat Aucatzyl in Schotland is goedgekeurd voor de behandeling van bloedkanker - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGVrZ3Z5akVuQXVNTnlmZmdZLVVYZUpBanNIM3lWMGFmSjk4ek1BZFZIVHJURmxtRGl2Y2tMUjVxeHc3ZmdMU3YxY3dXbzYxQ3l6aGJJamFFRGRWckFGWERXbGlWQXVDcF9UeEpxRkFYYUo2bHYtcHVxQTZxNDk5WUJjb0xtcHYyVXU4YUhvdENHWXJ0TzRKQ2dqQzMxOFc5bDJUS1lEX01fdTAySFlhTGRLV2JWdVM1T2VYTlYtUnV3LVZkVzRabk5DZk04V3h4M3Vpdm93ajNtTHVhRHREczk3WFJmN19VdkpobHloRUM?oc=5)
+
+2026-12-07
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGVrZ3Z5akVuQXVNTnlmZmdZLVVYZUpBanNIM3lWMGFmSjk4ek1BZFZIVHJURmxtRGl2Y2tMUjVxeHc3ZmdMU3YxY3dXbzYxQ3l6aGJJamFFRGRWckFGWERXbGlWQXVDcF9UeEpxRkFYYUo2bHYtcHVxQTZxNDk5WUJjb0xtcHYyVXU4YUhvdENHWXJ0TzRKQ2dqQzMxOFc5bDJUS1lEX01fdTAySFlhTGRLV2JWdVM1T2VYTlYtUnV3LVZkVzRabk5DZk04V3h4M3Vpdm93ajNtTHVhRHREczk3WFJmN19VdkpobHloRUM?oc=5)
 
 ---
 

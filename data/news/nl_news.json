@@ -1,17 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-10T03:33:06.270881+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-10T23:27:22.347999+00:00",
+  "count": 10,
   "news": [
     {
-      "id": "c8cc285f5cef",
-      "title": "Golf van luchtweginfecties in Nederland, vooral griep en corona heersen - NU",
-      "published": "2026-12-09T16:30:51+00:00",
-      "summary": "Golf van luchtweginfecties in Nederland, vooral griep en corona heersen&nbsp;&nbsp;NUMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "297a4559b7e4",
+      "title": "Steeds meer luchtweginfecties, vooral griep en corona - WNL",
+      "published": "2026-12-09T17:51:00+00:00",
+      "summary": "Steeds meer luchtweginfecties, vooral griep en corona&nbsp;&nbsp;WNLMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "NU",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPejQxcl9sMmNzenBJaG5wSkVmWU1hSnhqa2tqYU1GTG5vekhXa3lTMVdFMlV1UHBWTVhNYmdjbG5XQVRzS1ZoaEhYQmdfRktmV3NjTTBkTVhfX3pEeGFpWTFReS0zb3pSZFlfbWlUclcwY0Y5d0tjbVR6aENBLV9CU3dBUDFWUW5zNXY0WGtwWjNhZV9mcDlMUjVqVjlYLS1vU0FFN3ZtTFpHcjZOWVAzQ3Z3?oc=5"
+          "name": "WNL",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXB0S3BkOFlvanhXZnpVd2d5aG1TQlcxODBVR2tfdFVEWm9HQkNkWUJOelBiSEl5bVFORl9rYnY5SlpTRXVybzFkbndXX1RyQUxMazhKSjZILWlWSmIyaUhRWGZuM0k0bklBMGNTT0JEQVdmOW5veUZmWEZiQXdzNC1rSXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b0f7bb40d324",
+      "title": "‘In de vitaliteit van ouderen spelen fysieke aspecten écht een ondergeschikte rol’ - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "published": "2026-12-10T10:00:00+00:00",
+      "summary": "‘In de vitaliteit van ouderen spelen fysieke aspecten écht een ondergeschikte rol’&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekWat is longevity en hoe helpt het je gezond ouder te worden?&nbsp;&nbsp;Plusonline.nlGezond ouder worden begint bij op tijd bewegen en aandacht voor jezelf&nbsp;&nbsp;Omroep P&amp;MHoe word je gezond en gelukkig honderd?&nbsp;&nbsp;Rijksuniversiteit Groningen",
+      "sources": [
+        {
+          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQklDd1h4b1g0T0EtYldMTU5Sd2xtTzl2NklIN0V2cXRjcXI5TWZwVnctdUJIci12TXZJMlJ5SS12Y2FKOVNvbUx1SGN1ZndLZVhPTVFfN0ZkWklaa2RMSVBmdmhfcldrRVJpeEROQnFGNkRpdkJ1cndRUFVTXzlFSzBwRVU3eDdCRDBoaG1ncndPWEJiZ1FTY3hqaERxQy1OR0xxaFN2SXdRRThwWGFxYThBc05EYmg0dk1DaW1NNUV3ZjV3?oc=5"
         }
       ]
     },
@@ -19,7 +31,7 @@
       "id": "9c0e7e0c6558",
       "title": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie - Reformatorisch Dagblad",
       "published": "2026-12-09T10:52:46+00:00",
-      "summary": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie&nbsp;&nbsp;Reformatorisch DagbladMeer koppen en standpunten bekijken via Google Nieuws",
+      "summary": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie&nbsp;&nbsp;Reformatorisch DagbladVogelgriep neemt toe sinds najaarstrek wilde vogels&nbsp;&nbsp;Nieuwe OogstPortugal verplicht het binnenhouden van pluimvee vanwege een uitbraak van vogelgriep&nbsp;&nbsp;The Portugal NewsWaakzaam blijven voor vogelgriep&nbsp;&nbsp;LandbouwlevenDe uitbraak van vogelgriep blijft zich in Portugal verspreiden&nbsp;&nbsp;The Portugal News",
       "sources": [
         {
           "name": "Reformatorisch Dagblad",
@@ -28,26 +40,26 @@
       ]
     },
     {
-      "id": "9639538feb80",
-      "title": "Buikgriep grijpt om zich heen: zo zorg je ervoor dat het gevreesde norovirus jou bespaard blijft - De Telegraaf",
-      "published": "2026-12-08T12:50:40+00:00",
-      "summary": "Buikgriep grijpt om zich heen: zo zorg je ervoor dat het gevreesde norovirus jou bespaard blijft&nbsp;&nbsp;De TelegraafMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "fdf35ab1a398",
+      "title": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert - gezondheidenwetenschap.be",
+      "published": "2026-12-10T04:07:46+00:00",
+      "summary": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert&nbsp;&nbsp;gezondheidenwetenschap.be",
       "sources": [
         {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjl0OUFoY3V2aTEzWlk5MS1JYkl1UmVMMUJTZm5HaTJZTGpTYk5CN0g2TGNBZzAzZ3RPMl9lZzFIakVRMjU5NEZjMXgyaExmNE1OSENoVkswaHhKb1VNUDBSY01jbjJYbFJ5bV80MldxOHNPemhqN0pMamF3OFNnSmhvbFotUFRUYWVZYmprZFA0bmtuVV9NUU16by1uQ3EyNnJra3c2MDFNLXJ2RkxjVzl1dnFxQTV5ZGZ5b2NQRTlCT2l1ZjVjNTRuWGFvMFZoMS1QN0poNlplSXpYbnMw?oc=5"
+          "name": "gezondheidenwetenschap.be",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDRUN2pFOW9Ud0c2SU0yRHZtRHVCUVBEWVU1SmItYjZybFUwZ21tVjdXMnBidEhYbnp5R3I5WVQ5QXkzT0N5NVpEcGRNRW1heTBScUctd2hxNk53bWhWaVh5MjJrMk9yREQ0ZDZNWDVPMHhjYmtNWGNWUHRHTHZaNXhldnY1V29xRlhFTS14d0FSU2JwYWtTT2tvU0JVLVd5QXZhbG1jMklISEhnY0J1MXl0OVNyRGNOTXR3UGtUQQ?oc=5"
         }
       ]
     },
     {
-      "id": "6d58ab5af812",
-      "title": "Glucosamine slikken? Onderzoekers zien verband met dementie - Welingelichte Kringen",
-      "published": "2026-12-08T14:43:00+00:00",
-      "summary": "Glucosamine slikken? Onderzoekers zien verband met dementie&nbsp;&nbsp;Welingelichte Kringen",
+      "id": "b373344d61c0",
+      "title": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat - De Gelderlander",
+      "published": "2026-12-04T14:03:00+00:00",
+      "summary": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat&nbsp;&nbsp;De GelderlanderMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "Welingelichte Kringen",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTlUYlJSbHcyZXh3aG5QOGUyYlpuTUdVQk5RejBhYTdPQkZSdGh4UFlIaDFmem9BTVdwR0RHSHZLLXhvNnIzUzBpdjYxVnJ6SkVTbFNwTHZETjFaV1gwVkU4eDBFajJ2X3d6emF5S1BQRGdYM0tTY1pOTmNhZG10Nmp3?oc=5"
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbW0xZzFBbTBnT2g2NzBjOTJWdmd4aFVBT0Rqd3lhS2ZubThkRDRaeV8tMTYwWTZCNHFTSVRhMjU5d2U4VlozRzFsNWdkNzBBZkRIMmRoSGhIRmpSZENyRVdoUEpLdDZIOWZsV3pyN3FJcF9jenZzY1ZGM1ZFSzNPX3AyNkUwZE8xSURWYjJONzNFV1RPZW1JUXY1amZlM2hjU0VoSHIySnpYM0Z5dlNzZ3FIQUVvaElfMUs5bUNXQXhOZ2VDYkFLOU1TZEp0WG51?oc=5"
         }
       ]
     },
@@ -64,26 +76,26 @@
       ]
     },
     {
-      "id": "a232c50ed82c",
-      "title": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten - Waterkant",
-      "published": "2026-12-09T06:00:00+00:00",
-      "summary": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten&nbsp;&nbsp;WaterkantWereldwijde goudkoorts leidt tot dodelijke ziekte-uitbraken&nbsp;&nbsp;bnr.nl",
-      "sources": [
-        {
-          "name": "Waterkant",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRTktUEw4ZXc4Z1hoeEU0ajRyQWt4eEpzTTcxYTJPMGZabDlfOFhRVUxZVFFKV3ppQ25qV281QlJVbEptWnpKWThjWFRnVWxYejUwZ1hVV1BsaTNBOHU2bmJtb01IOUh2N2dvRndQMFE0RFQzTjBqaW0yRFk0SVZycUNhTW54bjJzZzRhUkNXTGJTVm56cFB5aHp2ZkY3M2xXSVQ5UENUMElUSGNxQjAwaUxzelhtZGlSQjFrWDB4VXhId0p2UmZrdzNCeU92QQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "3792c6543243",
       "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
       "published": "2026-12-05T10:00:00+00:00",
-      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nlWHO-kankeragentschap classificeert roken van cannabis als waarschijnlijk kankerverwekkend&nbsp;&nbsp;Headliner.nlCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actueel365Slecht nieuws voor mensen die van een jointje houden&nbsp;&nbsp;TAGMAGWHO: Het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actueel365Slecht nieuws voor mensen die van een jointje houden&nbsp;&nbsp;TAGMAGWHO: Het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "38d30c218e1f",
+      "title": "Nieuw vaccin laat oude immuuncellen tijdelijk weer werken als jonge - Scientias.nl",
+      "published": "2026-12-09T16:00:33+00:00",
+      "summary": "Nieuw vaccin laat oude immuuncellen tijdelijk weer werken als jonge&nbsp;&nbsp;Scientias.nl",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXlEY3ExelNsdlZsS3FnY01IZVZ0VXUyYWlFYklyQWktQzdKam0zR3RZdVEyTHBjdkJmejJfU3pTMHdaWDhZUWJocEZyalZadkpPQjQ4Wl9CQWhXSF8yRk5XVnI4OE1xNjNSVTJ6TlFMbkZIMDNhdlJydXNUZ2FuU1ZYOThKU3dHRE1tSUp5ams4TnM?oc=5"
         }
       ]
     },
@@ -96,6 +108,18 @@
         {
           "name": "De Gelderlander",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRWpHd1RCU1IzWmplMFpWbnBSeFpmUkFIc1ZJcjNSV0hTalNQNEpDZnh0Snp6T0hHWmFONEVXa0g5WEJmWnVMZzUtOVVNRXM5VnBNZTIwLUZtRVZiVE9IbzJVUHo4akZWTm1RNHc2Q01SZlhDYjFaUGZJeE95X1RPNkxsMVVkUW9sOW5sd1kzMEUyWmN6c2RCMDZXTWpVRHVzSHlHWHpJWEhwRnptdHFwZ09raExfVnd4d3lDLXRwR2djbUVkdFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a232c50ed82c",
+      "title": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten - Waterkant",
+      "published": "2026-12-09T06:00:00+00:00",
+      "summary": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten&nbsp;&nbsp;Waterkant",
+      "sources": [
+        {
+          "name": "Waterkant",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRTktUEw4ZXc4Z1hoeEU0ajRyQWt4eEpzTTcxYTJPMGZabDlfOFhRVUxZVFFKV3ppQ25qV281QlJVbEptWnpKWThjWFRnVWxYejUwZ1hVV1BsaTNBOHU2bmJtb01IOUh2N2dvRndQMFE0RFQzTjBqaW0yRFk0SVZycUNhTW54bjJzZzRhUkNXTGJTVm56cFB5aHp2ZkY3M2xXSVQ5UENUMElUSGNxQjAwaUxzelhtZGlSQjFrWDB4VXhId0p2UmZrdzNCeU92QQ?oc=5"
         }
       ]
     }

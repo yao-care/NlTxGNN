@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (22)
+## Gerelateerd nieuws (26)
+
+### [Nieuwe borst met eigen vet bij borstkanker: Tergooi MC Hilversum en Antoni van Leeuwenhoek samenwerken - De Gooi- en Eemlander](https://news.google.com/rss/articles/CBMimwJBVV95cUxNUF81RjQzWk1rejg1YldObVBDckZkMDBLbWhGQmgydWxqcWVxVlNTRnF2S2VqS3RRLUtObkl4X0l2V05ibFVseXd3VDRRQi1WTTkwVnUtRW43WERwMHMtOEJCX3JsM3JMWE5aWGRtZ0lleGJwVnh3eXVKMG4tZ2t3LV9XdlhzcVM3Qm8yRUI4NWdscUttanJoTlJNV3Noang0REhNa3FFWF9ic3FMQU1vbG55SlRuRFhOLVZZQlFSRE52aEFNbGlxcHk3NTVlNTJkTkNDWHRkLUxpZHU5WWxSQUFRb2U1UDNXczRpYXJ3VFk0WDhjOUNTeTZneEN1QTR2bTJfTk5MSDhhVXZsbkZFbmN0NDlwTFFFN2dV?oc=5)
+
+2026-12-10 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [De Gooi- en Eemlander](https://news.google.com/rss/articles/CBMimwJBVV95cUxNUF81RjQzWk1rejg1YldObVBDckZkMDBLbWhGQmgydWxqcWVxVlNTRnF2S2VqS3RRLUtObkl4X0l2V05ibFVseXd3VDRRQi1WTTkwVnUtRW43WERwMHMtOEJCX3JsM3JMWE5aWGRtZ0lleGJwVnh3eXVKMG4tZ2t3LV9XdlhzcVM3Qm8yRUI4NWdscUttanJoTlJNV3Noang0REhNa3FFWF9ic3FMQU1vbG55SlRuRFhOLVZZQlFSRE52aEFNbGlxcHk3NTVlNTJkTkNDWHRkLUxpZHU5WWxSQUFRb2U1UDNXczRpYXJ3VFk0WDhjOUNTeTZneEN1QTR2bTJfTk5MSDhhVXZsbkZFbmN0NDlwTFFFN2dV?oc=5)
+
+---
+
+### [Borstkanker: AI moet tumorresten al tijdens de operatie zien, 'Alleen weg wat ook echt weg moet' - Welingelichte Kringen](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2llRGhEaWFybE9yVXdiZU9jdUZYdklMMDdXMHh4ZHoxYkFHNDFyTEJtUHBxejUxSDc3dFFsa1RCT2c4aWlmUklUMG9hWm1jTVNUVDM4SU9VcnYyYnpsZ0Z2dUo5TzZnUzI2V1pXbHhuc2VhNVNQMTI0dmRXeHV4Yld3RmpHUDZ3T3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Welingelichte Kringen](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2llRGhEaWFybE9yVXdiZU9jdUZYdklMMDdXMHh4ZHoxYkFHNDFyTEJtUHBxejUxSDc3dFFsa1RCT2c4aWlmUklUMG9hWm1jTVNUVDM4SU9VcnYyYnpsZ0Z2dUo5TzZnUzI2V1pXbHhuc2VhNVNQMTI0dmRXeHV4Yld3RmpHUDZ3T3c?oc=5)
+
+---
+
+### [Bijeenkomst: ‘Borstkanker, in contact met lotgenoten’](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG9yVmE0WXVEaFlsZ2tFR050dks0cXF4YlZnTW9ITGljOTZGN2l4TmtmRWhFdDl6UE9hcC1JYkdySy1BZFkyS3MzN0tCVFlUSW8wQkp6bmdOTlo5OW1CdHM2bE5oTHFBUDB3XzVVV1dRSllHNDZyVXRnUmxVQ0JBeUpQakVINXNvalZaVHV5dWhFakNuaHhkSDYwTFZaTUtFSW84cUF0ZzBGQV82?oc=5)
+
+2026-12-09 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [www.landvancuijk.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG9yVmE0WXVEaFlsZ2tFR050dks0cXF4YlZnTW9ITGljOTZGN2l4TmtmRWhFdDl6UE9hcC1JYkdySy1BZFkyS3MzN0tCVFlUSW8wQkp6bmdOTlo5OW1CdHM2bE5oTHFBUDB3XzVVV1dRSllHNDZyVXRnUmxVQ0JBeUpQakVINXNvalZaVHV5dWhFakNuaHhkSDYwTFZaTUtFSW84cUF0ZzBGQV82?oc=5)
+
+---
+
+### [Steeds meer borstkanker bij jonge vrouwen: "Er is geen eenduidige verklaring"](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSExLT1ZGS1UxTWNFeVozcWY2Um5uVmtKb3lWeFVBSnByREthLTZUZlRIb29EbWxTRWF5NldJWU1QRHd0YTZSX201cEdlaXdGQjhsTWxIMHhJcXlYZFNzWkhDOWZJX1drU09RVVZkemNlbk5kVVFzVllkN1FLLWpxb29YOU1XMjUyMWN2QnV3aGRpdC1WWEJBVVRHVlFqLVctcGpUZ2hFRTcycHlnazY2Ri11c0RlSUN2ZGpqaGhR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSExLT1ZGS1UxTWNFeVozcWY2Um5uVmtKb3lWeFVBSnByREthLTZUZlRIb29EbWxTRWF5NldJWU1QRHd0YTZSX201cEdlaXdGQjhsTWxIMHhJcXlYZFNzWkhDOWZJX1drU09RVVZkemNlbk5kVVFzVllkN1FLLWpxb29YOU1XMjUyMWN2QnV3aGRpdC1WWEJBVVRHVlFqLVctcGpUZ2hFRTcycHlnazY2Ri11c0RlSUN2ZGpqaGhR?oc=5)
+
+---
+
+### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5)
+
+2026-12-08 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5)
+
+---
 
 ### [Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven”](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5)
 
@@ -71,16 +121,6 @@ Bron: [HBVL](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay
 <span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
 
 Bron: [HBVL](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRGtfQXJnRVg0TnhsUDVJX3V0RGZTTFpxcXZZTzEzMEdwdGd5Wjd5bks4UXVCcEhacEJTSjBMdDdOMlVRZkM5dXF3WHUzS1VZamRLMS1VVXR1djJsU2hyQV9QbTY3ek5tcUdMN0Z4VmJxVEJGZWRVSVRTSGQ1WDZOazFseVlMSU9HMUFkYTI3M3RXbG1IdjNzNXc1YjYzZGdXaTdvdS1RU1lPUEw3WHZodERiT2I4RlUxRk9uM1dhX3hsQ0otdUhLQXdBMGJKdVFtbHB0WWI5c21wenRLVUgtTQ?oc=5)
-
----
-
-### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen”](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5)
-
-2026-12-07 <span class="news-indication-tag">borstkanker</span>
-
-<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5) · [Nieuwsblad](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQWF1UlFwNUcxeDRTYWV4LUJSWjZSVFFhMTdkelJIUXBBT2FOV3RaV2plU1MzZDYtRWdUU1RIbFAzR0RVYzAtZXlMT3d2YVRxRHY4WVpKbjR5eXVIakowV3Q5UXBkRElIUkVGbWtCMkVIYmZ4Y1ROMTYtc3lsWDd1aWx0MnJnaElrcWlEVlVwcUIwdG9fVHZsMjJrS2FZR1V6dVpYbXl0eGJQZGswNWZZNHUyOUVKTWZoYUFLZElzQWt0bXBUNmlMMzNrcnVjczc2UXA1eDg0cGdHRlMzSE5XWUlhbHo1cHRDeERRa0Nrbm9Rc3M?oc=5)
 
 ---
 

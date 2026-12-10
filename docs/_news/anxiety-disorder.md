@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over angst (anxiety disorder)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over angst (anxiety disorder). 29 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over angst (anxiety disorder). 38 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over angst (anxiety disorder)?">
-<strong>angst (anxiety disorder)</strong> heeft momenteel <strong>29 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<strong>angst (anxiety disorder)</strong> heeft momenteel <strong>38 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,85 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “angst” en toont afzo
 </ul>
 </div>
 
-## Gerelateerd nieuws (29)
+## Gerelateerd nieuws (38)
+
+### [Lisa Loeb: 'Ik heb enorme angst om afgewezen te worden'](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbkcyY2V0MHEtSk90cEQxNWxKQWNoRGFrLWJ3R0lyYlEtZEVKaEFRZFpWOFlmWEhXbzdsSG1vVTVkTERoQXlmWnJxRkVxQQ?oc=5)
+
+2026-12-10
+
+Bron: [bnr.nl](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbkcyY2V0MHEtSk90cEQxNWxKQWNoRGFrLWJ3R0lyYlEtZEVKaEFRZFpWOFlmWEhXbzdsSG1vVTVkTERoQXlmWnJxRkVxQQ?oc=5)
+
+---
+
+### ['Ik heb enorme angst om afgewezen te worden'
+
+Lisa Loeb noemt zichzelf feminist des moederlands. Als kind werd ze op school enorm gepest en uitgescholden voor 'varken'. Zelfs haar leraar deed daaraan mee. Haar ouders haalden regelmatig verhaal op school, maar dat leidde nergens toe. Uiteindelijk verwerkte ze haar ervaringen in een boek en met behulp van veel therapie. 📖
+
+Al vroeg wist ze dat ze het hoogst haalbare uit het leven wilde halen. Tijdens haar opleiding jazz-zang aan het Conservatorium van Amsterdam leerde ze Janneke Rinzema kennen, met wie ze het cabaretduo Matroesjka vormde. In 2014 wonnen ze de publieksprijs op het Amsterdams Kleinkunst Festival.
+
+De druk werd Lisa uiteindelijk te veel: ze kreeg paniekaanvallen en bleek te kampen met angststoornissen en een depressie. Daarvoor gebruikt ze inmiddels medicijnen. Haar missie is emancipatie. De enorme loonkloof in Nederland stoort haar, net als het gebrek aan actie vanuit de politiek. Haar laatste boek heet fopfeniminisme en d](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNHlDSzdQbU9zX1J6UnRMRFloVmdYV3B4SXJZc19mOEl2S1RIbnNsN2xGbHBDUTFJeWdoOXZpX2xNM0VDYy1hb1ZwY0ZUc1NkQktuNEdoOEV0aVBUN3dqM3Y0NnVJVU5lMzhISUswYUNtSTg2VWgwZW5Jc09ubWJHckRjUkRSZ1FBbjZ6bWhxY1o3THhqUEVjeTYzSkJ1dl9EYmRhNlI2WEE1dUFmNGhQeHc2c1hJR09XMnMzN2ZNMHBLeXNBYjd5ZHEzajdhdG1hNXBZblNjX2VUUDN6MHFZ?oc=5)
+
+2026-12-10
+
+Bron: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNHlDSzdQbU9zX1J6UnRMRFloVmdYV3B4SXJZc19mOEl2S1RIbnNsN2xGbHBDUTFJeWdoOXZpX2xNM0VDYy1hb1ZwY0ZUc1NkQktuNEdoOEV0aVBUN3dqM3Y0NnVJVU5lMzhISUswYUNtSTg2VWgwZW5Jc09ubWJHckRjUkRSZ1FBbjZ6bWhxY1o3THhqUEVjeTYzSkJ1dl9EYmRhNlI2WEE1dUFmNGhQeHc2c1hJR09XMnMzN2ZNMHBLeXNBYjd5ZHEzajdhdG1hNXBZblNjX2VUUDN6MHFZ?oc=5)
+
+---
+
+### [Binance signaleert 7,12 miljoen bitcoin met blootgestelde sleutels nu de angst voor kwantumcomputers toeneemt - Bitcoin News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0k3WWlGbnlEekpFbFVWODBZU2JsUHRMT204MmNhazBLMGFocUUtTmE2bHBJWUVzbXZybk4tZ0xzTlQycWRlZ2p1VVhqeU5MaTZob0FWT3VuZURLRHJ4MmNPdmY5T2xzcHlocUZUSWdjUEJMcl9SbHNxSVZEbmFwX1A5TEh3RGVSRzZEM2VKSS03SlFPb2pGUmVKT1AtSC1zV2hpVF9McV9oTThqLXVHMzhpa0hubC1RNFNZR3pJNHZYSGMxaG1YSGlkTk91YWJvVEJEaVZsUWtHcDVFSzZTdg?oc=5)
+
+2026-12-10
+
+Bron: [Bitcoin News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0k3WWlGbnlEekpFbFVWODBZU2JsUHRMT204MmNhazBLMGFocUUtTmE2bHBJWUVzbXZybk4tZ0xzTlQycWRlZ2p1VVhqeU5MaTZob0FWT3VuZURLRHJ4MmNPdmY5T2xzcHlocUZUSWdjUEJMcl9SbHNxSVZEbmFwX1A5TEh3RGVSRzZEM2VKSS03SlFPb2pGUmVKT1AtSC1zV2hpVF9McV9oTThqLXVHMzhpa0hubC1RNFNZR3pJNHZYSGMxaG1YSGlkTk91YWJvVEJEaVZsUWtHcDVFSzZTdg?oc=5)
+
+---
+
+### [Forum voor Democratie verlaat Europese fractie uit angst voor maatregelen na racistische uitspraken](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSzNZb0t2ZTNHcU95YUJ2b0dwNDBycDBSMkZtNDgzeGg0SzltS1Q3RTFxT1B0eUdIaGo2QjVBTHVyMmtJY3B3UUFPbS1BQjc4ZVVCZUs0R19sUW5iamFVV1lDd3locXRfbUhLQjFKa3BxYjRjNGxHZTlva2x6NTN5aEU1dWFQdzdpc1BOT0N5dG50anlGaExHLVRCWFBEOTUzSHFFb0hNaFFSU0pvN0xrV2pWeGJ2M1FOWEdCTGJLMUxOa2tCSUFleGtqNlN1LVphYTRqMXMzTXh1WC11OWZBZGJtcUk?oc=5)
+
+2026-12-10
+
+Bron: [bnr.nl](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSzNZb0t2ZTNHcU95YUJ2b0dwNDBycDBSMkZtNDgzeGg0SzltS1Q3RTFxT1B0eUdIaGo2QjVBTHVyMmtJY3B3UUFPbS1BQjc4ZVVCZUs0R19sUW5iamFVV1lDd3locXRfbUhLQjFKa3BxYjRjNGxHZTlva2x6NTN5aEU1dWFQdzdpc1BOT0N5dG50anlGaExHLVRCWFBEOTUzSHFFb0hNaFFSU0pvN0xrV2pWeGJ2M1FOWEdCTGJLMUxOa2tCSUFleGtqNlN1LVphYTRqMXMzTXh1WC11OWZBZGJtcUk?oc=5)
+
+---
+
+### [“Als ik als kind verloor in Uno, was de hele dag om zeep”: OHL-spits Robin Mirisola over salto’s, angst voor de zee en Jelle Vossen](https://news.google.com/rss/articles/CBMijAJBVV95cUxNbHBkdElDdGVVSnlPZTNGMXRfclkxcVFvamx1S2ZiNEZmc0FtVzYySWRoakJYSjNfeE15Smc5WmdvZmVmQ0hFajQyUVJHTU9PckR2Y2wyYTBDTlFzMktXOERVVTJ6Mi1ERy16a3kySDhNM0tUUENuUDVjamk0bUNOMEdkWUpPTU93cVFEeGF6ZmRJZHdsa01oSVBuN2EzM21yNWNNU181QjY1WHZZVHZUMjI2ZTduOG5WLWdpU2p1QWZIeU9pMWlYVlF6OUxOeXVOWlE4dFFFY1dTN3dRS0pJMlYzYzlDTk1xUVFZSUZ3WmN4WlJNY3BGbVVsM0JsRTJnSF8tOGxRYm5taGhi?oc=5)
+
+2026-12-10
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMijAJBVV95cUxNbHBkdElDdGVVSnlPZTNGMXRfclkxcVFvamx1S2ZiNEZmc0FtVzYySWRoakJYSjNfeE15Smc5WmdvZmVmQ0hFajQyUVJHTU9PckR2Y2wyYTBDTlFzMktXOERVVTJ6Mi1ERy16a3kySDhNM0tUUENuUDVjamk0bUNOMEdkWUpPTU93cVFEeGF6ZmRJZHdsa01oSVBuN2EzM21yNWNNU181QjY1WHZZVHZUMjI2ZTduOG5WLWdpU2p1QWZIeU9pMWlYVlF6OUxOeXVOWlE4dFFFY1dTN3dRS0pJMlYzYzlDTk1xUVFZSUZ3WmN4WlJNY3BGbVVsM0JsRTJnSF8tOGxRYm5taGhi?oc=5)
+
+---
+
+### [Lawrence Stroll veroorzaakt nieuw drama bij Aston Martin: 'Klimaat van angst'](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXFpTlZ1RUtJUm1qR0phYmFydGl0MUwyVjFyTkF5RnRYVmQ0YThaUUFUSzd6eUVBb3dFQmFnTTJqOUlXV0l0VnF5cmNLTUsxV1hxelpjNC1tekEySEFQX3kycDZjckN5TmY2WlFKTHBFNHhPbmx5RlFNYmt4bjFFd3VlX3MwbllJU0pubE1Obk1lem9rUWxBQlNZRnNHeVJzWFHSAacBQVVfeXFMTWdORkROUUVMZnNmSlEwaVNCS1JSMUY3VDZCSWd5QjhIRm5aZlVRNDI1aldEVGlEa1VtVDR3N0Y3SlZZS1BwaTBCNjFfYWR6UFg2NEVyUTVKQUt5RFJZQU41V1lGOXFhczhYa01TdGZfcTBsMlkyeEc0bGFvMy1YZVp0NG9vYnU1Zi1hRlY1SG03b09XQ2Z5OUlPLUl3M0dZc2o0NmlDY1k?oc=5)
+
+2026-12-10
+
+Bron: [GP33](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXFpTlZ1RUtJUm1qR0phYmFydGl0MUwyVjFyTkF5RnRYVmQ0YThaUUFUSzd6eUVBb3dFQmFnTTJqOUlXV0l0VnF5cmNLTUsxV1hxelpjNC1tekEySEFQX3kycDZjckN5TmY2WlFKTHBFNHhPbmx5RlFNYmt4bjFFd3VlX3MwbllJU0pubE1Obk1lem9rUWxBQlNZRnNHeVJzWFHSAacBQVVfeXFMTWdORkROUUVMZnNmSlEwaVNCS1JSMUY3VDZCSWd5QjhIRm5aZlVRNDI1aldEVGlEa1VtVDR3N0Y3SlZZS1BwaTBCNjFfYWR6UFg2NEVyUTVKQUt5RFJZQU41V1lGOXFhczhYa01TdGZfcTBsMlkyeEc0bGFvMy1YZVp0NG9vYnU1Zi1hRlY1SG03b09XQ2Z5OUlPLUl3M0dZc2o0NmlDY1k?oc=5)
+
+---
+
+### [Linde Merckpoel kon na geboorte van dochter niet meer slapen uit angst om niet te kunnen slapen, en ze is daarin niet alleen](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTZTM3kwQWxaTnhQOEF5ZEU4M2FoN213NUF2bmFhLWJCLS13WVY4UU9sdmxLRGd0aWxNMlB1U1lsLVpiYnZSUHNHX3M1d0xfbEpURi1NMEZsSWpUNkhqVDVTNm5WX09BcXlheVpTN01hN2tSMUJoRndrMjQ5dmxtRE1aT3NpQUJIbk5iYWYyOE93TUE?oc=5)
+
+2026-12-10
+
+Bron: [VRT](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTZTM3kwQWxaTnhQOEF5ZEU4M2FoN213NUF2bmFhLWJCLS13WVY4UU9sdmxLRGd0aWxNMlB1U1lsLVpiYnZSUHNHX3M1d0xfbEpURi1NMEZsSWpUNkhqVDVTNm5WX09BcXlheVpTN01hN2tSMUJoRndrMjQ5dmxtRE1aT3NpQUJIbk5iYWYyOE93TUE?oc=5)
+
+---
+
+### [Prijswinnend choreograaf Dalton Jansen weet een angststoornis invoelbaar te verbeelden - de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVJOdDUtbFNkM0ZjZDRtUnNlRnFkRWZzWkpIQk5lcHJLWHVyV1ZMSjRFdlVuem52eDBpVlVURS15Wnh6SGJsSTVIb2ladk40M0xLV3A3dDNTbXJXakctSGJQdkRVdS1iS1pjYWpGcTZzV0ZmTUZiTFFBOXRiNEdFMzJxWXBkRWYzUG9Gd0xuMW1KNzNGYXFyd0NybXJ0elBMdGMtWkUtc0x5NXZjYkJXSl85ZXRkaDljeEJ5b0twWldLenVaUjVyb3BB?oc=5)
+
+2026-12-10
+
+Bron: [de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVJOdDUtbFNkM0ZjZDRtUnNlRnFkRWZzWkpIQk5lcHJLWHVyV1ZMSjRFdlVuem52eDBpVlVURS15Wnh6SGJsSTVIb2ladk40M0xLV3A3dDNTbXJXakctSGJQdkRVdS1iS1pjYWpGcTZzV0ZmTUZiTFFBOXRiNEdFMzJxWXBkRWYzUG9Gd0xuMW1KNzNGYXFyd0NybXJ0elBMdGMtWkUtc0x5NXZjYkJXSl85ZXRkaDljeEJ5b0twWldLenVaUjVyb3BB?oc=5)
+
+---
+
+### [Wordt angst voor AI gebruikt om de macht van techmiljardairs te vergroten? - Nieuw Rechts](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlFFWHpORGZSN1YzamVlYnMxRk5WX29VV2xjS3NFcGtES2FUemhJRU9hMjBzUzZ0YkZPVUtQMFVTX01PakFYZmJwZm94MUVlUDdTenlsM1dQTnF1YzFFQjhvS1U3Qkhuc0hyN2ZZWVBFU1NRd2Rla1B0X0hRRS14d2ZrRTBHTnZwR2dWS1NrVG1XbW5MNWlyeENhYmtQTlo0NXlrOWRR?oc=5)
+
+2026-12-10
+
+Bron: [Nieuw Rechts](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlFFWHpORGZSN1YzamVlYnMxRk5WX29VV2xjS3NFcGtES2FUemhJRU9hMjBzUzZ0YkZPVUtQMFVTX01PakFYZmJwZm94MUVlUDdTenlsM1dQTnF1YzFFQjhvS1U3Qkhuc0hyN2ZZWVBFU1NRd2Rla1B0X0hRRS14d2ZrRTBHTnZwR2dWS1NrVG1XbW5MNWlyeENhYmtQTlo0NXlrOWRR?oc=5)
+
+---
 
 ### [Paulina (22) na winkelbezoek hersenschudding geslagen door jongeren op fatbike: “Sindsdien leef ik in angst en verkeert mijn lichaam in shock”](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNEFXcjZwNjZWS3I4M3kzb3lJNWpRQ1FMbm9tUzh5NW9BNWNKel9DT0laY2U3WXQ3MzhrQ0x2U3dlSUkyV0hXMTRTaGVTZE80QnVYMEhJY2pXT1p4VWpoRVk0RWlBaDYxYjFjRVhkVEhRMFktZVZYeE1aMnZoUzY1ejRpakdaT3JGcDVhRHVBNnAwUzMwLUx4V01UZjgzNTZpdTFJeHVndmFXbzh2SWxBV3FkbVp6b0tESjYyQVRPYnlWcmFnM2NwRmsyVlRyUHZMYVBxb2lZRjJyV1VFWW9ZUXNzbzRwZlVwbGprS3FMelF1d29waTUybGlKa1BaQklRVlpJa2tjRTBNSTduQVJpSWV2emtqUExDN0pFRnNIN0dTbGN1THBVc3pyaHRoNkpGVi1raUtteHJRTklIaGNQc3BQNFZadmsxenlueWs5bEgwQVZ6elpYOS1n?oc=5)
 

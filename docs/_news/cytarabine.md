@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cytarabine. 9 voorspelde indicaties."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nieuws over Cytarabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cytarabine?">
-<strong>Cytarabine</strong> heeft momenteel <strong>27 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Cytarabine</strong> heeft momenteel <strong>29 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cytarabine met het 
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (27)
+## Gerelateerd nieuws (29)
+
+### [Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Drimble](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnowWl93WUNmTVBCb2d0V2pnX2hYX09xREdBV1pYNTRGQVhEUm00akkyY0dJTWRsNG9PcUVFcGNVZDlzNVYzOXZEbmEtVmtJMzVIdVVERWVSWEkycy15ZE05SFA0amFGcjlscEo2dk55RE9TMnZqWHhodmJNcnZ1THFYeTRlUDN3d0hBT3NDaGJ4bldQbmh5WFAtb2t6NDBMbk14clJfTi1WSjVfdGVyVDB4STFrTUJTdFlORE9ENWI2UEp0anZDODN5ZTRkekJ3RC0wRGtBM1A?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOF9LcUFnRzRuSEs2ZzE3dXZzdG1MejR5VnZwdHVKRWpTQzhRMldPRTVYZGlVb2ZHb2JJbnU3OXVkMVF5NEJOcml5blpwVFZScjZBbk5JbXBGT1VlYmV5dzNfSGpfY3llS25fR3B5RFloRXpQSldEaHJLNnVPcVpkaW10cDhyX0FIMmhyeFlMMXNuSDFRaDU1UWRIN0FUNUNCWkx5OWZtOC1vNnZaS19TZUpobTJnNWRfZk9vTGIzWUEwem1HLURWWkJOSGVmdTdFLUgxaGJFUmI?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUpRaGdhM2t3T3BDWGNLcUZTT0FwMFZHa3NSeU9tS3lHRE5xaExDSFlWR3ZuMkV1LURmVENwbHZwektKTFVjbHRaMVljV1pqajdkbmM0MW9ERExEV0RweTBrU01ZLUlOMnM4X1l5RU5QLWRzWmtWRjdxX0tNaktLV0tROGE0WmNUTlN1X3U3UkVhc3UzRDl1cDV0Rmh3aDhBUlBQWHBocEcyeU5LZGJuTTl3R01paHk4R3hnLVBpOFQ4cWFlRl95YnBDQjR0a1U?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0ZmeXAxRU9YUWtvYkxKTk1WRllEU0xqeXFpQWRGWXdySGhjSDVzcFFtM3BxWEM4YU5BaEZBejdKSTlwbFRNOUJjVXdTWE44YjFwdVpXLUhkblI1eFdaSFAxVEVqc29yWUJnMERqRkp3bEJ5ODViVzJJbnZUUFE4MDRaSlA3SUVYX1ZnSndVMjZXdG1lVWZ3UDVLdnNYTHFjbU9aeXJHSnU0TDVKd1NmTUJ1REJpS1Z0amhGdDlmZ1cxU2FiaU00b00tRW4zWTVobXVSbTR6QQ?oc=5)
+
+---
+
+### [Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYlMySkZycG1Ea2IwS2RMRnNxZHBoWGdBMVdKaTNjUkQ3TmFXVEV4ZF9xd29nVmt5Q3FjUUZZN1VQQkZ5ZlBXWGNoejZRNjdvcjFxUnBtRVZhNWl4RENYMERTNzFWTWpxRW80YTFWbXRsanBQd29vbjA0dHJWOWtDcUl2UUhLMmNaeEVHQVlMWS1JUm5rSWxTb0lTU3p6YVVhUU1JNVlBQ1FrUWk0bGh3cFBiQlRBZDNnRkNRNmw5QkxlMVl1YUNsR054ZXdBWHZOMEF3eDJiNmtaSVBFS19FY09fb2hMZnB3VzA3ZHNBZ1RHQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Drimble](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYlMySkZycG1Ea2IwS2RMRnNxZHBoWGdBMVdKaTNjUkQ3TmFXVEV4ZF9xd29nVmt5Q3FjUUZZN1VQQkZ5ZlBXWGNoejZRNjdvcjFxUnBtRVZhNWl4RENYMERTNzFWTWpxRW80YTFWbXRsanBQd29vbjA0dHJWOWtDcUl2UUhLMmNaeEVHQVlMWS1JUm5rSWxTb0lTU3p6YVVhUU1JNVlBQ1FrUWk0bGh3cFBiQlRBZDNnRkNRNmw5QkxlMVl1YUNsR054ZXdBWHZOMEF3eDJiNmtaSVBFS19FY09fb2hMZnB3VzA3ZHNBZ1RHQQ?oc=5) · [Drimble](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1RFMTBWZDJRT081UTZreVpmZEF0bWJUYzl1NWQ3SFNhNmV2Y2wtOVZSREtsck5lWkUzSHpfNjNLU0JzV3pKNUJmWDAyY1RZYUdTZVdiQWF6OTNGU09yc2hIeDRmVGJkeFVhY2lmOGpqQktHcExpZVBQbUVuaDdTZldIQXhwNmpHUjcxZlBpR2lTck5LWWlRajVxQnUtaEJEc3JxZFpqUk04b2dhYl9WT215N3Rjc2JiRXItbGtJbEJJZkdsN2JMQmwwS1dCOGxiWjJUVl9FWHl0SHN2R19VbWFnZDhtRHU0RUFEcmo4b1hndw?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaUZ1QVJKYkptZ0ZULWhLT1NOelpzU3hfdi01LWhrZURWT0JWUXk3LVhZNWhlZERGRC05VGYtTWdHOFBBVTVVanIyUm9RMkZGQURFbGppTTk4NUd6Y2F4VnNoWERCRFdfV3ozV3YyclM5c1V6NGhZT0NoWTR6NTh1eEQxb1paajlyN2RfSGdLY0FqQVZzRGtiYWVEVlNZeEZRejEwQnZLVVhMVFRVVHZBNVNvdXBxaTJkSXdMVnpKeE5OaWF1RGdOcFo3Z3VPRkktMGhfR05RVHNHVk9J?oc=5)
+
+---
 
 ### [Longkanker en leverkanker zijn de belangrijkste doodsoorzaken in Vietnam.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPai1ldHVPb2xnOUhWUVlmZVdkVE50YzdVQ1pfR2pqTGVVdzFWMTV1dXRZRnY1TVN5WlVWLXFTVC11ME11aGVQbkwyY19uSWdkQ3dVbENNbDM3TURaWDdORkp2NWk3M2IxcHk0VEk5dTR3VjN1dFBiZ3BIX0NTbDdoOUphNU43SExkMzVfZXRR?oc=5)
 

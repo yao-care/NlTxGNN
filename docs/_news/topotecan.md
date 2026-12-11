@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Topotecan. 2 voorspelde indicaties."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nieuws over Topotecan
@@ -76,6 +76,16 @@ Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSExLT1ZG
 
 ---
 
+### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [HBVL](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5)
+
+---
+
 ### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5)
 
 2026-12-08 <span class="news-indication-tag">borstkanker</span>
@@ -93,16 +103,6 @@ Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJv
 <span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
 
 Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5)
-
----
-
-### [Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5)
-
-2026-12-08 <span class="news-indication-tag">borstkanker</span>
-
-<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
-
-Bron: [HBVL](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5)
 
 ---
 

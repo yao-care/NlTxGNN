@@ -39,12 +39,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/amiodarone/": [
@@ -75,7 +75,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/azathioprine/": [
@@ -106,12 +106,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/bicalutamide/": [
@@ -224,7 +224,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clopidogrel/": [
@@ -258,7 +258,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -270,12 +270,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -328,12 +328,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 37
+      "count": 39
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -345,7 +345,7 @@
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -353,14 +353,14 @@
       "count": 4
     },
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
-    },
-    {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 2
     }
   ],
   "/drugs/duloxetine/": [
@@ -391,12 +391,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/epinephrine/": [
@@ -456,12 +456,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/famciclovir/": [
@@ -497,7 +497,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/flavoxate/": [
@@ -521,12 +521,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -593,7 +593,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/hyaluronidase/": [
@@ -653,12 +653,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -788,17 +788,17 @@
     {
       "url": "/news/methadone/",
       "title": "Nieuws over Methadone",
-      "count": 2
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 2
     }
   ],
   "/drugs/midazolam/": [
@@ -841,12 +841,12 @@
     {
       "url": "/news/nitrazepam/",
       "title": "Nieuws over Nitrazepam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/wernicke-korsakoff-syndrome/",
       "title": "Nieuws over korsakov (wernicke-korsakoff syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/nitroglycerin/": [
@@ -894,12 +894,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/oxazepam/": [
@@ -983,7 +983,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/quetiapine/": [
@@ -1038,24 +1038,24 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nieuws over Salbutamol",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/spironolactone/": [
     {
       "url": "/news/spironolactone/",
       "title": "Nieuws over Spironolactone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nieuws over hoge bloeddruk (hypertension)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/heart-failure/",
@@ -1077,13 +1077,13 @@
   ],
   "/drugs/thiopental/": [
     {
-      "url": "/news/thiopental/",
-      "title": "Nieuws over Thiopental",
-      "count": 1
-    },
-    {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 2
+    },
+    {
+      "url": "/news/thiopental/",
+      "title": "Nieuws over Thiopental",
       "count": 1
     },
     {
@@ -1096,7 +1096,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/topotecan/": [
@@ -1175,12 +1175,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1197,7 +1197,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/zuclopenthixol/": [

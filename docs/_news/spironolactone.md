@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Spironolactone. 2 voorspelde indicaties."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nieuws over Spironolactone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Spironolactone?">
-<strong>Spironolactone</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Spironolactone</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [Gezondheidsnieuwsupdate 11 december: Wees alert op het risico op een beroerte door hoge bloeddruk tijdens het koude seizoen.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHNSQnJVZm83enF6Yk5lNzBTWUxuRUVFWE9VWlFabEtfc3RBQWpXVzBra2VKTTVieFRWNDBJVTV5M1lORV9rRVRia0Q2ZkQ2dDJCYkZZMnBWMVNwQ1RnMTY2c05scmRGVl9Bb3Z1VTVVYTlLRGhPWWl3OHN5NnVLdTJIZUtabE1HTXJiWnRaQTJBcTBtTTFGdm1UMU9JSDNhT2hEWU9IQjVZQmJlNFAxYQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hoge bloeddruk</span>
+
+<span class="news-basis">Verband: “hoge bloeddruk” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHNSQnJVZm83enF6Yk5lNzBTWUxuRUVFWE9VWlFabEtfc3RBQWpXVzBra2VKTTVieFRWNDBJVTV5M1lORV9rRVRia0Q2ZkQ2dDJCYkZZMnBWMVNwQ1RnMTY2c05scmRGVl9Bb3Z1VTVVYTlLRGhPWWl3OHN5NnVLdTJIZUtabE1HTXJiWnRaQTJBcTBtTTFGdm1UMU9JSDNhT2hEWU9IQjVZQmJlNFAxYQ?oc=5)
+
+---
 
 ### [Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk.](https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5)
 

@@ -1,17 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-10T23:27:22.347999+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-11T15:41:41.736522+00:00",
+  "count": 7,
   "news": [
     {
-      "id": "297a4559b7e4",
-      "title": "Steeds meer luchtweginfecties, vooral griep en corona - WNL",
-      "published": "2026-12-09T17:51:00+00:00",
-      "summary": "Steeds meer luchtweginfecties, vooral griep en corona&nbsp;&nbsp;WNLMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "60ca8d1a66ba",
+      "title": "Muggen aangetrokken tot bierdrinkers en mensen die seks hebben gehad - NU",
+      "published": "2026-12-11T10:23:52+00:00",
+      "summary": "Muggen aangetrokken tot bierdrinkers en mensen die seks hebben gehad&nbsp;&nbsp;NUWaarom jij altijd geprikt wordt en je buurman niet: muggen hebben een verrassend eenvoudige smaak&nbsp;&nbsp;De GelderlanderBier gedronken, samen slapen of zonnebrand vergeten? Dan zijn muggen extra gek op je, blijkt uit groot Lowlands-experiment&nbsp;&nbsp;de VolkskrantDit is waarom de een wordt lekgeprikt door muggen en de ander niet&nbsp;&nbsp;RTL.nlAltijd de pineut bij muggen? Volgens onderzoek maken deze gewoo",
       "sources": [
         {
-          "name": "WNL",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXB0S3BkOFlvanhXZnpVd2d5aG1TQlcxODBVR2tfdFVEWm9HQkNkWUJOelBiSEl5bVFORl9rYnY5SlpTRXVybzFkbndXX1RyQUxMazhKSjZILWlWSmIyaUhRWGZuM0k0bklBMGNTT0JEQVdmOW5veUZmWEZiQXdzNC1rSXc?oc=5"
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ25aSUstN3pTY1A1UVNmamlEQVRCTTdiSGFmUkFpdTJubERsNVRIRTJITHFEWThmNzhnV3pYT0xOOFhNbjVBNEx5VWpMdXlkUndieGZFZDdCUEFBcGwzX3VrLUQwaEJmVEFOdEk2RTEyTjVvQ3Y0MUxsbjU4Y1drRVljY0lNN3daOVN5OUp3c3c2SmhQaklOT1NNSmtXZWdFS3VlTzF5ZW5MdTg3Yzhv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "44f6bcb22fc6",
+      "title": "Ziekte-explosie dreigt richting kerst nu meerdere virussen rondwaren: ’Piek moet nog komen’ - Noordhollands Dagblad",
+      "published": "2026-12-11T09:11:58+00:00",
+      "summary": "Ziekte-explosie dreigt richting kerst nu meerdere virussen rondwaren: ’Piek moet nog komen’&nbsp;&nbsp;Noordhollands DagbladMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR01PSmNuaHVGa2N1VG1ZanQ1YnFpYnpURmthbVhqbFlsRzVPTU5KRlZVcmk2Q2ktR2x6NUdGM19lTFFOMkJrMFdrRTNad2tmbTY2MmgySk13UmgwWjA2Zy1Jczg4UmtjYVZ6SjdfazRsTTdIZFRUdVFzTkp2WFJma3doVmxRRE9peHZUTlFIRzdnMERORDNNMGF4bnc5VVFuelYxZDJLRzRoQzZpYUx5TmhjSVFWbVpNWXdTOEJ6V216Q0pkdnppTFliMVRhUUxRb0Y0aTFNdDFSTlNkUm1XWXd0ck0?oc=5"
         }
       ]
     },
@@ -31,59 +43,11 @@
       "id": "9c0e7e0c6558",
       "title": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie - Reformatorisch Dagblad",
       "published": "2026-12-09T10:52:46+00:00",
-      "summary": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie&nbsp;&nbsp;Reformatorisch DagbladVogelgriep neemt toe sinds najaarstrek wilde vogels&nbsp;&nbsp;Nieuwe OogstPortugal verplicht het binnenhouden van pluimvee vanwege een uitbraak van vogelgriep&nbsp;&nbsp;The Portugal NewsWaakzaam blijven voor vogelgriep&nbsp;&nbsp;LandbouwlevenDe uitbraak van vogelgriep blijft zich in Portugal verspreiden&nbsp;&nbsp;The Portugal News",
+      "summary": "Vogelgriep „meest serieuze” kandidaat om uit te groeien tot pandemie&nbsp;&nbsp;Reformatorisch DagbladVogelgriep neemt toe sinds najaarstrek wilde vogels&nbsp;&nbsp;Nieuwe OogstPortugal verplicht het binnenhouden van pluimvee vanwege een uitbraak van vogelgriep&nbsp;&nbsp;The Portugal NewsWaakzaam blijven voor vogelgriep&nbsp;&nbsp;LandbouwlevenVogelgriepgevallen in Europa nemen toe na trage start, aldus EFSA&nbsp;&nbsp;MarketScreener Nederland",
       "sources": [
         {
           "name": "Reformatorisch Dagblad",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1M4SkszU3hFbVlKcUljR3F2d0lDWkdheV90Z210WEs1cXdMZHgxdVFnenpwY2hFWHhrd1pfdVhfVjhtY0l0cTVkaC1lYWszY3lJVDZIX1JBbmU4R2dLTlY0dWg0SW9QWEg5RTFabUtRUU9wSW14Q055U0JFZGJUNzI5SnRvVWJETi1fUzNkMA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fdf35ab1a398",
-      "title": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert - gezondheidenwetenschap.be",
-      "published": "2026-12-10T04:07:46+00:00",
-      "summary": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert&nbsp;&nbsp;gezondheidenwetenschap.be",
-      "sources": [
-        {
-          "name": "gezondheidenwetenschap.be",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDRUN2pFOW9Ud0c2SU0yRHZtRHVCUVBEWVU1SmItYjZybFUwZ21tVjdXMnBidEhYbnp5R3I5WVQ5QXkzT0N5NVpEcGRNRW1heTBScUctd2hxNk53bWhWaVh5MjJrMk9yREQ0ZDZNWDVPMHhjYmtNWGNWUHRHTHZaNXhldnY1V29xRlhFTS14d0FSU2JwYWtTT2tvU0JVLVd5QXZhbG1jMklISEhnY0J1MXl0OVNyRGNOTXR3UGtUQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b373344d61c0",
-      "title": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat - De Gelderlander",
-      "published": "2026-12-04T14:03:00+00:00",
-      "summary": "Corona is terug met 200.000 besmettingen: dit zijn de symptomen van de golf die nu rondgaat&nbsp;&nbsp;De GelderlanderMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbW0xZzFBbTBnT2g2NzBjOTJWdmd4aFVBT0Rqd3lhS2ZubThkRDRaeV8tMTYwWTZCNHFTSVRhMjU5d2U4VlozRzFsNWdkNzBBZkRIMmRoSGhIRmpSZENyRVdoUEpLdDZIOWZsV3pyN3FJcF9jenZzY1ZGM1ZFSzNPX3AyNkUwZE8xSURWYjJONzNFV1RPZW1JUXY1amZlM2hjU0VoSHIySnpYM0Z5dlNzZ3FIQUVvaElfMUs5bUNXQXhOZ2VDYkFLOU1TZEp0WG51?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f0bda09f47fe",
-      "title": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’ - De Telegraaf",
-      "published": "2026-12-07T06:30:00+00:00",
-      "summary": "Parkinsonpatiënt Geert (72) slaapt eindelijk weer rustig met zijn lichtbril: ’Ik ben nu veel fitter’&nbsp;&nbsp;De Telegraaf",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUFFhY1NTbFBRc3pCTFdWeFFwZjB5cGozWmI4SVFiazV6T2c5RnZVbm9HTlBNTFYwZDdnTlVJenczQzh3djBvRjB2Sk44NG9LcXZ6Yk9URDhsZ29jUjRMSGJobkV1T09rTzRGd19DSW9aZnB4NDZnaFhjV1RBM2J1V253TTZXOHJLME5IOTR0V29MMndXRTdWN1hpWnhJM0w5a0VScG1fU0NTYkRjQ0o1cldvSEZLbHE1cGJLamxZQUZGVV9kUzdYT2NZN0pkZXVIeThoeFU2dUozbWRsa1oydTZzNV9kOG9kZjNLdg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3792c6543243",
-      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
-      "published": "2026-12-05T10:00:00+00:00",
-      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actueel365Slecht nieuws voor mensen die van een jointje houden&nbsp;&nbsp;TAGMAGWHO: Het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
         }
       ]
     },
@@ -100,26 +64,26 @@
       ]
     },
     {
-      "id": "2d28544b49aa",
-      "title": "Steeds meer vlekjes op de huid door ‘huidkankergolf’, dit is wat je ertegen kunt doen - De Gelderlander",
-      "published": "2026-12-04T09:46:00+00:00",
-      "summary": "Steeds meer vlekjes op de huid door ‘huidkankergolf’, dit is wat je ertegen kunt doen&nbsp;&nbsp;De Gelderlander",
+      "id": "fdf35ab1a398",
+      "title": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert - gezondheidenwetenschap.be",
+      "published": "2026-12-10T04:07:46+00:00",
+      "summary": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert&nbsp;&nbsp;gezondheidenwetenschap.be",
       "sources": [
         {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRWpHd1RCU1IzWmplMFpWbnBSeFpmUkFIc1ZJcjNSV0hTalNQNEpDZnh0Snp6T0hHWmFONEVXa0g5WEJmWnVMZzUtOVVNRXM5VnBNZTIwLUZtRVZiVE9IbzJVUHo4akZWTm1RNHc2Q01SZlhDYjFaUGZJeE95X1RPNkxsMVVkUW9sOW5sd1kzMEUyWmN6c2RCMDZXTWpVRHVzSHlHWHpJWEhwRnptdHFwZ09raExfVnd4d3lDLXRwR2djbUVkdFE?oc=5"
+          "name": "gezondheidenwetenschap.be",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDRUN2pFOW9Ud0c2SU0yRHZtRHVCUVBEWVU1SmItYjZybFUwZ21tVjdXMnBidEhYbnp5R3I5WVQ5QXkzT0N5NVpEcGRNRW1heTBScUctd2hxNk53bWhWaVh5MjJrMk9yREQ0ZDZNWDVPMHhjYmtNWGNWUHRHTHZaNXhldnY1V29xRlhFTS14d0FSU2JwYWtTT2tvU0JVLVd5QXZhbG1jMklISEhnY0J1MXl0OVNyRGNOTXR3UGtUQQ?oc=5"
         }
       ]
     },
     {
-      "id": "a232c50ed82c",
-      "title": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten - Waterkant",
-      "published": "2026-12-09T06:00:00+00:00",
-      "summary": "Stijgende goudprijs heeft gevaarlijke keerzijde: meer malaria en andere infectieziekten&nbsp;&nbsp;Waterkant",
+      "id": "3792c6543243",
+      "title": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - AD.nl",
+      "published": "2026-12-05T10:00:00+00:00",
+      "summary": "Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO&nbsp;&nbsp;AD.nl“Cannabis roken is waarschijnlijk kankerverwekkend”, zegt nieuw onderzoek van WHO&nbsp;&nbsp;HLNCannabis en rood vlees delen kankercategorie, maar risico is niet gelijk&nbsp;&nbsp;Actueel365Slecht nieuws voor mensen die van een jointje houden&nbsp;&nbsp;TAGMAGWHO: Het roken van marihuana kan het risico op kanker verhogen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Waterkant",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRTktUEw4ZXc4Z1hoeEU0ajRyQWt4eEpzTTcxYTJPMGZabDlfOFhRVUxZVFFKV3ppQ25qV281QlJVbEptWnpKWThjWFRnVWxYejUwZ1hVV1BsaTNBOHU2bmJtb01IOUh2N2dvRndQMFE0RFQzTjBqaW0yRFk0SVZycUNhTW54bjJzZzRhUkNXTGJTVm56cFB5aHp2ZkY3M2xXSVQ5UENUMElUSGNxQjAwaUxzelhtZGlSQjFrWDB4VXhId0p2UmZrdzNCeU92QQ?oc=5"
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5"
         }
       ]
     }

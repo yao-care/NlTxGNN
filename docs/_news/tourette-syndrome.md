@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over Tourette (tourette syndrome)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over Tourette (tourette syndrome). 1 berichten, 11 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over Tourette (tourette syndrome). 2 berichten, 11 gerelateerde geneesmiddelen."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Nieuws over Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
+<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “Tourette” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Documentaire Mats 2.0 volgt Holtenaar met ernstige vorm van Gilles de la Tourette - Hart van Rijssen](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZGQUt6dm1YYWlkYVdHWERLNTZqWW1LT0ZOTG5CdG1Fd0lrZDVPWVkwaXZSdkhtS2FIa2FETXRmQ1dXWkhrWGNtY0xWbmV6cVQ1TElUS3B4WWJNYzZsd3BMSnRCajlLb1JUQmZpaXdxeFlnVlJlMFNxTUNUaWdfdlRhcXRjWTA1cFFZQmI1RGVaM1R3Z1R3YUxBVEJLdzJ5UUxRVGtQTHAwX0s5SHpKdE1MbWhoUGFrNjV4cUtTV2hLaUxEdnln?oc=5)
+
+2026-12-10
+
+Bron: [Hart van Rijssen](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZGQUt6dm1YYWlkYVdHWERLNTZqWW1LT0ZOTG5CdG1Fd0lrZDVPWVkwaXZSdkhtS2FIa2FETXRmQ1dXWkhrWGNtY0xWbmV6cVQ1TElUS3B4WWJNYzZsd3BMSnRCajlLb1JUQmZpaXdxeFlnVlJlMFNxTUNUaWdfdlRhcXRjWTA1cFFZQmI1RGVaM1R3Z1R3YUxBVEJLdzJ5UUxRVGtQTHAwX0s5SHpKdE1MbWhoUGFrNjV4cUtTV2hLaUxEdnln?oc=5)
+
+---
 
 ### [Documentaire ‘Mats 2.0’: over het slopende gevecht van de 19-jarige Mats met Gilles de la Tourette - RTV Oost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5)
 

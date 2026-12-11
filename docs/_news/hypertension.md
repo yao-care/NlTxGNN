@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over hoge bloeddruk (hypertension)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over hoge bloeddruk (hypertension). 2 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over hoge bloeddruk (hypertension). 3 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nieuws over hoge bloeddruk (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over hoge bloeddruk (hypertension)?">
-<strong>hoge bloeddruk (hypertension)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>hoge bloeddruk (hypertension)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “hoge bloeddruk” en t
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Gezondheidsnieuwsupdate 11 december: Wees alert op het risico op een beroerte door hoge bloeddruk tijdens het koude seizoen.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHNSQnJVZm83enF6Yk5lNzBTWUxuRUVFWE9VWlFabEtfc3RBQWpXVzBra2VKTTVieFRWNDBJVTV5M1lORV9rRVRia0Q2ZkQ2dDJCYkZZMnBWMVNwQ1RnMTY2c05scmRGVl9Bb3Z1VTVVYTlLRGhPWWl3OHN5NnVLdTJIZUtabE1HTXJiWnRaQTJBcTBtTTFGdm1UMU9JSDNhT2hEWU9IQjVZQmJlNFAxYQ?oc=5)
+
+2026-12-11
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHNSQnJVZm83enF6Yk5lNzBTWUxuRUVFWE9VWlFabEtfc3RBQWpXVzBra2VKTTVieFRWNDBJVTV5M1lORV9rRVRia0Q2ZkQ2dDJCYkZZMnBWMVNwQ1RnMTY2c05scmRGVl9Bb3Z1VTVVYTlLRGhPWWl3OHN5NnVLdTJIZUtabE1HTXJiWnRaQTJBcTBtTTFGdm1UMU9JSDNhT2hEWU9IQjVZQmJlNFAxYQ?oc=5)
+
+---
 
 ### [Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk.](https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5)
 

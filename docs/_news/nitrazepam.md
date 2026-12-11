@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nitrazepam. 1 voorspelde indicaties."
 permalink: /news/nitrazepam/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Nieuws over Nitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Nitrazepam?">
-<strong>Nitrazepam</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 voorspelde indicaties.
+<strong>Nitrazepam</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nitrazepam met het 
 <p><a href="{{ '/drugs/nitrazepam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RnVWlnd2JLTndIRGRUMDh5LWg1TWQ3MzM5VW5YMkc2LXk1NEFqZjRFYU1DWUc1RG1pRVJqcEtHc2hOOGl5QlY0UkdXcDhvQ2duSzh4MjRtZ2xlZ0IwN3VuSFAyckVuMjVMOENpbUxBTEdkV2ltWUpDMmJGeHhja0xjbjZubXFDUFl4TmJqNlQyR3JiWFFLMXhhYTlka1dkazh6azdmNWtMbEdIaFRORm43QWNtUk9qQTdtQkhEbEZ6UQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">korsakov</span>
+
+<span class="news-basis">Verband: “korsakov” → voorspelde indicatie “Wernicke-Korsakoff syndrome” (L5)</span>
+
+Bron: [pzc.nl](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RnVWlnd2JLTndIRGRUMDh5LWg1TWQ3MzM5VW5YMkc2LXk1NEFqZjRFYU1DWUc1RG1pRVJqcEtHc2hOOGl5QlY0UkdXcDhvQ2duSzh4MjRtZ2xlZ0IwN3VuSFAyckVuMjVMOENpbUxBTEdkV2ltWUpDMmJGeHhja0xjbjZubXFDUFl4TmJqNlQyR3JiWFFLMXhhYTlka1dkazh6azdmNWtMbEdIaFRORm43QWNtUk9qQTdtQkhEbEZ6UQ?oc=5)
+
+---
 
 ### [Nieuwe podcastserie over syndroom van Korsakov - Streekomroep Walcheren](https://news.google.com/rss/articles/CBMickFVX3lxTE9tYU9seWl1R2dfZk15N1g5VGdOcTJJcDBPdVptSU9ad1Zrb2VDMVNxV2Q5c0ZjbHdhRF9DYnRoTE1MeUZVRXpyQWstRndBWlgwejVRTFpCdEpSTW1wX0U5X1lRNDRPdkZIV2hkUGI2dFgtUQ?oc=5)
 

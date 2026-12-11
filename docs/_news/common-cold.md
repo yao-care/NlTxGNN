@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over verkoudheid (common cold)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over verkoudheid (common cold). 1 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over verkoudheid (common cold). 3 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 ---
 
 # Nieuws over verkoudheid (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over verkoudheid (common cold)?">
-<strong>verkoudheid (common cold)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>verkoudheid (common cold)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “verkoudheid” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [Razendsnelle Spreekbeurt: Verkoudheid](https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRHBSSzc2MXRxb2Y5RUVnN2h4Y09PZS1WNThGR3RSdFduNlVnTUFDX1hjc1JYYkxJR2Y4SS1GX1ZuZU1xTUZqZndHS2xjeDdQaEVYM2J1b1RPWTZVdGw2d0RPcFZOOG9DYWtIYnF4S0x3a0NlNUJQb2RB?oc=5)
+
+2026-12-09
+
+Bron: [L1](https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRHBSSzc2MXRxb2Y5RUVnN2h4Y09PZS1WNThGR3RSdFduNlVnTUFDX1hjc1JYYkxJR2Y4SS1GX1ZuZU1xTUZqZndHS2xjeDdQaEVYM2J1b1RPWTZVdGw2d0RPcFZOOG9DYWtIYnF4S0x3a0NlNUJQb2RB?oc=5)
+
+---
+
+### [Wiet gebruiken tijdens verkoudheid en griep – verstandig of juist niet?](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTBiZ0gwUFJ3WElQMklELTJQRmpWUnFaT2lYWlM5SDBxMVJndWtadl9kQmVXV3VpQnFmNF9scFcxeDgtYmtDWDZ1aGt5cmJSOF9XSV9sVGRtWGlLTWcxS040c1V0VWU1VGRYSVUtUmRGTldza2xUd1pxU1hHc0hkM2hGSEhRd3ZHTjhjRmx2VkNtUkZT?oc=5)
+
+2026-12-09
+
+Bron: [CNNBS.nl](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTBiZ0gwUFJ3WElQMklELTJQRmpWUnFaT2lYWlM5SDBxMVJndWtadl9kQmVXV3VpQnFmNF9scFcxeDgtYmtDWDZ1aGt5cmJSOF9XSV9sVGRtWGlLTWcxS040c1V0VWU1VGRYSVUtUmRGTldza2xUd1pxU1hHc0hkM2hGSEhRd3ZHTjhjRmx2VkNtUkZT?oc=5)
+
+---
 
 ### [Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje? - RTV Drenthe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29ISk5UTkpMcUhqcUhrSnB1ZmItVWRvQ0lTSUJVRjRPcUpaOEdOWjJiRkgzR01MZnBLVUR1SWFiOGJnVGxYRmdrakI3dG04M19MYmpTNjBSRGpOY1hHTDZqS0RIWXh4YUN6T3lOakVIX3hSNEVQRURva2FLZXEyS3ZJa0k2Q280X1F5S1BYNEpsY1hZWEx0T1J3VlQxOEJFZjVpajNDenNISmc?oc=5)
 

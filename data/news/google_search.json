@@ -1,1045 +1,720 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:27:24.562717+00:00",
-  "count": 75,
+  "fetched_at": "2026-12-11T15:41:44.620476+00:00",
+  "count": 50,
   "queries": [
-    "acne keloidalis nuchae",
-    "acne vulgaris",
-    "acromesomele dysplasie type Hunter-Thompson",
-    "acute bindvliesontsteking",
-    "acute necrotiserende ulceratieve gingivitis",
-    "acute porfyrie",
-    "acute uraatnefropathie",
-    "acuut cor pulmonale",
-    "ademhalingsfalen",
-    "afhankelijke persoonlijkheidsstoornis",
-    "aften",
-    "alcoholontwenningsdelier",
-    "allergisch astma",
-    "allergische netelroos",
-    "ambras-syndroom",
-    "amoebedysenterie",
-    "amyopathische dermatomyositis",
-    "anafylactische reactie",
-    "anafylactische shock",
-    "anafylaxie",
-    "anale stenose",
-    "androgenetische alopecia",
-    "aneurysma in de hersenen",
-    "angio-oedeem",
-    "angiomyxoom",
-    "angst",
-    "angststoornis",
-    "angststoornis fobie",
-    "angststoornissen",
-    "antisynthetasesyndroom",
-    "aortamisvorming",
-    "artrose",
-    "atopische dermatitis",
-    "atrofische vaginitis",
-    "baarmoederpoliep",
-    "benigne prostaathyperplasie",
-    "besmettelijke oogontsteking",
-    "bewegingsstoornis",
-    "bijholteontsteking",
-    "bilaterale nieragenesie",
-    "bindvliesontsteking",
-    "biotinemetabole ziekte",
-    "bipolaire stoornis",
-    "bloedgroepantagonisme",
-    "bloedkanker",
-    "borstabces",
-    "borstkanker",
-    "brachyolmie-amelogenesis-imperfecta-syndroom",
-    "brandend-mondsyndroom",
-    "buiktyfus",
-    "buikvliesontsteking",
-    "bundeltakblok",
-    "burning mouth syndroom",
-    "candida-infectie",
-    "candidemie",
-    "cauda-equinasyndroom",
-    "caudaequinaneoplasma",
-    "caudasyndroom",
-    "central core disease",
-    "central core myopathie"
+    "sikkelcel-bètathalassemie",
+    "sinoatriaal blok",
+    "sinus cavernosus trombose",
+    "sinusknoopziekte",
+    "slaapstoornis",
+    "slapeloosheid",
+    "slokdarmcandidiasis",
+    "smeulend myeloom",
+    "solide pseudopapillair pancreascarcinoom",
+    "spastische darm",
+    "spastische quadriplegie",
+    "specifieke ontwikkelingsstoornis",
+    "spinocerebellaire ataxie",
+    "spontane coronaire dissectie",
+    "stafylokokkeninfectie",
+    "steelwratje",
+    "steelwratjes",
+    "stembandpoliep",
+    "stembandpoliepen",
+    "stiff person syndroom",
+    "stiffpersonsyndroom",
+    "strophulus",
+    "strotklepontsteking",
+    "strottenhoofdontsteking",
+    "syndroom van Gilles de la Tourette",
+    "syndroom van Kallmann",
+    "syndroom van Korsakov",
+    "syndroom van Ohdo",
+    "syndroom van Tourette",
+    "syndroom van Wernicke-Korsakoff",
+    "syndroom van Wildervanck",
+    "tandvleesterugtrekking",
+    "te snel werkende schildklier",
+    "telogeen effluvium",
+    "terugtrekkend tandvlees",
+    "testotoxicose",
+    "tonsillymfoom",
+    "tourettesyndroom",
+    "trage maaglediging",
+    "transaldolasedeficiëntie",
+    "traumatisch glaucoom",
+    "trigeminale autonome cefalalgie",
+    "trigeminusneuralgie",
+    "triple-negatieve borstkanker",
+    "trombasthenie van Glanzmann",
+    "trombofilie",
+    "tumor",
+    "tyfeuze koorts",
+    "tyfus",
+    "uitblijven van de menstruatie",
+    "ulcus pepticum",
+    "urogenitale tuberculose",
+    "uveïtis",
+    "vaginale atrofie",
+    "vaginale candidiasis",
+    "vaginale schimmelinfectie",
+    "vasospastische angina",
+    "veneus thoracic outlet syndroom",
+    "verhoogde stollingsneiging",
+    "verkoudheid"
   ],
-  "failed": 0,
+  "failed": 5,
   "news": [
     {
-      "id": "5abec7d464bc",
-      "title": "Een 19 maanden oude baby loopt encefalitis en meningitis op, veroorzaakt door longwormen van ratten; artsen waarschuwen voor een bekende infectiebron. - Vietnam.vn",
-      "published": "2026-12-10T17:53:25+00:00",
-      "summary": "Een 19 maanden oude baby loopt encefalitis en meningitis op, veroorzaakt door longwormen van ratten; artsen waarschuwen voor een bekende infectiebron.&nbsp;&nbsp;Vietnam.vn",
+      "id": "bb12b1338cbf",
+      "title": "Gratis trouwen kan in Glabbeek wél al op elke dag van het jaar, en straks ook aan kiosk op nieuw dorpsplein - HLN",
+      "published": "2026-12-11T13:59:45+00:00",
+      "summary": "Gratis trouwen kan in Glabbeek wél al op elke dag van het jaar, en straks ook aan kiosk op nieuw dorpsplein&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdHBYZE9PWGZhdTFEcWtKR3BER0ZneXJrM3hhQW9RVnhQdl9WQmpNWkpWT0Rvd05kaG1QUVllTTFDdjBqN19HYnR1aE9lXzI3ejVuZ1BhTjcyRTlHSnEtSk9wMmk5ZlVNUXJMbVAxZEdvbTZZTmtzekdyNXZmeGJsaF9oMXRxRnFsMEdPa21MeUF4dXlJVldwbG4xdXBxcDRtMEdUSGFjMEpkWTV0Vm5vUlpHY2diRDRPWElSaHVWMjFjYkNDQVl2WGllS3lDN3VjWVkwOFA4S3RBNWZW?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "363c87f3f0e1",
+      "title": "Gratis voorlezen en knutselen voor kinderen van 4 tot 7 jaar in bibliotheek Linter - HLN",
+      "published": "2026-12-11T13:45:21+00:00",
+      "summary": "Gratis voorlezen en knutselen voor kinderen van 4 tot 7 jaar in bibliotheek Linter&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWxYTWk2OXpxY3NJWEEzRWRLdktycGtRUTZtd0hOaDM1elJfbnJwUV9tbUdlSnoxc2x2aWx0Sk1QV3M5OUZHVGM3NS1pcGd5V3B5Xy1XbGxPTFNGSTdkUHJFMTF0aWdKM2tMY2Q4ZjBORzNNNndKZWQtWVNBa0NMTlRvSUtVclZxRG9NcVo0ZUY3UjVJTWFjZmhDMVBZSDlheXZIc3hEdXB4dS1HYjJ1dGFFQ3RjREFDMHc?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "084da5246abb",
+      "title": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir - HLN",
+      "published": "2026-12-11T12:04:57+00:00",
+      "summary": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGotS0RQQm1wRmtXWEQ4WGQ5eHdYQkl4aVlpTk9iTU05dElNMVZ0aUJZZWNabnpfTUlLeTU1V0NReEEwd1ByZ0pULWlMRnF5MklVMXItTlRuTFBBSm03LWY2US1BRC0tRy1xdVVfb2xEdGloLWNBM0oyQnQ5cjY5Tk5EZjVETm5Yc2hHdUVaSjMzOE5PU1F1R2w0S1NqcjQ?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "e5a3a5cbe354",
+      "title": "Welke buurt wordt de warmste van Stekene? Inschrijven kan nog tot 15 december - HLN",
+      "published": "2026-12-11T10:58:09+00:00",
+      "summary": "Welke buurt wordt de warmste van Stekene? Inschrijven kan nog tot 15 december&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEk0eFcxemQta0dzWkJCRkpCdFhPQlQxVmoyMVczczlVaDVTT2wyYzlYeHdQUkhsbE15T242ZHhCZE5tRVctRlhLODE4OFJTNGJyN2hzYjVSSmd1YVY3MGRnc25HdDR4QXd1Zy1xWjVyLTJINVpGRm9GOEowTk01Uk16V2Y2RWMzVzVUci1xMDUwZDdyU3BiZmc3cVF0Q1A2TjgwT3dlSkpkWEFDaDMybjBjWQ?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "75c2a2f27e8f",
+      "title": "Rumst schrapt projecten en bespaart 750.000 euro per jaar: “Maar aan de belastingen raken we niet” - HLN",
+      "published": "2026-12-11T10:18:00+00:00",
+      "summary": "Rumst schrapt projecten en bespaart 750.000 euro per jaar: “Maar aan de belastingen raken we niet”&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc0xoZU56WWNkY20xRklkUkx2eFJFeFdXSG5uZVc1amRlTTdmc1dNdENjNXg0c2p0Q1d6VExoNjg3ZzNjTjdFVmczVWRZLUpqeHh2RFYxZ01zLVhPbl9BLTZzTl9HcVdlcjZoV0NFZTJkM1ZQSVFBVXhoaUNKQ1NUQ3FJNGdjMFN3VTZtY0N6aW81VTFTazM0WVhxdUhXY3J4ZW8xVHVDemVDLVdhUUV3Q3kzV0VIcnFwamVhWE9TM3ZMQ1NVUFBNQldn?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "529415a49aa0",
+      "title": "‘Dancing with the Stars’-kandidaat Noah Mavuela (26) over zijn liefdesleven: “Door mijn jeugd kamp ik met verlatingsangst” - HLN",
+      "published": "2026-12-11T09:13:00+00:00",
+      "summary": "‘Dancing with the Stars’-kandidaat Noah Mavuela (26) over zijn liefdesleven: “Door mijn jeugd kamp ik met verlatingsangst”&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNenlaekNVUHI1TDJ5cjdoUkN6RXF5SFp6QVBQdnJHb1B5a1NqZlY0U0F6dUtDTG5oVjdJUks5WjR5aXQ5Tzd5TU5CX2l2YVhadXdla1F2UWRsTU5nTlo1czNrTkpiQ051MHYxY2Foai1XclUxdWFyRFVULTV5cW9QdzBQV0dSQ1RrdUJyaFVVaE1nS2RZejZubTRna0ZkQnRsZkxQc29ra1lwdGR4cUZnLWdYdXhLTUtBcmpvN2I1eG1fX21BS2pSd0cwYktRMlhHZXB2RjFhYXdMcWxzdThqTw?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "0ebee0fd7c6a",
+      "title": "Slaapproblemen kunnen voorafgaan aan depressieve en angstklachten bij jongeren - - ggznieuws.nl",
+      "published": "2026-12-11T09:10:09+00:00",
+      "summary": "Slaapproblemen kunnen voorafgaan aan depressieve en angstklachten bij jongeren -&nbsp;&nbsp;ggznieuws.nl",
+      "sources": [
+        {
+          "name": "ggznieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQmJGbHF1ZFhMbDVlb1l1WlNSYUFTV214UDNfcl84dXNkbVh2SE1rSDM5UnJqRXplWlRLMVJRVXdHenNfTk9McTJPUTJGbzVrX3kyQ1ZSamo5R3Z5eDRxMWlaR2NLdmhzV2hCTDlsOERqNkZDTlZkcTFoMEJaQTJNX2dQMW1KZEZlcUR4emZjODBwRzlfbWY3TlFMTDN0RDZWaUdxZTlSNA?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "ac96e519375a",
+      "title": "Gebruik je eindejaarspremie om te beleggen: zo kan je 2.000 euro per jaar laten groeien tot bijna 900.000 euro - HLN",
+      "published": "2026-12-11T06:00:48+00:00",
+      "summary": "Gebruik je eindejaarspremie om te beleggen: zo kan je 2.000 euro per jaar laten groeien tot bijna 900.000 euro&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZmFVVWt0NEhSM2pyejAxLWZsdFU5aGRlbDFrek0zaWJwOEt1TzhEMExjaEUyc3Y0QThlaUF5MW1tY0l2VTROcmZFdThwclNkaWdCMHl5eWQ0cGZ2bHVjbndxYjFBY2JqMnNxMXAzQ3dEdDhtVnR5RmVIRjZsclMtbzIxZ2oxS1BrMGR0azFfTEliTzlMM1RuVjhHSjdRVDNFR2Z1WTg4X3l0bUFVdGNmUEpkQzVuY0tnamZGTGtwT3ZRZ0RLX09YdUlQLVZHTkZPUTRBQ011LW9IdVhlSEtPbl93?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "24b4d4e4a15a",
+      "title": "Wat te doen in de Vlaamse Ardennen en de Denderstreek dit weekend? Van bijzondere kippen in Brakel tot een kerstballenworp in Ronse - HLN",
+      "published": "2026-12-11T04:35:00+00:00",
+      "summary": "Wat te doen in de Vlaamse Ardennen en de Denderstreek dit weekend? Van bijzondere kippen in Brakel tot een kerstballenworp in Ronse&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ3BCOEF5UzNPWUxHZDNjOUE1TEFDV1AtTlBpbmxSR0ZWbWpPTTZKcHo4OGFkbmxPZUF5WVFhOTBGdDY4SUxuMFNrQzJwNmVpLWg5bFFrTjhzUFlzbGstT0oyZm9fY3ZUcVZTME05b2RubGNyREQ3dUJRUFFMMEVmell6WmNldFNRS2ZxOHhHVWJ2a0FPc1dJS2NNeXBZWmg2eFZncTRxNG9xTXhJeGJHcjB0NVUwaHNZQ2tSaFlHSXNWajQ4UzU4WGR0YXRaTEZfMGlqbkVmNEx5UlBzb2JURld4Wlp1dVJ0c09tZnFydkVtaVhoY1VhMm9QMXUycDdp?oc=5"
+        }
+      ],
+      "query": "slapeloosheid"
+    },
+    {
+      "id": "3488fa428cad",
+      "title": "Gezondheidsnieuwsupdate 11 december: Wees alert op het risico op een beroerte door hoge bloeddruk tijdens het koude seizoen. - Vietnam.vn",
+      "published": "2026-12-11T04:15:14+00:00",
+      "summary": "Gezondheidsnieuwsupdate 11 december: Wees alert op het risico op een beroerte door hoge bloeddruk tijdens het koude seizoen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0RPQjI5WDY0WDJWbUxwdW1EM2djS05zdnlmNEsxaGF2djZRenNxb29SOWRMMkc4emVEYzhsRVFlMVRpR3hEY2JBWjdRNXZYblBUeEhiT1RzZURBM054REhRWmRPc284d3U5TTU3bFBSQndfWEVGOTFKNTg1a1YwUTRRdW42UHhNc3ZvNE1JTWFNVGRyblBzdTdiNzJiSjM5OUlQQ2JyY2s1Y0lVZWI4OVpvbldIdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHNSQnJVZm83enF6Yk5lNzBTWUxuRUVFWE9VWlFabEtfc3RBQWpXVzBra2VKTTVieFRWNDBJVTV5M1lORV9rRVRia0Q2ZkQ2dDJCYkZZMnBWMVNwQ1RnMTY2c05scmRGVl9Bb3Z1VTVVYTlLRGhPWWl3OHN5NnVLdTJIZUtabE1HTXJiWnRaQTJBcTBtTTFGdm1UMU9JSDNhT2hEWU9IQjVZQmJlNFAxYQ?oc=5"
         }
       ],
-      "query": "ademhalingsfalen"
+      "query": "slapeloosheid"
     },
     {
-      "id": "1aaab1ca51a7",
-      "title": "Twee maanden van aanhoudende inspanningen hebben het leven gered van een jongen met encefalitis, veroorzaakt door longwormen van ratten. - Vietnam.vn",
-      "published": "2026-12-10T12:04:32+00:00",
-      "summary": "Twee maanden van aanhoudende inspanningen hebben het leven gered van een jongen met encefalitis, veroorzaakt door longwormen van ratten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "167181895780",
+      "title": "Céline Dion twee keer naar BST Hyde Park in 2027 - Rivierenland Radio",
+      "published": "2026-12-05T03:46:15+00:00",
+      "summary": "Céline Dion twee keer naar BST Hyde Park in 2027&nbsp;&nbsp;Rivierenland Radio",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVREalQtY3V5UEY2anF6RWNQLUVwZ0Q0cVVyQTJPV0hsWTlSY2VSOHNoQXhpR0JDOHJVN0VIdk5QbkVyQzE1M1FuYWhWcXRXei1rVjdkUDh1OFQwQkJLTzVMaG1WQWpMYzNZZmRLdEVxQlltNF9OUU95bkZUQnhPTHdiQ3ZXWjBGckdzaw?oc=5"
+          "name": "Rivierenland Radio",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE5FbFVWc3cwc04yd3RLM2NoYS1HRU11ZzAwanlha3pJTURkNDNOTDIxbjNha25aLWlMa29Ra25fbE5jVmIyc0lVWE5qX2JZb0dMRThFYkNIUFZ1cHh2eExVbi1qV3h2TWIzOW9jb0ZHZlVEX0l2cE1hZDQzRS1xXzBKNVhQckZfV3c4MjY0S09lSkE?oc=5"
         }
       ],
-      "query": "ademhalingsfalen"
+      "query": "stiff person syndroom"
     },
     {
-      "id": "e5be3f0399e1",
-      "title": "Đi khám sức khỏe, thiếu niên bất ngờ tăng huyết áp, phổi ngập dịch, phải thở máy - Vietnam.vn",
-      "published": "2026-12-09T05:33:46+00:00",
-      "summary": "Đi khám sức khỏe, thiếu niên bất ngờ tăng huyết áp, phổi ngập dịch, phải thở máy&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRF9mM1JCb1JvdXRTWGRRc1dHVS1ielB3Vng2SFUtS2YtZDVZR3pKTF9lNlRYSVNTenVrZ2EwcXVrU1k4anFwMnhfTEhBNDhDZUxndVlTSGRzVkNwQkpuMDRVby1vSUxiZDZoRF84dTRsZk1CLUFub201SWpaOHRiWExrR2NqcEppTExZRWptRDM5MG40YllVMk9sdnVRQnpFZzVYaUdn?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "d785128f72d2",
-      "title": "Waterpokken bij volwassenen: wees niet zelfgenoegzaam. - Vietnam.vn",
-      "published": "2026-12-09T01:23:56+00:00",
-      "summary": "Waterpokken bij volwassenen: wees niet zelfgenoegzaam.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1bGhXZnd1RC1rQ2xyNmdvOTJjLU1VYTlrRGwtRS1tSHZFTVVyb0lWaU5lZDhEWE5fTGVBRVVqbjBRcmZDUmRuLVIzR3JqeUZqQVllTGJlYzlzdHFaTGROS0JMMTJuZG5sY296RDA?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "e34df13c25a9",
-      "title": "Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk. - Vietnam.vn",
-      "published": "2026-12-08T16:01:33+00:00",
-      "summary": "Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "07e9cc1a08e6",
-      "title": "Jongen overleeft na ontdekking van ernstige hartaandoening tijdens landelijke gezondheidscheck. - Vietnam.vn",
-      "published": "2026-12-08T04:13:32+00:00",
-      "summary": "Jongen overleeft na ontdekking van ernstige hartaandoening tijdens landelijke gezondheidscheck.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGs4MExpV1FQTzJEbVJNZE1CaTRkb3lJUjhLQnc3TUFOQ3VwcHR4enVKNXp1aHBub3hJeHIyWVQwRi1WaVB4S3dIWUFOLWhsMDlNcHNtOHNjanRqd2Z6WHJHUENqeGZiYnQyN0Iybnl6REl4VXZmakdmWkFHZjZxUU11Vlo2REs4YS1tcW1qc2J0cUVjaVM0cURTQkhwWjZB?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "f9046c3d1a36",
-      "title": "Wees je bewust van het risico op complicaties door longontsteking als je seizoensgriep hebt. - Vietnam.vn",
-      "published": "2026-12-07T13:51:38+00:00",
-      "summary": "Wees je bewust van het risico op complicaties door longontsteking als je seizoensgriep hebt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5"
-        }
-      ],
-      "query": "ademhalingsfalen"
-    },
-    {
-      "id": "9db84559e19e",
-      "title": "Hoge basofielen: oorzaken en wanneer u zich zorgen moet maken bij een CBC - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "Hoge basofielen: oorzaken en wanneer u zich zorgen moet maken bij een CBC&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEdqVmVqUTI1eGMxSWRrWml0bXhncDFfUy1hOEg1OTVWNE0tRU8zUWZlYllRSjZKNXUwZzJrbW9IYTM2SXJ5Ry1NeVFDVmFTOUE2UjVCV3Bqb0kxLWFmVVdTd1RtTEQzZUJZZGpydUZkREp2WE10eUFra1NpSS1RQU0wcHVYakFSOGhUVjRRSkRBU3ltQnhRZg?oc=5"
-        }
-      ],
-      "query": "allergisch astma"
-    },
-    {
-      "id": "eb8bc60478b6",
-      "title": "Nachtelijke desensibilisatiebehandeling voor een vrouw met een slangenbeet en een serumallergie. - Vietnam.vn",
-      "published": "2026-12-08T18:12:59+00:00",
-      "summary": "Nachtelijke desensibilisatiebehandeling voor een vrouw met een slangenbeet en een serumallergie.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYm92M3JQMjd4MzZVbkl3bWgxemhteVpQR2RWek0wcW1qdUdBU3pjeTA0RTB3MjgwS0tSWjFkLUU1TzJINjRVcmZnX0NNV2owLXczVmpFWFdxUmEwZFAzZWJvOWZGVUxQUFMyZnhPc1FlMXZXZDYxZ0pOQ0RtWUlIZ0h0QkNsRWROS1B2SENINi13SnlWZVVYNEcxaXI3bU9H?oc=5"
-        }
-      ],
-      "query": "anafylactische shock"
-    },
-    {
-      "id": "239f0ea099cc",
-      "title": "Pinda's bevatten tot wel 50% olie, maar zijn goed voor de hart- en vaatgezondheid als ze op de juiste manier worden gegeten. - Vietnam.vn",
-      "published": "2026-12-06T17:23:09+00:00",
-      "summary": "Pinda's bevatten tot wel 50% olie, maar zijn goed voor de hart- en vaatgezondheid als ze op de juiste manier worden gegeten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUotMFlJQTlaTktBS1RDSTJqM0E3TEs5dmMyV0UydFdKNmlKTWdtOU9wbUtnMFBNRlVQaUdZWE00MTdVZUlpR3dwdHhEa3pTM2k3bDM5cDk3QmVhSHlYdUlIbTJ4LXhPZlVnSk52cmE1LVZpNnRVLXJYaHE0dnZsdXU3ZzZTMElWQ3B2aW5LRDN2Skk?oc=5"
-        }
-      ],
-      "query": "anafylactische shock"
-    },
-    {
-      "id": "def409c77809",
-      "title": "Rugbylegende Alun Wyn Jones openhartig over haarverlies na zijn haartransplantatie - Men's Health",
-      "published": "2026-12-04T06:00:00+00:00",
-      "summary": "Rugbylegende Alun Wyn Jones openhartig over haarverlies na zijn haartransplantatie&nbsp;&nbsp;Men's Health",
-      "sources": [
-        {
-          "name": "Men's Health",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0J4dmdpWXN6QW1fcmU0ckhGdXRPVWJCb3VRRktkYmNDVVl0Nm8yb3hqeFhlTUZhUFZ4SzdnZlpqQ2hiZ2Zhd2paWEZfQ04zX3NxWXRtTnh1LUR4T3lzZF9ZRWlBLUEwTldfMUt0RkR2MWpXMnNZWm9SdUdKUUNpbXJvVU01TC1CcjBYS01aUQ?oc=5"
-        }
-      ],
-      "query": "androgenetische alopecia"
-    },
-    {
-      "id": "77e84e8824ed",
-      "title": "Ambassadeur van Trump wakkert vrees voor derde wereldoorlog aan met dringende waarschuwing over Pearl Harbor - Newsner Nederlands",
-      "published": "2026-12-10T17:06:43+00:00",
-      "summary": "Ambassadeur van Trump wakkert vrees voor derde wereldoorlog aan met dringende waarschuwing over Pearl Harbor&nbsp;&nbsp;Newsner Nederlands",
-      "sources": [
-        {
-          "name": "Newsner Nederlands",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WSHBtS3BBZTNDbXY3VGhNejFSeGZaUWNyXzlnaXh0TkZyS1p6X1RvRENSVjJKOF9QYmNHMXBzMFNuVHRrWVk2NTFGSmFGN19YTXFtdmJXRlhmajN0TGs2QmE4RkdBUQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "d9d2e59417e4",
-      "title": "Lisa Loeb: 'Ik heb enorme angst om afgewezen te worden' - bnr.nl",
-      "published": "2026-12-10T16:39:09+00:00",
-      "summary": "Lisa Loeb: 'Ik heb enorme angst om afgewezen te worden'&nbsp;&nbsp;bnr.nl",
-      "sources": [
-        {
-          "name": "bnr.nl",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbkcyY2V0MHEtSk90cEQxNWxKQWNoRGFrLWJ3R0lyYlEtZEVKaEFRZFpWOFlmWEhXbzdsSG1vVTVkTERoQXlmWnJxRkVxQQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "e26e44d86275",
-      "title": "'Ik heb enorme angst om afgewezen te worden'\n\nLisa Loeb noemt zichzelf feminist des moederlands. Als kind werd ze op school enorm gepest en uitgescholden voor 'varken'. Zelfs haar leraar deed daaraan mee. Haar ouders haalden regelmatig verhaal op school, maar dat leidde nergens toe. Uiteindelijk verwerkte ze haar ervaringen in een boek en met behulp van veel therapie. 📖\n\nAl vroeg wist ze dat ze het hoogst haalbare uit het leven wilde halen. Tijdens haar opleiding jazz-zang aan het Conservatorium van Amsterdam leerde ze Janneke Rinzema kennen, met wie ze het cabaretduo Matroesjka vormde. In 2014 wonnen ze de publieksprijs op het Amsterdams Kleinkunst Festival.\n\nDe druk werd Lisa uiteindelijk te veel: ze kreeg paniekaanvallen en bleek te kampen met angststoornissen en een depressie. Daarvoor gebruikt ze inmiddels medicijnen. Haar missie is emancipatie. De enorme loonkloof in Nederland stoort haar, net als het gebrek aan actie vanuit de politiek. Haar laatste boek heet fopfeniminisme en d - Facebook",
-      "published": "2026-12-10T16:00:25+00:00",
-      "summary": "'Ik heb enorme angst om afgewezen te worden' Lisa Loeb noemt zichzelf feminist des moederlands. Als kind werd ze op school enorm gepest en uitgescholden voor 'varken'. Zelfs haar leraar deed daaraan mee. Haar ouders haalden regelmatig verhaal op school, maar dat leidde nergens toe. Uiteindelijk verwerkte ze haar ervaringen in een boek en met behulp van veel therapie. 📖 Al vroeg wist ze dat ze het hoogst haalbare uit het leven wilde halen. Tijdens haar opleiding jazz-zang aan het Conservatorium v",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNHlDSzdQbU9zX1J6UnRMRFloVmdYV3B4SXJZc19mOEl2S1RIbnNsN2xGbHBDUTFJeWdoOXZpX2xNM0VDYy1hb1ZwY0ZUc1NkQktuNEdoOEV0aVBUN3dqM3Y0NnVJVU5lMzhISUswYUNtSTg2VWgwZW5Jc09ubWJHckRjUkRSZ1FBbjZ6bWhxY1o3THhqUEVjeTYzSkJ1dl9EYmRhNlI2WEE1dUFmNGhQeHc2c1hJR09XMnMzN2ZNMHBLeXNBYjd5ZHEzajdhdG1hNXBZblNjX2VUUDN6MHFZ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "5636b00d25f0",
-      "title": "Binance signaleert 7,12 miljoen bitcoin met blootgestelde sleutels nu de angst voor kwantumcomputers toeneemt - Bitcoin News",
-      "published": "2026-12-10T15:50:28+00:00",
-      "summary": "Binance signaleert 7,12 miljoen bitcoin met blootgestelde sleutels nu de angst voor kwantumcomputers toeneemt&nbsp;&nbsp;Bitcoin News",
-      "sources": [
-        {
-          "name": "Bitcoin News",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0k3WWlGbnlEekpFbFVWODBZU2JsUHRMT204MmNhazBLMGFocUUtTmE2bHBJWUVzbXZybk4tZ0xzTlQycWRlZ2p1VVhqeU5MaTZob0FWT3VuZURLRHJ4MmNPdmY5T2xzcHlocUZUSWdjUEJMcl9SbHNxSVZEbmFwX1A5TEh3RGVSRzZEM2VKSS03SlFPb2pGUmVKT1AtSC1zV2hpVF9McV9oTThqLXVHMzhpa0hubC1RNFNZR3pJNHZYSGMxaG1YSGlkTk91YWJvVEJEaVZsUWtHcDVFSzZTdg?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "6cca1d1574f8",
-      "title": "Forum voor Democratie verlaat Europese fractie uit angst voor maatregelen na racistische uitspraken - bnr.nl",
-      "published": "2026-12-10T15:31:00+00:00",
-      "summary": "Forum voor Democratie verlaat Europese fractie uit angst voor maatregelen na racistische uitspraken&nbsp;&nbsp;bnr.nl",
-      "sources": [
-        {
-          "name": "bnr.nl",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSzNZb0t2ZTNHcU95YUJ2b0dwNDBycDBSMkZtNDgzeGg0SzltS1Q3RTFxT1B0eUdIaGo2QjVBTHVyMmtJY3B3UUFPbS1BQjc4ZVVCZUs0R19sUW5iamFVV1lDd3locXRfbUhLQjFKa3BxYjRjNGxHZTlva2x6NTN5aEU1dWFQdzdpc1BOT0N5dG50anlGaExHLVRCWFBEOTUzSHFFb0hNaFFSU0pvN0xrV2pWeGJ2M1FOWEdCTGJLMUxOa2tCSUFleGtqNlN1LVphYTRqMXMzTXh1WC11OWZBZGJtcUk?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "5c7c22786a9f",
-      "title": "“Als ik als kind verloor in Uno, was de hele dag om zeep”: OHL-spits Robin Mirisola over salto’s, angst voor de zee en Jelle Vossen - Nieuwsblad",
-      "published": "2026-12-10T14:00:00+00:00",
-      "summary": "“Als ik als kind verloor in Uno, was de hele dag om zeep”: OHL-spits Robin Mirisola over salto’s, angst voor de zee en Jelle Vossen&nbsp;&nbsp;Nieuwsblad",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbHBkdElDdGVVSnlPZTNGMXRfclkxcVFvamx1S2ZiNEZmc0FtVzYySWRoakJYSjNfeE15Smc5WmdvZmVmQ0hFajQyUVJHTU9PckR2Y2wyYTBDTlFzMktXOERVVTJ6Mi1ERy16a3kySDhNM0tUUENuUDVjamk0bUNOMEdkWUpPTU93cVFEeGF6ZmRJZHdsa01oSVBuN2EzM21yNWNNU181QjY1WHZZVHZUMjI2ZTduOG5WLWdpU2p1QWZIeU9pMWlYVlF6OUxOeXVOWlE4dFFFY1dTN3dRS0pJMlYzYzlDTk1xUVFZSUZ3WmN4WlJNY3BGbVVsM0JsRTJnSF8tOGxRYm5taGhi?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "bcd45d8f59df",
-      "title": "Lawrence Stroll veroorzaakt nieuw drama bij Aston Martin: 'Klimaat van angst' - GP33",
-      "published": "2026-12-10T13:44:22+00:00",
-      "summary": "Lawrence Stroll veroorzaakt nieuw drama bij Aston Martin: 'Klimaat van angst'&nbsp;&nbsp;GP33",
-      "sources": [
-        {
-          "name": "GP33",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXFpTlZ1RUtJUm1qR0phYmFydGl0MUwyVjFyTkF5RnRYVmQ0YThaUUFUSzd6eUVBb3dFQmFnTTJqOUlXV0l0VnF5cmNLTUsxV1hxelpjNC1tekEySEFQX3kycDZjckN5TmY2WlFKTHBFNHhPbmx5RlFNYmt4bjFFd3VlX3MwbllJU0pubE1Obk1lem9rUWxBQlNZRnNHeVJzWFHSAacBQVVfeXFMTWdORkROUUVMZnNmSlEwaVNCS1JSMUY3VDZCSWd5QjhIRm5aZlVRNDI1aldEVGlEa1VtVDR3N0Y3SlZZS1BwaTBCNjFfYWR6UFg2NEVyUTVKQUt5RFJZQU41V1lGOXFhczhYa01TdGZfcTBsMlkyeEc0bGFvMy1YZVp0NG9vYnU1Zi1hRlY1SG03b09XQ2Z5OUlPLUl3M0dZc2o0NmlDY1k?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "5e8063b9299b",
-      "title": "Linde Merckpoel kon na geboorte van dochter niet meer slapen uit angst om niet te kunnen slapen, en ze is daarin niet alleen - VRT",
-      "published": "2026-12-10T12:49:47+00:00",
-      "summary": "Linde Merckpoel kon na geboorte van dochter niet meer slapen uit angst om niet te kunnen slapen, en ze is daarin niet alleen&nbsp;&nbsp;VRT",
-      "sources": [
-        {
-          "name": "VRT",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTZTM3kwQWxaTnhQOEF5ZEU4M2FoN213NUF2bmFhLWJCLS13WVY4UU9sdmxLRGd0aWxNMlB1U1lsLVpiYnZSUHNHX3M1d0xfbEpURi1NMEZsSWpUNkhqVDVTNm5WX09BcXlheVpTN01hN2tSMUJoRndrMjQ5dmxtRE1aT3NpQUJIbk5iYWYyOE93TUE?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "9ef9a85dcf90",
-      "title": "Bureau Hengeveld - RTV Utrecht",
-      "published": "2026-12-10T09:18:23+00:00",
-      "summary": "Bureau Hengeveld&nbsp;&nbsp;RTV Utrecht",
-      "sources": [
-        {
-          "name": "RTV Utrecht",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZERUMGpfa0JJbmY3UUU2ZWhyWWhfb2hUYVhFZkg5NXRaYnhHaXdnbmptVDZWZXVDRDhXdC0zazhGbTZSZnBzbXZjOWZPRnJwSlBYVGR3TlhtX2ZaQjhPa3hnZjVweU5VOS1HQmxrWUg0clNQV0hrZGN5TlZkX0xuZXRhNjg5dFRKOFlzQQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "ea708fcbad5e",
-      "title": "Wordt angst voor AI gebruikt om de macht van techmiljardairs te vergroten? - Nieuw Rechts",
-      "published": "2026-12-10T08:33:33+00:00",
-      "summary": "Wordt angst voor AI gebruikt om de macht van techmiljardairs te vergroten?&nbsp;&nbsp;Nieuw Rechts",
-      "sources": [
-        {
-          "name": "Nieuw Rechts",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlFFWHpORGZSN1YzamVlYnMxRk5WX29VV2xjS3NFcGtES2FUemhJRU9hMjBzUzZ0YkZPVUtQMFVTX01PakFYZmJwZm94MUVlUDdTenlsM1dQTnF1YzFFQjhvS1U3Qkhuc0hyN2ZZWVBFU1NRd2Rla1B0X0hRRS14d2ZrRTBHTnZwR2dWS1NrVG1XbW5MNWlyeENhYmtQTlo0NXlrOWRR?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "4d9878d86d63",
-      "title": "Prijswinnend choreograaf Dalton Jansen weet een angststoornis invoelbaar te verbeelden - de Volkskrant",
-      "published": "2026-12-10T12:29:59+00:00",
-      "summary": "Prijswinnend choreograaf Dalton Jansen weet een angststoornis invoelbaar te verbeelden&nbsp;&nbsp;de Volkskrant",
-      "sources": [
-        {
-          "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVJOdDUtbFNkM0ZjZDRtUnNlRnFkRWZzWkpIQk5lcHJLWHVyV1ZMSjRFdlVuem52eDBpVlVURS15Wnh6SGJsSTVIb2ladk40M0xLV3A3dDNTbXJXakctSGJQdkRVdS1iS1pjYWpGcTZzV0ZmTUZiTFFBOXRiNEdFMzJxWXBkRWYzUG9Gd0xuMW1KNzNGYXFyd0NybXJ0elBMdGMtWkUtc0x5NXZjYkJXSl85ZXRkaDljeEJ5b0twWldLenVaUjVyb3BB?oc=5"
-        }
-      ],
-      "query": "angststoornis"
-    },
-    {
-      "id": "986f14982b6f",
-      "title": "Hersenen van angstige jongeren iets ouder - Centraal+",
-      "published": "2026-12-07T13:05:13+00:00",
-      "summary": "Hersenen van angstige jongeren iets ouder&nbsp;&nbsp;Centraal+",
-      "sources": [
-        {
-          "name": "Centraal+",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUNqUkRYcTVHeklFRU01Sk9vZGdBWjJvOTctTGtUVFpZNC1ELUFZdk5aZk1Dejl1VmZnRkZoczJwTFZPUlJ2RVY4dDNXOUh1ZUVqY0hCY0h0aGJhSVZGbVZMS3VGZ3I2YUk3WDRjLXdBLXZTRWRNbUVSYlVuSlhvUjRZYw?oc=5"
-        }
-      ],
-      "query": "angststoornis"
-    },
-    {
-      "id": "76daa82debbd",
-      "title": "Hoe oud is je brein? Bij angstige jongeren net wat ouder dan hun paspoort zegt - Universiteit Leiden",
-      "published": "2026-12-07T10:40:14+00:00",
-      "summary": "Hoe oud is je brein? Bij angstige jongeren net wat ouder dan hun paspoort zegt&nbsp;&nbsp;Universiteit Leiden",
-      "sources": [
-        {
-          "name": "Universiteit Leiden",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHllOVRjS21sWnFfNDQyZEdITDFiUmJjWFpiYmp5VjVCcHBmcjR4RG1jQ01oSndZczhTRmpLc1BMdkVzSXc2S0VrSGFoNzNETGQxSnZYUnpSRkUwTEFTSk4zcXNPT1VrblNrN1pFUVBIZkVUc29yWTlHR1kwTm9FMExGRlR0dEY5RTQyNkk2aDhORUh4dG00OHI1UVRaMWNPY1BFbjkzNFZNMkoxODJKczNDcXN6b1pNUS1WSTVoMU9pNG9L?oc=5"
-        }
-      ],
-      "query": "angststoornis"
-    },
-    {
-      "id": "0608eaf536e5",
-      "title": "Nodig, nuttig en geliefd zijn: helpt dat de jonge vrouw in psychische nood? - Trouw",
-      "published": "2026-12-04T21:00:00+00:00",
-      "summary": "Nodig, nuttig en geliefd zijn: helpt dat de jonge vrouw in psychische nood?&nbsp;&nbsp;Trouw",
-      "sources": [
-        {
-          "name": "Trouw",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckhyR3FwZWNQTWdFUnk2bU9RUVJuWjBQaFl6dzlEMVFBSlZwZFF5X25rSTBnN0xiVnJTU3ZWV1lOa0JMMlFOQ1h6R0ZBTWdTRnlFd0JwRHFGekNaeXlhZDY1T3dQWDlRZHJidGpMMmxVNlIyWnlWYVNUSGhqdVJkdjJVc09lVGNyTVJLMnFuQS1CMVo3OHlLUE9zVTB4dEFySlhqVnI4MGxDRHl6RGRN?oc=5"
-        }
-      ],
-      "query": "angststoornis"
-    },
-    {
-      "id": "37064d80f17a",
-      "title": "Noah Mavuela: “Dan kan iemand me nog redden” - Showbizzsite",
-      "published": "2026-12-04T13:22:57+00:00",
-      "summary": "Noah Mavuela: “Dan kan iemand me nog redden”&nbsp;&nbsp;Showbizzsite",
-      "sources": [
-        {
-          "name": "Showbizzsite",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWNwWGVhcnpLb29IWVlnWFhNdmh2TldvbHRpT0pJOUFfejR3RENQN19fczFScFpsM2dXdDJmSWx6VnlObFdvODNxWmxfMHdmdFduSE9pQWR5cF9KYlZsaG5yVkFnYkY5dU9MczRmYkpzTmxqZjdOUUVua3JpQjNWVVk1OXFBS0Z0RzlmSg?oc=5"
-        }
-      ],
-      "query": "angststoornis"
-    },
-    {
-      "id": "f3e9e9874f9e",
-      "title": "Howard (64) durfde jarenlang zijn huis niet uit, nu biedt hij met zijn Buurtkamer een thuis aan eenzame Amsterdammers - Het Parool",
-      "published": "2026-12-04T02:00:00+00:00",
-      "summary": "Howard (64) durfde jarenlang zijn huis niet uit, nu biedt hij met zijn Buurtkamer een thuis aan eenzame Amsterdammers&nbsp;&nbsp;Het Parool",
-      "sources": [
-        {
-          "name": "Het Parool",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYmtzdm9ORS0yMEFqcjhFY0J1X3ZmVjUtSjJzd0QyREc2VmcwbHNGVnJJNXpQZXlkcGd1djA4ZU5BRjJtbVZwOThuYjducVJFSGZVM0ZaUDF5S1dkd3pvWl9UaFNCZmh6VTZhYWtoYjluS0xwbWFNN2pTcUdDVnJ4eFJyYW5Pa0llMEd5SHJIaFc1SmNsOW5IZ1lXTklOZXJkdXBkR0pObDFpclNuNDllaC1xTVg5RHl1WXBfUHFpQU5TbzZZZWVNSmhXVUJhMWpoT0Raeld1TXo4MjlTLV9HYjJIdC02Z09ITXRPOA?oc=5"
-        }
-      ],
-      "query": "angststoornis"
-    },
-    {
-      "id": "707a0e625302",
-      "title": "Aantal vrouwen boven 40 dat hormoontherapie krijgt, is in 5 jaar tijd fors gestegen - VRT",
-      "published": "2026-12-10T10:36:48+00:00",
-      "summary": "Aantal vrouwen boven 40 dat hormoontherapie krijgt, is in 5 jaar tijd fors gestegen&nbsp;&nbsp;VRT",
-      "sources": [
-        {
-          "name": "VRT",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmFPcjVFZ2NSaGlybE83YjkxTzVNRHQ5dzJOR3VDcDNveGJwTlR5aFBpS2tiS1NEc3B4WDZoLUlua0FPMk1RV1VTT0JtUHZFMVhIa3JCSkFrSUpydmF0MFBsYmVBTEdVd0poeXdqcXN5bmdZU0R6aGt1ZDh0cGJLTFZqakNPUmVyWl8yanJzcFBjZ3o4Skt5OTh5bjBCS0NsWlhlRGQ0TQ?oc=5"
-        }
-      ],
-      "query": "angststoornissen"
-    },
-    {
-      "id": "4ecb91014025",
-      "title": "Jeugdpsychiater: \"Ik wil niet veralgemenen, maar met de jongeren die wij zien, gaat het wel echt slecht\" - VRT",
-      "published": "2026-12-10T07:40:13+00:00",
-      "summary": "Jeugdpsychiater: \"Ik wil niet veralgemenen, maar met de jongeren die wij zien, gaat het wel echt slecht\"&nbsp;&nbsp;VRT",
-      "sources": [
-        {
-          "name": "VRT",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwTkRZWS1iOTJzWjg2MVpVa0RZeVhQbmNTQVAxMG10Unk3OUdBX0NnanJJdFJJcGlKQUc0aWVucHF3aHRVMjZ2RGZEWk9EbU5KV0pMeVNaYlRDRkhnTTVHekxpS2QtajFjMlBHeE5HdTVzdnBORnFF?oc=5"
-        }
-      ],
-      "query": "angststoornissen"
-    },
-    {
-      "id": "835180d24004",
-      "title": "Een oproep vanaf een verlaten brug: een alarm voor de geestelijke gezondheid van zorgmedewerkers! - Vietnam.vn",
-      "published": "2026-12-09T13:37:14+00:00",
-      "summary": "Een oproep vanaf een verlaten brug: een alarm voor de geestelijke gezondheid van zorgmedewerkers!&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2hZNlJIUHI2VXl5eXNEb3lFeFQyRGJKaEtGR1dNT3RVMVBqc3NQTV92bjA3TVFyLW9CRTQ0WlFsbWpKLXJWYVFtSVFjcFNUQUhNVmRrQzlEUUdJeTVtYW1qMVBjSTc2VTdrMHpzNXZZeV85UEhNS210cXRmVk5PVngwbi1sbFpLYTh0STM4UE9ZOE1yMURqWV9fVzQ?oc=5"
-        }
-      ],
-      "query": "angststoornissen"
-    },
-    {
-      "id": "33ea8ee473a7",
-      "title": "Pro Persona houdt gratis cursussen eerste hulp bij psychische problemen in Gelderland Zuid - De Gelderlander",
-      "published": "2026-12-09T09:43:04+00:00",
-      "summary": "Pro Persona houdt gratis cursussen eerste hulp bij psychische problemen in Gelderland Zuid&nbsp;&nbsp;De Gelderlander",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdmhQQ2ZmT3ducVNreUZ2UjByVWVWTUh3U0JQNW9Oa09nTkJlME92cHZEb2VWME5xcWJZclZRSFNlS0tTa3ZCelIwcnlhOWJXVUo3MV9SdXRRa2FqdnZnUTJya0lYOW1RdVQwazQtdTVxX3FOVVh2YjFuS3NUVnZ2TVMta3V0TlVWX1h3RkFOaS1CS2tNTXVkaElkTzdMZG1NRXpuWWtWMnlEWGttVFRMRTVWX09ZTldZWm55NVlRSDQ1NWRGOE41TVlTTmluU2VTNlFz?oc=5"
-        }
-      ],
-      "query": "angststoornissen"
-    },
-    {
-      "id": "1dfdbee8b7e0",
-      "title": "Maasmechelaar (38) krijgt 2 jaar cel met uitstel voor aanval op vriendin en buurman die haar te hulp schiet - VRT",
-      "published": "2026-12-07T13:36:16+00:00",
-      "summary": "Maasmechelaar (38) krijgt 2 jaar cel met uitstel voor aanval op vriendin en buurman die haar te hulp schiet&nbsp;&nbsp;VRT",
-      "sources": [
-        {
-          "name": "VRT",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb3NmendhWXFMa0x5NXBFdEhHUmhES015ZUZIZHhVa2NWeGpkc3FLTVF1bk5tdDR3QUp4czZKa0JaMEhvOXV2YVRIUVRRUjdkOWZTWl96VExCNXZOWFFqdVRkaXJYQTJJRS1yZ2tuRHIydU82RWFaa2ptWGpWdVcwYW9NQk4tcnZSS2xOeXBQdHFWbTdudEtONGk4TDNQRjBNRVp0ODZXSQ?oc=5"
-        }
-      ],
-      "query": "angststoornissen"
-    },
-    {
-      "id": "ab5977c2c054",
-      "title": "Joke De Bruyn: “Alsof ik jaren met een loodzware rugzak rondliep” - Showbizzsite",
-      "published": "2026-12-04T20:07:58+00:00",
-      "summary": "Joke De Bruyn: “Alsof ik jaren met een loodzware rugzak rondliep”&nbsp;&nbsp;Showbizzsite",
-      "sources": [
-        {
-          "name": "Showbizzsite",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXFabzdvWU9SR0hHRmtfWlVLX2hvM2RmdkFjN1d1Wm9jX3MwdWhjVTJFM3JtNXFHUjJkSFRXRW9FVGYzVkRhTjVrWUJPR18zVmtWcW9PM3g5b3VreTQyMWhIWk5MTU9tVFNNZFlCVTNPdHNFakZPYU5sSUYyb0VzODlaT25nWmlVemNSNDVjNzNVVjAwLUo1c0hYZjJxQlBUSnBN?oc=5"
-        }
-      ],
-      "query": "angststoornissen"
-    },
-    {
-      "id": "d50af13444b8",
-      "title": "Guerbet verkrijgt Europese status voor experimentele behandeling van artrose - MarketScreener Nederland",
-      "published": "2026-12-10T17:23:44+00:00",
-      "summary": "Guerbet verkrijgt Europese status voor experimentele behandeling van artrose&nbsp;&nbsp;MarketScreener Nederland",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPclhyRVlDb21BS21SZXdJNE5LVHFpTXBKUXl1cUctS1RGdmU5SnRZY3dPZi0yNEJlT09kd0E5a1NTcjAtbThreExzVDNZcThVWlg1dmlNS05FN1lkbk5SQVAwX2NmdFpQOVZRWTgyZXI2YTRYQlJLSDEwc2ZocW9QTk92dXN3eFBqM3Fmal9ZbEVpLWlLcTExTW81eUFEUWRPZEtJclZRTFhqRWpiMlFzRUI0VXpHeEN6bWJ3NFVOd0xJWi1zcERkVy1MUV9Ka1g3?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "4df3da246fd9",
-      "title": "Lees terug: Sluis hakt volgende week knoop door over noodopvang • Lawaaiprotest van tegenstanders uit Aardenburg - Head Topics",
-      "published": "2026-12-09T07:33:00+00:00",
-      "summary": "Lees terug: Sluis hakt volgende week knoop door over noodopvang • Lawaaiprotest van tegenstanders uit Aardenburg&nbsp;&nbsp;Head Topics",
-      "sources": [
-        {
-          "name": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDVycERCVU5SdXdXWGd6QWx4dUxZVklua3lmOEV0OExScVptdUlSQmFXQlhlaG1XUG0yMk5VTkFfTEJXT0dQOFpmRUI4b3VJQnlhTHhUUFBPV2ZveFVLcy1rUktqR3JJSUdKWEtCRHhRTDVoWlA0cmpuTjNRQVB6d1lHV1dMQlE0Mjg0UmpDMmNFOHVyLWc?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "6d58ab5af812",
-      "title": "Glucosamine slikken? Onderzoekers zien verband met dementie - Welingelichte Kringen",
-      "published": "2026-12-08T14:43:00+00:00",
-      "summary": "Glucosamine slikken? Onderzoekers zien verband met dementie&nbsp;&nbsp;Welingelichte Kringen",
-      "sources": [
-        {
-          "name": "Welingelichte Kringen",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTlUYlJSbHcyZXh3aG5QOGUyYlpuTUdVQk5RejBhYTdPQkZSdGh4UFlIaDFmem9BTVdwR0RHSHZLLXhvNnIzUzBpdjYxVnJ6SkVTbFNwTHZETjFaV1gwVkU4eDBFajJ2X3d6emF5S1BQRGdYM0tTY1pOTmNhZG10Nmp3?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "f2d8ba20d3b8",
-      "title": "Samen bewegen in Blerick: lesgroep voor mensen met chronische pijn - De Limburger",
-      "published": "2026-12-08T13:40:09+00:00",
-      "summary": "Samen bewegen in Blerick: lesgroep voor mensen met chronische pijn&nbsp;&nbsp;De Limburger",
-      "sources": [
-        {
-          "name": "De Limburger",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb09jcXNJdG4wc1BpUlB0Y0lRdENXVkRCeE1IM3RFVkgxaFBRY2thMGJpVzFWc3pMUzFGMVpDR3EyX1U2OXJKT1otaXZ4bzZ0aEpJS252TUh3WnRqN09IX2RaOERCRnAyYjFEZzczYTF4a1hmLWk1Zmxid1FEczV2MVdvTDJhcU9CR3pubVlxNFNzQXFFOGZIOTlaLTVzWGhNNU1ma2xSMWVTbnQ5ZVdmdEtKa3dGY3EyZjBLX19Da3lZSlk?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "90fe50b49ad3",
-      "title": "Gewrichtspijn bij slecht weer: feit of fabel? - Pharmacie.be",
-      "published": "2026-12-08T01:44:41+00:00",
-      "summary": "Gewrichtspijn bij slecht weer: feit of fabel?&nbsp;&nbsp;Pharmacie.be",
-      "sources": [
-        {
-          "name": "Pharmacie.be",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDhpN1pzbnE5dTIwY1dza0VudFpfaWgwM0hlYjF5OGJtOVJka0pUTmpXOWJQalVkV1FGQlVzMEdmSUhmS2NkaS04OU1sa2F3TzFoTkstbW54d0VrRXZrUlFRaDlvUGdNM1VRLU9GOEdUbEhfNDA0RlNyaHhOVHNvTzNpZ0szT0drRkRTSHZnZmR0eDhU?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "81401d4c0a93",
-      "title": "Guido Spek met muzikaal cabaretprogramma ‘Voor Spek En Bonen’ komende vrijdag in Myllesweerd - StHubert.Nu",
-      "published": "2026-12-07T10:51:13+00:00",
-      "summary": "Guido Spek met muzikaal cabaretprogramma ‘Voor Spek En Bonen’ komende vrijdag in Myllesweerd&nbsp;&nbsp;StHubert.Nu",
-      "sources": [
-        {
-          "name": "StHubert.Nu",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFdvaFlzNGNNcFJTbFRsaHJHMEZwazY0MHA4cUI4SVotRGxENlRFbWt1elpWdTQ2aDh2ejhmVGN0bF81bHJnV2RhNW9VMC0xdmFFT01wRmJsWUJITHlzQ3JmNzNIaWIzaXJ3VV9YbGp6Wm82LWpyNW80QndGTUNUNm5HTDYydXdhelhVdHhQcXhoSDduMWtMMHcycVpxQVg4Mm0tY3oxT2QxbU1vaHUta1RiMEh5Zw?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "8ea45ca469c4",
-      "title": "Robots passen gedrag aan dankzij mechanisch geheugen (video) - Nieuwskoerier.nl",
-      "published": "2026-12-07T10:24:14+00:00",
-      "summary": "Robots passen gedrag aan dankzij mechanisch geheugen (video)&nbsp;&nbsp;Nieuwskoerier.nl",
-      "sources": [
-        {
-          "name": "Nieuwskoerier.nl",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUU9fTk5KZWJQdTRpYjBqZ0ttdGYwWFMyV3luUkVPX3ZvdUFQNDVrZTJhLU4zY1hlb2dNX1Zmc2dZZEs2SGtnbXRRYXVROEVrbDM0UE1KcTM4QkZRWmVMcVc2cXZ4bElTS25RLTVLcDdUaWk2cVdZRV9taUYwd2ZNLTZZMzNtNTd4VW1fNE5yc0dTVTJCWkVmcEhkaWRibXVBeXlDV2VwbGx3anZtNXc?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "e460fac9146a",
-      "title": "Effectief SES boekt belangrijke overwinning op Hapse Boys - StHubert.Nu",
-      "published": "2026-12-07T09:51:10+00:00",
-      "summary": "Effectief SES boekt belangrijke overwinning op Hapse Boys&nbsp;&nbsp;StHubert.Nu",
-      "sources": [
-        {
-          "name": "StHubert.Nu",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRVN3UWtaV3g2T3ViZUtwNVlRcjJkdlBHMGh5MkRyS3M2V20ySFQ4TVFGQVZXNG9pcU9oeFFQUkVNRFNmRlVycWU3eG9MU2xqVjdaZ2V6SmlMTEZIUGVLNHROMkFfYmZGNWREWThzM20yRDhmcEtOcmpLaGZmVlZRYzRZcmh2Q2pEd1E?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "e48a87814f6d",
-      "title": "Landelijke Poly-Artrose Lotgenoten Vereniging inloopmiddag in het Reinier de Graaf Gasthuis - Delft op zondag",
-      "published": "2026-12-06T08:30:00+00:00",
-      "summary": "Landelijke Poly-Artrose Lotgenoten Vereniging inloopmiddag in het Reinier de Graaf Gasthuis&nbsp;&nbsp;Delft op zondag",
-      "sources": [
-        {
-          "name": "Delft op zondag",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0dxc3Y4WDZmZUFDa2VfNDJQWlZvNjFLQ1hSTDhzQXBRUjRaRmwzZGhXY3pwcFR4dlNOY3NJb3NYX3hpVWlXMVN0aWc2QkZyZTZQME5FV0xKNGloV3JrWkZBbEJELUhheWtMSDRpOHF5ZU9JeHZ2RFlZeVk5ejNQc2pOZUZla3c1Zm9ZU1RfMGRmeE5kc1JTZUMwME5rQTVnRnVnZjZLNDVqeldqRXN4bVRHUQ?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "d1552700a96c",
-      "title": "AZ Rivierenland stapt over van MRI naar CT-scan voor knieprotheses op maat: wachttijd daalt met een maand - Nieuwsblad",
-      "published": "2026-12-04T08:57:08+00:00",
-      "summary": "AZ Rivierenland stapt over van MRI naar CT-scan voor knieprotheses op maat: wachttijd daalt met een maand&nbsp;&nbsp;Nieuwsblad",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSkVPd0RvZ01JZ0ZMR0pnZ3V5UjEwSExmZGVJbEpSTEd2N0VSaG9UR0tJUEZMam1IQ3JWMllTWnRFQl93Q243QTY2TFF1eUpLNFFEVmY4eFRjLXdWenVnMUZRU25SQmcwZ3pydHVKbzIxanBya3pqX1ZJM0ttR0w5NGxSUEF3YnNsWkI0VjVmemxaRDNpTlRhaHY1S2F1OEV3WjlMMGpSMmNIcV9FZVBKRC1UYWV0TTkxd3BoTnpYUTQ1Wkl5dzhUZmNrQ2hsRW1NeDltUjlkRzVoeG5yY1cwWHdoU0YyQ3Ywck5tN3l5Xy1abEtpSW1PXzlTUTFDckhpRXVELW11WlJEQXVVTkE?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "ac8c2254ba4e",
-      "title": "Waarom keldert het aandeel ImageneBio vandaag? Door Investing.com - Investing.com",
-      "published": "2026-12-10T17:29:07+00:00",
-      "summary": "Waarom keldert het aandeel ImageneBio vandaag? Door Investing.com&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaE9IbnVkckE0WjQ4QlhJZmJBQVktS3hFOUdSMEFWR2U3eHNPM1Y5LUZuSmg5MzBVNDB4SkNCaFFRYW1mS3JibjJPaV9EZW54RDBxZU9iclc2Zm9kRnZZNUtPSFVHZEhoNkpiLUVQZGduVzNrZlFoVGRFVm9sWGN4WjVNeVdncG85WlBKbzlObzAyeDRNdnJIcnFseTQ1Z1M2VFFDRUE0emo?oc=5"
-        }
-      ],
-      "query": "atopische dermatitis"
-    },
-    {
-      "id": "58f2d4ae8cf3",
-      "title": "ImageneBio-aandelen kelderen 25% na FDA-stopzetting klinische studie Door Investing.com - Investing.com",
-      "published": "2026-12-10T17:07:41+00:00",
-      "summary": "ImageneBio-aandelen kelderen 25% na FDA-stopzetting klinische studie Door Investing.com&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHVoRFk3VXhVZW5nWURzUUdtYmdaVzI3TmlUZm9FY2N4ZEdzdjgxR1hpUzBrM2dLZFk4aUoxZHBZb1BfTC02NHdqekpqWWllMHI1UmJzd0Z4Y0pYNXFRWVlnUVZOT3ZFY1dsMzJvZm1feXl6MzA4LThuTHNiMkN0NEVIbVBfX2lRN1ZMam9KbDE5ZGc1M0FFUTcybG1nYnB2ODNjRkVJQ0FIeUNPU1lXNXEyX08tazBtRFA4Rw?oc=5"
-        }
-      ],
-      "query": "atopische dermatitis"
-    },
-    {
-      "id": "69e5885506eb",
-      "title": "Raymond James verhoogt Evommune naar Zeker Kopen op pijplijnpotentieel Door Investing.com - Investing.com",
-      "published": "2026-12-07T09:01:57+00:00",
-      "summary": "Raymond James verhoogt Evommune naar Zeker Kopen op pijplijnpotentieel Door Investing.com&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeTNGWXc3QVRvVy03M21DVU9LRUZ5bGJpTEUydGpsdW10ejJXSWM3b2gyaENRQWNzWTBrY3JBREZ2SG41M2lobjYxeEs2RnppVWlQSmd3ZDByTUlzNHFGaENoZjlOek11R2wyMlR2bkhQUy1UR1ZzZlFnX0x6TnRpY0o5Q0Q5RU1Sa1VraHBJTVZfbE1JZmpOUFpiVFQxWFcta1J3Vkk0M3prbFNFeWVBYllnVWlVQXViVFoyQ3N3U2dRSl8yaUo4?oc=5"
-        }
-      ],
-      "query": "atopische dermatitis"
-    },
-    {
-      "id": "20893db4f3aa",
-      "title": "Gezondheidsnieuwsupdate 6 december: Regelmatige gezondheidscontroles helpen risico's nauwkeurig vast te stellen en overmatig gebruik van tests te voorkomen. - Vietnam.vn",
-      "published": "2026-12-06T08:25:19+00:00",
-      "summary": "Gezondheidsnieuwsupdate 6 december: Regelmatige gezondheidscontroles helpen risico's nauwkeurig vast te stellen en overmatig gebruik van tests te voorkomen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRURLWWc4cnBjLU5yb1UxUS14WE03Q19kLWExWFV1c2dZMFFMdUpOY3dhQUpYMkNQc2JaYWR5QzR0UU9iTFZ2UjJvN3BkVmtkQjlqU0s0V1ZmYnFocWRENGlncDF2angyYWxEMUVuejdleE80SGpKbEdYS2x5WF82d0lEU0xJTkFIUm04blVQbzFJT29tOTJxUUlCY3BtMmR2Y0RFYUpRS0hwTTlHNEE4VC03YnRWa1owTzNz?oc=5"
-        }
-      ],
-      "query": "atopische dermatitis"
-    },
-    {
-      "id": "2a823e849abe",
-      "title": "Beursblik: Barclays zet UCB op de kooplijst - De AandeelHouder",
-      "published": "2026-12-04T09:12:11+00:00",
-      "summary": "Beursblik: Barclays zet UCB op de kooplijst&nbsp;&nbsp;De AandeelHouder",
-      "sources": [
-        {
-          "name": "De AandeelHouder",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2N3aUwxSVFKYlJ5eFdXWmE0MTVERlBRY29BUjJrbEdYQ2ZyYXVKT1FPUTRSWGJ6ZE9YQVh3ZWNFbEI1RjNFTXpsTlhkcEdqN2dSdGZzQnNrVlFUUml3Yl93SGRMLTBxTmhkNlVoVWRtend2M1UxWFBldWJrcV8zMkcxRmxIdnN1NXNUWllFSFNXTWQwNlZR?oc=5"
-        }
-      ],
-      "query": "atopische dermatitis"
-    },
-    {
-      "id": "0b4e9eaa613c",
-      "title": "Tobbende Nuis dacht erover Stavanger te laten lopen: 'Hier train ik niet voor' - NOS",
-      "published": "2026-12-10T17:39:25+00:00",
-      "summary": "Tobbende Nuis dacht erover Stavanger te laten lopen: 'Hier train ik niet voor'&nbsp;&nbsp;NOS",
-      "sources": [
-        {
-          "name": "NOS",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXllQzNvUktsZ2l6SlRKbWhCS2pDOWdKSm5nQnJoVE1raXhRMzh5a01LRE5keXlSWGpOa0Zzd04ybEExT0E5ejlFekI4Wm8yOXBROVppbTRnUHgyNmpzVlh5Nzd6dFlJNU9IZVZMMXIxZWJXUmF0b2hhZWtPRndZdjhXcmxiTEZDWFZwNG52ZmRUamhLV2cxdk90ZFhuckFCeWlMU2tqWVpEdw?oc=5"
-        }
-      ],
-      "query": "bijholteontsteking"
-    },
-    {
-      "id": "70a4af773599",
-      "title": "Vanda Pharmaceuticals wijst overnamebod Bausch Health af en activeert gifpil - Headliner.nl",
-      "published": "2026-12-10T17:46:59+00:00",
-      "summary": "Vanda Pharmaceuticals wijst overnamebod Bausch Health af en activeert gifpil&nbsp;&nbsp;Headliner.nl",
-      "sources": [
-        {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVlMeGhxbG9xbG0way03aUpEZm5Pc09BMjVtdjh3bUhDaGVCZ3F3Sk1zZDF1SXgxYXYwNWZaRmtmU3RBYjZyamxEaC1XajdZN2ZXUVBqQ0N3Qk5jdEo1LUUxWGp3cjAtWjFySmhyQXdnWG90c2FwdDVYYnJFYXRrT2FJXzFGa3A4VF9NXzNySFplZkJjVkV5bFN6M29DTXo3aTc4ZlVKY0Fob2owRFBWWFIwMGxKZw?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "d5e18ec73877",
-      "title": "Rosalie van Breemen over boek Alain Delon: 'bedreigd' - LINDA.",
-      "published": "2026-12-10T07:04:14+00:00",
-      "summary": "Rosalie van Breemen over boek Alain Delon: 'bedreigd'&nbsp;&nbsp;LINDA.",
-      "sources": [
-        {
-          "name": "LINDA.",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94YjJzUVMxZlBNOE1RalQtZGhqSjdxbTh4OE1hdC12d0luekJQXzRCUmdMbUtZS1dzNndRdlJCYnhJWnc2YXFoZm1NLWozd3cxTXFLcEhtRmNiQjM2THlkMFp1YlNEOHRJYjlocTFrWU1LVGd4MXB0RTBOWEJaNW8?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "3caba81e82f7",
-      "title": "ASSISEN. Yves zwaaide nog met zijn armen om de auto te doen stoppen, maar goede vriend Joery reed hem dood: proces start vandaag - GVA",
-      "published": "2026-12-10T06:28:30+00:00",
-      "summary": "ASSISEN. Yves zwaaide nog met zijn armen om de auto te doen stoppen, maar goede vriend Joery reed hem dood: proces start vandaag&nbsp;&nbsp;GVA",
+      "id": "30ebd91c9ccf",
+      "title": "Celine Dion kondigt, na comeback in Parijs, ook twee concerten in Londen aan - GVA",
+      "published": "2026-12-04T21:15:01+00:00",
+      "summary": "Celine Dion kondigt, na comeback in Parijs, ook twee concerten in Londen aan&nbsp;&nbsp;GVA",
       "sources": [
         {
           "name": "GVA",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOczBTZ3Y0U2VvbXRpRFFTclkwMFdtOGZ5NEUyZDVoYXBOYkJuVTdIVHdLS2tYVTlBc3g5WjZGQWNtTEdCWWREcElpcTBOa0tKVmtoTnNNRFVTblJJc196YU5TTm9IeTNJNm9HbzZ1YkxybW0yYmtzTFJTRE53aDVmc0tOOWJnTURSdzFIV3N1bVFidWN4MTNFZVhWc2VNVTFsTFBzZjBJVXRITHNST1RjTUlzMU9aVjlQZVlfWUc2YjN6Ty1wcm54TGlxbEZ3VlNJTTY0M3NLR1N4aTQzbFRnUmpGeEhXdEpvbUM2NmRycUJnWWtNcDlza1dtX2JoWXZa?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYlhoNF82U0NxWWQ5akhXZF9obUlNdjdKVkt2c1pwWlNOd1JMaFJQUUMyN1RDS2M4RldFd3hvM2VYei1TMUVKSm1xV1RvemZyX3lQQXctNWlzeVBpN29xT2F4Y3FFYVM3dThFZWNHMnYtS1l6dHQ1d0RwTHVEZlU0WDJFS0pRMzBXSG1oR25kay03Y05XZWpRN18tNV9YOG11UnRzQ0ZqLUEwQU8tdHd3b2tjVFNGLTZ4SFRBbFllSlhINVlKVVFoUzhvUVA?oc=5"
         }
       ],
-      "query": "bipolaire stoornis"
+      "query": "stiff person syndroom"
     },
     {
-      "id": "3070bf00f664",
-      "title": "Antipsychoticum quetiapine regelmatig voorgeschreven als slaapmiddel - De Andere Krant",
-      "published": "2026-12-09T19:34:56+00:00",
-      "summary": "Antipsychoticum quetiapine regelmatig voorgeschreven als slaapmiddel&nbsp;&nbsp;De Andere Krant",
-      "sources": [
-        {
-          "name": "De Andere Krant",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3lRZUhQUE1GOFdlbEtnenpCU3NRUURCOVBSNm1HaDhHdjRxWkhfdTJjaDFTLU1nU2hhZ21vUWlHb1FGUkZ5emY1REp6LXJxM1VsdV93cUZBWm9zRkJSNldFMXpPNHA3VXAyRXZoMzNodjJXRUlrQ3NqSkRlUFFOdTd6QkNqV093ZDliMDhiX0RoYTh6S0NJUXp3?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "b4482db8c749",
-      "title": "Hoe een ketogeen dieet psychische aandoeningen kan verlichten - New Scientist",
-      "published": "2026-12-08T07:03:37+00:00",
-      "summary": "Hoe een ketogeen dieet psychische aandoeningen kan verlichten&nbsp;&nbsp;New Scientist",
-      "sources": [
-        {
-          "name": "New Scientist",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFmRlN4azNqbTBpYl9NZ29xSkxtZU5fSDIzekhaWlg5dWRLNWpyTlA1aU9uNVQwY0NxZU1pbWV3TTVpNE8wUG1YaTcxYnF4RUpGU3huT1JQMThIbzNsaHhoQkJxNmJqSjNrdWd3ZV9uY19vOVk2d244VWFVbm1IR2l5NEd4a01JQzUzandzUUtQU3U5cjZUNkRRa1RWaVk?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "ed214eef086b",
-      "title": "Een van de beste series ooit (8,3 op IMDb) is gewoon te zien op Netflix - MAN MAN",
-      "published": "2026-12-07T16:00:00+00:00",
-      "summary": "Een van de beste series ooit (8,3 op IMDb) is gewoon te zien op Netflix&nbsp;&nbsp;MAN MAN",
-      "sources": [
-        {
-          "name": "MAN MAN",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15SkNjOUV6ZGVMZDNHM293UEVvU0czUWdTR0RxVVktY3pBMTR6dXVDejBYR0UwLXF1cG1jSHhiVlhMWXl2MjNRbXZ1T2hMSTVUNHk3Umt0SVkxV0ZRbDRpZFJUYUg?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "81d1214160ee",
-      "title": "Willemijn Verkaik (51) gaat in Next to Normal tot het gaatje voor haar rol: ‘Na afloop ben ik helemaal op en leeg’ - Het Parool",
-      "published": "2026-12-07T11:00:00+00:00",
-      "summary": "Willemijn Verkaik (51) gaat in Next to Normal tot het gaatje voor haar rol: ‘Na afloop ben ik helemaal op en leeg’&nbsp;&nbsp;Het Parool",
-      "sources": [
-        {
-          "name": "Het Parool",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTnF0U19kMW5EcEpnMm5FNEpUcUFFT3lFS2hrbXZteWJrUWM2MWlpcjF6SnhodUlFS2s2bXhQbDVKQlFCMW04U25odG1pam9EQ0Y4dUJOaHp3R01wTUJ0ZXRaQTlzUEw2a0NESjVEZm0xMG0yZ0dpcHpMOHFQYm56VnFhaUg2alNuV2JmYnBscXhqdDJVLXh0dlJ4cGc5bk5LeDA0ajZZQWl2cXNEclFYRjB3dURHVjZVcDNkN3RNZ3hpOE00ZEd3cVpfNmZuRWYtX3BDcDFUVjg2enVnYWtMV2ZNOVpJRXVP?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "9fb84abf4fdc",
-      "title": "Next to Normal krijgt Gouden Ticket Award - Theater.nl",
-      "published": "2026-12-07T08:07:59+00:00",
-      "summary": "Next to Normal krijgt Gouden Ticket Award&nbsp;&nbsp;Theater.nl",
-      "sources": [
-        {
-          "name": "Theater.nl",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiNTh3bHBsWTJEbXRGMGZNZENtdlZ2UjB6M3FIb2NzNkFKQ3d1SmdMdS0xN0U1TnhHU1pKZWNvdnNRcW5QNVhjdWhfSmtIc2lJR1BLOXVjN19CR0xQb3JEUjVHVVJ3NnlkYkE?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "2be1259b773a",
-      "title": "Gouden Ticket Award voor Next to Normal na 25.000 verkochte kaarten - Musicalweb.nl",
-      "published": "2026-12-05T21:57:05+00:00",
-      "summary": "Gouden Ticket Award voor Next to Normal na 25.000 verkochte kaarten&nbsp;&nbsp;Musicalweb.nl",
-      "sources": [
-        {
-          "name": "Musicalweb.nl",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUdKZUJLQjVmZ3dRbUVzSFdTTVRSYzFwdUw2cEd5TDlTQjFWTEZxVXdxalhHTlNUTGNYQmNmZHIwblRfYmNTWWtpOHh4azg0VHBQVmIzcUMxM3Q0UzBSMk1QXzFIYVlNTVZQaFVZMWRaY21kc0hCb2FsZ25FUGVXWkNsRS1tLWhQS0tMYjZtVDdURW1WTkl0RTY1dHRWMVJl?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "3ce51dfa5d4a",
-      "title": "Creatine is populair onder sporters, maar nieuw onderzoek roept vragen op: hoe zit dat voor wielrenners? - Wieler Revue",
-      "published": "2026-12-04T11:59:00+00:00",
-      "summary": "Creatine is populair onder sporters, maar nieuw onderzoek roept vragen op: hoe zit dat voor wielrenners?&nbsp;&nbsp;Wieler Revue",
-      "sources": [
-        {
-          "name": "Wieler Revue",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1R4VTVJNnprQ1RYam4wNjZZcHVkNUhQVlBzanczSE9xWG9WMm94d3pmaHplODg1ZG1EQjBFWnlUMFdGT2NubWZfaWtXcjZVSVBFZFNzTEZBNFdUQ2U5SjRMdXBRaVd3MDFDcDNLNFZUUWxIeXFKbEdZZ0Z3cVpXeFpEMGx2VDA5WGptX3pfNUhfUVJqSEpzb0dscUdfOFE?oc=5"
-        }
-      ],
-      "query": "bipolaire stoornis"
-    },
-    {
-      "id": "8c262491827f",
-      "title": "Rusland streeft ernaar zelfvoorzienend te worden in de levering van hoogtechnologische geneesmiddelen. - Vietnam.vn",
-      "published": "2026-12-10T04:17:05+00:00",
-      "summary": "Rusland streeft ernaar zelfvoorzienend te worden in de levering van hoogtechnologische geneesmiddelen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc1ljWmNTLXdVTWRjM3ZYOGp4b293NHhXSjJ3azFoWXpZQmtuc0JWRHlOeTAzMzhoRDk2OUo2YjZ3NnV6d2NPejRsdzlOR080blNVd1FtT2JWXzJqLU9TdHBzY3VRbG5oRlMzTHVqZy03cW9vZHp0SGduLU0yZ2thSGFKamM?oc=5"
-        }
-      ],
-      "query": "bloedkanker"
-    },
-    {
-      "id": "a88520d05a23",
-      "title": "Bristol Myers Squibb zou volgens de Financial Times dicht bij een deal van 2 miljard dollar voor biotechnologiebedrijf Halia Therapeutics staan, dat geneesmiddelen tegen bloedkanker ontwikkelt - MarketScreener Nederland",
-      "published": "2026-12-10T01:05:03+00:00",
-      "summary": "Bristol Myers Squibb zou volgens de Financial Times dicht bij een deal van 2 miljard dollar voor biotechnologiebedrijf Halia Therapeutics staan, dat geneesmiddelen tegen bloedkanker ontwikkelt&nbsp;&nbsp;MarketScreener Nederland",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmhRODA5VG1HVTdxSEpwb0p3UFlrVFZBT3N4eTd4QnhKdkFUX1h4NzNEa01PaHFFQkpXYklWYWh0Y2VVbWxHUnRpaG5fLU1EX1NiaGlYNlNybTBSY203eW9tcmF3ak9wZkZmQ3V1LXk3OUNzbGdBcEZpeEt2dVF0dnl3bUlZcXNycjNzUWRRbHVwVlJqaVdVcWFVdTJrRHJ2RE9Zek93bGFPWVUzTkEwalpvd2Z5eUVqZ2VCcHpJd1lIWlJ0d1ZKdFFXNzI1NjI2dGU2LWRFTWZ6eS1NZmdlSmVQM3hlWW9ueXZNRVYzdWs?oc=5"
-        }
-      ],
-      "query": "bloedkanker"
-    },
-    {
-      "id": "1bcd05c6a954",
-      "title": "Rusland breidt zijn lijst met kankerbehandelingen uit. - Vietnam.vn",
-      "published": "2026-12-09T00:19:11+00:00",
-      "summary": "Rusland breidt zijn lijst met kankerbehandelingen uit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82cDk5MXgyMmw2Q2M1T2JUNE9zVXltMTgzdzU3OWpreU9jZEhkalJ0TkduMnJFSFNGdm41VkNUUktWZFpNSFdwclZaUktjcEdhZnMtREJJQ0NIWU5rbVhrZnMwR2FVTDVfRHJCTnhLSXBKUjlXQVBuaA?oc=5"
-        }
-      ],
-      "query": "bloedkanker"
-    },
-    {
-      "id": "cc197373e4f0",
-      "title": "Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten? - Vietnam.vn",
-      "published": "2026-12-07T12:48:32+00:00",
-      "summary": "Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5"
-        }
-      ],
-      "query": "bloedkanker"
-    },
-    {
-      "id": "840ad0d7583f",
-      "title": "Autolus Therapeutics meldt dat Aucatzyl in Schotland is goedgekeurd voor de behandeling van bloedkanker - MarketScreener Nederland",
-      "published": "2026-12-07T12:05:48+00:00",
-      "summary": "Autolus Therapeutics meldt dat Aucatzyl in Schotland is goedgekeurd voor de behandeling van bloedkanker&nbsp;&nbsp;MarketScreener Nederland",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGVrZ3Z5akVuQXVNTnlmZmdZLVVYZUpBanNIM3lWMGFmSjk4ek1BZFZIVHJURmxtRGl2Y2tMUjVxeHc3ZmdMU3YxY3dXbzYxQ3l6aGJJamFFRGRWckFGWERXbGlWQXVDcF9UeEpxRkFYYUo2bHYtcHVxQTZxNDk5WUJjb0xtcHYyVXU4YUhvdENHWXJ0TzRKQ2dqQzMxOFc5bDJUS1lEX01fdTAySFlhTGRLV2JWdVM1T2VYTlYtUnV3LVZkVzRabk5DZk04V3h4M3Vpdm93ajNtTHVhRHREczk3WFJmN19VdkpobHloRUM?oc=5"
-        }
-      ],
-      "query": "bloedkanker"
-    },
-    {
-      "id": "14ed373db885",
-      "title": "Hele wielerwereld komt met hartverwarmende boodschappen voor Melanie en Jasper - Wielerkrant.be",
-      "published": "2026-12-10T20:00:00+00:00",
-      "summary": "Hele wielerwereld komt met hartverwarmende boodschappen voor Melanie en Jasper&nbsp;&nbsp;Wielerkrant.be",
-      "sources": [
-        {
-          "name": "Wielerkrant.be",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWDdaX1FJU01xOVVPRXJSSXpSUGE2bmVKbjg0SUpULTl4aUxjaXVWRlR4MG1HY0ZtZkExZ3h0M2ZzVXVQSWR1Tm5aN0VNdjRRcHNEb0d6ZnJEbWxOT0NQdDZKOF8tM2F5UFdHeERla2pPVHNGRXdBT1NBOVJlZVdUUld6TVBkY1BRb3FldUpPNlNzSlRxUWRFQldsc183MjVvR2FpdlBxcVVQem45OXJ5cHc4Y3pKQ0lYTVhfNlJWNWhQd0x0QVFnal9BczJGSmxrUmtnbNIB2gFBVV95cUxQY1Q5SUpFVUlqaWFQa1MzUVJzNmloaXVLUVNxYVFIX0JkU2MybWdFWkhQSXJYUTlNdUJ3a0w3WEdtcXVwVlNCUE5JS2Y3bVdvYTlGejViXzROcF9HSkFPM3dKb3duUmlWbThIWDhMaHhvLVM4UGpOam9BdDVvbXdMc3AyZmh5R0Fka3dyUVVNQ2ZUeFowVFRYQnpOZ2c0OHpHSXhnMHFxV2hoYkpKTjY4TVo5ZWhRLUgzNVlfMVFIUTNqekJWZ0FEMXQ4TGdQaW5BRVZtdk5Ya25GZw?oc=5"
-        }
-      ],
-      "query": "borstkanker"
-    },
-    {
-      "id": "67ec2d45c033",
-      "title": "Vrouwen verschillen. Dus laten we ophouden te doen of een kunstborst vanzelf spreekt - de Volkskrant",
-      "published": "2026-12-10T13:00:25+00:00",
-      "summary": "Vrouwen verschillen. Dus laten we ophouden te doen of een kunstborst vanzelf spreekt&nbsp;&nbsp;de Volkskrant",
+      "id": "1c916ffd557d",
+      "title": "Tics, hoe ontstaan ze en hoe kom je ervan af? ‘We hoeven niet allemaal eenheidsworst te worden’ - de Volkskrant",
+      "published": "2026-12-10T17:00:16+00:00",
+      "summary": "Tics, hoe ontstaan ze en hoe kom je ervan af? ‘We hoeven niet allemaal eenheidsworst te worden’&nbsp;&nbsp;de Volkskrant",
       "sources": [
         {
           "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODJGUDBKQTY2dUU1d0RxeURTa3kyMDMxTEVRUkhVc0RhaDN3SlZLMWtlTTRnSnFaVG52X25GbzhPZzh0am5xV1VyZTJKV0tSM2xZUWZidVZwTm9ZS0JTXzVXYzVvQnB4VUlCVkZrWjduMWl6U0pBRUh3TFAxRnBzYnlaMGNfU0VHeVRxLVNTaHN1dktIYl96T29FWkFGWnJqQ2Zic0dwTDFHZVdUa3dMQVVMVU1UM0RLcldxWkp1NE9OTlFnUXRVUndFYVVwTEUwdlk1NA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQalgwbUNSX3EzT0c3WlRFRXc2THlCRzRNZS1kclM4Y012azFTQVc4VlZUZEJuUUNuQ1kxWi1IX0J6YzVhaGppZzZMSWpjaXZiYlRST0VjQ1VlY3RISktYbXJfbXlWWkQteU5XckpzZU1aTUNkVEE2aE41bnhHak0xMk5jTWxoYXU3U1U5TUFORmVnZE1icnZVblhXdjVESmtxS1FWZEtlYWJ3VXJVUkEydEhBRHl2VFdiZ0p4MkxJTnI5clAwUm5QbFBON2pyTHJHaWItOWNR?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Gilles de la Tourette"
     },
     {
-      "id": "3e055e8501e7",
-      "title": "Martini Ziekenhuis test AI om tijdens een borstoperatie tumorresten zichtbaar te maken - HuisartsVandaag",
-      "published": "2026-12-10T05:36:05+00:00",
-      "summary": "Martini Ziekenhuis test AI om tijdens een borstoperatie tumorresten zichtbaar te maken&nbsp;&nbsp;HuisartsVandaag",
+      "id": "f304b232666d",
+      "title": "Documentaire Mats 2.0 volgt Holtenaar met ernstige vorm van Gilles de la Tourette - Hart van Rijssen",
+      "published": "2026-12-10T09:20:00+00:00",
+      "summary": "Documentaire Mats 2.0 volgt Holtenaar met ernstige vorm van Gilles de la Tourette&nbsp;&nbsp;Hart van Rijssen",
       "sources": [
         {
-          "name": "HuisartsVandaag",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFNfVVctdUZLX2ZZVk5adXNXcFBaT245RUFlVDlxbldmSjhiQmxHQml4VVhvOFlPQ285bnNZVUJwYkNJQlBFQ1pJakFWSmpBcC1LYUpEX1BnSUY1cnhqelRxeHc0VjhnMzNsMDhUQjVSVGt2WE4xV1FCWU5tRmhPZFR3Z1QwbmxZbTE2TldzRWhTdFhzcEZwSDFOXzZicEM4RmhfZmpfSDU0MVZTZkczakxmcmg?oc=5"
+          "name": "Hart van Rijssen",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZGQUt6dm1YYWlkYVdHWERLNTZqWW1LT0ZOTG5CdG1Fd0lrZDVPWVkwaXZSdkhtS2FIa2FETXRmQ1dXWkhrWGNtY0xWbmV6cVQ1TElUS3B4WWJNYzZsd3BMSnRCajlLb1JUQmZpaXdxeFlnVlJlMFNxTUNUaWdfdlRhcXRjWTA1cFFZQmI1RGVaM1R3Z1R3YUxBVEJLdzJ5UUxRVGtQTHAwX0s5SHpKdE1MbWhoUGFrNjV4cUtTV2hLaUxEdnln?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Gilles de la Tourette"
     },
     {
-      "id": "8b4256e3fd7b",
-      "title": "Nieuwe borst met eigen vet bij borstkanker: Tergooi MC Hilversum en Antoni van Leeuwenhoek samenwerken - De Gooi- en Eemlander",
-      "published": "2026-12-10T00:11:27+00:00",
-      "summary": "Nieuwe borst met eigen vet bij borstkanker: Tergooi MC Hilversum en Antoni van Leeuwenhoek samenwerken&nbsp;&nbsp;De Gooi- en Eemlander",
+      "id": "69352570d962",
+      "title": "Reserveren maar, deze films verschijnen in december in de bioscoop - ELLE",
+      "published": "2026-12-09T16:28:25+00:00",
+      "summary": "Reserveren maar, deze films verschijnen in december in de bioscoop&nbsp;&nbsp;ELLE",
       "sources": [
         {
-          "name": "De Gooi- en Eemlander",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUF81RjQzWk1rejg1YldObVBDckZkMDBLbWhGQmgydWxqcWVxVlNTRnF2S2VqS3RRLUtObkl4X0l2V05ibFVseXd3VDRRQi1WTTkwVnUtRW43WERwMHMtOEJCX3JsM3JMWE5aWGRtZ0lleGJwVnh3eXVKMG4tZ2t3LV9XdlhzcVM3Qm8yRUI4NWdscUttanJoTlJNV3Noang0REhNa3FFWF9ic3FMQU1vbG55SlRuRFhOLVZZQlFSRE52aEFNbGlxcHk3NTVlNTJkTkNDWHRkLUxpZHU5WWxSQUFRb2U1UDNXczRpYXJ3VFk0WDhjOUNTeTZneEN1QTR2bTJfTk5MSDhhVXZsbkZFbmN0NDlwTFFFN2dV?oc=5"
+          "name": "ELLE",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kRlZTSzhvOF9POXJtMGxVZVE3X2R4c2lrcmZ2TjJWa2ZJQ0N1QlIxSVBIaTdqeUY1WU14M3F3MjIyME16MURYbGJ5cUhULUlpdm42a2dHSjVIampRRE1zZmJ5R0ZSbnY1VzJhc3dQUWVLb0V2d2RRaUdaLVEtQQ?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Gilles de la Tourette"
     },
     {
-      "id": "72de18623ae9",
-      "title": "Krista (50) laat zich zonder pruik zien op sociale media: ’Mensen zeggen dat ik wel tachtig lijk’ - De Telegraaf",
-      "published": "2026-12-09T15:30:00+00:00",
-      "summary": "Krista (50) laat zich zonder pruik zien op sociale media: ’Mensen zeggen dat ik wel tachtig lijk’&nbsp;&nbsp;De Telegraaf",
+      "id": "2cb4eadd432e",
+      "title": "Fatma Taspinar wilde het in ‘De afspraak’ niet hebben over de doodsbedreigingen tegen Herman Brusselmans maar vroeg zich liever af of de schrijver niet te veel provoceert - Humo",
+      "published": "2026-12-09T08:17:00+00:00",
+      "summary": "Fatma Taspinar wilde het in ‘De afspraak’ niet hebben over de doodsbedreigingen tegen Herman Brusselmans maar vroeg zich liever af of de schrijver niet te veel provoceert&nbsp;&nbsp;Humo",
       "sources": [
         {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNnkxdXdyNXpkU2VUUDlUQW1kXzBXZllUV0pyV1QxcDcwVzMyZzlUNV96c3ktWjB2TTc2cTA3czdMdHlrMUNHQmFuYzNOdzZnd3BfeDhrS21aSG1QbXZwNmQ5NHJYQlAwSmhxNV9obmFwM0RReXlKcDJGT19PMWVFaHVjd3Rxb3l6dmludmZnYVlCSzNZNTNaRk56aXFyUUNZWHhhdnBsZzNwRS1oTGJlUVQ0RXRCSm9RSlN6bm1nLW4xT1c4VFhBVkJ6X2ZBUHdJc1J2SA?oc=5"
+          "name": "Humo",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNWHdMa3dPUlZINDduY3E5M1A0SExFaHJzU08xSmhRVE44ejR3NzNSWTJhZWUwdkFGOVNQRXFCdE4tRVdwdWE3d2dRYUJtVndoUy1OWGhNdllfNHFaV2h5bFVtUGlMZDBZMjVkYXBmbHB0OXRlVXBNR3pnMWs1LVBjZS0zTWJRaFJEeWNLblktNFdXSmFUcVpOclVNTGQ2N1RXU1BUaDNHOHFpelYwY2ttbDVLaWxEanU4N1ZBMzNSdkNPMThyQUE0dHZ5OFZidy02ZXFnNWtVU00yQ3hNemFSbF9OdDFTVUF4T2plZ3NSTElhRHR2anFNb3BQOUthcy1TUGVXME1yWlpqZlNtaDR4WjFpM1pMdWk0cG5PZUViVnBxVEo5WnBQQg?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Gilles de la Tourette"
     },
     {
-      "id": "8bf04b6d8593",
-      "title": "Na tragisch nieuws vriendin Philipsen: \"Valt steeds vaker voor\" - Wielernieuws",
-      "published": "2026-12-09T07:06:21+00:00",
-      "summary": "Na tragisch nieuws vriendin Philipsen: \"Valt steeds vaker voor\"&nbsp;&nbsp;Wielernieuws",
+      "id": "355583ed20a4",
+      "title": "Wensboom in Westkapelle: extra aandacht, een lief gebaar of klein cadeau - AD.nl",
+      "published": "2026-12-11T12:11:00+00:00",
+      "summary": "Wensboom in Westkapelle: extra aandacht, een lief gebaar of klein cadeau&nbsp;&nbsp;AD.nl",
       "sources": [
         {
-          "name": "Wielernieuws",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUzk3M0hiMWN3SXdlcWtzaXU5dmNwN2tEUTR1NGFBT2t3b1VVeEctU0xyTUFxSkw1Y0dJSnVQeHhKVUxwOXhlSDZtVkxpNEJad1lOdkV2TVJJWVM2aVM1TEo3XzVXZDJvdWNHTE9TbGZuY2pTcjhzenF2T1FhNFA2ZG9fd3pQUXpUU1VSYWZ2RzRmeXN4am9HWkpiNEJuVWpp?oc=5"
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmpTRVpoZG0yUlQyeFFrRnlwMkNtRWxUcGNENWhCaTBsRHZJUENabkZrWTFIRFNIMWRjdkprcHlZU3R4dmdJTFpBaDZPampEYTNtVjRMdF85YldXb3pVcmdoMi1MY1RYT3hhbUdENFZQaC1iT05MWUVPXzRuMDBTRTFieG96eFo5R05qWVc2OTlTdGlDb19vTzNERkRFek53QzRLaGVMVQ?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Korsakov"
     },
     {
-      "id": "f7b042c5d418",
-      "title": "Borstkanker: AI moet tumorresten al tijdens de operatie zien, 'Alleen weg wat ook echt weg moet' - Welingelichte Kringen",
-      "published": "2026-12-09T07:05:00+00:00",
-      "summary": "Borstkanker: AI moet tumorresten al tijdens de operatie zien, 'Alleen weg wat ook echt weg moet'&nbsp;&nbsp;Welingelichte Kringen",
+      "id": "33250f54e168",
+      "title": "Gemeente Veere houdt nieuwjaarsreceptie in Domburg - pzc.nl",
+      "published": "2026-12-10T15:57:17+00:00",
+      "summary": "Gemeente Veere houdt nieuwjaarsreceptie in Domburg&nbsp;&nbsp;pzc.nl",
       "sources": [
         {
-          "name": "Welingelichte Kringen",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2llRGhEaWFybE9yVXdiZU9jdUZYdklMMDdXMHh4ZHoxYkFHNDFyTEJtUHBxejUxSDc3dFFsa1RCT2c4aWlmUklUMG9hWm1jTVNUVDM4SU9VcnYyYnpsZ0Z2dUo5TzZnUzI2V1pXbHhuc2VhNVNQMTI0dmRXeHV4Yld3RmpHUDZ3T3c?oc=5"
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHdIeFJUZFlGYzZBMUtRTkpoZEdWaDE5bzN4eVFyV0o1NFh0YXVhUmo3ejZScDk1TmpGUGNYYnZldWJ2a3JzaFRoLXYzUGNhYXZ4S3lTVWc5SDlqaERzckt6emtWa1lIc1JDZGR4NWw0X3U3djBGdFdaeUtnQnNGTmFVTHBfTlJTd3NNUU1B?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Korsakov"
     },
     {
-      "id": "a3af6dcf75e4",
-      "title": "Bijeenkomst: ‘Borstkanker, in contact met lotgenoten’ - www.landvancuijk.nl",
-      "published": "2026-12-09T05:50:09+00:00",
-      "summary": "Bijeenkomst: ‘Borstkanker, in contact met lotgenoten’&nbsp;&nbsp;www.landvancuijk.nl",
+      "id": "f69a202b0a1d",
+      "title": "Top2000-kerkdienst in Johanneskerk Domburg - AD.nl",
+      "published": "2026-12-10T12:30:34+00:00",
+      "summary": "Top2000-kerkdienst in Johanneskerk Domburg&nbsp;&nbsp;AD.nl",
       "sources": [
         {
-          "name": "www.landvancuijk.nl",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG9yVmE0WXVEaFlsZ2tFR050dks0cXF4YlZnTW9ITGljOTZGN2l4TmtmRWhFdDl6UE9hcC1JYkdySy1BZFkyS3MzN0tCVFlUSW8wQkp6bmdOTlo5OW1CdHM2bE5oTHFBUDB3XzVVV1dRSllHNDZyVXRnUmxVQ0JBeUpQakVINXNvalZaVHV5dWhFakNuaHhkSDYwTFZaTUtFSW84cUF0ZzBGQV82?oc=5"
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZkp3eThZY0E1S1RQZ0Rsb09hLWZrd3h2ZjFNMklBeFp5b2RIQWZrMU0zSER5cUQ3VDUtU3VKN2x5NmhRcmFsdEE5NGUwX3dSQmxnSWVlY0U0NGtIc3QzU2dGNVAzZmx6YXZ6SWxBRlh6QTBiMnRqb2MwRFFPRlRZdVJ3?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Korsakov"
     },
     {
-      "id": "76620b07962d",
-      "title": "Steeds meer borstkanker bij jonge vrouwen: \"Er is geen eenduidige verklaring\" - Nieuwsblad",
-      "published": "2026-12-08T17:12:52+00:00",
-      "summary": "Steeds meer borstkanker bij jonge vrouwen: \"Er is geen eenduidige verklaring\"&nbsp;&nbsp;Nieuwsblad",
+      "id": "b78464cc2792",
+      "title": "Veere werkt aan nieuw verkeersplan, maar in Oostkapelle en Grijpskerke zien ze er weinig in - AD.nl",
+      "published": "2026-12-10T12:30:06+00:00",
+      "summary": "Veere werkt aan nieuw verkeersplan, maar in Oostkapelle en Grijpskerke zien ze er weinig in&nbsp;&nbsp;AD.nl",
       "sources": [
         {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSExLT1ZGS1UxTWNFeVozcWY2Um5uVmtKb3lWeFVBSnByREthLTZUZlRIb29EbWxTRWF5NldJWU1QRHd0YTZSX201cEdlaXdGQjhsTWxIMHhJcXlYZFNzWkhDOWZJX1drU09RVVZkemNlbk5kVVFzVllkN1FLLWpxb29YOU1XMjUyMWN2QnV3aGRpdC1WWEJBVVRHVlFqLVctcGpUZ2hFRTcycHlnazY2Ri11c0RlSUN2ZGpqaGhR?oc=5"
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkc4ZlBxQWJGX3p2LUpVdHBKdjZEMUNYTlBlQVcxN3oyT0ZNZV9WcldwRWJNVWcyeDBWdS00cXJnN0VsRXo1OGtyWUNiTVJzQjVTdkJPb3hfRWpWS2F5cFcxSDk0RGx1UGdRa2UyemxTM0U4cjR1VnhDbFBfM3hDcFNoeC1WeVRPMjE1NTRvbEZsQzdiNlNjRjZtVHBVaXR2Z3BzR0syckxtV0JCdWF5MmE0S3l1bHVPbU9VbEQ4Nm5zUQ?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "syndroom van Korsakov"
     },
     {
-      "id": "bd54c46bd181",
-      "title": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen” - Nieuwsblad",
+      "id": "93ce1d0fa397",
+      "title": "Veere presenteert mobiliteitsstrategie, maar in de kernen klinkt vooral frustratie: ‘Waar zijn wij in dit plan?’ - pzc.nl",
+      "published": "2026-12-10T12:30:00+00:00",
+      "summary": "Veere presenteert mobiliteitsstrategie, maar in de kernen klinkt vooral frustratie: ‘Waar zijn wij in dit plan?’&nbsp;&nbsp;pzc.nl",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaTRYMHpwRzRyRzE4bnUteVZacDRNN3l6RFR4TEdkNG5fSUl5SlFhOVI2WlFoVXpjMkg2eElHYm1qNkZhWmJqeEZ0a1JNNEJ2UkJtTDZ6M0M3TkNiNXZyeUtJVnlEbkFVd0NtM050cjVSY1gyeUVwVUdJWGVLZUhVd092d1ZYeWE4MThzWi1BeHQ2NnkyQ0JUdlpvWUZ4dlJFUnl0ZVBCWFhMQjhfSG42OU41cnR5NFNnSFE5ZDNDNXZ3LW5tcWtUZWRMSGYyamo1Q25KcWtBdFpwUQ?oc=5"
+        }
+      ],
+      "query": "syndroom van Korsakov"
+    },
+    {
+      "id": "ebd9f1b212ee",
+      "title": "Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit - pzc.nl",
+      "published": "2026-12-10T11:14:00+00:00",
+      "summary": "Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit&nbsp;&nbsp;pzc.nl",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RnVWlnd2JLTndIRGRUMDh5LWg1TWQ3MzM5VW5YMkc2LXk1NEFqZjRFYU1DWUc1RG1pRVJqcEtHc2hOOGl5QlY0UkdXcDhvQ2duSzh4MjRtZ2xlZ0IwN3VuSFAyckVuMjVMOENpbUxBTEdkV2ltWUpDMmJGeHhja0xjbjZubXFDUFl4TmJqNlQyR3JiWFFLMXhhYTlka1dkazh6azdmNWtMbEdIaFRORm43QWNtUk9qQTdtQkhEbEZ6UQ?oc=5"
+        }
+      ],
+      "query": "syndroom van Korsakov"
+    },
+    {
+      "id": "dabfe25d983c",
+      "title": "Karreveld groeit verder: Veere koopt extra grond en lanceert nieuw type bedrijventerrein - pzc.nl",
+      "published": "2026-12-10T07:00:00+00:00",
+      "summary": "Karreveld groeit verder: Veere koopt extra grond en lanceert nieuw type bedrijventerrein&nbsp;&nbsp;pzc.nl",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOTk2aHk4cUpfQ1hWLXlnN2x5U0dja3Nad2xfc2N6R0pDT0FEcDQ0OFdVTVBULWpyT1Y4NDA0N2ZnNEVPMFNndF9WZlVsRnY5TDl6SzdfMEZyOHVlN1l0SE1IZ0Fxd2hTYkQyMFhPbXZJdUY2M3EzbHZBbXA2WjNRQTJVM19EMGkyOGxQM0V5WnVwdWNvdzN5a1g5OERQSnZrNnVONDQ2RC1pOTYwV0l3SHNmQUZjeUJFS19DX2ZIYw?oc=5"
+        }
+      ],
+      "query": "syndroom van Korsakov"
+    },
+    {
+      "id": "483f9d4706dd",
+      "title": "Deze week in ‘Walcheren Unplugged’ - Streekomroep Walcheren",
+      "published": "2026-12-07T09:28:49+00:00",
+      "summary": "Deze week in ‘Walcheren Unplugged’&nbsp;&nbsp;Streekomroep Walcheren",
+      "sources": [
+        {
+          "name": "Streekomroep Walcheren",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LejV6TEM4OXh6MjdJcWlRWWNETE5ZbEdBTjJpMU53Nm15UUpuZTF4dDFJM3dRYUZBNDhwa0s2LUJ0SklnMFZ2TzBrdngwV1dDalBJYWRmTTlCX2xNMmJjcUxR?oc=5"
+        }
+      ],
+      "query": "syndroom van Korsakov"
+    },
+    {
+      "id": "0e057eb14d71",
+      "title": "Wat de zorg kan leren van The Quantified Self - ICT&health",
+      "published": "2026-12-11T05:05:38+00:00",
+      "summary": "Wat de zorg kan leren van The Quantified Self&nbsp;&nbsp;ICT&amp;health",
+      "sources": [
+        {
+          "name": "ICT&health",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORksyUmtvWl96amw5OS1lenZMMTRoRzBRVENnODFqS3Q0TWF0WFEwODhESWMtczNqRllfXzNXWGxCd0E3R1dMeFZrU0F4ZEFCUnZLVkVHbUtrSFNja0V5NXBWR24xVUR0MjFfZFF3LUw2YWF6OVZQTzNjdHBLRU5jekxka0dSbkN5LWw2N2ZDdEpMTUNteWRwYw?oc=5"
+        }
+      ],
+      "query": "syndroom van Tourette"
+    },
+    {
+      "id": "6a05b4c673e0",
+      "title": "Brusselmans bedreigd, Verlinden onder druk en Mona Mina - VRT",
+      "published": "2026-12-08T19:37:42+00:00",
+      "summary": "Brusselmans bedreigd, Verlinden onder druk en Mona Mina&nbsp;&nbsp;VRT",
+      "sources": [
+        {
+          "name": "VRT",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnRkdpNXpDMXZxNVpvNkI0ZUo1MFJwLWpzekVmSUZpRmg5akhqNXg0SURzR3F6Sko3S3ZZR0tKNGpMNGUzVVhfbzBnR2N6TERhcjVQOXFzX1pBaXN0YVpwSklOR01Rb0VDZ3FURFAwT1A5QTVfeUs4Rw?oc=5"
+        }
+      ],
+      "query": "syndroom van Tourette"
+    },
+    {
+      "id": "c9a6b9eef874",
+      "title": "Schokkende pickleballblessures over de hele wereld. - Vietnam.vn",
+      "published": "2026-12-10T06:04:30+00:00",
+      "summary": "Schokkende pickleballblessures over de hele wereld.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmJYVnVtRGRjSTctTnlWNVJmRVZCclRBdmNRRW13RFBYQVJfZGhIQU9FRFNfN3VZOTRuRzNBSEg1S0lkdFl1ZkdyRjc2X2NocnFscDFzblBaNHlpb1JvSE1vLUk5Vkd5LVpYNHNHYllCcXFKaV9fb2RRMWxzNDJBaDNjTmtUWVFxRDlDSjlaM3JxV3N2SlE?oc=5"
+        }
+      ],
+      "query": "traumatisch glaucoom"
+    },
+    {
+      "id": "9ec2467dc12e",
+      "title": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen” - HBVL",
       "published": "2026-12-08T11:00:00+00:00",
-      "summary": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”&nbsp;&nbsp;Nieuwsblad",
+      "summary": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”&nbsp;&nbsp;HBVL",
+      "sources": [
+        {
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXQ4T0M5c283ay1iQ1dXZVpIREhOYzNGS2xlTmpmRUliQnlWU2ZOemN0QjhvVmF1M1kyTDBiNUV0cnNsa3dOTDNzTXZNWWNDS3JXcXdMZEdPbUhYOFN5bFotcktsTlZ0TGtuYmxmdzUyR3gteVloSXdjUF92MmV6X3pDV2EzQjQ0VXI5dGUzc25uWHZzVGRESjlwU0xLOWVZTUJ0M1hQNHNvTEJYbVlsY2txRVJEenJKdkoyMDY1amhhNzNuSFNQMVJVNGV6bmhqZ0ViZUFhcGlLYzk0N0VN?oc=5"
+        }
+      ],
+      "query": "triple-negatieve borstkanker"
+    },
+    {
+      "id": "c3d09107aec3",
+      "title": "Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven” - Nieuwsblad",
+      "published": "2026-12-08T03:00:00+00:00",
+      "summary": "Ook deze jonge vrouwen kregen borstkanker: “Je komt er eigenlijk nooit meer van af. Het verandert je hele leven”&nbsp;&nbsp;Nieuwsblad",
       "sources": [
         {
           "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbkVUemJvN0R0cXBLWG5oOWtmOFhyaE1xeEM2THlDUUZWcV95bnZYYlYxR09XTWhaYW5Ya1NNZDMteDdCX2Y2anc2b0dwOGVYVUVVenBqdEU4WEk5MW5CUUlwd0g5cFZyX2ZUR2RtRkh1bEV3bEYxWkdwRlJySmR5WkxXejR1RGVoMUowWHFXRjFDbXR3WGJQeWFaT2VyTDhHdlJ1V0wtdlNQWERUMkJRUkREdEFSaGNSWFRQU3RjWElkMmZnSjBtS1Z6c3MwaTFYMUlZczN6SWEybzNwTUswZEZPMU5uUWZL?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd2xSSXBjS3lVTEp0TnJZaXBVWFJORGVVTEVVYkI5MzhBcUo2UGI3U3pkQURUQ29ZZ01Hd2Y1Qi1UbDBzYUpXWHVzTm16dGZ4Mnl3aVJZYlRpVGdDWkd2eTd1LXBDVDJDSXNXendKZkRxV29Xb1Fwc1hUdjRjbDNfcDVYT3lFajlZd0liVHQxYkNlbWQ4M1hNWEYtemZRMzJOX0o1RmxBTUxvSzA0Z1FLMDJMWjdRWTZPdC1ZT25QWnowS05rVVNOamY0bGIzWnk5R2JWQkZvRG0tSFFLVVEydjRfSVpmT0ZmLTRmUFB6STJzOEk?oc=5"
         }
       ],
-      "query": "borstkanker"
+      "query": "triple-negatieve borstkanker"
     },
     {
-      "id": "1147bf837397",
-      "title": "Sabrina (55) sluit na 33 jaar haar geliefde buurtwinkel ’t Hoeveke in Marialoop: “Ik zal vooral het sociale contact missen” - KW.be",
-      "published": "2026-12-08T14:11:49+00:00",
-      "summary": "Sabrina (55) sluit na 33 jaar haar geliefde buurtwinkel ’t Hoeveke in Marialoop: “Ik zal vooral het sociale contact missen”&nbsp;&nbsp;KW.be",
+      "id": "10b2b80a06e4",
+      "title": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen” - HBVL",
+      "published": "2026-12-08T02:03:31+00:00",
+      "summary": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Soms wordt nog te lang gewacht met doorverwijzen”&nbsp;&nbsp;HBVL",
       "sources": [
         {
-          "name": "KW.be",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb3FjVmwyWjhhR0VFaG9TUW40YVZWUXZ1RkdJMnR1dkpTYzlWU2JKSXNhQmpkVzY2TVIxb3FzSHpYSHVhbjlPZlZveEYta2dOZFhzUWVfSjZiZXZfb2phUm1pOVhMN3lsd2hsUFgySGRKY1ExbmlPN2U3TEtneHRPMFBFajNIZ3NIQlhMcXVNODlQQ3o1cHJjRlRKVk13cXFabWlZTlpldE1GSS1WWUJac3lnTnc0eHkzTFV5bUF3eWkya0pSeG5odGRPeEJwOTZGaGpMSjcydV9VTl9VQ3lfc1BMUXRYVUUxQ1JTejg3YzBXWmhC?oc=5"
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRGtfQXJnRVg0TnhsUDVJX3V0RGZTTFpxcXZZTzEzMEdwdGd5Wjd5bks4UXVCcEhacEJTSjBMdDdOMlVRZkM5dXF3WHUzS1VZamRLMS1VVXR1djJsU2hyQV9QbTY3ek5tcUdMN0Z4VmJxVEJGZWRVSVRTSGQ1WDZOazFseVlMSU9HMUFkYTI3M3RXbG1IdjNzNXc1YjYzZGdXaTdvdS1RU1lPUEw3WHZodERiT2I4RlUxRk9uM1dhX3hsQ0otdUhLQXdBMGJKdVFtbHB0WWI5c21wenRLVUgtTQ?oc=5"
         }
       ],
-      "query": "cauda-equinasyndroom"
+      "query": "triple-negatieve borstkanker"
+    },
+    {
+      "id": "27c797ba8754",
+      "title": "Ellinor (9) krijgt maand na diagnose van ongeneeslijke hersentumor al palliatieve zorg: “We willen haar nog zoveel mogelijk laten ontspannen” - Nieuwsblad",
+      "published": "2026-12-11T08:21:27+00:00",
+      "summary": "Ellinor (9) krijgt maand na diagnose van ongeneeslijke hersentumor al palliatieve zorg: “We willen haar nog zoveel mogelijk laten ontspannen”&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOUlltUXdwQ1VqV2tTelNMSTRzSzlQYXhDZmlydzVIdGprVllXMm1ZdDVFdkxuMVl1Q3Fmd0g2U2hEZ0QxbVFyZUNiNWJXdkt1Wm9LX0ZFc2hEdzNsMzdic2N0V1JIekpOVElKU29GaFpTT1BrM2xsUXV0eWE1cE5JX3EwNlFrS3VPcnlFZVB5Ym1uc1VmV0lwNFRSQk8zUG9oMU81SWIxakY4aWxhQzZiN29RemxoWkxfZFNlRHVvaG9qaFB2QWFJQUZ2My01amVhUG1LeUtGc2dSOC03bWphbzBhclUyXzhoY1lrNjBaTWxpNVFQUXFTd1NJLUFRZzRVdU85UWlFS045a0NJbXBJb0FHM0JUZ1k?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "6ed3c2b14de5",
+      "title": "Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome - Drimble",
+      "published": "2026-12-10T22:59:00+00:00",
+      "summary": "Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome&nbsp;&nbsp;Drimble",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYlMySkZycG1Ea2IwS2RMRnNxZHBoWGdBMVdKaTNjUkQ3TmFXVEV4ZF9xd29nVmt5Q3FjUUZZN1VQQkZ5ZlBXWGNoejZRNjdvcjFxUnBtRVZhNWl4RENYMERTNzFWTWpxRW80YTFWbXRsanBQd29vbjA0dHJWOWtDcUl2UUhLMmNaeEVHQVlMWS1JUm5rSWxTb0lTU3p6YVVhUU1JNVlBQ1FrUWk0bGh3cFBiQlRBZDNnRkNRNmw5QkxlMVl1YUNsR054ZXdBWHZOMEF3eDJiNmtaSVBFS19FY09fb2hMZnB3VzA3ZHNBZ1RHQQ?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "6dd55cba14b3",
+      "title": "Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome - Drimble",
+      "published": "2026-12-10T22:04:00+00:00",
+      "summary": "Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome&nbsp;&nbsp;Drimble",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1RFMTBWZDJRT081UTZreVpmZEF0bWJUYzl1NWQ3SFNhNmV2Y2wtOVZSREtsck5lWkUzSHpfNjNLU0JzV3pKNUJmWDAyY1RZYUdTZVdiQWF6OTNGU09yc2hIeDRmVGJkeFVhY2lmOGpqQktHcExpZVBQbUVuaDdTZldIQXhwNmpHUjcxZlBpR2lTck5LWWlRajVxQnUtaEJEc3JxZFpqUk04b2dhYl9WT215N3Rjc2JiRXItbGtJbEJJZkdsN2JMQmwwS1dCOGxiWjJUVl9FWHl0SHN2R19VbWFnZDhtRHU0RUFEcmo4b1hndw?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "8057937e2b7b",
+      "title": "Buurt Utrecht is overlast veiligelanders spuugzat, maar wat is de oplossing? ‘Deze mannen hebben niks te verliezen’ - De Gelderlander",
+      "published": "2026-12-10T19:14:56+00:00",
+      "summary": "Buurt Utrecht is overlast veiligelanders spuugzat, maar wat is de oplossing? ‘Deze mannen hebben niks te verliezen’&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQnpLWVNEVjk2c29wMnJTZ0xlNC1IUmIwQnkxZEE0eWtDdDZCXzU2MGVaSVpnZGpfWkxIamQzdHZpbU5ncVZZTmRYc19USWk2dmszUi1ELWZJdGl0SThFMjNPSGpnYU5aWDJPMEc4ZDdhQTBleEpXLVZ1VmlZSUNFWTFzRzBpTkhsU0JEd0R3RXdONWFIaGdUX25sWnFzZlpiMUxqUm5TYTQzRURrY0lVSmpYSFRwSjJJTV92UGczcy1OLWJFYmlpVkpjZXo4cXBoTmlsZHl5dUtlN3h4WDdoM1hzUjJIZXJMMWtVNG53?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "ba68e780dca6",
+      "title": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties - Drimble",
+      "published": "2026-12-10T19:03:00+00:00",
+      "summary": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties&nbsp;&nbsp;Drimble",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "4d157c5a6bea",
+      "title": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties - De Gelderlander",
+      "published": "2026-12-10T19:00:32+00:00",
+      "summary": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnowWl93WUNmTVBCb2d0V2pnX2hYX09xREdBV1pYNTRGQVhEUm00akkyY0dJTWRsNG9PcUVFcGNVZDlzNVYzOXZEbmEtVmtJMzVIdVVERWVSWEkycy15ZE05SFA0amFGcjlscEo2dk55RE9TMnZqWHhodmJNcnZ1THFYeTRlUDN3d0hBT3NDaGJ4bldQbmh5WFAtb2t6NDBMbk14clJfTi1WSjVfdGVyVDB4STFrTUJTdFlORE9ENWI2UEp0anZDODN5ZTRkekJ3RC0wRGtBM1A?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "5ca372855043",
+      "title": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties - de Stentor",
+      "published": "2026-12-10T19:00:32+00:00",
+      "summary": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties&nbsp;&nbsp;de Stentor",
+      "sources": [
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOF9LcUFnRzRuSEs2ZzE3dXZzdG1MejR5VnZwdHVKRWpTQzhRMldPRTVYZGlVb2ZHb2JJbnU3OXVkMVF5NEJOcml5blpwVFZScjZBbk5JbXBGT1VlYmV5dzNfSGpfY3llS25fR3B5RFloRXpQSldEaHJLNnVPcVpkaW10cDhyX0FIMmhyeFlMMXNuSDFRaDU1UWRIN0FUNUNCWkx5OWZtOC1vNnZaS19TZUpobTJnNWRfZk9vTGIzWUEwem1HLURWWkJOSGVmdTdFLUgxaGJFUmI?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "e88fbaf5b962",
+      "title": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties - Brabants Dagblad",
+      "published": "2026-12-10T19:00:32+00:00",
+      "summary": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties&nbsp;&nbsp;Brabants Dagblad",
+      "sources": [
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUpRaGdhM2t3T3BDWGNLcUZTT0FwMFZHa3NSeU9tS3lHRE5xaExDSFlWR3ZuMkV1LURmVENwbHZwektKTFVjbHRaMVljV1pqajdkbmM0MW9ERExEV0RweTBrU01ZLUlOMnM4X1l5RU5QLWRzWmtWRjdxX0tNaktLV0tROGE0WmNUTlN1X3U3UkVhc3UzRDl1cDV0Rmh3aDhBUlBQWHBocEcyeU5LZGJuTTl3R01paHk4R3hnLVBpOFQ4cWFlRl95YnBDQjR0a1U?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "58324b80c7f5",
+      "title": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties - BN DeStem",
+      "published": "2026-12-10T19:00:32+00:00",
+      "summary": "Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties&nbsp;&nbsp;BN DeStem",
+      "sources": [
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0ZmeXAxRU9YUWtvYkxKTk1WRllEU0xqeXFpQWRGWXdySGhjSDVzcFFtM3BxWEM4YU5BaEZBejdKSTlwbFRNOUJjVXdTWE44YjFwdVpXLUhkblI1eFdaSFAxVEVqc29yWUJnMERqRkp3bEJ5ODViVzJJbnZUUFE4MDRaSlA3SUVYX1ZnSndVMjZXdG1lVWZ3UDVLdnNYTHFjbU9aeXJHSnU0TDVKd1NmTUJ1REJpS1Z0amhGdDlmZ1cxU2FiaU00b00tRW4zWTVobXVSbTR6QQ?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "00b3c4cb3e94",
+      "title": "Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome - AD.nl",
+      "published": "2026-12-10T19:00:00+00:00",
+      "summary": "Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaUZ1QVJKYkptZ0ZULWhLT1NOelpzU3hfdi01LWhrZURWT0JWUXk3LVhZNWhlZERGRC05VGYtTWdHOFBBVTVVanIyUm9RMkZGQURFbGppTTk4NUd6Y2F4VnNoWERCRFdfV3ozV3YyclM5c1V6NGhZT0NoWTR6NTh1eEQxb1paajlyN2RfSGdLY0FqQVZzRGtiYWVEVlNZeEZRejEwQnZLVVhMVFRVVHZBNVNvdXBxaTJkSXdMVnpKeE5OaWF1RGdOcFo3Z3VPRkktMGhfR05RVHNHVk9J?oc=5"
+        }
+      ],
+      "query": "tumor"
+    },
+    {
+      "id": "6c66c648ebda",
+      "title": "Viroloog Steven Van Gucht: ‘Er liggen meer patiënten met griep en RSV in het ziekenhuis dan met covid’ - Knack",
+      "published": "2026-12-10T14:24:17+00:00",
+      "summary": "Viroloog Steven Van Gucht: ‘Er liggen meer patiënten met griep en RSV in het ziekenhuis dan met covid’&nbsp;&nbsp;Knack",
+      "sources": [
+        {
+          "name": "Knack",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbGZSX0JnYlMwNzFjWVBOcC1fSlpVMEh0ZV9BcmJRY0FGM204Q081cmMwR1J3bDNuZlZrZXZGdXJVZXBoazZ2WjN5MnF3ekRHOVRtbjhHaEVvelMzMmxyRV83Nmo0TmpaNll0eGFVVkxkWkd1d0xxdjVQcVU2OUxMNnJydzljM1ZBMFlOVGF0MnhRSVloUU9URFJ0RGZ5dzQya0ZRRTlwa1pEejZKMjZLM0RZRm5TWTlDSkRFX0ViSGhRSkFMQlRRM283amlHTTV6WTRudFZVTkUzUjFqcW02dTVGTWtHWENMN1F3UmlDNC1KeTVNTTdLR204VURTd1o4Q1hFcA?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "7fe384bf91e2",
+      "title": "Koning Haakon met dochter bij uitreiking Nobelprijs in Oslo - Blauw Bloed",
+      "published": "2026-12-10T12:40:04+00:00",
+      "summary": "Koning Haakon met dochter bij uitreiking Nobelprijs in Oslo&nbsp;&nbsp;Blauw Bloed",
+      "sources": [
+        {
+          "name": "Blauw Bloed",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kanppNkh3eVB3UEh1ZVNzLUlTQ0ZKZ0dETlJZd3RFWE1vTE51QUkzdzZGNU14cWE2Vlk4NGVrV1NGczl6dFZ6dnc1YlZpaEk3cWpNSXkwVHl2bnBqYU9aT1JJRHJZUVRnTmFBNA?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "05e6fc3a1b02",
+      "title": "Rijeka blessures & schorsingen: wie ontbreekt en terugkeer | All Football - 懂球帝",
+      "published": "2026-12-10T03:55:24+00:00",
+      "summary": "Rijeka blessures & schorsingen: wie ontbreekt en terugkeer | All Football&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wR1pRSHpHZkZOVVdlWVJEdTF0YXZKaEpHUnR2ZF95UWZTcHQtZ2ZNdzBxWTNWREYzNk1NUXNJSHY3enFmX3RtZ2ZqQVAxWlRtOG9lWXhaSQ?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "cb8782fd1258",
+      "title": "Zieke koningin Sonja (89) maakt agenda leeg - Plusonline.nl",
+      "published": "2026-12-09T19:50:38+00:00",
+      "summary": "Zieke koningin Sonja (89) maakt agenda leeg&nbsp;&nbsp;Plusonline.nl",
+      "sources": [
+        {
+          "name": "Plusonline.nl",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1JoYXZDWjlTQldlYkFnblVoMDJ5MXVqUEM2WlEzTUlhdGJkSloxdG1lY1dFYmZNbHZ3U0VwSTRXY0xySld1QlRZb1FHMzFUOFhCUnAzX2J6QnFOa1VXN3ROV1dISl9MQW9leURNdUlETXhBYXJqZnJOWEFlWjgtbVgySlpOMDQ?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "bcdddf7f24e4",
+      "title": "Golf van luchtweginfecties in Nederland: veel mensen met griep of corona bij de huisarts - Nivel | Kennis voor betere zorg",
+      "published": "2026-12-09T16:20:04+00:00",
+      "summary": "Golf van luchtweginfecties in Nederland: veel mensen met griep of corona bij de huisarts&nbsp;&nbsp;Nivel | Kennis voor betere zorg",
+      "sources": [
+        {
+          "name": "Nivel | Kennis voor betere zorg",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQl8wLWRId2dqa3Y1UDI0WjM2b3Zac0xFTXpmZkNGazJwT2tWNEstMXlBMTVHeFNDcFlzZlFRVmdvX3lkWEhTamtfVnBNYnVpZGZaVHNPaGJ0VlJBUTRCbzE1cFhLUjFiZkZ2U0dWYUxXWms4em1VX0dybXVoNUM5dVgzcl8zdm1EcnZIcDgtcGJ1NWJMQkY2TWJOLWZnYzhZdUJYank1ZzNDcFNSS1RiNTBB?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "2a7367f0d2d8",
+      "title": "Razendsnelle Spreekbeurt: Verkoudheid - L1",
+      "published": "2026-12-09T13:58:55+00:00",
+      "summary": "Razendsnelle Spreekbeurt: Verkoudheid&nbsp;&nbsp;L1",
+      "sources": [
+        {
+          "name": "L1",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRHBSSzc2MXRxb2Y5RUVnN2h4Y09PZS1WNThGR3RSdFduNlVnTUFDX1hjc1JYYkxJR2Y4SS1GX1ZuZU1xTUZqZndHS2xjeDdQaEVYM2J1b1RPWTZVdGw2d0RPcFZOOG9DYWtIYnF4S0x3a0NlNUJQb2RB?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "d3356da64a0c",
+      "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken - Rijksinstituut voor Volksgezondheid en Milieu | RIVM",
+      "published": "2026-12-09T13:31:28+00:00",
+      "summary": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken&nbsp;&nbsp;Rijksinstituut voor Volksgezondheid en Milieu | RIVM",
+      "sources": [
+        {
+          "name": "Rijksinstituut voor Volksgezondheid en Milieu | RIVM",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmpnbnJudjhUa2lWcHY3WG1IR2ZPVjhhd3MySUJUODY4aERhTHlkVTl3TnFQWVF3cDg0QmloNE14NjRqemJVRDA1TzhMdEZXQjFlcVF3YURIVXRRM1N2aGJBdUh4UEI3R1cyVmdyQ1kwVVVnYWticGcydTVnNkZaNzU0QnBOdjBNTjNjc0tlU3FwVjgyQnZILUQybm1NUWl6d0FhUU9pTWkxZw?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "b02f241b66e4",
+      "title": "Wiet gebruiken tijdens verkoudheid en griep – verstandig of juist niet? - CNNBS.nl",
+      "published": "2026-12-09T11:36:00+00:00",
+      "summary": "Wiet gebruiken tijdens verkoudheid en griep – verstandig of juist niet?&nbsp;&nbsp;CNNBS.nl",
+      "sources": [
+        {
+          "name": "CNNBS.nl",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTBiZ0gwUFJ3WElQMklELTJQRmpWUnFaT2lYWlM5SDBxMVJndWtadl9kQmVXV3VpQnFmNF9scFcxeDgtYmtDWDZ1aGt5cmJSOF9XSV9sVGRtWGlLTWcxS040c1V0VWU1VGRYSVUtUmRGTldza2xUd1pxU1hHc0hkM2hGSEhRd3ZHTjhjRmx2VkNtUkZT?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "3568626c2f5d",
+      "title": "Snotneuzen op kantoor zorgen voor ergernis: wanneer blijf je thuis? - DVHN",
+      "published": "2026-12-09T11:24:59+00:00",
+      "summary": "Snotneuzen op kantoor zorgen voor ergernis: wanneer blijf je thuis?&nbsp;&nbsp;DVHN",
+      "sources": [
+        {
+          "name": "DVHN",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY25YbVQ5Sk5QM2dXVXkyREJyRnRwZkgwU1E0YVRnV1BPNGZRdGZjWkxKVjNLZXFwRlRNWTBYYWY0aDJDdzlabzFmbkxKakZLQzduY3BhcFU4V3JBY0V2Q1ZiWUdNZU1Gc2Vub0hqU09jX2ZDMzJrYkYxS1hwbUFyeE1FNkN4NzlOOHNobTYwUzlrNTdfNklPWVF3dHVCWE1OMlJiVXBTdFhfQ2ZPRXFJ?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
+    },
+    {
+      "id": "8451b4c80a79",
+      "title": "Mauro Keppens (18) vindt onderdak bij NSN Devo Team: “Mooie beloning na een vrij tegenvallend seizoen” - Nieuwsblad",
+      "published": "2026-12-09T10:03:00+00:00",
+      "summary": "Mauro Keppens (18) vindt onderdak bij NSN Devo Team: “Mooie beloning na een vrij tegenvallend seizoen”&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTdBaHZjZE05d1Jkd1R4OVZvR3hvbzlWYXJ4UWNWRV9qODgyOWVXWlFwMlBXTDRxQ2tlamIyc21GN3k2ampnOW9BdHN6RHVWMmNWUVhtMy0zWDF3SUV6SWU3TklScnpmWW5CZkE1ZDRIbFVRbzVrQ0tuTjMzQS1ocjJES1psUUJSSUgyeVdYRGloaWM1Z0J5WmMyTDROZmVlZ04yY0NHRk9QTUdzdm13eUV2aTlEN1A5NlVuR0FsMmlla2hldTlDb0ZyQlJ6T3NPY1cxV2tUN2VmeGlaTWpyYWVBYkhJSm1KU09n?oc=5"
+        }
+      ],
+      "query": "verkoudheid"
     }
   ]
 }

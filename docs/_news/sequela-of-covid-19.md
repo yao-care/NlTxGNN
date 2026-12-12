@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over long covid (sequela of covid-19)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over long covid (sequela of covid-19). 9 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over long covid (sequela of covid-19). 10 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>10 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (9)
+## Gerelateerd nieuws (10)
 
 ### [Novo Nordisk gaat semaglutide testen voor de behandeling van long covid - MarketScreener Nederland](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2ZiWnNWM1pvMUpNeENIUjNZM0ZzbE9mRUZyVXpDd3d2VHN2QTRaYkpnNWxWU1c5elhKOVl3YjJvUHFGYTlMSVE4a3pnUXlKanVSeHh1NDBkaXVKWjIxRkFTeG5NYzdXRk9QSU04VmRnNmxLYV9yS0pXR1FMMGVOemFJZEczUVoyZFBSMjhjSU05eU5sdU1CMTJxWk8ydUhOVmlFU1dzOV8tOVFiSElCNXBaNzRFODhXd3JWczdKdEdTdVozdktabHVn?oc=5)
 
@@ -86,6 +86,14 @@ Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi1gFBVV
 2026-12-10
 
 Bron: [IEX.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNU1ZQ1BvZFg4QUJxdVBQQ3ItZXZaOVZDZWhkUFVONHNVVTJLdUY5VGpxQkhuMWF4V1RzOGxHaEdQSFlXSVdJYXBZSjdGZjFabmVDejVIVzZQZXliYnNxdGpUMEpjdzBpczBCOHY2UGFRTHcxbURidVdZOXNzWEp6OUF4ckhiaE9XbF80Z1YtUXlNam4tblJNNHVpX2RQRjNUeVlaSERqZF9fVzlY?oc=5)
+
+---
+
+### [Expertisecentra postcovid nog 3 jaar open door voorstel PRO en CU - ZeelandNet, startpagina van Zeeland](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkxlLW5UV0R0UkUyNGtDekgzQUlld1A2X2lnYlE3bHlEZVYwakpRQVhia0FGY3BlREZCTF8zaUptbUQwZjhuWi1GaWpGMHRNcEEtSUgyMkl1R2JVcnFoWWlJaGxPSDhSRXpWRGJtdDlBa0lKa2liVHprcmRCUWRRR1B2WVNIc252OEJuQWIwcHU1T1NkYmUtMTlYeGlPSEU?oc=5)
+
+2026-12-10
+
+Bron: [ZeelandNet, startpagina van Zeeland](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkxlLW5UV0R0UkUyNGtDekgzQUlld1A2X2lnYlE3bHlEZVYwakpRQVhia0FGY3BlREZCTF8zaUptbUQwZjhuWi1GaWpGMHRNcEEtSUgyMkl1R2JVcnFoWWlJaGxPSDhSRXpWRGJtdDlBa0lKa2liVHprcmRCUWRRR1B2WVNIc252OEJuQWIwcHU1T1NkYmUtMTlYeGlPSEU?oc=5)
 
 ---
 

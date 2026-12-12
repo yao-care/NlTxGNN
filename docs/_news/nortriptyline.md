@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nortriptyline. 2 voorspelde indicaties."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nieuws over Nortriptyline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Nortriptyline?">
-<strong>Nortriptyline</strong> heeft momenteel <strong>42 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Nortriptyline</strong> heeft momenteel <strong>43 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nortriptyline met h
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (42)
+## Gerelateerd nieuws (43)
 
 ### [Lisa Loeb: 'Ik heb enorme angst om afgewezen te worden'](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbkcyY2V0MHEtSk90cEQxNWxKQWNoRGFrLWJ3R0lyYlEtZEVKaEFRZFpWOFlmWEhXbzdsSG1vVTVkTERoQXlmWnJxRkVxQQ?oc=5)
 
@@ -197,6 +197,16 @@ Luister de volledige aflevering in de BNR-app of je favoriete podcastapp!](https
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUnE1M1A1NDFQY2pRQ0pOMnRRYnQ0OVU5REhtUEttSGRTY3pOSXdaRU5HZVdwNmN5U3ZTZFFGalNPOEFFNEdmZHhIRGlBUFJVNmt4MnRYdXRKYmFSczZjLVVZOVRnR0x4Z2FyZUIzOXE5dWd2VExJYllXcVRlVjNYVmlYME5WZzlpXzE2U2piZXhpckpkN0t5aTdmek9yNG8tTnpBeUJBd25rUmJrNUFpR1JTT3ZxaUgyRTd2VzR0Um5scG1WMXdRanMtRzBDdGlPXzRUMGtpbV9UdFJ5OGN3?oc=5)
+
+---
+
+### [De angst voor nierstenen leidt ertoe dat mensen zichzelf behandelen door calcium over te slaan: Pas op, want het kan leiden tot verzwakte botten en nog steeds geen bescherming voor je nieren.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">angst</span> <span class="news-indication-tag">nierstenen</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
 
 ---
 

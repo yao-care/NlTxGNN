@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Doxorubicin?">
-<strong>Doxorubicin</strong> heeft momenteel <strong>42 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Doxorubicin</strong> heeft momenteel <strong>43 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Doxorubicin met het
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (42)
+## Gerelateerd nieuws (43)
 
 ### [Belgen leiden investering van 84 miljoen euro in medicijn tegen leukemie - De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
 
@@ -209,6 +209,16 @@ Bron: [DeMooiSonenBreugelKrant](https://news.google.com/rss/articles/CBMiqAFBVV9
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [HLN](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0pnQkxQTU1kNzVpZzBSYnhhc1dodUN4cHU2Z2NaLU1ZTzBWRkdHYUhwMUQxV0JkVi1NM0g3djZBY0YzN2JyOVJZWFoxaGJfRVJkSTBBb3puVGgxbUczc1Y4SzBIdi13c2ZsR1pQMGFleTNzSnFpZTNNYW9xUjczN0xETFBKUEpHRGlTZ1czTnJoZnItZUlBNHNrVUtFcVVVcW9TVTByVm4zaHp6YnNTcVVfaDJrMXVWRTYtQkk2REJYQTFrVmY0R2VpN3ZvQTRzNmZ4ZzZpVQ?oc=5)
+
+---
+
+### [Geriaters willen vroeger mee beslissen, ook op oncologie, cardiologie en nefrologie](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0owYUxsZTIycXB6TlhsTmhwSmxXSkhtX1hLamRCSkxNY19SUnlZUmZPYUFBcUJ1dmJfY1pYTV9ITFY2VXpnN0E3bV9FelhvdkxaU2U3c0hDblIxYkJDUVBMaGdNYnNoZ0k1TmxyamNNOU5HaDVLellUNnRwYUNodjNkOEk4RExFNDNmQWZUVl9Tb3BtSGc3aHZWMGFxbTc0a3hQR3BTYzh2UG9IWGpiVEZlQ1l5Z2c4Q2JXNGc3eTdEYzF3Y2d0WWJLY19QNVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Medi-Sfeer](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0owYUxsZTIycXB6TlhsTmhwSmxXSkhtX1hLamRCSkxNY19SUnlZUmZPYUFBcUJ1dmJfY1pYTV9ITFY2VXpnN0E3bV9FelhvdkxaU2U3c0hDblIxYkJDUVBMaGdNYnNoZ0k1TmxyamNNOU5HaDVLellUNnRwYUNodjNkOEk4RExFNDNmQWZUVl9Tb3BtSGc3aHZWMGFxbTc0a3hQR3BTYzh2UG9IWGpiVEZlQ1l5Z2c4Q2JXNGc3eTdEYzF3Y2d0WWJLY19QNVE?oc=5)
 
 ---
 

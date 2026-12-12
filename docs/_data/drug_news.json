@@ -15,12 +15,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Nieuws over Acyclovir",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/alprazolam/": [
@@ -111,12 +111,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/bicalutamide/": [
@@ -181,12 +181,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -275,17 +275,17 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/neuroblastoma/",
@@ -338,12 +338,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -425,7 +425,7 @@
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -435,7 +435,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ethambutol/": [
@@ -466,24 +466,24 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/chickenpox/",
@@ -531,12 +531,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -548,12 +548,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 38
+      "count": 39
     }
   ],
   "/drugs/fluorouracil/": [
@@ -656,24 +656,24 @@
     {
       "url": "/news/lactulose/",
       "title": "Nieuws over Lactulose",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Nieuws over nierstenen (nephrolithiasis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/lamotrigine/": [
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -721,12 +721,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 38
+      "count": 39
     }
   ],
   "/drugs/lubiprostone/": [
@@ -880,12 +880,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nieuws over Nortriptyline",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -909,12 +909,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/oxazepam/": [
@@ -974,12 +974,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 38
+      "count": 39
     }
   ],
   "/drugs/primidone/": [
@@ -1190,12 +1190,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/myeloid-leukemia/",

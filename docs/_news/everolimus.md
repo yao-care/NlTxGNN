@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Everolimus. 8 voorspelde indicaties."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Nieuws over Everolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Everolimus?">
-<strong>Everolimus</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Everolimus</strong> heeft momenteel <strong>27 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Everolimus met het 
 <p><a href="{{ '/drugs/everolimus/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (26)
+## Gerelateerd nieuws (27)
 
 ### [Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5)
 
@@ -99,6 +99,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdk
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
 
 Bron: [DeMooiSonenBreugelKrant](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnlRaFA4RUNLMWE0VmI0MlRQU29EVm56aHBteW9XNkJhV0U5aUo2MUpNSlRiX3ZTejdtaEtVSjZQTDFfb3V6X1hNVzBGMTduemt4NWZHclFhNGgxa0tiSTJiY3VKc3RSMWxzZUVGS3ZUZ0pWb0c0YlVEWEl5c2c3NHFsejlLTmpVM3owcHFtYzNaSXFlemhZbDdHNFJ6bmphSk9zOU1Qejc?oc=5)
+
+---
+
+### [Geriaters willen vroeger mee beslissen, ook op oncologie, cardiologie en nefrologie](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0owYUxsZTIycXB6TlhsTmhwSmxXSkhtX1hLamRCSkxNY19SUnlZUmZPYUFBcUJ1dmJfY1pYTV9ITFY2VXpnN0E3bV9FelhvdkxaU2U3c0hDblIxYkJDUVBMaGdNYnNoZ0k1TmxyamNNOU5HaDVLellUNnRwYUNodjNkOEk4RExFNDNmQWZUVl9Tb3BtSGc3aHZWMGFxbTc0a3hQR3BTYzh2UG9IWGpiVEZlQ1l5Z2c4Q2JXNGc3eTdEYzF3Y2d0WWJLY19QNVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Medi-Sfeer](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0owYUxsZTIycXB6TlhsTmhwSmxXSkhtX1hLamRCSkxNY19SUnlZUmZPYUFBcUJ1dmJfY1pYTV9ITFY2VXpnN0E3bV9FelhvdkxaU2U3c0hDblIxYkJDUVBMaGdNYnNoZ0k1TmxyamNNOU5HaDVLellUNnRwYUNodjNkOEk4RExFNDNmQWZUVl9Tb3BtSGc3aHZWMGFxbTc0a3hQR3BTYzh2UG9IWGpiVEZlQ1l5Z2c4Q2JXNGc3eTdEYzF3Y2d0WWJLY19QNVE?oc=5)
 
 ---
 

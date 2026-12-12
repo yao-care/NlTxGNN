@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over longkanker (small cell lung carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 7 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 8 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/small-cell-lung-carcinoma/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over longkanker (small cell lung carcinoma)?">
-<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “longkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
 
 ### [Aanhoudende droge hoest, gevolgd door een medisch onderzoek waarbij gelijktijdig twee soorten longkanker werden vastgesteld.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTThsb2hvUmFYWHFxbXpfRnMyRDJDV3VHLVpCTHFwVDBkaUJuMVBwc3M0RDlBRUMwUHJMcUVlMHJRdEFVRU14NXFzdHBMVXBfVGEwel9XbHhrTkVwQl83bmM4bE9zaEN6V2tnX3BGSzEtVDdjVUExYUQ4VG9HQVczQzdMeEQtbm1seXRuWTg4S1JoMzJSTm5n?oc=5)
 
@@ -47,6 +47,14 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTThsb2hv
 2026-12-11
 
 Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndvSXBFUFA5R2tibmk3VUV4bEdyTzNHVE1aTXY5UjJQRlU5aW55N2dVYlZzMTVnaUxsaVFIdlBxWkRydWtOb0RtZHE2OFlQYUtoWkpIbmFDbGs3aFlZNXFrNTk0OUVSVHRrWWxqN2o2N2pSb2RxUFVydUVyVzdPQkJJSjFuT0EybWVUbmh5UVBxQnFiWEJ4N3BnMkVfa09IeUstYWFZa2Q?oc=5)
+
+---
+
+### [Nieuwe behandeling houdt specifieke vorm van longkanker langer onder controle - De Specialist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0xYZF84RFZCbUpPZ3dJUU1RWjI5azkwa1F3b2RhVnAtY0tIN3dHQ0tQTDUzVzYzOEw4UXBwV1U1NW12eWlMUThKWXNIM2RnWU9yeWNHQUpQZmxiY2VqZUJzY3dFcXpTS1QtVUZQdnYydUpzR090azNUdHlXS2hrQk02QWVQbVdYMDFYLWxLWXJELUxubC0yNEZhc2dIb3ZkX3VBWVAzSjJfalZBMzdYenVKWE9NZk5SbUZibg?oc=5)
+
+2026-12-10
+
+Bron: [De Specialist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0xYZF84RFZCbUpPZ3dJUU1RWjI5azkwa1F3b2RhVnAtY0tIN3dHQ0tQTDUzVzYzOEw4UXBwV1U1NW12eWlMUThKWXNIM2RnWU9yeWNHQUpQZmxiY2VqZUJzY3dFcXpTS1QtVUZQdnYydUpzR090azNUdHlXS2hrQk02QWVQbVdYMDFYLWxLWXJELUxubC0yNEZhc2dIb3ZkX3VBWVAzSjJfalZBMzdYenVKWE9NZk5SbUZibg?oc=5)
 
 ---
 

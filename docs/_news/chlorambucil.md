@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Chlorambucil?">
-<strong>Chlorambucil</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Chlorambucil</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Chlorambucil met he
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
 
 ### [Aanhoudende droge hoest, gevolgd door een medisch onderzoek waarbij gelijktijdig twee soorten longkanker werden vastgesteld.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTThsb2hvUmFYWHFxbXpfRnMyRDJDV3VHLVpCTHFwVDBkaUJuMVBwc3M0RDlBRUMwUHJMcUVlMHJRdEFVRU14NXFzdHBMVXBfVGEwel9XbHhrTkVwQl83bmM4bE9zaEN6V2tnX3BGSzEtVDdjVUExYUQ4VG9HQVczQzdMeEQtbm1seXRuWTg4S1JoMzJSTm5n?oc=5)
 
@@ -56,6 +56,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTThsb2hv
 <span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
 
 Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndvSXBFUFA5R2tibmk3VUV4bEdyTzNHVE1aTXY5UjJQRlU5aW55N2dVYlZzMTVnaUxsaVFIdlBxWkRydWtOb0RtZHE2OFlQYUtoWkpIbmFDbGs3aFlZNXFrNTk0OUVSVHRrWWxqN2o2N2pSb2RxUFVydUVyVzdPQkJJSjFuT0EybWVUbmh5UVBxQnFiWEJ4N3BnMkVfa09IeUstYWFZa2Q?oc=5)
+
+---
+
+### [Nieuwe behandeling houdt specifieke vorm van longkanker langer onder controle - De Specialist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0xYZF84RFZCbUpPZ3dJUU1RWjI5azkwa1F3b2RhVnAtY0tIN3dHQ0tQTDUzVzYzOEw4UXBwV1U1NW12eWlMUThKWXNIM2RnWU9yeWNHQUpQZmxiY2VqZUJzY3dFcXpTS1QtVUZQdnYydUpzR090azNUdHlXS2hrQk02QWVQbVdYMDFYLWxLWXJELUxubC0yNEZhc2dIb3ZkX3VBWVAzSjJfalZBMzdYenVKWE9NZk5SbUZibg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [De Specialist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0xYZF84RFZCbUpPZ3dJUU1RWjI5azkwa1F3b2RhVnAtY0tIN3dHQ0tQTDUzVzYzOEw4UXBwV1U1NW12eWlMUThKWXNIM2RnWU9yeWNHQUpQZmxiY2VqZUJzY3dFcXpTS1QtVUZQdnYydUpzR090azNUdHlXS2hrQk02QWVQbVdYMDFYLWxLWXJELUxubC0yNEZhc2dIb3ZkX3VBWVAzSjJfalZBMzdYenVKWE9NZk5SbUZibg?oc=5)
 
 ---
 

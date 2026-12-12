@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over angst (anxiety disorder)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over angst (anxiety disorder). 38 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over angst (anxiety disorder). 39 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nieuws over angst (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over angst (anxiety disorder)?">
-<strong>angst (anxiety disorder)</strong> heeft momenteel <strong>38 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<strong>angst (anxiety disorder)</strong> heeft momenteel <strong>39 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “angst” en toont afzo
 </ul>
 </div>
 
-## Gerelateerd nieuws (38)
+## Gerelateerd nieuws (39)
 
 ### [Lisa Loeb: 'Ik heb enorme angst om afgewezen te worden'](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbkcyY2V0MHEtSk90cEQxNWxKQWNoRGFrLWJ3R0lyYlEtZEVKaEFRZFpWOFlmWEhXbzdsSG1vVTVkTERoQXlmWnJxRkVxQQ?oc=5)
 
@@ -173,6 +173,14 @@ Luister de volledige aflevering in de BNR-app of je favoriete podcastapp!](https
 2026-12-09
 
 Bron: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUnE1M1A1NDFQY2pRQ0pOMnRRYnQ0OVU5REhtUEttSGRTY3pOSXdaRU5HZVdwNmN5U3ZTZFFGalNPOEFFNEdmZHhIRGlBUFJVNmt4MnRYdXRKYmFSczZjLVVZOVRnR0x4Z2FyZUIzOXE5dWd2VExJYllXcVRlVjNYVmlYME5WZzlpXzE2U2piZXhpckpkN0t5aTdmek9yNG8tTnpBeUJBd25rUmJrNUFpR1JTT3ZxaUgyRTd2VzR0Um5scG1WMXdRanMtRzBDdGlPXzRUMGtpbV9UdFJ5OGN3?oc=5)
+
+---
+
+### [De angst voor nierstenen leidt ertoe dat mensen zichzelf behandelen door calcium over te slaan: Pas op, want het kan leiden tot verzwakte botten en nog steeds geen bescherming voor je nieren.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
+
+2026-12-08
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
 
 ---
 

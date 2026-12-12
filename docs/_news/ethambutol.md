@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ethambutol. 5 voorspelde indicaties."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Nieuws over Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ethambutol?">
-<strong>Ethambutol</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Ethambutol</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ethambutol met het 
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (4)
+
+### [De provincie Lam Dong neemt met spoed maatregelen om meningokokkenziekte te voorkomen en te bestrijden.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbl9SSWl6UzRIVW1LX1FHNVk5eE92eC1nVUFTUk8zQVpESzZQMDU4dzVEUFZTWVZpbFQ4N2Ytck9yR2s1blU1SUR4UXFPZmpoOTRvVldSZ25YVHFoMTIzLWN0cl9NZjJxRG53UHZvLXFsN3BEZU5nWFlyVGdtckR6eF9FN3Z0YVVELXR5WVdDSEpGQ1c5RGFkQW40Yw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningokokkenziekte</span>
+
+<span class="news-basis">Verband: “meningokokkenziekte” → voorspelde indicatie “meningococcal infection” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbl9SSWl6UzRIVW1LX1FHNVk5eE92eC1nVUFTUk8zQVpESzZQMDU4dzVEUFZTWVZpbFQ4N2Ytck9yR2s1blU1SUR4UXFPZmpoOTRvVldSZ25YVHFoMTIzLWN0cl9NZjJxRG53UHZvLXFsN3BEZU5nWFlyVGdtckR6eF9FN3Z0YVVELXR5WVdDSEpGQ1c5RGFkQW40Yw?oc=5)
+
+---
+
+### [De provincie Lam Dong heeft de uitbraak van meningokokkenziekte volledig onder controle.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9RQXQzeW1kNnBZeTRmbXNnWmNJSDBDZ0drMjlRUEhaZEpobWdrcFJrUWg1d1N6N1RKNFBzY3cxR2JNY2ZfMGU0NHJfRmFaV2tKY05RaU5haEtpTVhLQUxMdmlDM1lISGZhcWJpNTVGeHRkZUtNaHJLWWttd0hNZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningokokkenziekte</span>
+
+<span class="news-basis">Verband: “meningokokkenziekte” → voorspelde indicatie “meningococcal infection” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9RQXQzeW1kNnBZeTRmbXNnWmNJSDBDZ0drMjlRUEhaZEpobWdrcFJrUWg1d1N6N1RKNFBzY3cxR2JNY2ZfMGU0NHJfRmFaV2tKY05RaU5haEtpTVhLQUxMdmlDM1lISGZhcWJpNTVGeHRkZUtNaHJLWWttd0hNZw?oc=5)
+
+---
 
 ### [Voorkom proactief de verspreiding van meningokokkenziekte in de gemeenschap.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnVseG9ieE9xdm51T3Zla1ZlSXRONWNpY2lpSi05Q2VlWFd3ZHI1eTJuOGtqUTBSZ2I4a0lvYURnd1Q3MFBMRlFrcXVISENHd05Hc0lEam05NDZJVFUxS0VJS2dBS1EwTGpwdE05ZzhmMklhdVE0QVFfMzlVdmFCbzZLWEJaRmFQOWNPLTBHSzRfSlQx?oc=5)
 

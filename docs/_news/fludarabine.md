@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fludarabine. 10 voorspelde indicaties."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Nieuws over Fludarabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fludarabine?">
-<strong>Fludarabine</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fludarabine</strong> heeft momenteel <strong>27 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (26)
+## Gerelateerd nieuws (27)
+
+### [FDA keurt teclistamab goed voor recidiverend of refractair multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1NDb2Y4cGNpREZwVDZhZzV1UGlPaC1QTXd4TXhVNW04SzR1OTN0UTFfOXF1Z2JvZU14S2dXSURrWnZDSFh4NVl5dFZwblBHTEl5cE85Z1NoRmc0WDRUdnNyR1FuZWdqWHJpZ28wMWVxUjhqZjUtR01yeEp1aDVIcEx2MFhLWHlUbkZfcUJ0Q3JhN3FzUmR1U1gtRzdsbzM3SG5IMlFELTJwZzZVSnFCdFFPWUFSWW9XUDZ1Y2ZGbHRreXYxZHIzMnlnREg2a0E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">multipel myeloom</span>
+
+<span class="news-basis">Verband: “multipel myeloom” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1NDb2Y4cGNpREZwVDZhZzV1UGlPaC1QTXd4TXhVNW04SzR1OTN0UTFfOXF1Z2JvZU14S2dXSURrWnZDSFh4NVl5dFZwblBHTEl5cE85Z1NoRmc0WDRUdnNyR1FuZWdqWHJpZ28wMWVxUjhqZjUtR01yeEp1aDVIcEx2MFhLWHlUbkZfcUJ0Q3JhN3FzUmR1U1gtRzdsbzM3SG5IMlFELTJwZzZVSnFCdFFPWUFSWW9XUDZ1Y2ZGbHRreXYxZHIzMnlnREg2a0E?oc=5)
+
+---
 
 ### [Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5)
 

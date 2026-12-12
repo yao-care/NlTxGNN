@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over bloedkanker (myeloid leukemia)"
+title: "Nieuws over leukemie (myeloid leukemia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over bloedkanker (myeloid leukemia). 13 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over leukemie (myeloid leukemia). 16 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
-# Nieuws over bloedkanker (myeloid leukemia)
+# Nieuws over leukemie (myeloid leukemia)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over bloedkanker (myeloid leukemia)?">
-<strong>bloedkanker (myeloid leukemia)</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over leukemie (myeloid leukemia)?">
+<strong>leukemie (myeloid leukemia)</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “bloedkanker” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “leukemie” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -33,13 +33,37 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “bloedkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (16)
+
+### [Belgen leiden investering van 84 miljoen euro in medicijn tegen leukemie - De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
+
+2026-12-11
+
+Bron: [De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
+
+---
+
+### [Quizartinib geassocieerd met verbeterde overleving dan midostaurin bij acute myeloïde leukemie](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTm9WSEdJcWJpTEpDSGc4bHVlNF9PdFBTd2VEREFmOG9aWEhRWWJrZ2cwM1k3bkFxbUJ4VGJwRmxCa0pGWThheVBBUEtnclFNYlNQME95LVpfVTFrS0FCLXo0REd0NEVaSUR4ZmpjU1dRLUFoc1h1RXRQQXZUVXRXbThrNm5TaThPSlF3Z0lQOEdVTkpIRW9LTG1uMHZpdm5EY3FQRWxfblpBdDJwT1lMWTl6MTRHdw?oc=5)
+
+2026-12-10
+
+Bron: [NTVH](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTm9WSEdJcWJpTEpDSGc4bHVlNF9PdFBTd2VEREFmOG9aWEhRWWJrZ2cwM1k3bkFxbUJ4VGJwRmxCa0pGWThheVBBUEtnclFNYlNQME95LVpfVTFrS0FCLXo0REd0NEVaSUR4ZmpjU1dRLUFoc1h1RXRQQXZUVXRXbThrNm5TaThPSlF3Z0lQOEdVTkpIRW9LTG1uMHZpdm5EY3FQRWxfblpBdDJwT1lMWTl6MTRHdw?oc=5)
+
+---
 
 ### [Bristol Myers Squibb zou volgens de Financial Times dicht bij een deal van 2 miljard dollar voor biotechnologiebedrijf Halia Therapeutics staan, dat geneesmiddelen tegen bloedkanker ontwikkelt - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmhRODA5VG1HVTdxSEpwb0p3UFlrVFZBT3N4eTd4QnhKdkFUX1h4NzNEa01PaHFFQkpXYklWYWh0Y2VVbWxHUnRpaG5fLU1EX1NiaGlYNlNybTBSY203eW9tcmF3ak9wZkZmQ3V1LXk3OUNzbGdBcEZpeEt2dVF0dnl3bUlZcXNycjNzUWRRbHVwVlJqaVdVcWFVdTJrRHJ2RE9Zek93bGFPWVUzTkEwalpvd2Z5eUVqZ2VCcHpJd1lIWlJ0d1ZKdFFXNzI1NjI2dGU2LWRFTWZ6eS1NZmdlSmVQM3hlWW9ueXZNRVYzdWs?oc=5)
 
 2026-12-10
 
 Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmhRODA5VG1HVTdxSEpwb0p3UFlrVFZBT3N4eTd4QnhKdkFUX1h4NzNEa01PaHFFQkpXYklWYWh0Y2VVbWxHUnRpaG5fLU1EX1NiaGlYNlNybTBSY203eW9tcmF3ak9wZkZmQ3V1LXk3OUNzbGdBcEZpeEt2dVF0dnl3bUlZcXNycjNzUWRRbHVwVlJqaVdVcWFVdTJrRHJ2RE9Zek93bGFPWVUzTkEwalpvd2Z5eUVqZ2VCcHpJd1lIWlJ0d1ZKdFFXNzI1NjI2dGU2LWRFTWZ6eS1NZmdlSmVQM3hlWW9ueXZNRVYzdWs?oc=5)
+
+---
+
+### [De subtiele tekenen van leukemie worden gemakkelijk over het hoofd gezien.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0t5T3JNVWUtTklaVnVYYUc4OW1QZkJFcHU1cGFlYUY4aVhDaW5WM0lwS253bkEzUTJJZ3UtczJzcXBlNy1Bd1Z4T3BGTjNFbGlIOE1CNzR1UldiYzhCSENYSXJ4VEZqUUdVQUJBMWFTV2RDandYc3IwX080Ulo5MEVoTQ?oc=5)
+
+2026-12-09
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0t5T3JNVWUtTklaVnVYYUc4OW1QZkJFcHU1cGFlYUY4aVhDaW5WM0lwS253bkEzUTJJZ3UtczJzcXBlNy1Bd1Z4T3BGTjNFbGlIOE1CNzR1UldiYzhCSENYSXJ4VEZqUUdVQUJBMWFTV2RDandYc3IwX080Ulo5MEVoTQ?oc=5)
 
 ---
 

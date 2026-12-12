@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over meningokokkenziekte (meningococcal infection)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over meningokokkenziekte (meningococcal infection). 2 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over meningokokkenziekte (meningococcal infection). 4 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Nieuws over meningokokkenziekte (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over meningokokkenziekte (meningococcal infection)?">
-<strong>meningokokkenziekte (meningococcal infection)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>meningokokkenziekte (meningococcal infection)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “meningokokkenziekte”
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (4)
+
+### [De provincie Lam Dong neemt met spoed maatregelen om meningokokkenziekte te voorkomen en te bestrijden.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbl9SSWl6UzRIVW1LX1FHNVk5eE92eC1nVUFTUk8zQVpESzZQMDU4dzVEUFZTWVZpbFQ4N2Ytck9yR2s1blU1SUR4UXFPZmpoOTRvVldSZ25YVHFoMTIzLWN0cl9NZjJxRG53UHZvLXFsN3BEZU5nWFlyVGdtckR6eF9FN3Z0YVVELXR5WVdDSEpGQ1c5RGFkQW40Yw?oc=5)
+
+2026-12-11
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbl9SSWl6UzRIVW1LX1FHNVk5eE92eC1nVUFTUk8zQVpESzZQMDU4dzVEUFZTWVZpbFQ4N2Ytck9yR2s1blU1SUR4UXFPZmpoOTRvVldSZ25YVHFoMTIzLWN0cl9NZjJxRG53UHZvLXFsN3BEZU5nWFlyVGdtckR6eF9FN3Z0YVVELXR5WVdDSEpGQ1c5RGFkQW40Yw?oc=5)
+
+---
+
+### [De provincie Lam Dong heeft de uitbraak van meningokokkenziekte volledig onder controle.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9RQXQzeW1kNnBZeTRmbXNnWmNJSDBDZ0drMjlRUEhaZEpobWdrcFJrUWg1d1N6N1RKNFBzY3cxR2JNY2ZfMGU0NHJfRmFaV2tKY05RaU5haEtpTVhLQUxMdmlDM1lISGZhcWJpNTVGeHRkZUtNaHJLWWttd0hNZw?oc=5)
+
+2026-12-11
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9RQXQzeW1kNnBZeTRmbXNnWmNJSDBDZ0drMjlRUEhaZEpobWdrcFJrUWg1d1N6N1RKNFBzY3cxR2JNY2ZfMGU0NHJfRmFaV2tKY05RaU5haEtpTVhLQUxMdmlDM1lISGZhcWJpNTVGeHRkZUtNaHJLWWttd0hNZw?oc=5)
+
+---
 
 ### [Voorkom proactief de verspreiding van meningokokkenziekte in de gemeenschap.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnVseG9ieE9xdm51T3Zla1ZlSXRONWNpY2lpSi05Q2VlWFd3ZHI1eTJuOGtqUTBSZ2I4a0lvYURnd1Q3MFBMRlFrcXVISENHd05Hc0lEam05NDZJVFUxS0VJS2dBS1EwTGpwdE05ZzhmMklhdVE0QVFfMzlVdmFCbzZLWEJaRmFQOWNPLTBHSzRfSlQx?oc=5)
 

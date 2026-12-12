@@ -1,20 +1,8 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-11T15:41:41.736522+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-12T08:25:30.290052+00:00",
+  "count": 8,
   "news": [
-    {
-      "id": "60ca8d1a66ba",
-      "title": "Muggen aangetrokken tot bierdrinkers en mensen die seks hebben gehad - NU",
-      "published": "2026-12-11T10:23:52+00:00",
-      "summary": "Muggen aangetrokken tot bierdrinkers en mensen die seks hebben gehad&nbsp;&nbsp;NUWaarom jij altijd geprikt wordt en je buurman niet: muggen hebben een verrassend eenvoudige smaak&nbsp;&nbsp;De GelderlanderBier gedronken, samen slapen of zonnebrand vergeten? Dan zijn muggen extra gek op je, blijkt uit groot Lowlands-experiment&nbsp;&nbsp;de VolkskrantDit is waarom de een wordt lekgeprikt door muggen en de ander niet&nbsp;&nbsp;RTL.nlAltijd de pineut bij muggen? Volgens onderzoek maken deze gewoo",
-      "sources": [
-        {
-          "name": "NU",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ25aSUstN3pTY1A1UVNmamlEQVRCTTdiSGFmUkFpdTJubERsNVRIRTJITHFEWThmNzhnV3pYT0xOOFhNbjVBNEx5VWpMdXlkUndieGZFZDdCUEFBcGwzX3VrLUQwaEJmVEFOdEk2RTEyTjVvQ3Y0MUxsbjU4Y1drRVljY0lNN3daOVN5OUp3c3c2SmhQaklOT1NNSmtXZWdFS3VlTzF5ZW5MdTg3Yzhv?oc=5"
-        }
-      ]
-    },
     {
       "id": "44f6bcb22fc6",
       "title": "Ziekte-explosie dreigt richting kerst nu meerdere virussen rondwaren: ’Piek moet nog komen’ - Noordhollands Dagblad",
@@ -24,6 +12,30 @@
         {
           "name": "Noordhollands Dagblad",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR01PSmNuaHVGa2N1VG1ZanQ1YnFpYnpURmthbVhqbFlsRzVPTU5KRlZVcmk2Q2ktR2x6NUdGM19lTFFOMkJrMFdrRTNad2tmbTY2MmgySk13UmgwWjA2Zy1Jczg4UmtjYVZ6SjdfazRsTTdIZFRUdVFzTkp2WFJma3doVmxRRE9peHZUTlFIRzdnMERORDNNMGF4bnc5VVFuelYxZDJLRzRoQzZpYUx5TmhjSVFWbVpNWXdTOEJ6V216Q0pkdnppTFliMVRhUUxRb0Y0aTFNdDFSTlNkUm1XWXd0ck0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6cb35e6a9db5",
+      "title": "Besmettelijk norovirus in Zuyderland-ziekenhuis Heerlen maar geen reden tot paniek - L1 Nieuws",
+      "published": "2026-12-11T19:37:56+00:00",
+      "summary": "Besmettelijk norovirus in Zuyderland-ziekenhuis Heerlen maar geen reden tot paniek&nbsp;&nbsp;L1 Nieuws‘Poepvirus’ maakt opmars vlak voor kerst: RIVM ziet nu veel meer besmettingen&nbsp;&nbsp;Brabants DagbladBuikgriep grijpt om zich heen: zo zorg je ervoor dat het gevreesde norovirus jou bespaard blijft&nbsp;&nbsp;De TelegraafUitbraak van besmettelijk norovirus bij Zuyderland in Heerlen: patiënten op aparte afdeling, ook personeel ziek thuis&nbsp;&nbsp;De LimburgerNorovirus verspreidt zich in ra",
+      "sources": [
+        {
+          "name": "L1 Nieuws",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUNQOUgzcHpmbkdWcEhNS0NqR0w5M1lyZ0RJc1VvWFVDTm1kS1NrUzdRQ21OaDdHd3ZxTk11eU8zX0NhVkJyYXZiVzhteEVSRUYwUlNPSmpoWWZIdEh6c3hpclI0OHRDRGMyUUItLVRWc1lvVkRpQWhFVGVDbXlVcUdxYS1SU0g4QzU2dUh4eENRLWNXUlRaSEg2VDVhNm5mbk9PdS05QjZkLWotWVl2cGRCTHZBa2dGaHVFZFZxY0Vfdk0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f9e3a08ad2c6",
+      "title": "Dappere proefpersonen in Nijmegen met malaria besmet om nieuwe medicijnen te testen: ‘Het leek mij interessant om mee te maken’ - de Volkskrant",
+      "published": "2026-12-11T04:00:19+00:00",
+      "summary": "Dappere proefpersonen in Nijmegen met malaria besmet om nieuwe medicijnen te testen: ‘Het leek mij interessant om mee te maken’&nbsp;&nbsp;de Volkskrant",
+      "sources": [
+        {
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNWF4R3VSdWViX2pLMEdia1BubHJBVkVOOFJ4M2FadFRmYUtRc3F3VzJPNGdYZUZqdTBTZWdGbFQ0aEhmMDA2UVBqQnFhakg4SHRLeUluYk4wYjZSeDNOTHZHVWp2dllicWIwTXFsLUFsZERXVXk4NFBEZ2tGajBYcVlDT0xKTVlWTkVhcnVHb3NxWDRtZUVIU1libV9icjJzdDhTTmlxMEJBNVhUZEplSGJrclF0dW5tOGlId2NGR29pNWdPZjhpOXlsNGlEelY4SkRmWHltWEFRdHZSUy01NjJWNzF6SWVfU29iSmZMajk5eDQ0UU1QLUdIU01DdTZu?oc=5"
         }
       ]
     },
@@ -52,18 +64,6 @@
       ]
     },
     {
-      "id": "38d30c218e1f",
-      "title": "Nieuw vaccin laat oude immuuncellen tijdelijk weer werken als jonge - Scientias.nl",
-      "published": "2026-12-09T16:00:33+00:00",
-      "summary": "Nieuw vaccin laat oude immuuncellen tijdelijk weer werken als jonge&nbsp;&nbsp;Scientias.nl",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXlEY3ExelNsdlZsS3FnY01IZVZ0VXUyYWlFYklyQWktQzdKam0zR3RZdVEyTHBjdkJmejJfU3pTMHdaWDhZUWJocEZyalZadkpPQjQ4Wl9CQWhXSF8yRk5XVnI4OE1xNjNSVTJ6TlFMbkZIMDNhdlJydXNUZ2FuU1ZYOThKU3dHRE1tSUp5ams4TnM?oc=5"
-        }
-      ]
-    },
-    {
       "id": "fdf35ab1a398",
       "title": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert - gezondheidenwetenschap.be",
       "published": "2026-12-10T04:07:46+00:00",
@@ -72,6 +72,18 @@
         {
           "name": "gezondheidenwetenschap.be",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDRUN2pFOW9Ud0c2SU0yRHZtRHVCUVBEWVU1SmItYjZybFUwZ21tVjdXMnBidEhYbnp5R3I5WVQ5QXkzT0N5NVpEcGRNRW1heTBScUctd2hxNk53bWhWaVh5MjJrMk9yREQ0ZDZNWDVPMHhjYmtNWGNWUHRHTHZaNXhldnY1V29xRlhFTS14d0FSU2JwYWtTT2tvU0JVLVd5QXZhbG1jMklISEhnY0J1MXl0OVNyRGNOTXR3UGtUQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "38d30c218e1f",
+      "title": "Nieuw vaccin laat oude immuuncellen tijdelijk weer werken als jonge - Scientias.nl",
+      "published": "2026-12-09T16:00:33+00:00",
+      "summary": "Nieuw vaccin laat oude immuuncellen tijdelijk weer werken als jonge&nbsp;&nbsp;Scientias.nl",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXlEY3ExelNsdlZsS3FnY01IZVZ0VXUyYWlFYklyQWktQzdKam0zR3RZdVEyTHBjdkJmejJfU3pTMHdaWDhZUWJocEZyalZadkpPQjQ4Wl9CQWhXSF8yRk5XVnI4OE1xNjNSVTJ6TlFMbkZIMDNhdlJydXNUZ2FuU1ZYOThKU3dHRE1tSUp5ams4TnM?oc=5"
         }
       ]
     },

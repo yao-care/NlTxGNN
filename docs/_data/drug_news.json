@@ -141,6 +141,18 @@
       "count": 1
     }
   ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Nieuws over Budesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis-atopic/",
+      "title": "Nieuws over atopische dermatitis (dermatitis, atopic)",
+      "count": 1
+    }
+  ],
   "/drugs/bupropion/": [
     {
       "url": "/news/bupropion/",
@@ -198,6 +210,18 @@
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 1
+    }
+  ],
+  "/drugs/ciclesonide/": [
+    {
+      "url": "/news/ciclesonide/",
+      "title": "Nieuws over Ciclesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis-atopic/",
+      "title": "Nieuws over atopische dermatitis (dermatitis, atopic)",
       "count": 1
     }
   ],
@@ -326,12 +350,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/doxorubicin/": [
@@ -548,12 +572,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 39
+      "count": 46
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 39
+      "count": 46
     }
   ],
   "/drugs/fluorouracil/": [
@@ -615,6 +639,11 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "Nieuws over Hyaluronidase",
+      "count": 2
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nieuws over dermatitis",
       "count": 1
     },
     {
@@ -721,12 +750,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 39
+      "count": 46
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 39
+      "count": 46
     }
   ],
   "/drugs/lubiprostone/": [
@@ -880,12 +909,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nieuws over Nortriptyline",
-      "count": 43
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 39
+      "count": 46
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -974,12 +1003,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 39
+      "count": 46
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 39
+      "count": 46
     }
   ],
   "/drugs/primidone/": [

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over ademhalingsfalen (respiratory failure)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 2 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Nieuws over ademhalingsfalen (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over ademhalingsfalen (respiratory failure)?">
-<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “ademhalingsfalen” en
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Acuut ademhalingsfalen na 2 dagen infectie met influenza A.](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fMC1zMWlnUDJoa05NbUQzMi1hS3l1NUxRTjNBSFNkS1Nxc2prN1F3NTdKb0tKd1VNYUtBR2dydmZZWU9KY0htNWxneGJHQk5VekRybTFPeVZWQkVIVTlzaWtTMkVVU1pDZ00xa2VB?oc=5)
+
+2026-12-11
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fMC1zMWlnUDJoa05NbUQzMi1hS3l1NUxRTjNBSFNkS1Nxc2prN1F3NTdKb0tKd1VNYUtBR2dydmZZWU9KY0htNWxneGJHQk5VekRybTFPeVZWQkVIVTlzaWtTMkVVU1pDZ00xa2VB?oc=5)
+
+---
 
 ### [Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5)
 

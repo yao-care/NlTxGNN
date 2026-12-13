@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/budesonide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nieuws over Budesonide"
+parent: Gezondheidsnieuws
 nav_exclude: true
+description: "Gezondheidsnieuws over Budesonide. 10 voorspelde indicaties."
+permalink: /news/budesonide/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/budesonide/">
-<meta http-equiv="refresh" content="0; url=/drugs/budesonide/">
-<script>location="/drugs/budesonide/"</script>
-<a href="/drugs/budesonide/">/drugs/budesonide/</a>
-</html>
+
+# Nieuws over Budesonide
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over Budesonide?">
+<strong>Budesonide</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+</p>
+
+<div class="key-takeaway">
+Deze pagina combineert de door AI voorspelde indicaties voor Budesonide met het laatste gezondheidsnieuws. Oranje gemarkeerde indicaties zijn recent in het nieuws geweest.
+</div>
+
+<div class="drug-info-card">
+<strong>Geneesmiddelinformatie</strong>
+<ul>
+<li><strong>Bewijsniveau</strong>: L5</li>
+<li><strong>Voorspelde indicaties (10)</strong>:<ul>
+<li>eczeem (atopic eczema)</li>
+<li>bronchitis</li>
+<li class="indication-matched">dermatitis, atopic<span class="indication-tag">📰 atopische dermatitis</span></li>
+<li>polyp of vocal cord</li>
+<li>polyp of middle ear</li>
+<li>epulis</li>
+<li>fibroepithelial polyp</li>
+<li>uterine polyp</li>
+<li>polyp of frontal sinus</li>
+<li>polyp of external auditory canal</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/budesonide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
+</div>
+
+## Gerelateerd nieuws (1)
+
+### [Toegang tot oplossingen ter ondersteuning van de behandeling van atopische dermatitis bij kinderen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxObklTVy11V1pwNElhdUwwdUctaDE2eVh0YUJkVnlSUzVlbWJjd0U2STNMT2JhV0dkMlYxbXB3WFJfdkQxckd4MTBNWnFkZ1piN0k4TnRSajFPVms2X2FnVF8wSm1sZXVOMEJIdkVsQlM1RXVibmNSYmExeVpPLXJjbkQ3WXBqZk91RWdPbWZ3SUZBVHM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopische dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Verband: “atopische dermatitis” → voorspelde indicatie “dermatitis, atopic” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObklTVy11V1pwNElhdUwwdUctaDE2eVh0YUJkVnlSUzVlbWJjd0U2STNMT2JhV0dkMlYxbXB3WFJfdkQxckd4MTBNWnFkZ1piN0k4TnRSajFPVms2X2FnVF8wSm1sZXVOMEJIdkVsQlM1RXVibmNSYmExeVpPLXJjbkQ3WXBqZk91RWdPbWZ3SUZBVHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

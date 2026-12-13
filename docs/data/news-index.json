@@ -1,7 +1,607 @@
 {
-  "generated": "2026-12-12T09:55:35.370045+00:00",
-  "count": 200,
+  "generated": "2026-12-13T00:31:38.517070+00:00",
+  "count": 209,
   "news": [
+    {
+      "id": "c3d536ca8345",
+      "title": "Pleijte wint Aagtekerkerun en evenaart record, winnende Luitwieler overwint angst",
+      "published": "2026-12-12T19:36:18+00:00",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWmNpY0tabk85eDVjeXgwenhZcS1SajlQMFBoUmpJbllLdjFMOXVOM0wyalA0REI2MDU3MVFYY0JoWGVZZlJwQzhwUzIwZzVfZU5DSFduVHhwVjNkeW5QbHhNa0NSallndi1WYkxEUkIzZ1R0Z28yUVRJX3Jkb1ZoRHpkMV9uUzg2SkxVOGVpN1YySnVZMGF5am81X1h6TjVydFhsTm1NN3pXdEg1SG9aRzVLYjhPX3VOSkFjYklrMnJib3Fv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8dcbf8139dd",
+      "title": "De angst voor verkiezingen blijft enorm: drie vragen na de regeringsval - De Morgen",
+      "published": "2026-12-12T17:11:00+00:00",
+      "sources": [
+        {
+          "name": "De Morgen",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHlUb09Hd0lrS3F6eTRvczU5VG4wR3JXaWZNQndYZjRneFpMUUhkN2tTT3pYcTlNb1hmcWlpeXlpR05OR01wQzhjWGdUTG9jTDVUd2ZUOW55aWktZ2h4bUR1aHZ5aDB5bHZZSGNsQzNjdjZ0NnJFa0xNRk1ibzlhUnZCd0xaVzdJbzRremdQMWhFM0VkZjFFT3hrdmlzWFQyWE9xNndsOFg5Mko3S1A4eA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cccf2551bab0",
+      "title": "XRP koers en Ripple: angst piekt, analisten kijken naar 2027",
+      "published": "2026-12-12T15:39:39+00:00",
+      "sources": [
+        {
+          "name": "BitcoinKoers.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHF1dFlFWDJ3blc3YzJWcXpUeTBYc1Ixa1dEZVkxdWRQblh0b1ZQclRTZnBfSjlObTN5UFh1MEQzUURBSzJXVTBpWDNtRGtleFYzSmY2ZkwtT0hsalVNSDcyOGtPR0FIblVnMjg3VGJOUnkzZTMyX2tOX003N0M1UlBHOHdSbF9VT1IteDM0QzQ4ajl3aHhaVjJjNWZuM0R2UjVjSEtOTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afd30076fa47",
+      "title": "Bitcoin koers na negen rode weken: angst op het hoogste punt",
+      "published": "2026-12-12T12:55:07+00:00",
+      "sources": [
+        {
+          "name": "BitcoinKoers.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalU1bVhuOFF4N2tOa0Z4emdDOGN5X2ExbWxycWRXSEExZUNZVGNEUVJXNmtXUkJFeTJRQm9IQlBwX1pLVklRdmozd2NBUHlIRmpTc3dqa2wwa040SHpvT3o0U3ozZUtfVlBERm1PbnZZa2dXc19KdDB5ZGpzX2VvMHlsZ0ZadUNTQU81cDRXSWRNRUw1a0cxTmpPM0gtOFdONlcyOXg4MVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb2a61a30c63",
+      "title": "Moeder van door Christa Pike vermoorde vrouw overleden: 'Was haar grootste angst'",
+      "published": "2026-12-12T11:05:24+00:00",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkFHRkdOeWZqa0VWc2NBUzhaZktzTmc4aTlxUGotNkhySHlLTkZZQjd5czI5bEFJeWI3eHg3WEgyMFpMVGdpdk1ra0l4VC03NVM3RFBBYnc0Vkg2S0tSLVJiM0gwUmdIRDFIVmh4eUJwVTljcGpGNWdMYjNtZzVFdl9MOENzS2tiWnBqSWpWU3ZYcmNESEUyblhlTnhyLThsbkRmOFE2VlhkQjl2dVdj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c2f7980cbe5",
+      "title": "VS beperkt export van quantumtechnologie uit angst voor het kraken van encryptie",
+      "published": "2026-12-12T10:36:29+00:00",
+      "sources": [
+        {
+          "name": "Tweakers",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONzJ3eUtRWHF6YjRNVS1OTlZMQWlHb21lVHl4YnY0TEthZ3BJY05FSGExRUQ4Vm5pRWxlVms4UmMzVWtHX2txS2RnTEc4Y1gyWWlhY2JteWlFeWFGU3p3N3A1R1ZqaXBFSG9MSDdMSWVjWkcxOE1LZTRHMzJDU1Q2R2xqbDlYb2Fsc19jOHdGTkpYSkZEMTJWQTZhdzlaXzZsdGk5ekVzYmZTdVpDZEpPOEVRUHhnUTQyRk1Sbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d97bef04e17a",
+      "title": "Angst in de Heuvel groeit: `dixi-pyromaan` slaat al bijna 50 keer toe in Bredase wijk, bewoners slapen niet meer",
+      "published": "2026-12-12T09:34:00+00:00",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTkpaLW9VTVhaLWZKMTBVeW56ZVB4dkR6c2x5cS1GeTA5U3pOVEV2ODhCVHpxaDRZSFB6b1dPUDB2RnB0b19veUFvRWh4b3J5VWlGS2d2LUkteHdJelhQRk1HaXpnS1d5cmNHNVZhTGZMVEF5ejBobWhVWGpZRVlQdDJSc2tGSTgtY2Jwa3ZCeHB3NWJaT0ZVZkROVHRJOWlzbVlvQUpFMWVxYnk0Wi1EUWxZOGNwemZVbHIwVlBXNkJZeXlBX2N1ZVBTdHhDaEc4VXZaWHVGbEphN09CNjNPbzczMWNrOWhsR1NYYzh0YVhkUm9ua21jeDhPX24?oc=5"
+        },
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcWM4WVJhX1M4b3FEY05PcFY2eDNZbWMybXV0VXZCSVliVUVVaWttTTlQQWR0cklIcld6QXRBTWxlN2dXcEU1dEtiVmpQbXFFSE5xOWJtZW5lV3lEaURiSVFXSVpjQlZDMTdfMFgwWEY5bFNldVhobEk3SktRZ1lRdHdrMlBCRlVNOEhDTzVtcFB1Y19aRDBUX0h3U0VnbTBBWHZvb09kbFROSVVFamlmcHNIaVJ4NlgzN1VhYXpRYzRIRlI1QUwtZ1dHaGxLZXhFZEp6TjN3TW9lZFNWN3Q5WWVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ffe4dde7565",
+      "title": "Acuut ademhalingsfalen na 2 dagen infectie met influenza A.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fMC1zMWlnUDJoa05NbUQzMi1hS3l1NUxRTjNBSFNkS1Nxc2prN1F3NTdKb0tKd1VNYUtBR2dydmZZWU9KY0htNWxneGJHQk5VekRybTFPeVZWQkVIVTlzaWtTMkVVU1pDZ00xa2VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12d89065a9d8",
+      "title": "Toegang tot oplossingen ter ondersteuning van de behandeling van atopische dermatitis bij kinderen.",
+      "published": "2026-12-11T06:50:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObklTVy11V1pwNElhdUwwdUctaDE2eVh0YUJkVnlSUzVlbWJjd0U2STNMT2JhV0dkMlYxbXB3WFJfdkQxckd4MTBNWnFkZ1piN0k4TnRSajFPVms2X2FnVF8wSm1sZXVOMEJIdkVsQlM1RXVibmNSYmExeVpPLXJjbkQ3WXBqZk91RWdPbWZ3SUZBVHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis, atopic",
+          "keyword": "atopische dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d50af13444b8",
+      "title": "Guerbet verkrijgt Europese status voor experimentele behandeling van artrose - MarketScreener Nederland",
+      "published": "2026-12-10T17:23:44+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPclhyRVlDb21BS21SZXdJNE5LVHFpTXBKUXl1cUctS1RGdmU5SnRZY3dPZi0yNEJlT09kd0E5a1NTcjAtbThreExzVDNZcThVWlg1dmlNS05FN1lkbk5SQVAwX2NmdFpQOVZRWTgyZXI2YTRYQlJLSDEwc2ZocW9QTk92dXN3eFBqM3Fmal9ZbEVpLWlLcTExTW81eUFEUWRPZEtJclZRTFhqRWpiMlFzRUI0VXpHeEN6bWJ3NFVOd0xJWi1zcERkVy1MUV9Ka1g3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d9878d86d63",
+      "title": "Prijswinnend choreograaf Dalton Jansen weet een angststoornis invoelbaar te verbeelden - de Volkskrant",
+      "published": "2026-12-10T12:29:59+00:00",
+      "sources": [
+        {
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVJOdDUtbFNkM0ZjZDRtUnNlRnFkRWZzWkpIQk5lcHJLWHVyV1ZMSjRFdlVuem52eDBpVlVURS15Wnh6SGJsSTVIb2ladk40M0xLV3A3dDNTbXJXakctSGJQdkRVdS1iS1pjYWpGcTZzV0ZmTUZiTFFBOXRiNEdFMzJxWXBkRWYzUG9Gd0xuMW1KNzNGYXFyd0NybXJ0elBMdGMtWkUtc0x5NXZjYkJXSl85ZXRkaDljeEJ5b0twWldLenVaUjVyb3BB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angststoornis",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f304b232666d",
+      "title": "Documentaire Mats 2.0 volgt Holtenaar met ernstige vorm van Gilles de la Tourette - Hart van Rijssen",
+      "published": "2026-12-10T09:20:00+00:00",
+      "sources": [
+        {
+          "name": "Hart van Rijssen",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZGQUt6dm1YYWlkYVdHWERLNTZqWW1LT0ZOTG5CdG1Fd0lrZDVPWVkwaXZSdkhtS2FIa2FETXRmQ1dXWkhrWGNtY0xWbmV6cVQ1TElUS3B4WWJNYzZsd3BMSnRCajlLb1JUQmZpaXdxeFlnVlJlMFNxTUNUaWdfdlRhcXRjWTA1cFFZQmI1RGVaM1R3Z1R3YUxBVEJLdzJ5UUxRVGtQTHAwX0s5SHpKdE1MbWhoUGFrNjV4cUtTV2hLaUxEdnln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13154824f5d4",
+      "title": "Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde",
+      "published": "2026-12-09T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nederlands Tijdschrift voor Geneeskunde",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "aangezichtspijn",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e34df13c25a9",
+      "title": "Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk.",
+      "published": "2026-12-08T16:01:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hoge bloeddruk",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cc197373e4f0",
+      "title": "Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?",
+      "published": "2026-12-07T12:48:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "840ad0d7583f",
+      "title": "Autolus Therapeutics meldt dat Aucatzyl in Schotland is goedgekeurd voor de behandeling van bloedkanker - MarketScreener Nederland",
+      "published": "2026-12-07T12:05:48+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGVrZ3Z5akVuQXVNTnlmZmdZLVVYZUpBanNIM3lWMGFmSjk4ek1BZFZIVHJURmxtRGl2Y2tMUjVxeHc3ZmdMU3YxY3dXbzYxQ3l6aGJJamFFRGRWckFGWERXbGlWQXVDcF9UeEpxRkFYYUo2bHYtcHVxQTZxNDk5WUJjb0xtcHYyVXU4YUhvdENHWXJ0TzRKQ2dqQzMxOFc5bDJUS1lEX01fdTAySFlhTGRLV2JWdVM1T2VYTlYtUnV3LVZkVzRabk5DZk04V3h4M3Vpdm93ajNtTHVhRHREczk3WFJmN19VdkpobHloRUM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffba7accc551",
+      "title": "Pageant Aficionado meldt dat TikToker Dan Thy op 23-jarige leeftijd is overleden na een strijd tegen leukemie.",
+      "published": "2026-12-07T05:04:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e48a87814f6d",
+      "title": "Landelijke Poly-Artrose Lotgenoten Vereniging inloopmiddag in het Reinier de Graaf Gasthuis - Delft op zondag",
+      "published": "2026-12-06T08:30:00+00:00",
+      "sources": [
+        {
+          "name": "Delft op zondag",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0dxc3Y4WDZmZUFDa2VfNDJQWlZvNjFLQ1hSTDhzQXBRUjRaRmwzZGhXY3pwcFR4dlNOY3NJb3NYX3hpVWlXMVN0aWc2QkZyZTZQME5FV0xKNGloV3JrWkZBbEJELUhheWtMSDRpOHF5ZU9JeHZ2RFlZeVk5ejNQc2pOZUZla3c1Zm9ZU1RfMGRmeE5kc1JTZUMwME5rQTVnRnVnZjZLNDVqeldqRXN4bVRHUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3b90d1c3d4c5",
       "title": "Aanhoudende droge hoest, gevolgd door een medisch onderzoek waarbij gelijktijdig twee soorten longkanker werden vastgesteld.",
@@ -1007,46 +1607,6 @@
       ]
     },
     {
-      "id": "cc197373e4f0",
-      "title": "Leukemie was de doodsoorzaak van TikToker Dan Thy: wie loopt risico en op welke signalen moeten ze letten?",
-      "published": "2026-12-07T12:48:32+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEd2bUtfTnFBei1tTm5xOFBQY1BMd3kwckg5TEdsWTFlUkhzWVR0VHlkcEI2SS1LdWFPZ0hBRnZNX0c4UjY1M3VndFd6Q2NZVmJpTlpDS01CRlVJMTZPejNrTFN1QURXdjNPMTNiV2xNLUdiSnpvUVJjV2ZKamxNWWNoS21wMmVOOHBqRXc5UjIyVkJTUVgwdHFzZnFqUGVXN3Jsb09yTTQ0YUoxZ2RRaFk2UnhhSnhXbUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leukemie",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c4b42f4e0e7c",
       "title": "Hau Hoang, die tijdens haar behandeling voor leukemie veel beledigende opmerkingen te verduren kreeg, spreekt zich uit.",
       "published": "2026-12-07T09:41:23+00:00",
@@ -1340,31 +1900,6 @@
       ]
     },
     {
-      "id": "f304b232666d",
-      "title": "Documentaire Mats 2.0 volgt Holtenaar met ernstige vorm van Gilles de la Tourette - Hart van Rijssen",
-      "published": "2026-12-10T09:20:00+00:00",
-      "sources": [
-        {
-          "name": "Hart van Rijssen",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZGQUt6dm1YYWlkYVdHWERLNTZqWW1LT0ZOTG5CdG1Fd0lrZDVPWVkwaXZSdkhtS2FIa2FETXRmQ1dXWkhrWGNtY0xWbmV6cVQ1TElUS3B4WWJNYzZsd3BMSnRCajlLb1JUQmZpaXdxeFlnVlJlMFNxTUNUaWdfdlRhcXRjWTA1cFFZQmI1RGVaM1R3Z1R3YUxBVEJLdzJ5UUxRVGtQTHAwX0s5SHpKdE1MbWhoUGFrNjV4cUtTV2hLaUxEdnln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2a7367f0d2d8",
       "title": "Razendsnelle Spreekbeurt: Verkoudheid",
       "published": "2026-12-09T13:58:55+00:00",
@@ -1519,51 +2054,6 @@
               "slug": "topotecan",
               "name": "Topotecan",
               "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d50af13444b8",
-      "title": "Guerbet verkrijgt Europese status voor experimentele behandeling van artrose - MarketScreener Nederland",
-      "published": "2026-12-10T17:23:44+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPclhyRVlDb21BS21SZXdJNE5LVHFpTXBKUXl1cUctS1RGdmU5SnRZY3dPZi0yNEJlT09kd0E5a1NTcjAtbThreExzVDNZcThVWlg1dmlNS05FN1lkbk5SQVAwX2NmdFpQOVZRWTgyZXI2YTRYQlJLSDEwc2ZocW9QTk92dXN3eFBqM3Fmal9ZbEVpLWlLcTExTW81eUFEUWRPZEtJclZRTFhqRWpiMlFzRUI0VXpHeEN6bWJ3NFVOd0xJWi1zcERkVy1MUV9Ka1g3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "artrose",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
             }
           ]
         }
@@ -1770,36 +2260,6 @@
           "type": "indication",
           "name": "anxiety disorder",
           "keyword": "angst",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d9878d86d63",
-      "title": "Prijswinnend choreograaf Dalton Jansen weet een angststoornis invoelbaar te verbeelden - de Volkskrant",
-      "published": "2026-12-10T12:29:59+00:00",
-      "sources": [
-        {
-          "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVJOdDUtbFNkM0ZjZDRtUnNlRnFkRWZzWkpIQk5lcHJLWHVyV1ZMSjRFdlVuem52eDBpVlVURS15Wnh6SGJsSTVIb2ladk40M0xLV3A3dDNTbXJXakctSGJQdkRVdS1iS1pjYWpGcTZzV0ZmTUZiTFFBOXRiNEdFMzJxWXBkRWYzUG9Gd0xuMW1KNzNGYXFyd0NybXJ0elBMdGMtWkUtc0x5NXZjYkJXSl85ZXRkaDljeEJ5b0twWldLenVaUjVyb3BB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "angststoornis",
           "related_drugs": [
             {
               "slug": "flunitrazepam",
@@ -2051,25 +2511,6 @@
       ]
     },
     {
-      "id": "e34df13c25a9",
-      "title": "Een 15-jarige jongen verkeert in kritieke toestand als gevolg van een hoge bloeddruk.",
-      "published": "2026-12-08T16:01:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45dVlUS3E2UEJWbzZBdnV3TnZZZndxR21iNURFMm0zQ2pQVnhidkFLR2IwVHMzXzd5NDI4OW1zaUFuMEc2c2xsNUxBRFJ3SjZjWDFlV1FvZkFZNEFfQ0lVXy1seXIzckV0YWVwUWc3Q0ExSzYyUjNNRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hoge bloeddruk",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "bd54c46bd181",
       "title": "Borstkanker komt steeds vaker voor bij jonge vrouwen: “Eén duidelijke boosdoener kun je niet aanwijzen”",
       "published": "2026-12-08T11:00:00+00:00",
@@ -2115,91 +2556,6 @@
           "name": "pneumonia",
           "keyword": "longontsteking",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "840ad0d7583f",
-      "title": "Autolus Therapeutics meldt dat Aucatzyl in Schotland is goedgekeurd voor de behandeling van bloedkanker - MarketScreener Nederland",
-      "published": "2026-12-07T12:05:48+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGVrZ3Z5akVuQXVNTnlmZmdZLVVYZUpBanNIM3lWMGFmSjk4ek1BZFZIVHJURmxtRGl2Y2tMUjVxeHc3ZmdMU3YxY3dXbzYxQ3l6aGJJamFFRGRWckFGWERXbGlWQXVDcF9UeEpxRkFYYUo2bHYtcHVxQTZxNDk5WUJjb0xtcHYyVXU4YUhvdENHWXJ0TzRKQ2dqQzMxOFc5bDJUS1lEX01fdTAySFlhTGRLV2JWdVM1T2VYTlYtUnV3LVZkVzRabk5DZk04V3h4M3Vpdm93ajNtTHVhRHREczk3WFJmN19VdkpobHloRUM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "bloedkanker",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e48a87814f6d",
-      "title": "Landelijke Poly-Artrose Lotgenoten Vereniging inloopmiddag in het Reinier de Graaf Gasthuis - Delft op zondag",
-      "published": "2026-12-06T08:30:00+00:00",
-      "sources": [
-        {
-          "name": "Delft op zondag",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0dxc3Y4WDZmZUFDa2VfNDJQWlZvNjFLQ1hSTDhzQXBRUjRaRmwzZGhXY3pwcFR4dlNOY3NJb3NYX3hpVWlXMVN0aWc2QkZyZTZQME5FV0xKNGloV3JrWkZBbEJELUhheWtMSDRpOHF5ZU9JeHZ2RFlZeVk5ejNQc2pOZUZla3c1Zm9ZU1RfMGRmeE5kc1JTZUMwME5rQTVnRnVnZjZLNDVqeldqRXN4bVRHUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "artrose",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
         }
       ]
     },
@@ -2394,41 +2750,6 @@
               "slug": "lormetazepam",
               "name": "Lormetazepam",
               "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5e524fb153b4",
-      "title": "Een vrouw met hoofd- en aangezichtspijn",
-      "published": "2026-12-09T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "NTVG",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "aangezichtspijn",
-          "related_drugs": [
-            {
-              "slug": "felbamate",
-              "name": "Felbamate",
-              "url": "/drugs/felbamate/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
             }
           ]
         }
@@ -2694,46 +3015,6 @@
         {
           "name": "HLN",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0pnQkxQTU1kNzVpZzBSYnhhc1dodUN4cHU2Z2NaLU1ZTzBWRkdHYUhwMUQxV0JkVi1NM0g3djZBY0YzN2JyOVJZWFoxaGJfRVJkSTBBb3puVGgxbUczc1Y4SzBIdi13c2ZsR1pQMGFleTNzSnFpZTNNYW9xUjczN0xETFBKUEpHRGlTZ1czTnJoZnItZUlBNHNrVUtFcVVVcW9TVTByVm4zaHp6YnNTcVVfaDJrMXVWRTYtQkk2REJYQTFrVmY0R2VpN3ZvQTRzNmZ4ZzZpVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leukemie",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ffba7accc551",
-      "title": "Pageant Aficionado meldt dat TikToker Dan Thy op 23-jarige leeftijd is overleden na een strijd tegen leukemie.",
-      "published": "2026-12-07T05:04:23+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5"
         }
       ],
       "keywords": [

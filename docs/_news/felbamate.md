@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Felbamate. 2 voorspelde indicaties."
 permalink: /news/felbamate/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Nieuws over Felbamate
@@ -36,13 +36,13 @@ Deze pagina combineert de door AI voorspelde indicaties voor Felbamate met het l
 
 ## Gerelateerd nieuws (2)
 
-### [Een vrouw met hoofd- en aangezichtspijn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
+### [Een vrouw met hoofd- en aangezichtspijn - Nederlands Tijdschrift voor Geneeskunde](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
 
 2026-12-09 <span class="news-indication-tag">aangezichtspijn</span>
 
 <span class="news-basis">Verband: “aangezichtspijn” → voorspelde indicatie “trigeminal neuralgia” (L5)</span>
 
-Bron: [NTVG](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
+Bron: [Nederlands Tijdschrift voor Geneeskunde](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VVXJZaFI0X1gxX3VMYTBkWVpYeGNKM2daaVRaY19EeE9GOThVTE5MSEFCVXk4MV9DYm4yamZxSFMwSW8yOENYeXQyMmxiWnBiSG9UVXZBaXJmUkprQndQYzNkeFowdFp6R1IxOGM3dERyTkRNQmFn?oc=5)
 
 ---
 

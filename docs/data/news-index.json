@@ -1,7 +1,263 @@
 {
-  "generated": "2026-12-13T04:52:31.113054+00:00",
-  "count": 209,
+  "generated": "2026-12-13T22:10:57.874506+00:00",
+  "count": 216,
   "news": [
+    {
+      "id": "2e32eb15f50d",
+      "title": "Haargroeimiddelen zijn big business, maar wat werkt nu écht tegen haaruitval? - Welingelichte Kringen",
+      "published": "2026-12-13T04:50:00+00:00",
+      "sources": [
+        {
+          "name": "Welingelichte Kringen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXpqblpIeUVUV1NlaXZ2MkkxbUs0b1YtZm84ZVJIWTQ4TXFPeTNiWVNzcmY4LTlBVlJGSXk0SXY3SnhDNXhRaGJPVXVhV1g1TFZLMWZoVE9vVlBlY3lkUjZiMVVZbHJmaGFER2Z2RFl3blVwOVZCRDJwdnFWTU1GZjVDRy13NGkybl90NTRyUWllNTlNN1ZRTm5IWkxqR09hbHFsQlBUWFdpWVFEY2tyNWQ2Snc1MDBuM1p6ZTJRSUx5Uk9U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "haaruitval",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "lubiprostone",
+              "name": "Lubiprostone",
+              "url": "/drugs/lubiprostone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d515d1c336fe",
+      "title": "Onderzoek naar hersenaneurysma’s bij vrouwen - UMC Utrecht",
+      "published": "2026-12-10T11:20:46+00:00",
+      "sources": [
+        {
+          "name": "UMC Utrecht",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3o3SWd6YnNmM3dxbzN4cVFIeVZqNW0wMG5mT1UzV0hWcjl5RUVQVDRjQ2dxRmxVaTRpYjExcl8yQWR5R05FOV9pQ1VyWU9UT1pndGlxMUFmT1Z4VXVLcC1xVDFyYjBzWU9ZV0lLYm1oQ0xTcS1YN0lBdFVZT1ZOSkUtbmlncGtp?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "hersenaneurysma",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a033e5ea0d67",
+      "title": "Voordeel van statines houdt tientallen jaren aan bij mensen met risico op hartziekten, blijkt uit studie - MarketScreener Nederland",
+      "published": "2026-12-09T17:44:17+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb0ViQ25QZDJnZWVqYWFaLUJqZDl1cUpVcnJVYktMeG5JSE5iOU45eWhHZXF2a0tXbVQyMzg2Nzh4eVV5OXlJYWJpNnZSUlVGZUJlT0hhVC1qdWZWRk16Z2hmQ3VmOGZ4VFRRVWJRVnExeVFjaFROOGZGVjRsTkh5dHdJRnhtS1NKSTVJdk9ETnlQWU1hU3BQTG5wa3hXcWVta2dsRkpjSl9raExreXBsclZxb3Q2Tm1keE1yWHktd2R0NzJQR1owTm9mYlQ5Ukp3UW1WODJHcDJuWE1CY0ZSMzJocnhiRFUtdGVMdFJ3RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hartziekten",
+          "related_drugs": [
+            {
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "432540d79c0d",
+      "title": "Chemische stoffen in voedsel verhogen mogelijk het risico op hartziekten en diabetes - Newsmonkey -",
+      "published": "2026-12-09T08:08:42+00:00",
+      "sources": [
+        {
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0lhV2tNaUVaeUVFVzRZaC1vSWJ4Qzl3c1MtRzg0djJHaEI0bHQ5dGhGdXBrYngyNEEyWHB2MGJGcGpzY3ZkUVlySENvMlEwNFpWRldXdVpKMGxya0xxNzAtVl94QjQ4TWhLS0dfOVZvMjVEa1hIYldqVV9sY1ZnUm5SZGViSDRpNEs0LVEweUxQc0dZS0wyUi1LT3cxZFhiNmlNeGZvSzd3dXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hartziekten",
+          "related_drugs": [
+            {
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1245185e106b",
+      "title": "ViaLase maakt positieve resultaten over vijf jaar bekend uit een eerste klinische studie bij mensen van de nieuwe FLIGHT-procedure bij glaucoom - Business Wire",
+      "published": "2026-12-08T23:47:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xYUlOZHNzazJ2MGpYa1BtMlVnc3dFcms0Zl82c2JnQWtyck1mWUt6WG1jS3g2Z0tYM3hMYjRoSEJLOHNEUTJfRWh2WmEzYjRxZEg0QkZaUE9NWHAxZnpfazZtWTJ6Xzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoom",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4af73f93cd2",
+      "title": "Hoe rode wijn een medicijn werd en je er na 2023 kanker van krijgt",
+      "published": "2026-12-08T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "Foodlog",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c9c9eb5c32f",
+      "title": "Last van sociale angst? Expert geeft advies: ‘Train jezelf, persoonlijk contact is waardevol’ - de Stentor",
+      "published": "2026-12-08T12:15:55+00:00",
+      "sources": [
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUpmYUFaVlk1andHTElKSFFNQ1BpU1lSZlJlek54dlRnU0xCSVJmQW9vVG9zX2VZUXhpaHNUdVRrdjlQak4teVFyVTh0elJpSkljR1UzNGxtaXZpZkRfcElHejhYa0VXejJGT1V3b0w0MmpSTWp5TU1iWlhHOWJuWFIzbnZuTjRLbzRZc0JxYmpPbXNJR09GY1RCVGlmeVdvb1ZwV1gtYndXa1lLRUNyVVZnZW5GS2R5dnVRQUswdFhVZVAzSnJZMlln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3b90d1c3d4c5",
       "title": "Aanhoudende droge hoest, gevolgd door een medisch onderzoek waarbij gelijktijdig twee soorten longkanker werden vastgesteld.",

@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over angst (anxiety disorder)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over angst (anxiety disorder). 46 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over angst (anxiety disorder). 47 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over angst (anxiety disorder)?">
-<strong>angst (anxiety disorder)</strong> heeft momenteel <strong>46 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<strong>angst (anxiety disorder)</strong> heeft momenteel <strong>47 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “angst” en toont afzo
 </ul>
 </div>
 
-## Gerelateerd nieuws (46)
+## Gerelateerd nieuws (47)
 
 ### [Pleijte wint Aagtekerkerun en evenaart record, winnende Luitwieler overwint angst](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWmNpY0tabk85eDVjeXgwenhZcS1SajlQMFBoUmpJbllLdjFMOXVOM0wyalA0REI2MDU3MVFYY0JoWGVZZlJwQzhwUzIwZzVfZU5DSFduVHhwVjNkeW5QbHhNa0NSallndi1WYkxEUkIzZ1R0Z28yUVRJX3Jkb1ZoRHpkMV9uUzg2SkxVOGVpN1YySnVZMGF5am81X1h6TjVydFhsTm1NN3pXdEg1SG9aRzVLYjhPX3VOSkFjYklrMnJib3Fv?oc=5)
 
@@ -229,6 +229,14 @@ Luister de volledige aflevering in de BNR-app of je favoriete podcastapp!](https
 2026-12-09
 
 Bron: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUnE1M1A1NDFQY2pRQ0pOMnRRYnQ0OVU5REhtUEttSGRTY3pOSXdaRU5HZVdwNmN5U3ZTZFFGalNPOEFFNEdmZHhIRGlBUFJVNmt4MnRYdXRKYmFSczZjLVVZOVRnR0x4Z2FyZUIzOXE5dWd2VExJYllXcVRlVjNYVmlYME5WZzlpXzE2U2piZXhpckpkN0t5aTdmek9yNG8tTnpBeUJBd25rUmJrNUFpR1JTT3ZxaUgyRTd2VzR0Um5scG1WMXdRanMtRzBDdGlPXzRUMGtpbV9UdFJ5OGN3?oc=5)
+
+---
+
+### [Last van sociale angst? Expert geeft advies: ‘Train jezelf, persoonlijk contact is waardevol’ - de Stentor](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUpmYUFaVlk1andHTElKSFFNQ1BpU1lSZlJlek54dlRnU0xCSVJmQW9vVG9zX2VZUXhpaHNUdVRrdjlQak4teVFyVTh0elJpSkljR1UzNGxtaXZpZkRfcElHejhYa0VXejJGT1V3b0w0MmpSTWp5TU1iWlhHOWJuWFIzbnZuTjRLbzRZc0JxYmpPbXNJR09GY1RCVGlmeVdvb1ZwV1gtYndXa1lLRUNyVVZnZW5GS2R5dnVRQUswdFhVZVAzSnJZMlln?oc=5)
+
+2026-12-08
+
+Bron: [de Stentor](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUpmYUFaVlk1andHTElKSFFNQ1BpU1lSZlJlek54dlRnU0xCSVJmQW9vVG9zX2VZUXhpaHNUdVRrdjlQak4teVFyVTh0elJpSkljR1UzNGxtaXZpZkRfcElHejhYa0VXejJGT1V3b0w0MmpSTWp5TU1iWlhHOWJuWFIzbnZuTjRLbzRZc0JxYmpPbXNJR09GY1RCVGlmeVdvb1ZwV1gtYndXa1lLRUNyVVZnZW5GS2R5dnVRQUswdFhVZVAzSnJZMlln?oc=5)
 
 ---
 

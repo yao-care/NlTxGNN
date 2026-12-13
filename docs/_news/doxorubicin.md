@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Doxorubicin. 8 voorspelde indicaties."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nieuws over Doxorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Doxorubicin?">
-<strong>Doxorubicin</strong> heeft momenteel <strong>43 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Doxorubicin</strong> heeft momenteel <strong>44 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Doxorubicin met het
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (43)
+## Gerelateerd nieuws (44)
 
 ### [Belgen leiden investering van 84 miljoen euro in medicijn tegen leukemie - De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
 
@@ -119,6 +119,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRp
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0tzUHBKQ1gxMi1nQW9NZlBPdjRadU9ZVFdsM0RSc0xUZXRWS09TRVZQYUdzaWlEal9hTExQbUl4WFJWVjBCS0J1bnFvTUp2UUdjd1F1UG5xZ29VTFY1Vjhod1lUX09qcmtJQVkyUEw5c1RzMW1JOWhPQlBaZllfNFBtOE41TEVkRm43N0ZVOUc?oc=5)
+
+---
+
+### [Hoe rode wijn een medicijn werd en je er na 2023 kanker van krijgt](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
+
+2026-12-08 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Foodlog](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
 
 ---
 

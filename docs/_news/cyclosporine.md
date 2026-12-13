@@ -1,16 +1,98 @@
 ---
-layout: id_redirect
-permalink: /news/cyclosporine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nieuws over Cyclosporine"
+parent: Gezondheidsnieuws
 nav_exclude: true
+description: "Gezondheidsnieuws over Cyclosporine. 7 voorspelde indicaties."
+permalink: /news/cyclosporine/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cyclosporine/">
-<meta http-equiv="refresh" content="0; url=/drugs/cyclosporine/">
-<script>location="/drugs/cyclosporine/"</script>
-<a href="/drugs/cyclosporine/">/drugs/cyclosporine/</a>
-</html>
+
+# Nieuws over Cyclosporine
+
+[← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welk nieuws is er over Cyclosporine?">
+<strong>Cyclosporine</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 7 voorspelde indicaties.
+</p>
+
+<div class="key-takeaway">
+Deze pagina combineert de door AI voorspelde indicaties voor Cyclosporine met het laatste gezondheidsnieuws. Oranje gemarkeerde indicaties zijn recent in het nieuws geweest.
+</div>
+
+<div class="drug-info-card">
+<strong>Geneesmiddelinformatie</strong>
+<ul>
+<li><strong>Bewijsniveau</strong>: L5</li>
+<li><strong>Voorspelde indicaties (7)</strong>:<ul>
+<li>Chronische granulomateuze ziekte, autosomaal recessief (granulomatous disease, chronic, autosomal recessive)</li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 hersenaneurysma</span></li>
+<li>Colobomateuze microftalmie-rizomele dysplasiesyndroom (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+<li>Congenitale ichthyosiforme erytrodermie (congenital ichthyosiform erythroderma)</li>
+<li>fetal erythroblastosis</li>
+<li>Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome)</li>
+<li>prolapse of lacrimal gland</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
+</div>
+
+## Gerelateerd nieuws (1)
+
+### [Onderzoek naar hersenaneurysma’s bij vrouwen - UMC Utrecht](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3o3SWd6YnNmM3dxbzN4cVFIeVZqNW0wMG5mT1UzV0hWcjl5RUVQVDRjQ2dxRmxVaTRpYjExcl8yQWR5R05FOV9pQ1VyWU9UT1pndGlxMUFmT1Z4VXVLcC1xVDFyYjBzWU9ZV0lLYm1oQ0xTcS1YN0lBdFVZT1ZOSkUtbmlncGtp?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hersenaneurysma</span>
+
+<span class="news-basis">Verband: “hersenaneurysma” → voorspelde indicatie “brain aneurysm” (L5)</span>
+
+Bron: [UMC Utrecht](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3o3SWd6YnNmM3dxbzN4cVFIeVZqNW0wMG5mT1UzV0hWcjl5RUVQVDRjQ2dxRmxVaTRpYjExcl8yQWR5R05FOV9pQ1VyWU9UT1pndGlxMUFmT1Z4VXVLcC1xVDFyYjBzWU9ZV0lLYm1oQ0xTcS1YN0lBdFVZT1ZOSkUtbmlncGtp?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

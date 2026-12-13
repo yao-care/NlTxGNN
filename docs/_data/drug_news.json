@@ -83,6 +83,18 @@
       "count": 2
     }
   ],
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "Nieuws over Atosiban",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nieuws over haaruitval (alopecia)",
+      "count": 1
+    }
+  ],
   "/drugs/azathioprine/": [
     {
       "url": "/news/azathioprine/",
@@ -111,12 +123,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/bicalutamide/": [
@@ -138,6 +150,18 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Nieuws over Pulmonale hypertensie (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Nieuws over Bimatoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nieuws over haaruitval (alopecia)",
       "count": 1
     }
   ],
@@ -163,6 +187,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
       "count": 4
+    }
+  ],
+  "/drugs/cabergoline/": [
+    {
+      "url": "/news/cabergoline/",
+      "title": "Nieuws over Cabergoline",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nieuws over glaucoom (glaucoma)",
+      "count": 1
     }
   ],
   "/drugs/carboplatin/": [
@@ -295,16 +331,28 @@
       "count": 1
     }
   ],
+  "/drugs/cyclosporine/": [
+    {
+      "url": "/news/cyclosporine/",
+      "title": "Nieuws over Cyclosporine",
+      "count": 1
+    },
+    {
+      "url": "/news/brain-aneurysm/",
+      "title": "Nieuws over hersenaneurysma (brain aneurysm)",
+      "count": 1
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -346,28 +394,45 @@
       "count": 1
     }
   ],
+  "/drugs/dobutamine/": [
+    {
+      "url": "/news/dobutamine/",
+      "title": "Nieuws over Dobutamine",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nieuws over haaruitval (alopecia)",
+      "count": 1
+    }
+  ],
   "/drugs/dorzolamide/": [
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
       "count": 2
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nieuws over haaruitval (alopecia)",
+      "count": 1
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -490,12 +555,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/famciclovir/": [
@@ -555,12 +620,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -572,12 +637,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 46
+      "count": 47
     }
   ],
   "/drugs/fluorouracil/": [
@@ -620,12 +685,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/granisetron/": [
@@ -697,12 +762,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -750,18 +815,23 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 46
+      "count": 47
     }
   ],
   "/drugs/lubiprostone/": [
     {
       "url": "/news/lubiprostone/",
       "title": "Nieuws over Lubiprostone",
+      "count": 2
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nieuws over haaruitval (alopecia)",
       "count": 1
     },
     {
@@ -914,7 +984,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -926,6 +996,11 @@
     {
       "url": "/news/olmesartan/",
       "title": "Nieuws over Olmesartan",
+      "count": 2
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nieuws over haaruitval (alopecia)",
       "count": 1
     },
     {
@@ -938,12 +1013,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/oxazepam/": [
@@ -1003,12 +1078,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 46
+      "count": 47
     }
   ],
   "/drugs/primidone/": [
@@ -1058,6 +1133,18 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Nieuws over Rivastigmine",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nieuws over glaucoom (glaucoma)",
       "count": 1
     }
   ],
@@ -1119,6 +1206,18 @@
       "count": 4
     }
   ],
+  "/drugs/tamsulosin/": [
+    {
+      "url": "/news/tamsulosin/",
+      "title": "Nieuws over Tamsulosin",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nieuws over haaruitval (alopecia)",
+      "count": 1
+    }
+  ],
   "/drugs/thiopental/": [
     {
       "url": "/news/tourette-syndrome/",
@@ -1140,6 +1239,18 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 2
+    }
+  ],
+  "/drugs/tolperisone/": [
+    {
+      "url": "/news/tolperisone/",
+      "title": "Nieuws over Tolperisone",
+      "count": 2
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Nieuws over hartziekten (heart disease)",
       "count": 2
     }
   ],
@@ -1219,12 +1330,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/myeloid-leukemia/",

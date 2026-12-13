@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Oxaliplatin. 4 voorspelde indicaties."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nieuws over Oxaliplatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Oxaliplatin?">
-<strong>Oxaliplatin</strong> heeft momenteel <strong>27 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Oxaliplatin</strong> heeft momenteel <strong>28 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Oxaliplatin met het
 <p><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (27)
+## Gerelateerd nieuws (28)
 
 ### [Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5)
 
@@ -55,6 +55,16 @@ Bron: [Drimble](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZ
 <span class="news-basis">Verband: “tumor” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
 
 Bron: [Drimble](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYlMySkZycG1Ea2IwS2RMRnNxZHBoWGdBMVdKaTNjUkQ3TmFXVEV4ZF9xd29nVmt5Q3FjUUZZN1VQQkZ5ZlBXWGNoejZRNjdvcjFxUnBtRVZhNWl4RENYMERTNzFWTWpxRW80YTFWbXRsanBQd29vbjA0dHJWOWtDcUl2UUhLMmNaeEVHQVlMWS1JUm5rSWxTb0lTU3p6YVVhUU1JNVlBQ1FrUWk0bGh3cFBiQlRBZDNnRkNRNmw5QkxlMVl1YUNsR054ZXdBWHZOMEF3eDJiNmtaSVBFS19FY09fb2hMZnB3VzA3ZHNBZ1RHQQ?oc=5) · [Drimble](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1RFMTBWZDJRT081UTZreVpmZEF0bWJUYzl1NWQ3SFNhNmV2Y2wtOVZSREtsck5lWkUzSHpfNjNLU0JzV3pKNUJmWDAyY1RZYUdTZVdiQWF6OTNGU09yc2hIeDRmVGJkeFVhY2lmOGpqQktHcExpZVBQbUVuaDdTZldIQXhwNmpHUjcxZlBpR2lTck5LWWlRajVxQnUtaEJEc3JxZFpqUk04b2dhYl9WT215N3Rjc2JiRXItbGtJbEJJZkdsN2JMQmwwS1dCOGxiWjJUVl9FWHl0SHN2R19VbWFnZDhtRHU0RUFEcmo4b1hndw?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaUZ1QVJKYkptZ0ZULWhLT1NOelpzU3hfdi01LWhrZURWT0JWUXk3LVhZNWhlZERGRC05VGYtTWdHOFBBVTVVanIyUm9RMkZGQURFbGppTTk4NUd6Y2F4VnNoWERCRFdfV3ozV3YyclM5c1V6NGhZT0NoWTR6NTh1eEQxb1paajlyN2RfSGdLY0FqQVZzRGtiYWVEVlNZeEZRejEwQnZLVVhMVFRVVHZBNVNvdXBxaTJkSXdMVnpKeE5OaWF1RGdOcFo3Z3VPRkktMGhfR05RVHNHVk9J?oc=5)
+
+---
+
+### [Hoe rode wijn een medicijn werd en je er na 2023 kanker van krijgt](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
+
+2026-12-08 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Foodlog](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
 
 ---
 

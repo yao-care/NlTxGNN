@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over diabetes (diabetes mellitus)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 2 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 3 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
 # Nieuws over diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “diabetes” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Chemische stoffen in voedsel verhogen mogelijk het risico op hartziekten en diabetes - Newsmonkey -](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0lhV2tNaUVaeUVFVzRZaC1vSWJ4Qzl3c1MtRzg0djJHaEI0bHQ5dGhGdXBrYngyNEEyWHB2MGJGcGpzY3ZkUVlySENvMlEwNFpWRldXdVpKMGxya0xxNzAtVl94QjQ4TWhLS0dfOVZvMjVEa1hIYldqVV9sY1ZnUm5SZGViSDRpNEs0LVEweUxQc0dZS0wyUi1LT3cxZFhiNmlNeGZvSzd3dXc?oc=5)
+
+2026-12-09
+
+Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0lhV2tNaUVaeUVFVzRZaC1vSWJ4Qzl3c1MtRzg0djJHaEI0bHQ5dGhGdXBrYngyNEEyWHB2MGJGcGpzY3ZkUVlySENvMlEwNFpWRldXdVpKMGxya0xxNzAtVl94QjQ4TWhLS0dfOVZvMjVEa1hIYldqVV9sY1ZnUm5SZGViSDRpNEs0LVEweUxQc0dZS0wyUi1LT3cxZFhiNmlNeGZvSzd3dXc?oc=5)
+
+---
 
 ### [Een 35-jarige man ontdekte dat hij complicaties had door diabetes, veroorzaakt door een symptoom dat veel mensen over het hoofd zien.](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtBdFpVVDAyZzFKc0hnM05xa28wTWpTaHpUbEhzdW5kQnJVcFlUQ3VLV1plV1pkSHlLWkQtT1Jqam1FRlBFbVdkVEt2bGhLdWdUWmRRZFJKLUxYajNEZDcxUGJpd0JFdGN6UFJPSDJmUG1TQm1VT3NyZ2JCTVhmak5JcWNicHZnbW9aRGJmdEZVQmdubGdrOHVVcTNoeE5YSnVZYzJ0TThQcGVRV3pV?oc=5)
 

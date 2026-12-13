@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lactulose. 8 voorspelde indicaties."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nieuws over Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lactulose?">
-<strong>Lactulose</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Lactulose</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lactulose met het l
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (2)
 
 ### [De angst voor nierstenen leidt ertoe dat mensen zichzelf behandelen door calcium over te slaan: Pas op, want het kan leiden tot verzwakte botten en nog steeds geen bescherming voor je nieren.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
 
@@ -49,16 +49,6 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lactulose met het l
 <span class="news-basis">Verband: “nierstenen” → voorspelde indicatie “nephrolithiasis” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
-
----
-
-### [Van afgehakte teen tot niersteen: bizarre veilingen van sterren - De Telegraaf](https://news.google.com/rss/articles/CBMioAJBVV95cUxQNzZ3Y3dzUmh0MWEtWFF1VDVodXN1QUQwTEQtcEhzU0JfNk12QTBlVFh3NFNRX09FTGQwd3FQLTNCVWFrS3lMdDFyRWFBSklYMXhPVmhKOXFkY2poNWVGeHNyRG01NHFoVmdVVWFoU3JxOXBuaDF5N0lmT201aW1Fd2ljc1VzS1B3bVVGTFVkLXlyaF90am9VR25wSjdqWUt1Q2N2N2JwRk5KbU85RE5vc0xWV1hkSlZwdWRaMGFOQzR6NWpsX0JtTlEteURWY0lWSVJSNTRBR1JiRjBmQ3ZBOFRsMEFFd2V6ak5FQ3ROalpOYzk5eFd0OC1tZl96SFFmcjExMi1NNjRvSmZ5UlRJT25VS1FWZ1N1dGdYM2RfNzM?oc=5)
-
-2026-12-06 <span class="news-indication-tag">niersteen</span>
-
-<span class="news-basis">Verband: “niersteen” → voorspelde indicatie “nephrolithiasis” (L5)</span>
-
-Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMioAJBVV95cUxQNzZ3Y3dzUmh0MWEtWFF1VDVodXN1QUQwTEQtcEhzU0JfNk12QTBlVFh3NFNRX09FTGQwd3FQLTNCVWFrS3lMdDFyRWFBSklYMXhPVmhKOXFkY2poNWVGeHNyRG01NHFoVmdVVWFoU3JxOXBuaDF5N0lmT201aW1Fd2ljc1VzS1B3bVVGTFVkLXlyaF90am9VR25wSjdqWUt1Q2N2N2JwRk5KbU85RE5vc0xWV1hkSlZwdWRaMGFOQzR6NWpsX0JtTlEteURWY0lWSVJSNTRBR1JiRjBmQ3ZBOFRsMEFFd2V6ak5FQ3ROalpOYzk5eFd0OC1tZl96SFFmcjExMi1NNjRvSmZ5UlRJT25VS1FWZ1N1dGdYM2RfNzM?oc=5)
 
 ---
 

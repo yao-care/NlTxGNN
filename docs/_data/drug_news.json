@@ -466,12 +466,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/etoricoxib/": [
@@ -685,12 +685,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Nieuws over Lactulose",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Nieuws over nierstenen (nephrolithiasis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/lamotrigine/": [

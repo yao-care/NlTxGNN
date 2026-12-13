@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ethambutol. 5 voorspelde indicaties."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nieuws over Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ethambutol?">
-<strong>Ethambutol</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Ethambutol</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ethambutol met het 
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [Lam Dong: Mensen die nauw contact hebben gehad met iemand die meningokokkenziekte heeft, verkeren in normale gezondheid.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnVMQzROZU9RbHBRejZHb1FRZzJaVjl2ZTJUWHotNTRKN0ZNS1piYzJtQWFONktDZVFFaXBlb2JSQnd0Nm14QVRrbDVRZ3VTazJiV2RaNUQ2MFAxaEJSakJBejkxeXE1Sk1KVG9jaGNaQU9lbUNTVEZGS3NVaVFZelcwLTh0WUQ2R0R3Tl9laTZNQXo5blZGVEhvX3ZVbjFIS21YZlU4bXp6VnhJSUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">meningokokkenziekte</span>
+
+<span class="news-basis">Verband: “meningokokkenziekte” → voorspelde indicatie “meningococcal infection” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnVMQzROZU9RbHBRejZHb1FRZzJaVjl2ZTJUWHotNTRKN0ZNS1piYzJtQWFONktDZVFFaXBlb2JSQnd0Nm14QVRrbDVRZ3VTazJiV2RaNUQ2MFAxaEJSakJBejkxeXE1Sk1KVG9jaGNaQU9lbUNTVEZGS3NVaVFZelcwLTh0WUQ2R0R3Tl9laTZNQXo5blZGVEhvX3ZVbjFIS21YZlU4bXp6VnhJSUE?oc=5)
+
+---
 
 ### [De provincie Lam Dong neemt met spoed maatregelen om meningokokkenziekte te voorkomen en te bestrijden.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbl9SSWl6UzRIVW1LX1FHNVk5eE92eC1nVUFTUk8zQVpESzZQMDU4dzVEUFZTWVZpbFQ4N2Ytck9yR2s1blU1SUR4UXFPZmpoOTRvVldSZ25YVHFoMTIzLWN0cl9NZjJxRG53UHZvLXFsN3BEZU5nWFlyVGdtckR6eF9FN3Z0YVVELXR5WVdDSEpGQ1c5RGFkQW40Yw?oc=5)
 

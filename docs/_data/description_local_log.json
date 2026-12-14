@@ -452,9 +452,9 @@
       "date": "2026-11-19"
     },
     "hydrocortisone": {
-      "tail": "In Nederland, CBG-vergunningen: 65 (geldig: 63)",
+      "tail": "In Nederland, CBG-vergunningen: 66 (geldig: 64)",
       "original": "Oorspronkelijke indicatie: Niet vermeld in de lokale gegevens",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "hydromorphone": {
       "tail": "In Nederland, CBG-vergunningen: 16 (geldig: 15)",
@@ -532,9 +532,9 @@
       "date": "2026-11-19"
     },
     "levetiracetam": {
-      "tail": "In Nederland, CBG-vergunningen: 75 (geldig: 75)",
+      "tail": "In Nederland, CBG-vergunningen: 75 (geldig: 71)",
       "original": "Oorspronkelijke indicatie: Niet vermeld in de lokale gegevens",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "levobupivacaine": {
       "tail": "In Nederland, CBG-vergunningen: 8 (geldig: 8)",
@@ -547,9 +547,9 @@
       "date": "2026-11-19"
     },
     "levonorgestrel": {
-      "tail": "In Nederland, CBG-vergunningen: 47 (geldig: 46)",
+      "tail": "In Nederland, CBG-vergunningen: 47 (geldig: 45)",
       "original": "Oorspronkelijke indicatie: Niet vermeld in de lokale gegevens",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "liothyronine": {
       "tail": "In Nederland, CBG-vergunningen: 5 (geldig: 5)",
@@ -592,9 +592,9 @@
       "date": "2026-11-19"
     },
     "mesalazine": {
-      "tail": "In Nederland, CBG-vergunningen: 79 (geldig: 78)",
+      "tail": "In Nederland, CBG-vergunningen: 82 (geldig: 81)",
       "original": "Oorspronkelijke indicatie: Niet vermeld in de lokale gegevens",
-      "date": "2026-11-30"
+      "date": "2026-12-14"
     },
     "metformin": {
       "tail": "In Nederland, CBG-vergunningen: 123 (geldig: 110)",
@@ -657,9 +657,9 @@
       "date": "2026-11-19"
     },
     "naproxen": {
-      "tail": "In Nederland, CBG-vergunningen: 48 (geldig: 48)",
+      "tail": "In Nederland, CBG-vergunningen: 49 (geldig: 49)",
       "original": "Oorspronkelijke indicatie: Niet vermeld in de lokale gegevens",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "naratriptan": {
       "tail": "In Nederland, CBG-vergunningen: 6 (geldig: 5)",
@@ -732,9 +732,9 @@
       "date": "2026-11-19"
     },
     "paclitaxel": {
-      "tail": "In Nederland, CBG-vergunningen: 11 (geldig: 11)",
+      "tail": "In Nederland, CBG-vergunningen: 12 (geldig: 12)",
       "original": "Oorspronkelijke indicatie: Niet vermeld in de lokale gegevens",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "pantoprazole": {
       "tail": "In Nederland, CBG-vergunningen: 51 (geldig: 49)",
@@ -747,9 +747,9 @@
       "date": "2026-11-30"
     },
     "phenylephrine": {
-      "tail": "In Nederland, CBG-vergunningen: 15 (geldig: 14)",
+      "tail": "In Nederland, CBG-vergunningen: 16 (geldig: 15)",
       "original": "Oorspronkelijke indicatie: Niet vermeld in de lokale gegevens",
-      "date": "2026-12-07"
+      "date": "2026-12-14"
     },
     "pimecrolimus": {
       "tail": "In Nederland, CBG-vergunningen: 2 (geldig: 1)",
@@ -2588,6 +2588,55 @@
       "date": "2026-12-07",
       "from": "\"Zidovudine: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 8)\"",
       "to": "\"Zidovudine: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/hydrocortisone.md",
+      "date": "2026-12-14",
+      "from": "\"Hydrocortisone: voorspelde nieuwe indicatie Alopecia areata (bewijsniveau L2). In Nederland, CBG-vergunningen: 65 (geldig: 63)\"",
+      "to": "\"Hydrocortisone: voorspelde nieuwe indicatie Alopecia areata (bewijsniveau L2). In Nederland, CBG-vergunningen: 66 (geldig: 64)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levetiracetam.md",
+      "date": "2026-12-14",
+      "from": "\"Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 75 (geldig: 75)\"",
+      "to": "\"Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 75 (geldig: 71)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levonorgestrel.md",
+      "date": "2026-12-14",
+      "from": "\"Levonorgestrel: voorspelde nieuwe indicatie Acne (acne (disease)) (bewijsniveau L2). In Nederland, CBG-vergunningen: 47 (geldig: 46)\"",
+      "to": "\"Levonorgestrel: voorspelde nieuwe indicatie Acne (acne (disease)) (bewijsniveau L2). In Nederland, CBG-vergunningen: 47 (geldig: 45)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mesalazine.md",
+      "date": "2026-12-14",
+      "from": "\"Mesalazine: voorspelde nieuwe indicatie Congenital hypotrichosis with juvenile macular dystrophy (bewijsniveau L5). In Nederland, CBG-vergunningen: 79 (geldig: 78)\"",
+      "to": "\"Mesalazine: voorspelde nieuwe indicatie Congenital hypotrichosis with juvenile macular dystrophy (bewijsniveau L5). In Nederland, CBG-vergunningen: 82 (geldig: 81)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/naproxen.md",
+      "date": "2026-12-14",
+      "from": "\"Naproxen: voorspelde nieuwe indicatie Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 48 (geldig: 48)\"",
+      "to": "\"Naproxen: voorspelde nieuwe indicatie Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 49 (geldig: 49)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/paclitaxel.md",
+      "date": "2026-12-14",
+      "from": "\"Paclitaxel: voorspelde nieuwe indicatie Parameningeal embryonal rhabdomyosarcoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 11)\"",
+      "to": "\"Paclitaxel: voorspelde nieuwe indicatie Parameningeal embryonal rhabdomyosarcoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 12 (geldig: 12)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenylephrine.md",
+      "date": "2026-12-14",
+      "from": "\"Phenylephrine: voorspelde nieuwe indicatie Aandoening van de neusholte (nasal cavity disease) (bewijsniveau L4). In Nederland, CBG-vergunningen: 15 (geldig: 14)\"",
+      "to": "\"Phenylephrine: voorspelde nieuwe indicatie Aandoening van de neusholte (nasal cavity disease) (bewijsniveau L4). In Nederland, CBG-vergunningen: 16 (geldig: 15)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

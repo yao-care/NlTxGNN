@@ -5,10 +5,10 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 179
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "hydrocortisone"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
-description: "Hydrocortisone: voorspelde nieuwe indicatie Alopecia areata (bewijsniveau L2). In Nederland, CBG-vergunningen: 65 (geldig: 63)"
+description: "Hydrocortisone: voorspelde nieuwe indicatie Alopecia areata (bewijsniveau L2). In Nederland, CBG-vergunningen: 66 (geldig: 64)"
 ---
 
 # Hydrocortisone
@@ -50,8 +50,8 @@ Hydrocortison is een corticosteroïde (glucocorticoïd) met ontstekingsremmende 
 | Voorspelde nieuwe indicatie | Alopecia areata |
 | TxGNN-voorspellingsscore | 0.9997 |
 | Bewijsniveau | L2 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 63 van 65) |
-| Aantal vergunningen | 65 (geldig: 63) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 64 van 66) |
+| Aantal vergunningen | 66 (geldig: 64) |
 | Aanbevolen beslissing | Proceed with Guardrails (doorgaan onder voorwaarden) |
 
 ---
@@ -117,7 +117,7 @@ De overige gevonden publicaties betreffen vooral dierstudies, een enquête, casu
 | RVG 113530//05910 | Locoid scalp lotion 1 mg/ml, lotion | HYDROCORTISONBUTYRAAT | Oplossing voor cutaan gebruik | Euro Registratie Collectief B.V. | Geldig |
 | RVG 116462 | Softacor 3,35 mg/ml oogdruppels, oplossing in verpakking voor eenmalig gebruik | HYDROCORTISON DINATRIUM FOSFAAT | Oogdruppels, oplossing | Laboratoires Théa | Geldig |
 
-Getoond worden 20 van de 65 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 66 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

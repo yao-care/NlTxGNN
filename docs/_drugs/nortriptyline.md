@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 248
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Nortriptyline: voorspelde nieuwe indicatie Aandachtstekortstoornis met hyperactiviteit (ADHD) (bewijsniveau L2). Oorspronkelijke indicatie: Angststoornis, neurotische stoornis, dysthyme stoornis"
 monitor_inn: "nortriptyline"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type"]
@@ -50,8 +50,8 @@ Nortriptyline is een tricyclisch antidepressivum, op basis van de samengestelde 
 | Voorspelde nieuwe indicatie | Aandachtstekortstoornis met hyperactiviteit (ADHD) |
 | TxGNN-voorspellingsscore | 0,9942 |
 | Bewijsniveau | L2 (voorzichtige inschatting: een gecontroleerde studie lijkt te bestaan, maar fase, omvang en resultaten zijn niet beoordeeld) |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 20 van 21) |
-| Aantal vergunningen | 21 (geldig: 20) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 18 van 21) |
+| Aantal vergunningen | 21 (geldig: 18) |
 | Aanbevolen beslissing | Hold (aanvullend onderzoek nodig; zie conclusie) |
 
 ---
@@ -113,11 +113,11 @@ Alleen titels en korte samenvattingen zijn beoordeeld; omvang en resultaten van 
 | RVG 126748 | Nortriptyline BB 10 mg filmomhulde tabletten | NORTRIPTYLINEHYDROCHLORIDE | Filmomhulde tablet | Brown & Burk IR Limited | Geldig |
 | RVG 126749 | Nortriptyline BB 25 mg filmomhulde tabletten | NORTRIPTYLINEHYDROCHLORIDE | Filmomhulde tablet | Brown & Burk IR Limited | Geldig |
 | RVG 126750 | Nortriptyline BB 50 mg filmomhulde tabletten | NORTRIPTYLINEHYDROCHLORIDE | Filmomhulde tablet | Brown & Burk IR Limited | Geldig |
-| RVG 127406 | Nortriptyline Double-e Pharma 10 mg filmomhulde tabletten | NORTRIPTYLINEHYDROCHLORIDE | Filmomhulde tablet | Double-E Pharma Limited | Geldig |
-| RVG 127407 | Nortriptyline Double-e Pharma 25 mg filmomhulde tabletten | NORTRIPTYLINEHYDROCHLORIDE | Filmomhulde tablet | Double-E Pharma Limited | Geldig |
 | RVG 132490 | Nortriptyline RIA 10 mg tabletten | NORTRIPTYLINEHYDROCHLORIDE | Tablet | RIA Generics Limited | Geldig |
 | RVG 132491 | Nortriptyline RIA 25 mg tabletten | NORTRIPTYLINEHYDROCHLORIDE | Tablet | RIA Generics Limited | Geldig |
 | RVG 132492 | Nortriptyline RIA 50 mg tabletten | NORTRIPTYLINEHYDROCHLORIDE | Tablet | RIA Generics Limited | Geldig |
+| RVG 115499//03286 | Nortrilen 25 mg, filmomhulde tabletten | NORTRIPTYLINEHYDROCHLORIDE | – | – | Niet geregistreerd |
+| RVG 127406 | Nortriptyline Double-e Pharma 10 mg filmomhulde tabletten | NORTRIPTYLINEHYDROCHLORIDE | Filmomhulde tablet | Double-E Pharma Limited | Niet geregistreerd |
 
 Getoond worden 20 van de 21 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 194
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 monitor_inn: "lamivudine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "chronic hepatitis C virus infection"]
 description: "Lamivudine: voorspelde nieuwe indicatie Simian immunodeficiëntievirus-infectie (simian immunodeficiency virus infection) (bewijsniveau L4). Oorspronkelijke indicatie: Niet vermeld in de lokale gegeve…"
@@ -50,8 +50,8 @@ Lamivudine is een nucleoside-reversetranscriptaseremmer (NRTI) die oorspronkelij
 | Voorspelde nieuwe indicatie | Simian immunodeficiëntievirus-infectie (simian immunodeficiency virus infection) |
 | TxGNN-voorspellingsscore | 0.9993 |
 | Bewijsniveau | L4 (alleen preklinisch/mechanistisch) |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 30 van 31) |
-| Aantal vergunningen | 31 (geldig: 30) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 29 van 31) |
+| Aantal vergunningen | 31 (geldig: 29) |
 | Aanbevolen besluit | Hold |
 
 ---
@@ -103,7 +103,6 @@ De hieronder genoemde publicaties zijn vrijwel allemaal preklinisch; er zijn gee
 | RVG 111863 | Lamivudine Accord 100 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
 | RVG 111864 | Lamivudine Accord 150 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
 | RVG 111866 | Lamivudine Accord 300 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
-| RVG 111998 | Lamivudine Sandoz 100 mg, filmomhulde tabletten | LAMIVUDINE 0,2-WATER | Filmomhulde tablet | Sandoz B.V. | Geldig |
 | RVG 111999 | Lamivudine Sandoz 150 mg, filmomhulde tabletten | LAMIVUDINE 0,2-WATER | Filmomhulde tablet | Sandoz B.V. | Geldig |
 | RVG 112000 | Lamivudine Sandoz 300 mg, filmomhulde tabletten | LAMIVUDINE 0,2-WATER | Filmomhulde tablet | – | Geldig |
 | EU/1/04/298 | Kivexa 600/300 mg, filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
@@ -113,6 +112,7 @@ De hieronder genoemde publicaties zijn vrijwel allemaal preklinisch; er zijn gee
 | EU/1/98/058 | Combivir, tabletten 150/300 mg | LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | ViiV healthcare B.V. | Geldig |
 | RVG 107779 | Lamivudine/Zidovudine Viatris 150/300 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | Viatris Limited | Geldig |
 | RVG 111576 | Lamivudine/Zidovudine Aurobindo 150/300 mg, filmomhulde tabletten | LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | Aurobindo Pharma B.V. | Geldig |
+| RVG 113105 | Abacavir/Lamivudine/Zidovudine Mylan 300 mg/150 mg/300 mg filmomhulde tabletten | ABACAVIRSULFAAT, LAMIVUDINE 0-WATER, ZIDOVUDINE | Filmomhulde tablet | Mylan Pharmaceuticals Limited | Geldig |
 
 Getoond worden 20 van de 31 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

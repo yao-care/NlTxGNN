@@ -17,8 +17,8 @@
   "drugs_none_current": 10,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 8890,
-  "items_current": 8546
+  "items_total": 8902,
+  "items_current": 8533
  },
  "reviews": {
   "records": 706,
@@ -86,7 +86,7 @@
    "u": "/drugs/ibuprofen/",
    "l": "L5",
    "lt": 177,
-   "lv": 175,
+   "lv": 174,
    "r": 2,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },
@@ -95,7 +95,7 @@
    "u": "/drugs/cholecalciferol/",
    "l": "L5",
    "lt": 167,
-   "lv": 166,
+   "lv": 162,
    "r": 1,
    "i": "type Campailla-Martinelli"
   },

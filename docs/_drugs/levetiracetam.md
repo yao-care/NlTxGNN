@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 202
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 monitor_inn: "Levetiracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
-description: "Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 75 (geldig: 75)"
+description: "Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 75 (geldig: 71)"
 ---
 
 # Levetiracetam
@@ -52,8 +52,8 @@ Een belangrijke kanttekening: de voorspelling met de hoogste rangorde is niet de
 | Voorspelde nieuwe indicatie | Beta-ketothiolase deficiency |
 | TxGNN-voorspellingsscore | 0.9990 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 75 van 75) |
-| Aantal vergunningen | 75 (geldig: 75) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 71 van 75) |
+| Aantal vergunningen | 75 (geldig: 71) |
 | Aanbevolen beslissing | Hold (onderzoeksvraag) |
 
 ---

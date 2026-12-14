@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Bimatoprost"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "genetic alopecia", "pulmonary arteriovenous malformation (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Bimatoprost: voorspelde nieuwe indicatie Malformatiesyndroom met tand- en/of parodontale component (malformation syndrome with odontal and/or periodontal compon… (bewijsniveau L5). Oorspronkelijke in…"
 ---
 
@@ -48,8 +48,8 @@ Bimatoprost is een prostamide-analoog (verwant aan prostaglandine F2-alfa) dat o
 | Voorspelde nieuwe indicatie | Malformatiesyndroom met tand- en/of parodontale component (malformation syndrome with odontal and/or periodontal component) |
 | TxGNN-voorspellingsscore | 0,9999 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 41 van 42) |
-| Aantal vergunningen | 42 (geldig: 41) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 40 van 42) |
+| Aantal vergunningen | 42 (geldig: 40) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?

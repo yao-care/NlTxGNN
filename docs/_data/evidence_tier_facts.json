@@ -148,8 +148,8 @@
     "u": "/drugs/hydrocortisone/",
     "l": "L2",
     "i": "alopecia areata",
-    "lt": 65,
-    "lv": 63,
+    "lt": 66,
+    "lv": 64,
     "r": 4,
     "rs": "Verwijderd: “Beide vergunningen zijn geldig (CBG-MEB)”",
     "x": 0
@@ -171,7 +171,7 @@
     "l": "L2",
     "i": "Acne",
     "lt": 47,
-    "lv": 46,
+    "lv": 45,
     "r": 3,
     "rs": "“De lokale gegevens bevatten één vergunning, en die is geldig.” → “De lokale gegevens bevatten geldige…",
     "x": 0
@@ -193,7 +193,7 @@
     "l": "L2",
     "i": "attention deficit-hyperactivity disorder",
     "lt": 21,
-    "lv": 20,
+    "lv": 18,
     "r": 2,
     "rs": "Verwijderd: “nortriptyline is momenteel op de markt met 1 geldige vergunning van de 1 in de samengestelde…",
     "x": 0
@@ -517,7 +517,7 @@
     "l": "L4",
     "i": "Simian immunodeficiëntievirus-infectie",
     "lt": 31,
-    "lv": 30,
+    "lv": 29,
     "r": 2,
     "rs": "Verwijderd: “De enige Nederlandse registratie is doorgehaald”",
     "x": 0
@@ -626,8 +626,8 @@
     "u": "/drugs/phenylephrine/",
     "l": "L4",
     "i": "Aandoening van de neusholte",
-    "lt": 15,
-    "lv": 14,
+    "lt": 16,
+    "lv": 15,
     "r": 4,
     "rs": "“Beoordeling van toedieningsroute en formulering (de vergunningen betreffen allee” → “Beoordeling van…",
     "x": 0
@@ -796,7 +796,7 @@
     "l": "L5",
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 177,
-    "lv": 175,
+    "lv": 174,
     "r": 2,
     "rs": "Verwijderd: “De enige Nederlandse registratie is vervallen, en g”",
     "x": 0
@@ -807,7 +807,7 @@
     "l": "L5",
     "i": "type Campailla-Martinelli",
     "lt": 167,
-    "lv": 166,
+    "lv": 162,
     "r": 1,
     "rs": "Verwijderd: “Volgens de CBG-MEB-gegevens is er één geldige vergunning voor een monopreparaat”",
     "x": 0
@@ -829,7 +829,7 @@
     "l": "L5",
     "i": "Prinzmetal angina",
     "lt": 126,
-    "lv": 123,
+    "lv": 119,
     "r": 2,
     "rs": "Verwijderd: “Alle 11 vergunningen zijn geldig; h”",
     "x": 0
@@ -895,7 +895,7 @@
     "l": "L5",
     "i": "zinc, elevated plasma",
     "lt": 111,
-    "lv": 103,
+    "lv": 102,
     "r": 3,
     "rs": "Verwijderd: “Het middel is in Nederland in de handel, met 11 geldige vergunningen van 11”",
     "x": 0
@@ -960,21 +960,10 @@
     "u": "/drugs/mesalazine/",
     "l": "L5",
     "i": "congenital hypotrichosis with juvenile macular dystrophy",
-    "lt": 79,
-    "lv": 78,
+    "lt": 82,
+    "lv": 81,
     "r": 2,
     "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken veiligheidsgegevens uit de…",
-    "x": 0
-   },
-   {
-    "t": "Levetiracetam",
-    "u": "/drugs/levetiracetam/",
-    "l": "L5",
-    "i": "beta-ketothiolase deficiency",
-    "lt": 75,
-    "lv": 75,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
    },
    {
@@ -997,6 +986,17 @@
     "lv": 72,
     "r": 4,
     "rs": "Verwijderd: “De enige gevonden vergunning in Nederland is doorgehaald, en officiële veiligheidsgegevens…",
+    "x": 0
+   },
+   {
+    "t": "Levetiracetam",
+    "u": "/drugs/levetiracetam/",
+    "l": "L5",
+    "i": "beta-ketothiolase deficiency",
+    "lt": 75,
+    "lv": 71,
+    "r": 2,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
    },
    {
@@ -1198,6 +1198,17 @@
     "x": 0
    },
    {
+    "t": "Naproxen",
+    "u": "/drugs/naproxen/",
+    "l": "L5",
+    "i": "Brachydactylie-syndactylie-syndroom",
+    "lt": 49,
+    "lv": 49,
+    "r": 3,
+    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken de veiligheidsgegevens uit…",
+    "x": 0
+   },
+   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -1206,28 +1217,6 @@
     "lv": 49,
     "r": 4,
     "rs": "Verwijderd: “De Nederlandse vergunningen zijn doorgehaald en veiligheidsgegevens uit de productinformatie…",
-    "x": 0
-   },
-   {
-    "t": "Duloxetine",
-    "u": "/drugs/duloxetine/",
-    "l": "L5",
-    "i": "benign paroxysmal torticollis of infancy",
-    "lt": 48,
-    "lv": 48,
-    "r": 2,
-    "rs": "Verwijderd: “Het middel is in Nederland op de markt en er is 1 geldige vergunning van de 1 vergunning bij het…",
-    "x": 0
-   },
-   {
-    "t": "Naproxen",
-    "u": "/drugs/naproxen/",
-    "l": "L5",
-    "i": "Brachydactylie-syndactylie-syndroom",
-    "lt": 48,
-    "lv": 48,
-    "r": 3,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken de veiligheidsgegevens uit…",
     "x": 0
    },
    {
@@ -1264,12 +1253,23 @@
     "x": 0
    },
    {
+    "t": "Duloxetine",
+    "u": "/drugs/duloxetine/",
+    "l": "L5",
+    "i": "benign paroxysmal torticollis of infancy",
+    "lt": 48,
+    "lv": 44,
+    "r": 2,
+    "rs": "Verwijderd: “Het middel is in Nederland op de markt en er is 1 geldige vergunning van de 1 vergunning bij het…",
+    "x": 0
+   },
+   {
     "t": "Acyclovir",
     "u": "/drugs/acyclovir/",
     "l": "L5",
     "i": "Punctate epitheliale keratoconjunctivitis",
     "lt": 46,
-    "lv": 44,
+    "lv": 42,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
     "x": 0
@@ -1286,25 +1286,25 @@
     "x": 0
    },
    {
+    "t": "Emtricitabine",
+    "u": "/drugs/emtricitabine/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 44,
+    "lv": 42,
+    "r": 3,
+    "rs": "Verwijderd: “Dit middel is in Nederland geregistreerd en op de markt: 1 geldige vergunning van de 1…",
+    "x": 0
+   },
+   {
     "t": "Bimatoprost",
     "u": "/drugs/bimatoprost/",
     "l": "L5",
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 42,
-    "lv": 41,
+    "lv": 40,
     "r": 1,
     "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
-    "t": "Emtricitabine",
-    "u": "/drugs/emtricitabine/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 43,
-    "lv": 41,
-    "r": 3,
-    "rs": "Verwijderd: “Dit middel is in Nederland geregistreerd en op de markt: 1 geldige vergunning van de 1…",
     "x": 0
    },
    {
@@ -1913,6 +1913,17 @@
     "x": 0
    },
    {
+    "t": "Dalteparin",
+    "u": "/drugs/dalteparin/",
+    "l": "L5",
+    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
+    "lt": 17,
+    "lv": 16,
+    "r": 5,
+    "rs": "Verwijderd: “Het middel is op de markt: 1 van de 1 vergunningen is geldig”",
+    "x": 0
+   },
+   {
     "t": "Dutasteride",
     "u": "/drugs/dutasteride/",
     "l": "L5",
@@ -2078,17 +2089,6 @@
     "x": 0
    },
    {
-    "t": "Dalteparin",
-    "u": "/drugs/dalteparin/",
-    "l": "L5",
-    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
-    "lt": 14,
-    "lv": 13,
-    "r": 5,
-    "rs": "Verwijderd: “Het middel is op de markt: 1 van de 1 vergunningen is geldig”",
-    "x": 0
-   },
-   {
     "t": "Efavirenz",
     "u": "/drugs/efavirenz/",
     "l": "L5",
@@ -2188,6 +2188,17 @@
     "x": 0
    },
    {
+    "t": "Paclitaxel",
+    "u": "/drugs/paclitaxel/",
+    "l": "L5",
+    "i": "parameningeal embryonal rhabdomyosarcoma",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "x": 0
+   },
+   {
     "t": "Pioglitazone",
     "u": "/drugs/pioglitazone/",
     "l": "L5",
@@ -2243,17 +2254,6 @@
     "x": 0
    },
    {
-    "t": "Paclitaxel",
-    "u": "/drugs/paclitaxel/",
-    "l": "L5",
-    "i": "parameningeal embryonal rhabdomyosarcoma",
-    "lt": 11,
-    "lv": 11,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": 0
-   },
-   {
     "t": "Prilocaine",
     "u": "/drugs/prilocaine/",
     "l": "L5",
@@ -2273,6 +2273,17 @@
     "lv": 11,
     "r": 3,
     "rs": "Verwijderd: “De enige Nederlandse registratie is bovendien doorgehaald”",
+    "x": 0
+   },
+   {
+    "t": "Tropicamide",
+    "u": "/drugs/tropicamide/",
+    "l": "L5",
+    "i": "cauda equina syndrome",
+    "lt": 11,
+    "lv": 11,
+    "r": 3,
+    "rs": "Verwijderd: “en de enige Nederlandse registratie is ingetrokken”",
     "x": 0
    },
    {
@@ -2306,17 +2317,6 @@
     "lv": 10,
     "r": 3,
     "rs": "Verwijderd: “Dit is de enige vergunning bij het CBG-MEB, en die is doorgehaald”",
-    "x": 0
-   },
-   {
-    "t": "Tropicamide",
-    "u": "/drugs/tropicamide/",
-    "l": "L5",
-    "i": "cauda equina syndrome",
-    "lt": 10,
-    "lv": 10,
-    "r": 3,
-    "rs": "Verwijderd: “en de enige Nederlandse registratie is ingetrokken”",
     "x": 0
    },
    {

@@ -1,29 +1,53 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-13T22:09:58.751046+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-14T14:50:00.575134+00:00",
+  "count": 7,
   "news": [
     {
-      "id": "0b2b52119eed",
-      "title": "Griep, corona en verkoudheidsvirussen waren rond: ‘Piek moet nog komen’ - AD.nl",
-      "published": "2026-12-13T18:15:00+00:00",
-      "summary": "Griep, corona en verkoudheidsvirussen waren rond: ‘Piek moet nog komen’&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "eea258e830f0",
+      "title": "Griep, corona en verkoudheidsvirussen waren rond: ‘Piek moet nog komen’ - Het Parool",
+      "published": "2026-12-14T10:59:00+00:00",
+      "summary": "Griep, corona en verkoudheidsvirussen waren rond: ‘Piek moet nog komen’&nbsp;&nbsp;Het ParoolMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdldCVDRodmVfUUJZbEFmM1hSTEFmWkZpaGJlYUJuOEI2cjFsTzlaUkk4OUV1SW8tR01RTGIwUGpFMUlYaDJvY2dCakdQNE9VSkdBUEczRmR5Q2tjb0Z4SFI4aFZjZTFkdS0zeDNHWks3RVBmYWhoU2pJWGI4eEZCMEoySW9mNGxkWExrSXJ2MzM3bFFFcEIyR1QzTnZFUVA3QlpldA?oc=5"
+          "name": "Het Parool",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHVJUG50UUxydy1PSWRhd2tndDZsLTdjSGdDS1JXZWI4aXRKczBsa1o0NzlxVEVqRGxEXy02MnBJRkF1dHlMN2M2UElDRUt3Zi1QbzZLSVBzSnU3OS1KOEN0UTE4bnVVYUxSSUVUWWxsX1BEM283SkFIZG9RUnFlX0RaWmRrb2xjS2ZUTTFxZ3JLblhVbjhNQkVES2F2ekNDa2ZTSU1nMDIxdGg0UkE?oc=5"
         }
       ]
     },
     {
-      "id": "6cb35e6a9db5",
-      "title": "Besmettelijk norovirus in Zuyderland-ziekenhuis Heerlen maar geen reden tot paniek - L1 Nieuws",
-      "published": "2026-12-11T19:37:56+00:00",
-      "summary": "Besmettelijk norovirus in Zuyderland-ziekenhuis Heerlen maar geen reden tot paniek&nbsp;&nbsp;L1 Nieuws‘Poepvirus’ maakt opmars vlak voor kerst: RIVM ziet nu veel meer besmettingen&nbsp;&nbsp;Brabants DagbladBuikgriep grijpt om zich heen: zo zorg je ervoor dat het gevreesde norovirus jou bespaard blijft&nbsp;&nbsp;De TelegraafUitbraak van besmettelijk norovirus bij Zuyderland in Heerlen: patiënten op aparte afdeling, ook personeel ziek thuis&nbsp;&nbsp;De LimburgerNorovirus verspreidt zich in ra",
+      "id": "635b990ffb19",
+      "title": "Bijna-doodervaringen vertonen opvallende patronen - Scientias.nl",
+      "published": "2026-12-12T12:00:35+00:00",
+      "summary": "Bijna-doodervaringen vertonen opvallende patronen&nbsp;&nbsp;Scientias.nlHet mooiste wat een mens kan overkomen: doodgaan&nbsp;&nbsp;EWmagazine.nlOnderzoek onthult het mysterie van tunnels bij bijna-doodervaringen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnVVQ2x5RHNZdzZvNGc1M01oR0FVVkNaMDA0SlpGbWZvVGxpd0xYLVRMb3huNDM2SC13VHZfWmFBQlNPajFnaE9hS3BMaE9Na0RZb2t6YXFVNTlNc19WZENyNnplaEpxd3lrUlBUOGZhcVh4MkhRSDl3VU1DbUZ0MkU1QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4ec996e86352",
+      "title": "Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1 Nieuws",
+      "published": "2026-12-13T20:11:16+00:00",
+      "summary": "Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker'&nbsp;&nbsp;L1 Nieuws",
       "sources": [
         {
           "name": "L1 Nieuws",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUNQOUgzcHpmbkdWcEhNS0NqR0w5M1lyZ0RJc1VvWFVDTm1kS1NrUzdRQ21OaDdHd3ZxTk11eU8zX0NhVkJyYXZiVzhteEVSRUYwUlNPSmpoWWZIdEh6c3hpclI0OHRDRGMyUUItLVRWc1lvVkRpQWhFVGVDbXlVcUdxYS1SU0g4QzU2dUh4eENRLWNXUlRaSEg2VDVhNm5mbk9PdS05QjZkLWotWVl2cGRCTHZBa2dGaHVFZFZxY0Vfdk0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a909d5f1b575",
+      "title": "Op kerstavond krijgen opvallend veel mensen een hartaanval. Hoe komt dat? - Scientias.nl",
+      "published": "2026-12-13T12:01:05+00:00",
+      "summary": "Op kerstavond krijgen opvallend veel mensen een hartaanval. Hoe komt dat?&nbsp;&nbsp;Scientias.nlOPROEP. Had jij al eens last van een ‘holiday heart’ tijdens de feestdagen? Deel jouw verhaal met HLN&nbsp;&nbsp;HLNJe Hart Bonst – Maar Niet van de Wijn&nbsp;&nbsp;tScheldt",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmE5MVlZMWJiSUduZHNIcFVXUGMwZmNyOWNrWTBpMFlyX0pFaHUySG5EcHdSNXYyeUJfXzhZc2RZeV95dnpPLWN6VUZGOXNMbXdZOUpHU2ZXSTZpQmRwR2RzaGVvWjNWU0lZQy1YN3Z0Sk5nMFczai1qUW1WLXZNcS1hQWZqWVFMM0czMXNmUUlPNVFwMzgwTw?oc=5"
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bendamustine. 10 voorspelde indicaties."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Nieuws over Bendamustine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bendamustine?">
-<strong>Bendamustine</strong> heeft momenteel <strong>28 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bendamustine</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bendamustine met he
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (28)
+## Gerelateerd nieuws (30)
+
+### [Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
+
+---
+
+### [BeOne Medicines Ltd. kondigt resultaten aan van de fase 3-MANGROVE-studie waarin BRUKINSA plus rituximab wordt geëvalueerd tegenover bendamustine plus rituximab bij volwassenen met niet eerder behandeld mantelcellymfoom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnVXakstci1nejNBeGh4Nk5ETU9zSHRLZ3dVMVk1VXFYWFB5R0JmaGZ1Wjg2THB4V3YwRFFVU1BKcS05TnktZ0pTbXZDNzV0MEE3UTJuVzdvdzlKTmFmVHM0aGdsbExPNnotVXNfdEZUMS1tY04wMTZ2V2NjSTh3bExYMzJ6ZmY1RFY3UTh2RjJ0MWg2bXIyVXdab0lpX25zd0MxV2s2UFJJeDJ4Z2gzYmUxcUhxUk9LMXlic0dqY0VDaEs0N1o0cDZ1d0ZtVW44V010WWQ3ak03eEtibHUtWjRkUHhnZGlaZFRkN2o3TQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Bendamustine</span> <span class="news-indication-tag">Mantelcellymfoom</span>
+
+<span class="news-basis">Verband: “bendamustine” → het nieuws noemt dit geneesmiddel; “Mantelcellymfoom” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnVXakstci1nejNBeGh4Nk5ETU9zSHRLZ3dVMVk1VXFYWFB5R0JmaGZ1Wjg2THB4V3YwRFFVU1BKcS05TnktZ0pTbXZDNzV0MEE3UTJuVzdvdzlKTmFmVHM0aGdsbExPNnotVXNfdEZUMS1tY04wMTZ2V2NjSTh3bExYMzJ6ZmY1RFY3UTh2RjJ0MWg2bXIyVXdab0lpX25zd0MxV2s2UFJJeDJ4Z2gzYmUxcUhxUk9LMXlic0dqY0VDaEs0N1o0cDZ1d0ZtVW44V010WWQ3ak03eEtibHUtWjRkUHhnZGlaZFRkN2o3TQ?oc=5)
+
+---
 
 ### [Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5)
 

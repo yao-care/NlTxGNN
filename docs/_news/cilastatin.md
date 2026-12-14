@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cilastatin. 9 voorspelde indicaties."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-14
 ---
 
 # Nieuws over Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cilastatin?">
-<strong>Cilastatin</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Cilastatin</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cilastatin met het 
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [RIVM vindt minder MRSA en hepatitis E op biologische varkensbedrijven](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUhaSlZMYkxGRVdOTnJ6U25vSXJzdU9KYnFld1QxRnROYlBadDZFZTR0YTh6RmxvOW5uOFAyUE9aWjlHaGotTnlCVnR5angyanRCNkQyMEU1ZEdpUWNvQjE2VUJjM1kxMVB4UGt5QUtRSEdJNXNWdkgwMFNUcFp0dTN4WHUwZzlvOUtnZi1MRVFmclVzdHBtY255c2Y0NHA3bGUwZC1oU2wzS3dTb0VMZHNuZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Verband: “MRSA” → voorspelde indicatie “Staphylococcus aureus-infectie (staphylococcus aureus infection)” (L3)</span>
+
+Bron: [BioJournaal](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUhaSlZMYkxGRVdOTnJ6U25vSXJzdU9KYnFld1QxRnROYlBadDZFZTR0YTh6RmxvOW5uOFAyUE9aWjlHaGotTnlCVnR5angyanRCNkQyMEU1ZEdpUWNvQjE2VUJjM1kxMVB4UGt5QUtRSEdJNXNWdkgwMFNUcFp0dTN4WHUwZzlvOUtnZi1MRVFmclVzdHBtY255c2Y0NHA3bGUwZC1oU2wzS3dTb0VMZHNuZw?oc=5)
+
+---
 
 ### [Drie salmonella-serotypen betrokken bij uitbraken rond tomaten](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU9wanNoZUkwajd5SElBcVpwWUY2b055OGZFcVlmSkdzZUMwNUsxR3hjQktJNEZzcUdIZzg4NGdnVHZkcUFpQWE3emZBMHpJaWo1dUlicEw4OGJyVG4zMTRYQmFDY1gwMVFZbnQtTnN4SWM0YmJrd19zOFNwbDJDMDVWY1JlSjFwaV9HZ0pVTQ?oc=5)
 

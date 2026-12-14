@@ -39,18 +39,23 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 3
+      "count": 12
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 12
     }
   ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
       "title": "Nieuws over Amiodarone",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over gout",
       "count": 1
     },
     {
@@ -73,6 +78,18 @@
     {
       "url": "/news/neuroblastoma/",
       "title": "Nieuws over neuroblastoom (neuroblastoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/articaine/": [
+    {
+      "url": "/news/articaine/",
+      "title": "Nieuws over Articaine",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over gout",
       "count": 1
     }
   ],
@@ -123,12 +140,17 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Nieuws over Mantelcellymfoom (mantle cell lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/bicalutamide/": [
@@ -253,6 +275,11 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Nieuws over Ciclesonide",
+      "count": 2
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nieuws over astma (asthma)",
       "count": 1
     },
     {
@@ -265,6 +292,11 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nieuws over Cilastatin",
+      "count": 2
+    },
+    {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Nieuws over MRSA (staphylococcus aureus infection)",
       "count": 1
     },
     {
@@ -331,6 +363,18 @@
       "count": 1
     }
   ],
+  "/drugs/colchicine/": [
+    {
+      "url": "/news/colchicine/",
+      "title": "Nieuws over Colchicine",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over gout",
+      "count": 1
+    }
+  ],
   "/drugs/cyclosporine/": [
     {
       "url": "/news/cyclosporine/",
@@ -347,12 +391,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -427,12 +471,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -490,24 +534,24 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 3
+      "count": 12
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 12
     }
   ],
   "/drugs/epinephrine/": [
     {
       "url": "/news/epinephrine/",
       "title": "Nieuws over Epinephrine",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nieuws over Obstructieve longziekte (obstructive lung disease)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/epirubicin/": [
@@ -555,12 +599,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
     }
   ],
   "/drugs/famciclovir/": [
@@ -620,12 +664,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -762,12 +806,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -779,6 +823,11 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Nieuws over Levocarnitine",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over gout",
       "count": 1
     },
     {
@@ -1013,12 +1062,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
     }
   ],
   "/drugs/oxazepam/": [
@@ -1302,6 +1351,30 @@
       "count": 1
     }
   ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Nieuws over Tyrosine",
+      "count": 1
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nieuws over POTS (postural orthostatic tachycardia syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/urofollitropin/": [
+    {
+      "url": "/news/urofollitropin/",
+      "title": "Nieuws over Urofollitropin",
+      "count": 1
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nieuws over POTS (postural orthostatic tachycardia syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/vancomycin/": [
     {
       "url": "/news/vancomycin/",
@@ -1330,12 +1403,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 29
     },
     {
       "url": "/news/myeloid-leukemia/",

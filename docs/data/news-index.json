@@ -1,7 +1,583 @@
 {
-  "generated": "2026-12-13T22:10:57.874506+00:00",
-  "count": 216,
+  "generated": "2026-12-14T14:51:16.918527+00:00",
+  "count": 234,
   "news": [
+    {
+      "id": "642ad0c66041",
+      "title": "Omwonenden plan Regiopark Oostburg met waslijst aan bezwaren naar de rechter",
+      "published": "2026-12-14T14:30:28+00:00",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUgzM3BHVmZSWHF0SDhOREs5QnBLM2pzd0JXNmdyUGI1Z1NxR2V6RXUwLTZtNmF5Vi1WU1dNNEFqTkJMUzNaY0hnY01udmh6RzNOQWIteXZFd2xMNEZEUzgtcWpUam45RHVPRUU5RFhqaHJmUHdfRmhKQWFOcUlCR01YU096bFFSYTVmcWEyQkpVLXI5SUZFUy00LTJ2MndpcTc2UTMxZk9NUVo4ajlaTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bc6ce0e953b",
+      "title": "’Anti-PVV-plan’ dreigt te sneuvelen: twijfels bij sleutelpartij CDA gegroeid na stevige kritiek kabinet - De Telegraaf",
+      "published": "2026-12-14T13:48:43+00:00",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbHYtUEdydG9tYTVRXzQwUkY2cGdaLWphdW1KbWk1M3Zna3gydDJTbVVCdUpJalpYZlJaaDByUGtyODExQzNPcWlfM0VUaWcyV0xDNDJqMUJLbkxyVm8xbW01amZNYnIzaEhtQ2s4X3NXajUzZ2pLTFdUQnRqUWk4SkxINzVqZnFmTXN5VTktT2Y5V3JoaHVUY3NrcGk3TG45SG4weWhxR28xMGJDVjU5MTdOZVlMX1g0YUVWSHNHZlcyc0tIWEJPbXJLNFJZS3ZkSHYtRnlPcTY4VDdQN21MSFR5Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df06bcd66616",
+      "title": "Menzis: onderhandelingsresultaat sociaal plan - De Unie",
+      "published": "2026-12-14T12:59:45+00:00",
+      "sources": [
+        {
+          "name": "De Unie",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRS1SNVFxLTF3cVFPLWRkbXNkUVF0ZVVmUDBqdkdWUHh4ZV9KQmpvQWE2WFotZWR5Vl9pRkNEU09hbnRKQTg4YlZHVUtQY0x4d25JeWN3T0VaNkprR2NUUXVvYzlCMzBVYXczbmUwOG1xQzRHNkJLU1ZHdEw0SjVlRnRzZE0zc2RNTVI1eA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c3961ef8dbc",
+      "title": "OM eist 5,5 jaar cel voor ‘grootste goudroof ooit’ en wil 145 miljoen terug, goudrovers werkten half jaar aan ‘sluw plan’",
+      "published": "2026-12-14T11:52:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOajN1SnlveHZ0VUsyajNieGJ1bzl5am1SZmI5ZUtpanliNkZFcHJsNjd4SDlsdVU2b2t6WnpyVlBRbjVLamd1UEsxcl9mb240M2tpbVMxNUVlbGU3SE9HOVpyQ0EyVnFySExiMndSQkszUmZLQVhoZW9BT29kWTIwVC1xaEd1NVNKT3Zxbno3X0o5VHhKVWk4b0tSWjBySzA2bmN2a2hGMFl6SFRZcjNhZHhlVksxV29ES0Z1TDZLbDY3dGJubVRSbkR3WXNHbGt4NjJSaTk1SS0xbXhqdnhHUV8yM1VkZnlGR1VOVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee28059a02ed",
+      "title": "Human rights and democracy: Council endorses EU Action Plan for 2028-2034 - Council, European Union",
+      "published": "2026-12-14T11:19:26+00:00",
+      "sources": [
+        {
+          "name": "Council, European Union",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1pvdDJLcllsX0xRRXJaV2x3eDBkN0RmWU9WMlF5QlEya09FNF9lYW5iWGNULWMweDA2T1Bfblpid3FjTEZRM3dicHBEUzEyaXZHd0pwTkRqRENtdHNDclF5OFZPZHI1bVh6cnhBZXliTjRFeTN6YWpxQzlXcVhfX1RPZGhjSmdUVWJVRHpkLXVZRWN4ZEk3WS1sb01vS2hjZFpvMllPZm9PMUswREREMnBCRHRKMkdQdEsxVFl6bXFhSnJPMVlGY29adEQ4ZnVMelZlMG9Taw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4be8ea358c1",
+      "title": "Plan voor vernieuwing Tournoysveld stap verder - Woerdense Courant",
+      "published": "2026-12-14T10:51:46+00:00",
+      "sources": [
+        {
+          "name": "Woerdense Courant",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLU5IaGFyWkFnaGNlUWFnb2FtUVM0ZlpORTBCVm9hNVJ5TmVYZ1I0N0ZZQXlrc2xiMDhPVUlqYzNEZVJiY0RvU2o3UVpFYTZCNDlfTGxkOV9LZXQ1Y214R3ZjWmpPTXByS0QtN1p5T3NSUWlSUWYtWWk0eTlDTXhiUDZyNVdsUC1CdnNpX1ZPc0JvdW1SNHA5UGNnZVZySTlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5317ff12448e",
+      "title": "Onderzoek: medewerkers van plan looninformatie op te vragen - werkgevers nog niet klaar voor EU-richtlijn loontransparantie - HR Praktijk",
+      "published": "2026-12-14T10:44:11+00:00",
+      "sources": [
+        {
+          "name": "HR Praktijk",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbEFDZ3hYVHhwS243SmVodkV2YjhzclFQQ2hGOTYtMFR2Z3VYb0NMYjJuQ2VJWTFCaHdWWFhrclRBTHpkOUhoOHZ6aG1ZeHVjZzZ1cFI1RlQyMWMxV2dySWVpQldpS0ZOXy1zSUQ0TkZYb25tUTV3N2xvNk9WSVVpLWlnd1IyMVVTMmVQTzRpV2VzaV9md1M0cUlqcGNIZ2dNODZNaTEzS0l3NThJeU1CVUlhVERBZzdfaTVnRGJUdUxObHZQNl93dF82LVl6TjRCT0tMaUJCRjJGWW9KZW9qaDgtRExuZWRIY0o5STl2cUJpakdBQzR0UGYwTkRzQWl3WmlvWU5wdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08227815994e",
+      "title": "In Vietnam leven momenteel ongeveer 2,2 miljoen mensen met chronische obstructieve longziekte (COPD).",
+      "published": "2026-12-14T10:25:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVdDUWJZLUNIRWVmRC1Ia2VhYzdtWV9tVHRvVGMyUjctaTE5eDFQMTFDNElvTWJmakMxakhMSDdoTEUtN0ZhOHRYT28wZ3A4LTVEQ3JiQ01id1RWSzdqUV9jWnVZMHhZSmdyU1h5OTlPQmxuN0dqR0x2Z1dabEFyOUNXY1Bkcmt5VTB0QmxGM00yZ3JGTjYyMnpHc2VzY3pCaG1FeGVtS0FoX2RqX1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d94178e11f67",
+      "title": "Plan Brink Bathmen krijgt meer tijd dankzij agendering CDA Deventer - Het Deventer Nieuws",
+      "published": "2026-12-14T08:32:25+00:00",
+      "sources": [
+        {
+          "name": "Het Deventer Nieuws",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEo4alhlREpENUVnOVY0a3gzbzZjZUs2U3hKbFFxU041R21fQlV6OWt2VjRjNTBxM3NYbklTeUM0SGxFT0l6cmMtbF8yaGNGWmFaT3UyWGkySTFlMGdkNExzcEdMWnd4NjAwQmdubXZvVF8zSWs3ZUdqN28yYXcwNlpWcEs3N2dsVERZWHZtSjQ5aFF6QmpJWUlyZjdCcm4teHlIQi1GV0tsUENHaFB2UElB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5faf51ec3ad",
+      "title": "Overheid moet eind 2027 plan voor digitale autonomie hebben",
+      "published": "2026-12-14T06:15:00+00:00",
+      "sources": [
+        {
+          "name": "Computable.nl",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVnM0Q3d5dVFhMTlJMWlmalJ5YjlsUXNKWVVVZnRkYnRTWldTWlVwNWwydElMQjN6T01SRHVIMndYRzNhbnRIZkRjUnBJUW1vc0syQnJtZk85cjI3dFU3Wkl2bm1ySi0ySHY5eU9DOU1Gdk85WUxHRWdyd3BPdndmYzd4R0drWDEyM3N4OUNiWXZUN3kteFZicDNrYkl2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ec996e86352",
+      "title": "Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1 Nieuws",
+      "published": "2026-12-13T20:11:16+00:00",
+      "sources": [
+        {
+          "name": "L1 Nieuws",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8f65c598108",
+      "title": "De knopen in de diagnose en behandeling van chronische obstructieve longziekte ontrafelen.",
+      "published": "2026-12-12T15:08:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjlPR1F6Y01RUk1RNnMweEZscXlHQ19DYU1DVi1aTW1XNm04eEJOcVhIZF9XMkt6c0tlTEx0cFNtNlBJX1B3RGNjYW1lWGxJMTVaSVkwdWJ2TnlPUE01NlIxc3RYRjdEREpuRVhKTmM0WjJFMUtPR3hhYnRFbFFBV25sSHBSRXU0VGdwek03UExKTldHdFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f261b52b3fa",
+      "title": "Het bevorderen van beleid ter bestrijding van chronische obstructieve longziekte.",
+      "published": "2026-12-11T10:24:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzdzalFYTXFUb2lNNkN0SXd0eU5GSHg2TExsYTlTQXpvZlFIVzhOdWc1OGtTVzd6Zm5Edm5rVFRyR2hfSE5FTDJ1R19PZDNSTjl6Y2FXSnlMc2c5ZDJOVFFFU2RReUFMR1ZBTl9kU3g1SDdQNHRNZmJKc3o2dWdXRzlVdUFjOG1qaENXanE4RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38052d99c2bc",
+      "title": "Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVMySFh3Y053VFpvZ2JRTFJOcWdQeEVfZUJ1dGlYMmR2TjgxLWZzSHFNdm9IVTE5LW9sSUFaTG9semVKMW1KamktUXcxVGFZNWEwT3h2dmRodUFmbkhpS29ONlMwZmFsQnhpeTFWMkJqcFlVUnpfYmZvWld3UWZHVWdKZVFvUTBQcjRKc0FMVGtpcHFFaGJDV3lwcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca18a73c41a9",
+      "title": "BeOne Medicines Ltd. kondigt resultaten aan van de fase 3-MANGROVE-studie waarin BRUKINSA plus rituximab wordt geëvalueerd tegenover bendamustine plus rituximab bij volwassenen met niet eerder behandeld mantelcellymfoom - MarketScreener Nederland",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnVXakstci1nejNBeGh4Nk5ETU9zSHRLZ3dVMVk1VXFYWFB5R0JmaGZ1Wjg2THB4V3YwRFFVU1BKcS05TnktZ0pTbXZDNzV0MEE3UTJuVzdvdzlKTmFmVHM0aGdsbExPNnotVXNfdEZUMS1tY04wMTZ2V2NjSTh3bExYMzJ6ZmY1RFY3UTh2RjJ0MWg2bXIyVXdab0lpX25zd0MxV2s2UFJJeDJ4Z2gzYmUxcUhxUk9LMXlic0dqY0VDaEs0N1o0cDZ1d0ZtVW44V010WWQ3ak03eEtibHUtWjRkUHhnZGlaZFRkN2o3TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "bendamustine",
+          "name": "Bendamustine",
+          "slug": "bendamustine",
+          "url": "/drugs/bendamustine/"
+        },
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelcellymfoom",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07162ceaab92",
+      "title": "Luca Brecel stoot door bij de Shoot Out - trakteert snookerfans op enkele fraaie pots",
+      "published": "2026-12-09T16:50:00+00:00",
+      "sources": [
+        {
+          "name": "Eurosport",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZE9kMUNZUy1Ea1llMmJXVUpGMkhQUTNRVzV3a3U2MFROcTlVMnhKQ3hoVl9TOWFHYmpUTWUyZFUzS1MtSHFsT3lLN2s2VlhqUTF1M0wtYTRqRXQzVjZ2YjE3M3VzRlcxTmFWRGh3eDg5Mmplalp4eTZDR2NsZGhxWHItVG5YWFVlOWdKZUFSc1hxTHl5STRSQ2FUY0NBVVZ5X1NtZS1ScUUweHNYMUlnbDVfS2VxOHc3YlNoUjBoRmlSVlhnUE1TOEZnUFg2RG1xdDZvQVhRYWt6RTVmTXo5b1ZGZzhiQVd1RDBjQnN4bWsyX2VFRmlMQTZwUmYtQlpJMDR2WXJ2NXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "995f07965bdf",
+      "title": "RIVM vindt minder MRSA en hepatitis E op biologische varkensbedrijven",
+      "published": "2026-12-09T12:04:31+00:00",
+      "sources": [
+        {
+          "name": "BioJournaal",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUhaSlZMYkxGRVdOTnJ6U25vSXJzdU9KYnFld1QxRnROYlBadDZFZTR0YTh6RmxvOW5uOFAyUE9aWjlHaGotTnlCVnR5angyanRCNkQyMEU1ZEdpUWNvQjE2VUJjM1kxMVB4UGt5QUtRSEdJNXNWdkgwMFNUcFp0dTN4WHUwZzlvOUtnZi1MRVFmclVzdHBtY255c2Y0NHA3bGUwZC1oU2wzS3dTb0VMZHNuZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "staphylococcus aureus infection",
+          "keyword": "MRSA",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3c29b85f73e",
+      "title": "Het implementeren van preventie en behandeling op \"contactpunten in de gemeenschap\" helpt de sterftecijfers door astma te verlagen.",
+      "published": "2026-12-09T10:17:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVZXUFRSMFNabzdLV056UVNvdnlCMzBFZ1E4WVV4bUwxd195MW5LN180TTJkU1k1QTAzNnNSS19qMUVBZUdBWnFmcG9YM3lEOHo2Ti1ZNC13aDlWREp1NXFlczZoOWlUOXRfSl9jcllZOF9WdFlKb3lFdkhjdDh5c1hMQlMwSkJ3ODNRRkhIZjRFeDVPazlzbnF0VEZoQXlvVDBvaXJseUpsSXZWVm1IUUNSWTNDeFpKY1cxZXZ2cXNLY2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "astma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1245185e106b",
+      "title": "ViaLase maakt positieve resultaten over vijf jaar bekend uit een eerste klinische studie bij mensen van de nieuwe FLIGHT-procedure bij glaucoom - Business Wire",
+      "published": "2026-12-08T23:47:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xYUlOZHNzazJ2MGpYa1BtMlVnc3dFcms0Zl82c2JnQWtyck1mWUt6WG1jS3g2Z0tYM3hMYjRoSEJLOHNEUTJfRWh2WmEzYjRxZEg0QkZaUE9NWHAxZnpfazZtWTJ6Xzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoom",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2e32eb15f50d",
       "title": "Haargroeimiddelen zijn big business, maar wat werkt nu écht tegen haaruitval? - Welingelichte Kringen",
@@ -133,36 +709,6 @@
               "slug": "tolperisone",
               "name": "Tolperisone",
               "url": "/drugs/tolperisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1245185e106b",
-      "title": "ViaLase maakt positieve resultaten over vijf jaar bekend uit een eerste klinische studie bij mensen van de nieuwe FLIGHT-procedure bij glaucoom - Business Wire",
-      "published": "2026-12-08T23:47:00+00:00",
-      "sources": [
-        {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xYUlOZHNzazJ2MGpYa1BtMlVnc3dFcms0Zl82c2JnQWtyck1mWUt6WG1jS3g2Z0tYM3hMYjRoSEJLOHNEUTJfRWh2WmEzYjRxZEg0QkZaUE9NWHAxZnpfazZtWTJ6Xzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoom",
-          "related_drugs": [
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
             }
           ]
         }

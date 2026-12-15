@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over leverkanker (liver sarcoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over leverkanker (liver sarcoma). 4 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over leverkanker (liver sarcoma). 5 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Nieuws over leverkanker (liver sarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over leverkanker (liver sarcoma)?">
-<strong>leverkanker (liver sarcoma)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>leverkanker (liver sarcoma)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “leverkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [Updates over de vooruitgang in de diagnose en behandeling van virale hepatitis en leverkanker.](https://news.google.com/rss/articles/CBMingFBVV95cUxPSzJFQkZCaHB1aWZnZGZCU3JlYlVRbzRKMGtQa29teEI2ak1PTTB3S0hkbm1PRFVoY3JicVJhRFBRT29nM1JhZlRsWlF3ZU1nZFdoMURZTWJFcWhmd2FTVDdKaDg4NWRZWFJtNERVdV9Oc0hoVjBONU84eXRfSVhhOW12eEpOMVVDb1phWk5JZzhEMFN2bzc1dm9GMmthZw?oc=5)
+
+2026-12-14
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPSzJFQkZCaHB1aWZnZGZCU3JlYlVRbzRKMGtQa29teEI2ak1PTTB3S0hkbm1PRFVoY3JicVJhRFBRT29nM1JhZlRsWlF3ZU1nZFdoMURZTWJFcWhmd2FTVDdKaDg4NWRZWFJtNERVdV9Oc0hoVjBONU84eXRfSVhhOW12eEpOMVVDb1phWk5JZzhEMFN2bzc1dm9GMmthZw?oc=5)
+
+---
 
 ### [Gezondheidsnieuwsupdate 9 december: Waarschuwing over het risico op leverkanker bij mensen met chronische hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkpBQklCTjQ5a0dVT19qWUNPZHJxd2NqeXBSTjFnT3dwbHE5UUNWZm1sY2NWUXhiU1Rnbm5wSG9aTGNaWlY2dTNnNzNDeFlkaGE0NzV1b0tOX3c5UmhKNmZRR0UtV1FZc01HeFI4RnVrRG5pcUUxZ0NQbkpmSElHbjdzTVJFdkV6MEJhNHg4djQ5VU9sVWVHX0puRDNfbG0yazl5YmR1VXJxVlgzMHc?oc=5)
 

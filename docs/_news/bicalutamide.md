@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>27 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (26)
+## Gerelateerd nieuws (27)
+
+### [Oliebollen bakken voor Lepra genezing](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN2M3ZxVjRKMU5yS2Vfc2lLYWVjektOWjl1cEFVZ0JpcHlvNUxNZndGdWFiV1l2ZUd6ZkFBeE54c1dpOGdhemtQWkZqejMyLXdMNWM1YzRtTHYxd0JQc2VVWm1LTUh2WmgxbG41T3VvWmNwejlMMFNBNk5yY201WFUtamZhOWM4S21tMWdwSkRqNDFBLUJGNFk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
+
+Bron: [Drimble](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN2M3ZxVjRKMU5yS2Vfc2lLYWVjektOWjl1cEFVZ0JpcHlvNUxNZndGdWFiV1l2ZUd6ZkFBeE54c1dpOGdhemtQWkZqejMyLXdMNWM1YzRtTHYxd0JQc2VVWm1LTUh2WmgxbG41T3VvWmNwejlMMFNBNk5yY201WFUtamZhOWM4S21tMWdwSkRqNDFBLUJGNFk?oc=5)
+
+---
 
 ### [Nieuwe borst met eigen vet bij borstkanker: Tergooi MC Hilversum en Antoni van Leeuwenhoek samenwerken - De Gooi- en Eemlander](https://news.google.com/rss/articles/CBMimwJBVV95cUxNUF81RjQzWk1rejg1YldObVBDckZkMDBLbWhGQmgydWxqcWVxVlNTRnF2S2VqS3RRLUtObkl4X0l2V05ibFVseXd3VDRRQi1WTTkwVnUtRW43WERwMHMtOEJCX3JsM3JMWE5aWGRtZ0lleGJwVnh3eXVKMG4tZ2t3LV9XdlhzcVM3Qm8yRUI4NWdscUttanJoTlJNV3Noang0REhNa3FFWF9ic3FMQU1vbG55SlRuRFhOLVZZQlFSRE52aEFNbGlxcHk3NTVlNTJkTkNDWHRkLUxpZHU5WWxSQUFRb2U1UDNXczRpYXJ3VFk0WDhjOUNTeTZneEN1QTR2bTJfTk5MSDhhVXZsbkZFbmN0NDlwTFFFN2dV?oc=5)
 

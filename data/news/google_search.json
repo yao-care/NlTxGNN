@@ -1,278 +1,252 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T14:50:03.442616+00:00",
-  "count": 53,
+  "fetched_at": "2026-12-15T14:22:16.229952+00:00",
+  "count": 88,
   "queries": [
-    "Ernstige affectieve stoornis",
-    "Ewing-sarcoom",
-    "FIRES",
-    "Faciodigitogenitaal syndroom",
-    "Familiale horizontale blikparese met progressieve scoliose",
-    "Fibrocystische borstziekte",
-    "GAPPS",
-    "Galwegaandoening",
-    "Gastroparese",
-    "Gewone wratten",
-    "Glaucoom",
-    "Hemoglobinopathie",
-    "Heparinecofactor-2-deficiëntie",
-    "Hepatische porfyrie",
-    "Hersenstaminfarct",
-    "Hodgkin-lymfoom",
-    "Hypertrichose",
-    "Hypervitaminose",
-    "Hypofysekanker",
-    "Hypotensieve aandoening",
-    "Hypotrichosis simplex van de hoofdhuid",
-    "IPMN",
-    "Infectieuze otitis media",
-    "Inspanningsgebonden maligne hyperthermie",
-    "Interventriculair septumaneurysma",
-    "Jicht",
-    "Kahler",
-    "Kohlschütter-Tönz-syndroom",
-    "Koude-urticaria",
-    "Lewy body dementie",
-    "Lingual-faciale-buccale dyskinesie",
-    "Liposarcoom",
-    "Lymfadenopathische mastocytose met eosinofilie",
-    "MALT-lymfoom",
-    "MEN-syndroom",
-    "MGUS",
-    "MRSA",
-    "Malan-syndroom",
-    "Maligne hypertensieve nierziekte",
-    "Maligne pleuraal mesothelioom",
-    "Mammacarcinoom",
-    "Manische bipolaire stoornis",
-    "Mantelcellymfoom",
-    "Nefrogeen syndroom van inadequate antidiurese",
-    "Obsessief-compulsieve stoornis",
-    "Obstructieve longziekte",
-    "Ohdo-syndroom",
-    "Opsismodysplasie",
-    "PLA2G6-geassocieerde neurodegeneratie",
-    "PLAN",
-    "POTS",
-    "PPHN",
-    "Paget botziekte",
-    "Paget-Schroetter-syndroom",
-    "Phelan-McDermid-syndroom",
-    "Plasmacelmyeloom",
-    "Plasmodium falciparum-malaria",
-    "Pneumocystose",
-    "Polyklonaal hyperviscositeitssyndroom",
-    "Posner-Schlossman-syndroom"
+    "groene staar",
+    "haarcelleukemie",
+    "haartrekstoornis",
+    "haaruitval",
+    "hallucinogenenmisbruik",
+    "hartziekten",
+    "hemangio-endothelioom",
+    "hemoglobinopathieën",
+    "hemolytisch uremisch syndroom",
+    "hepatopulmonaal syndroom",
+    "hersenaneurysma",
+    "hodgkinlymfoom",
+    "hormoonpositieve borstkanker",
+    "hyperamylasemie",
+    "hypofosfatemische rachitis",
+    "hypofysecarcinoom",
+    "hypokaliëmische periodieke paralyse",
+    "hypotensie",
+    "immuungemedieerde necrotiserende myopathie",
+    "indigestie",
+    "infantiele neuroaxonale dystrofie",
+    "inslaapproblemen",
+    "insomnia",
+    "insomnie",
+    "intracerebrale bloeding",
+    "intraductale papillaire mucineuze neoplasie",
+    "invasieve candidiasis",
+    "jeugdpuistjes",
+    "jeugdreuma",
+    "jicht",
+    "juveniele SLE",
+    "juveniele idiopathische artritis",
+    "kaalheid",
+    "kanker",
+    "kattenaids",
+    "keelontsteking",
+    "kinderlupus",
+    "kinderreuma",
+    "kleincellig longcarcinoom",
+    "kleincellige longkanker",
+    "korsakov",
+    "koude-allergie",
+    "kouderuticaria",
+    "kransslagadervernauwing",
+    "kransslagaderziekte",
+    "kroep",
+    "kwaadaardige tumor",
+    "lage bloeddruk",
+    "langdurige covid",
+    "laryngotracheïtis",
+    "lepra",
+    "leukemie",
+    "leverkanker",
+    "levertumor",
+    "lewy-body-dementie",
+    "lijmoor",
+    "long covid",
+    "longhypertensie",
+    "longkanker",
+    "longvaatziekte"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "cddd225aa81e",
-      "title": "Terminaal zieke Skyrim-fan krijgt exclusieve speelsessie van The Elder Scrolls 6 bij Bethesda - XGN.nl",
-      "published": "2026-12-13T07:01:00+00:00",
-      "summary": "Terminaal zieke Skyrim-fan krijgt exclusieve speelsessie van The Elder Scrolls 6 bij Bethesda&nbsp;&nbsp;XGN.nl",
+      "id": "af10632ea2b0",
+      "title": "Haarverlies? Dat komt vaak voor in de herfst, zegt deze dermatoloog - Quest NL",
+      "published": "2026-12-15T07:06:42+00:00",
+      "summary": "Haarverlies? Dat komt vaak voor in de herfst, zegt deze dermatoloog&nbsp;&nbsp;Quest NL",
       "sources": [
         {
-          "name": "XGN.nl",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMkd6QmxJTlVSZF9nRGRQVzVmbHBLUV9kRURjSlpnazBPQlNHMUp4MmhVclEzYzJUWEZKcXZWQ053VVgtaURxQmU5MDhOQ1ZUNnJScTYwNlAtMEJ4SEU0bUFmWkVYLS1XeEhzZlhMV2dIcklVQ0o5QmxuNE9aS0xmMVFnRUJKTTFxY2JzQ0p4SGZyUldfNW41Xzd4M1dObjQ1ZmVBaElZcmtnaXplU0hYTGVNRW1naGR2S3RJ?oc=5"
+          "name": "Quest NL",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmV0bEJEa1pDOVNQTXFUWEYyOXVpYzBZZlJTZVR2M2Z0dmtZTlJuVzhKS0F3U0pyTzJ4ZG44Y3dIZklMcFRLa1ptdDNqd2ZGc2ZKUWhaT3RyZ3hsRmUyM1N5d0s0QUFad1dkY25EOHN3MDhHZnVmUmxMcmNZUXdPcFRpUFZwbW44NTdNaUhJRnVkTjM2Y3hFLU45THhESVFMM0dpd3h2bEdGSFg3LW8ydkhCNA?oc=5"
         }
       ],
-      "query": "Ewing-sarcoom"
+      "query": "haaruitval"
     },
     {
-      "id": "8794182bddac",
-      "title": "Rhinos Rugby Oudenaarde toont zijn kerstballen - Sportkipik",
-      "published": "2026-12-10T10:14:45+00:00",
-      "summary": "Rhinos Rugby Oudenaarde toont zijn kerstballen&nbsp;&nbsp;Sportkipik",
+      "id": "791d659d56dc",
+      "title": "Kapster Jolien (37) koos 3 maanden geleden voor haartransplantatie. “Kostenplaatje van zo’n 3.500 euro” - HLN",
+      "published": "2026-12-14T10:00:00+00:00",
+      "summary": "Kapster Jolien (37) koos 3 maanden geleden voor haartransplantatie. “Kostenplaatje van zo’n 3.500 euro”&nbsp;&nbsp;HLN",
       "sources": [
         {
-          "name": "Sportkipik",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kSzFRaEM4M0Mzam53U2pDNUdOVHA3TFBjU3dqN19yclh0WnRtUjNJWEVQN3VBQ01qdEVJeFU2encxUTB4aU1sdEliY3JPb1g5VTJGZU5TTjRYTE9qTEFxU2M2bjlOWjlhckpYem8wZ3lheWNtbGlSbVlrSVA?oc=5"
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNzZVSVJ5MXlGS2FENmdoUnQ1S1c0UE1uRTBzZHNNSUY0UThDcWRKYTdCcERTc3d1MllrZU4tTVQ5Ri11eE0ycTI3UWs1Mm80VUlMVVAxN2g5QWQ4NjZMWkZ0MFNRT0oySF9LUzIzdGQ5R0lsT2hDSlZGQmNacFFQOG9fa2NWQlZ0Y2E2WlZ0Vnc0UEc5b2xtQTFEWDlhN2U5Wnl6ZER4Z1M2ZEt1azdvSjhTTGRCb0dkQW9JOTRxbFQ0TnBUWjE0bkRxOA?oc=5"
         }
       ],
-      "query": "Ewing-sarcoom"
+      "query": "haaruitval"
     },
     {
-      "id": "2d956e6a3238",
-      "title": "Ouders van Jilke Michielsen (19) doen voor het eerst hun verhaal: “Wij hadden het vaak veel moeilijker dan Jilke zelf” - KW.be",
-      "published": "2026-12-09T05:00:00+00:00",
-      "summary": "Ouders van Jilke Michielsen (19) doen voor het eerst hun verhaal: “Wij hadden het vaak veel moeilijker dan Jilke zelf”&nbsp;&nbsp;KW.be",
+      "id": "2e32eb15f50d",
+      "title": "Haargroeimiddelen zijn big business, maar wat werkt nu écht tegen haaruitval? - Welingelichte Kringen",
+      "published": "2026-12-13T04:50:00+00:00",
+      "summary": "Haargroeimiddelen zijn big business, maar wat werkt nu écht tegen haaruitval?&nbsp;&nbsp;Welingelichte Kringen",
       "sources": [
         {
-          "name": "KW.be",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUTBDaEpfZGxZaHRneVRtclM2OWJHQzUwcUNYSkczeXJRUnpwSmRGbGF1NzdDRERnOFludG9mNFJibFJDNHdEMFhVUjI0OXhpV25aY1FCMmZYV3NUaVU5bzhMVDRhazhuQUpYdy1pMFVvY3BJTm9iTGZHYlRKU0Itd0pITzRsZXpBa1ppcXQyRGlzV3pmbl9ZY1JmX08xVjk2cmtNX0NUeDVIdHNUbHpkSU55X3QyR1JSWGNnWGxFNUl6cTF3cDI4VVMtTDNid3QtOXZZTGxibnE2cl8wTWtMSFpDdUFsTDI0?oc=5"
+          "name": "Welingelichte Kringen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXpqblpIeUVUV1NlaXZ2MkkxbUs0b1YtZm84ZVJIWTQ4TXFPeTNiWVNzcmY4LTlBVlJGSXk0SXY3SnhDNXhRaGJPVXVhV1g1TFZLMWZoVE9vVlBlY3lkUjZiMVVZbHJmaGFER2Z2RFl3blVwOVZCRDJwdnFWTU1GZjVDRy13NGkybl90NTRyUWllNTlNN1ZRTm5IWkxqR09hbHFsQlBUWFdpWVFEY2tyNWQ2Snc1MDBuM1p6ZTJRSUx5Uk9U?oc=5"
         }
       ],
-      "query": "Ewing-sarcoom"
+      "query": "haaruitval"
     },
     {
-      "id": "dde54293da11",
-      "title": "Een ijskoude duik met een warm hart: Rhinos Oudenaarde springen voor Warre’s Hope - Nieuws uit de Vlaamse Ardennen",
-      "published": "2026-12-08T13:40:02+00:00",
-      "summary": "Een ijskoude duik met een warm hart: Rhinos Oudenaarde springen voor Warre’s Hope&nbsp;&nbsp;Nieuws uit de Vlaamse Ardennen",
+      "id": "42d029604ec6",
+      "title": "Makkelijk besteld, maar levensgevaarlijk: waarom artsen zich zorgen maken over online medicijnverkoop - EenVandaag",
+      "published": "2026-12-11T18:28:21+00:00",
+      "summary": "Makkelijk besteld, maar levensgevaarlijk: waarom artsen zich zorgen maken over online medicijnverkoop&nbsp;&nbsp;EenVandaag",
       "sources": [
         {
-          "name": "Nieuws uit de Vlaamse Ardennen",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDVmVjJ0eTFJY05udzczd1hoS1pmcG1TR2ZFbW1jZ0xDM0NvTzFsU0t2SHYxd3M0ODNUeU1lbTgwenp1QlNodHRvLUI5T0JZa0pOellHa0xiX2M5b3VlSmZfTnFiZUtHUGtSblNkQkVabXhYVUtISFVDQTRQZW9sQnI3YjJLV2dtQ1lJNG1fX1JhYlhBV0dsbUtLVG90SzZWenA1X1FiT3Y2a3ZQRGJkNw?oc=5"
+          "name": "EenVandaag",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLUJaLWY5R0ZNWC1vb0lMMV94NFV1U2wwazM0eGF5TEZpVGsxcnRYSk1MLUJSZEFpVWgyUWFDVGg5azRWNVAwVV81R2R4YjJZRVVzemV0b0xnLUpfdzVzUTBJRGg0ejExVktiTXJrY2VSN3hMb2VPbmVKUVhHNnZZMWR5dkYwN0JCZ0Jia1MxWXpzS0x6aEFPSUt2bUROSnBsbzBab3NMZGVlejBwRF9yU0JjNzNCWW0yRm9MUV9pQU1TcExLRFlxXy1xdW8zTnFlNnBzTDZNOU54VVZTZGpBZQ?oc=5"
         }
       ],
-      "query": "Ewing-sarcoom"
+      "query": "haaruitval"
     },
     {
-      "id": "c81ed8d32f44",
-      "title": "Armored Core: Prisoner's Vigil - IGN Benelux",
-      "published": "2026-12-11T15:26:10+00:00",
-      "summary": "Armored Core: Prisoner's Vigil&nbsp;&nbsp;IGN Benelux",
-      "sources": [
-        {
-          "name": "IGN Benelux",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SS1RYeXdiZlJUMXAyend3UldDMFFPRVVlWTB1eVZnZkpkX1hJMnZlbE8ycThGSHZpVXQ3VWVXR0dpOVlJa0Q0WG1rRy1mNHVic2E5NmhMWm50M3M?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "f1800e8885e3",
-      "title": "NIEUWS | ARMORED CORE PRISONER’S VIGIL verschijnt in 2027 - Pragalicious",
-      "published": "2026-12-11T14:51:10+00:00",
-      "summary": "NIEUWS | ARMORED CORE PRISONER’S VIGIL verschijnt in 2027&nbsp;&nbsp;Pragalicious",
-      "sources": [
-        {
-          "name": "Pragalicious",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSkNRWExOeS11OW5NbE5YaDU5TzZ3TFlNMGtYUDhmUGZJNF9Ccm1RT2FWNlU2MlQ1RWMyTDFlV0hUbU5qRHFCMFcwb29JOE9TNUlheGdGamF5azFMWWN2Z0FQdFdCRThIbnBtVEN1c0ttSVVlNy1YMGg4SVUybEVkblllTXFNdU5YdjNjOA?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "1779b20fe015",
-      "title": "Elden Ring-maker FromSoftware toont nieuwe Armored Core-game met online co-op - Tweakers",
-      "published": "2026-12-11T13:11:13+00:00",
-      "summary": "Elden Ring-maker FromSoftware toont nieuwe Armored Core-game met online co-op&nbsp;&nbsp;Tweakers",
-      "sources": [
-        {
-          "name": "Tweakers",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDZKXy0wNHM1TlNNWl9VWWEwTkF1WVdyQ3piLXczeDlxQ25ZaGxQSU03clQ4ZmU0SlB6MFVpNlZPaENYWU95aFV6blgzTGxrRms4Vy1Lcjc5UXM5Slg3WTJLX0tiaGhnbjlHZlUwZ0llTVZHbk9oOUlRYk41ZFBhSHJldVAtZERESGtrMGJNZ01BdEtwZmRVZTRFQ0w3V3BvWEJYdnVxdDFVbEFRYTBTZ1VraWZ4dXNt?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "8b43ee8e672c",
-      "title": "De volgende FromSoftware-game is onthuld, maar het is geen Soulslike - IGN Benelux",
-      "published": "2026-12-11T12:30:53+00:00",
-      "summary": "De volgende FromSoftware-game is onthuld, maar het is geen Soulslike&nbsp;&nbsp;IGN Benelux",
-      "sources": [
-        {
-          "name": "IGN Benelux",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEpOc25KSktfWHdDSG9TNGZKNkJ1N1BXRjlYbGZ5cHdwODJ5SjFFX0xDYXJvQWlCNHhEREdhRUoySzhxVi1JeUdUZWtTTUdvOTBDd0lUZEpKcVZnamdobkhaU1doMHlKbTZTNEFxZzVyMVFnOUVGbm1Gc1NzY19yYWNfRnVDYktvR1lUZnVwc0o4bXFlYV9pY0pfTFBpd3pfSkI2MkQ0dVRpdlJWQWtfRFFtRXFmRHR2UjlpUkk0YnI?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "5cc2d67604ca",
-      "title": "Armored Core: Prisoner's Vigil onthuld, release 2027 - games.gg",
-      "published": "2026-12-11T07:52:45+00:00",
-      "summary": "Armored Core: Prisoner's Vigil onthuld, release 2027&nbsp;&nbsp;games.gg",
-      "sources": [
-        {
-          "name": "games.gg",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1N5cUdNNlNVWXpkQ1lkMmgzX0YtczZVZUpSNGh5WXgweXJ1R3BhaTBWaGZyVkIzS3NMM2I2UF9FTVBEQ25TX0pZb3BhNi1kYW5hb3NRcWtXMWJvcTV6RHlzWTR3WnRPVGRIV3RvQ3hYUDBWQ3loN1Mwc2lpV1hGdjgyWnhpMlAyNFhCdFN5di15c1NCNmoyNHJsLUtMSTdF?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "211a5e2f36d9",
-      "title": "FromSoftware kondigt Armored Core Prisoner's Vigil aan tijdens The Game Awards 2026 - Headliner.nl",
-      "published": "2026-12-11T03:36:53+00:00",
-      "summary": "FromSoftware kondigt Armored Core Prisoner's Vigil aan tijdens The Game Awards 2026&nbsp;&nbsp;Headliner.nl",
+      "id": "79bf09e56024",
+      "title": "Nieuwe richtlijnen hartgezondheid benadrukken levenslange aandacht en waarschuwen voor alcohol en cannabis - Headliner.nl",
+      "published": "2026-12-15T12:16:06+00:00",
+      "summary": "Nieuwe richtlijnen hartgezondheid benadrukken levenslange aandacht en waarschuwen voor alcohol en cannabis&nbsp;&nbsp;Headliner.nl",
       "sources": [
         {
           "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjdxSlZkTW9wN2c2VGE5ZVQ1eXMyNW84Z0ZxQkJpNm5iVGU2eEMzQ1c5dXlKTGI3TDhZd216U2dsbE4wLUsxZ2Z5X1FvM05DbV9kUkdBNFlLd0xLeGktMU9YVi02WkNxX3Y1Tm5PVmJJeFhOMVJaNHFPakJMWHdvUTYzWEpSc3FsckJHMlZ3VFJhMG5aVUZ5OUpKSkswcTNRTUZQM3ZwRDlxN2RsUVN6cXRZOEtyaWpjRTFV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdjdQNHZ5YmZTb1VER0NIeDV5NlRqSk5RNEJhNlZwVlliLUkzV2hVTGlIbUlaLWtRY1Rvdi1zLXRkdWM1NmJscHJvWkRjU2hWX2lGYkVCRUZPMWhiME52Y0ZzamlQaElCdjV1QXRTOUhwYy1NZ1BuYTZiQXZBZ1hZYi1wY0RXREQ1cHJTdmdINFY2Uklja0ZBdzNyMVNCNVNIWlZfNkRMSDgtUWtHQVVhcjFUMGFjak92S1o3bW5aLUhXRV9JeGNJejhxc0J3QkpabWlv?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hartziekten"
     },
     {
-      "id": "844d162cf008",
-      "title": "Meer dan een miljoen dollar voor afgebrande Texaanse moskeeën - IslamOmroep",
-      "published": "2026-12-09T08:37:02+00:00",
-      "summary": "Meer dan een miljoen dollar voor afgebrande Texaanse moskeeën&nbsp;&nbsp;IslamOmroep",
+      "id": "20b54acddc1a",
+      "title": "Weekendgewoonten kunnen hartproblemen bij mannen vergroten, waarschuwt onderzoek - Newsmonkey -",
+      "published": "2026-12-13T08:04:32+00:00",
+      "summary": "Weekendgewoonten kunnen hartproblemen bij mannen vergroten, waarschuwt onderzoek&nbsp;&nbsp;Newsmonkey -",
       "sources": [
         {
-          "name": "IslamOmroep",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLTAxTFR5QzM0NkhLMk1iUjZNeE5kZmIzWEdOdm5ZRTFzclpxeDUyd1p5b1NqOVFtM1dZMzdiWUtrenU4MHFqWURmUnpEcUZGSFA2eTZ1czhpbUI5bVBXX2Q2VldScXRtU2pPWUhwaU9ndlNsRkZOZVJlUTVWWEt2Y2VOTDB4dzZJRExGS3ExM2RzcVk2Vlk5Q3pGVTc?oc=5"
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkWXhCdXFhTmJuZ21pNnQyZHFrMGxrZVJMOWlCZVpQaGdMaG9FUkZVU1BHMGp6aFhwaXhDeXBNdnhOZmZDd2ZKRjRtbFlYSHVCNnhoVDczTVpfWDl5eWJoUg?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hartziekten"
     },
     {
-      "id": "023c63356d84",
-      "title": "Halo-co-creator Marcus Lehto helpt Methodical Games graag - games.gg",
-      "published": "2026-12-07T16:44:14+00:00",
-      "summary": "Halo-co-creator Marcus Lehto helpt Methodical Games graag&nbsp;&nbsp;games.gg",
+      "id": "a033e5ea0d67",
+      "title": "Voordeel van statines houdt tientallen jaren aan bij mensen met risico op hartziekten, blijkt uit studie - MarketScreener Nederland",
+      "published": "2026-12-09T17:44:17+00:00",
+      "summary": "Voordeel van statines houdt tientallen jaren aan bij mensen met risico op hartziekten, blijkt uit studie&nbsp;&nbsp;MarketScreener Nederland",
       "sources": [
         {
-          "name": "games.gg",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVZDUUQ1cXhuX0s3YVg1ZzMzdVdqbDlBdnY2NnVEeUpLdFFSWDFPcUNjWThvUDVnRy1acldsZW1nOURST3B3YVNUTFZ6OEg4MVZ5NjI5RXJzdjdZRnM4eXlBYjdoOUNwYzdjendzX3Q5M1hrWTdEVmxkMjBLTklvRXUxOGZsSnZjZ3ZsNzkwUU1JNjB5OTc1bVZVakg?oc=5"
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb0ViQ25QZDJnZWVqYWFaLUJqZDl1cUpVcnJVYktMeG5JSE5iOU45eWhHZXF2a0tXbVQyMzg2Nzh4eVV5OXlJYWJpNnZSUlVGZUJlT0hhVC1qdWZWRk16Z2hmQ3VmOGZ4VFRRVWJRVnExeVFjaFROOGZGVjRsTkh5dHdJRnhtS1NKSTVJdk9ETnlQWU1hU3BQTG5wa3hXcWVta2dsRkpjSl9raExreXBsclZxb3Q2Tm1keE1yWHktd2R0NzJQR1owTm9mYlQ5Ukp3UW1WODJHcDJuWE1CY0ZSMzJocnhiRFUtdGVMdFJ3RQ?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hartziekten"
     },
     {
-      "id": "288b41a7e64a",
-      "title": "Zangeres Emma Kok (18) komt met prachtige woorden voor voetballende vriend: 'Dat heeft hij me laten inzien' - Sportnieuws.nl",
-      "published": "2026-12-09T19:34:06+00:00",
-      "summary": "Zangeres Emma Kok (18) komt met prachtige woorden voor voetballende vriend: 'Dat heeft hij me laten inzien'&nbsp;&nbsp;Sportnieuws.nl",
+      "id": "432540d79c0d",
+      "title": "Chemische stoffen in voedsel verhogen mogelijk het risico op hartziekten en diabetes - Newsmonkey -",
+      "published": "2026-12-09T08:08:42+00:00",
+      "summary": "Chemische stoffen in voedsel verhogen mogelijk het risico op hartziekten en diabetes&nbsp;&nbsp;Newsmonkey -",
       "sources": [
         {
-          "name": "Sportnieuws.nl",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQmgwTzRxOUppSjl0dk5hZUJGZDBhR0dtZGNuZWhITlpDX0VpR0xENjF1NWVFSjJfeE1uV2MtWmRib2ttWlNjNjdBMVVEQnpNX0Fua3MwbjJuZ3RVblB5RmpKb0w4LWdicFEyWk9PVHJ0dTNZLWJBdmdsWkxNQnQ1Z1l6WXFKeldnY0NwUzNvLVV4T3VWazNxZnRQbkNPeGkyOTBHbWt6VTdTMEpybENxZDc5amVCTnVGNmlqeVVaZmtiN0hxWG0tc2x0cHdfR2trOTFTSDE5U2ZwR281TmhHSk1MVnQ2RXk0cld6NTdLNUxaVGJyU0E?oc=5"
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0lhV2tNaUVaeUVFVzRZaC1vSWJ4Qzl3c1MtRzg0djJHaEI0bHQ5dGhGdXBrYngyNEEyWHB2MGJGcGpzY3ZkUVlySENvMlEwNFpWRldXdVpKMGxya0xxNzAtVl94QjQ4TWhLS0dfOVZvMjVEa1hIYldqVV9sY1ZnUm5SZGViSDRpNEs0LVEweUxQc0dZS0wyUi1LT3cxZFhiNmlNeGZvSzd3dXc?oc=5"
         }
       ],
-      "query": "Gastroparese"
+      "query": "hartziekten"
     },
     {
-      "id": "ef8b1fdd8fa5",
-      "title": "BBC-journalist Sean Dilley ondergaat oogverwijderingsoperatie na langdurige pijn - Headliner.nl",
-      "published": "2026-12-11T19:33:26+00:00",
-      "summary": "BBC-journalist Sean Dilley ondergaat oogverwijderingsoperatie na langdurige pijn&nbsp;&nbsp;Headliner.nl",
+      "id": "35210d70ae2f",
+      "title": "Hoe rode wijn eerst een medicijn was en vanaf 2023 een kankerrisico werd - Foodlog",
+      "published": "2026-12-08T18:30:00+00:00",
+      "summary": "Hoe rode wijn eerst een medicijn was en vanaf 2023 een kankerrisico werd&nbsp;&nbsp;Foodlog",
       "sources": [
         {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdzNfcHBHelRoQjl1akRkWm9zMy04MGdXbmo2N0dvVnhDR25wRF9LNGdVRW1oc1lUNnk3U1o1S0pWM2paUHllY0pNd1NreWJzb3lZOFFZczFYQ2JUWFk3Mzg0Z0JnRTJOQ2p0enZ4SUpxX3JkTlRpMDBxaGhvX3Blc1RRTVZkd0hMeUZCelFKelVoQUJjNmRFcXBoazEtMWwtZG4wUl95a0xka1RxMXNHeDhPZU5xQ3lBT1FsR2RFOA?oc=5"
+          "name": "Foodlog",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXFkd2NCb29zNEN1RnpkWTI0c0txZWd0SUNCNWRhWXlIYzFWSXQ2NC1NT1lOYXJWYnlOMXpoM1FwMThRcmlzMlZhY3dGalZheUZMZXhaQURQY0xsWlB2akE4WmxrQkpmdlNnVVZlWk54SHNjcHh5SHZVdll0TnJIX3VBM3dSN3VmNXg2NUNQWWNDVm1BdUhBeUpGem1jcHhiY1VqM3Jn?oc=5"
         }
       ],
-      "query": "Glaucoom"
+      "query": "hartziekten"
     },
     {
-      "id": "1245185e106b",
-      "title": "ViaLase maakt positieve resultaten over vijf jaar bekend uit een eerste klinische studie bij mensen van de nieuwe FLIGHT-procedure bij glaucoom - Business Wire",
-      "published": "2026-12-08T23:47:00+00:00",
-      "summary": "ViaLase maakt positieve resultaten over vijf jaar bekend uit een eerste klinische studie bij mensen van de nieuwe FLIGHT-procedure bij glaucoom&nbsp;&nbsp;Business Wire",
+      "id": "6e6ead4b8db5",
+      "title": "Deze dag zal Belle Perez niet snel vergeten - Showbizzsite",
+      "published": "2026-12-15T08:26:44+00:00",
+      "summary": "Deze dag zal Belle Perez niet snel vergeten&nbsp;&nbsp;Showbizzsite",
       "sources": [
         {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xYUlOZHNzazJ2MGpYa1BtMlVnc3dFcms0Zl82c2JnQWtyck1mWUt6WG1jS3g2Z0tYM3hMYjRoSEJLOHNEUTJfRWh2WmEzYjRxZEg0QkZaUE9NWHAxZnpfazZtWTJ6Xzg?oc=5"
+          "name": "Showbizzsite",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWx2VWJ1YkxrMi1GcFNuR1V5RHBTNzlfX2hod0ZqdVRPY0ZEY1RrVmxQbG54UTlUMmxHN1p5M2RCaHJOdEtzM3l3QWRNU2dQSzJYYkgzOGZRZlRjRHB0a0wwT3JrWEJkMEYtWU0zVWRtaEFnajNUbmFMS0d4enU0VjhqUG9XeTNMNkhSdGowSQ?oc=5"
         }
       ],
-      "query": "Glaucoom"
+      "query": "hersenaneurysma"
     },
     {
-      "id": "206f13948b60",
-      "title": "Kardinaal Eijk in revalidatiecentrum na hersenschudding - Katholiek Nieuwsblad",
-      "published": "2026-12-10T08:44:18+00:00",
-      "summary": "Kardinaal Eijk in revalidatiecentrum na hersenschudding&nbsp;&nbsp;Katholiek Nieuwsblad",
+      "id": "a39e493741a9",
+      "title": "Ernstige hoofdpijn, flauwvallen: Wees alert op complicaties als gevolg van een gescheurd hersenaneurysma. - Vietnam.vn",
+      "published": "2026-12-14T12:31:53+00:00",
+      "summary": "Ernstige hoofdpijn, flauwvallen: Wees alert op complicaties als gevolg van een gescheurd hersenaneurysma.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Katholiek Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1JJdTNQZUJ6RDlNalhfMFFLaXRiWC11VzFuSjItWDJJcGZwbmNvWWtxdWlab3lscmx3UFlfS1pSaDZOZzR5R1pHdWFaS2l3TmRLcWltWFlpV0NDcGRSMGdORGhJOTJ2QXprTUNsYVA0YUtRRXkxYXhVWERuMXBjTnFLYjJhSzMtN1FkaGl3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTzRRZ1ROSjVnUUk3S1lOUUJ6bHVjbWdkSjQ2NEptbnZlVzZwZXA1bUt2Q25TcXdpOVBoTkNnMFozcUl1a3RRYnRvdTJhcWJabGNvbk04b3c5SWZvb3Vabl92UFJBR2tzMUxqUmZqX2tETHFUWE1ER2VRWTIycy1HT2x0YWliT1k2aFlQVVVScFRLal9ySkxNS2RGVkIyQQ?oc=5"
         }
       ],
-      "query": "Hersenstaminfarct"
+      "query": "hersenaneurysma"
+    },
+    {
+      "id": "d515d1c336fe",
+      "title": "Onderzoek naar hersenaneurysma’s bij vrouwen - UMC Utrecht",
+      "published": "2026-12-10T11:20:46+00:00",
+      "summary": "Onderzoek naar hersenaneurysma’s bij vrouwen&nbsp;&nbsp;UMC Utrecht",
+      "sources": [
+        {
+          "name": "UMC Utrecht",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3o3SWd6YnNmM3dxbzN4cVFIeVZqNW0wMG5mT1UzV0hWcjl5RUVQVDRjQ2dxRmxVaTRpYjExcl8yQWR5R05FOV9pQ1VyWU9UT1pndGlxMUFmT1Z4VXVLcC1xVDFyYjBzWU9ZV0lLYm1oQ0xTcS1YN0lBdFVZT1ZOSkUtbmlncGtp?oc=5"
+        }
+      ],
+      "query": "hersenaneurysma"
+    },
+    {
+      "id": "95af1ce26c41",
+      "title": "Specifieke overlevingscijfers beschikbaar voor 5 extra kankersoorten - IKNL",
+      "published": "2026-12-14T12:06:40+00:00",
+      "summary": "Specifieke overlevingscijfers beschikbaar voor 5 extra kankersoorten&nbsp;&nbsp;IKNL",
+      "sources": [
+        {
+          "name": "IKNL",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vUkx0cDJPSTE5Yk9mOGM4a1hKYTVDTXNaWTVuN3pKZkxVZERXUG13N1dEMWs2SWJTdkF4N21ELWxmOFhyOW5pYjRyRlNGS3hzb3hmejAwY3FyUkV1QUJiSThiS29CaWxUa043NF8xNEVnV1c3RHpNNw?oc=5"
+        }
+      ],
+      "query": "hodgkinlymfoom"
+    },
+    {
+      "id": "10abbb7e81ed",
+      "title": "CEO’s overschatten hoeveel vertrouwen hun werknemers in hen hebben - Consultancy.nl",
+      "published": "2026-12-09T13:50:47+00:00",
+      "summary": "CEO’s overschatten hoeveel vertrouwen hun werknemers in hen hebben&nbsp;&nbsp;Consultancy.nl",
+      "sources": [
+        {
+          "name": "Consultancy.nl",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnhSSnVoRnlEMjY0UmRiekVVcnQxRUdNejZQb1ltVmpzaTdld29rMUEwUDVBQ09WbTRhdDVSZXN1WEVUWm1jYWI2RHFwWUcxMXNqZ2tPejExOTJBUkM4NjlQLS1NZmZrYllxRjFTOEJjSFlKb1AteG9VeVNXcDNxYkl4RzBmcklaYnRCODV3WXA5d2hKc2FJb1IyMDBWeFdGOWZJalFPdXrSAa4BQVVfeXFMUDF5XzRNczJzZllQNnNnVUs2azZ6OVhndjNZUzIzLVFycmszYkE2ZlBNZ3RVendaUG1GdXJtTEx6UjhfS2FwaXlFbkZkOGhtRkJhUmJpTUlFZXVrdHNBeEVlNnBhZXBncFA5MVlrckFaREF3dk96Z012eWtnTU1RcnNnV1d3aENzSDhhWmJlaGxBZWZ5b0tqVjdIZEsyb1ZqZVMwNmVEWVRwOGNlWUxR?oc=5"
+        }
+      ],
+      "query": "insomnia"
     },
     {
       "id": "13784805f3e8",
@@ -285,7 +259,20 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlJNdFlTS0JRWDBnNHRYNEhNSGpPTUJicHk1THBNUkdlaV9BWXl1Y2tQVDQxT193aVZ5RVNkUVNFNnNjRkxheDlTRDFwN2gybDEydkpYeVFmTVdDUkRwd1lHT3hIckhTaDZqQ1RiTE5QYm40VkdkUHJTSXMxQnU4TDFpODNzTGk3NzB2UXRNcHlXc2ZSQ1JwR2U0MFVrZk5QNnAwdG0xSHA4NkdXZTlqMmhCUQ?oc=5"
         }
       ],
-      "query": "Jicht"
+      "query": "jicht"
+    },
+    {
+      "id": "631aecc71c69",
+      "title": "EK coastal roeien, in 2028 olympisch, komt in 2027 naar Nederland - Welingelichte Kringen",
+      "published": "2026-12-14T09:23:41+00:00",
+      "summary": "EK coastal roeien, in 2028 olympisch, komt in 2027 naar Nederland&nbsp;&nbsp;Welingelichte Kringen",
+      "sources": [
+        {
+          "name": "Welingelichte Kringen",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbHFUMnRKNEExcUJPbktIOGhnYUpZVFZpVXlwQ2MzTXBHamllMFcyTXcxc0lVa3BRR3lSTWRCTTZrMURseEV5U09HYmg2N2RUaHVJYmhRa0hhRXdZQlE2eWxVZjRiaEFIOUxJVDctdDV4Nk81OEV2T01lMXpkcGY4a1FqV3ZHTERTbDZrNmRvNnJORDR6azM5U3l0ejNya2RzR0RvQkhjcUE?oc=5"
+        }
+      ],
+      "query": "jicht"
     },
     {
       "id": "ad222597df05",
@@ -298,7 +285,7 @@
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPanBKNUFiVDlMbmZYcXg1VmJCWHRvNlY1SVV2czNFT0kwTUtiMHBnQUotc1YzUFk3aFYzQ182WWJLMXpTQjgtOU9qVXowNGRScXZMLU9IaHVLUmlxSFVRVWdYNDIxRDdEQzdMMzF2X0doT3lmU1dYUUJfNC01SVdBNHFFTjNyME9LQVVtU05HV3o5YkFSN3czeFkteDdDUFprYV91OFJ3QVUzUW9iemp6eWg3bEU0OE5MS2NnbGNPemFsWVg4?oc=5"
         }
       ],
-      "query": "Jicht"
+      "query": "jicht"
     },
     {
       "id": "38052d99c2bc",
@@ -311,7 +298,7 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVMySFh3Y053VFpvZ2JRTFJOcWdQeEVfZUJ1dGlYMmR2TjgxLWZzSHFNdm9IVTE5LW9sSUFaTG9semVKMW1KamktUXcxVGFZNWEwT3h2dmRodUFmbkhpS29ONlMwZmFsQnhpeTFWMkJqcFlVUnpfYmZvWld3UWZHVWdKZVFvUTBQcjRKc0FMVGtpcHFFaGJDV3lwcw?oc=5"
         }
       ],
-      "query": "Jicht"
+      "query": "jicht"
     },
     {
       "id": "a5fe4d2141de",
@@ -324,436 +311,904 @@
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbE9OVDhRbm96NXJYU2RrQlNPX0hXLThTMGNOOEUzejNaNFpXQkI0VUpKS2VYMEFzcHpBal9jMko1NlQwTHNUbHQwcTR6YXdzdXZZRFZ4WnNvS0F4V1prdjFWaTdMVGFUSzNpbU9YVmpOdWcxNG5DMjZJZ3czLUlNSTBhZmdVcXMtMUF2TTR6RC1EV0Z6MWZkR0xCN29DNmlEeXUwUkR4a0paTS1abTFjSGtxMnNIZjc4M2ZtNWZEcjRSQmhaNVJ3d2ZzeW8xZEVhWVlOVFBoR1FWNUVfQkE?oc=5"
         }
       ],
-      "query": "Jicht"
+      "query": "jicht"
     },
     {
-      "id": "403fbba0a5a4",
-      "title": "Jolanda vraagt u hulp voor medische behandelingen - Steunactie",
-      "published": "2026-12-12T04:38:56+00:00",
-      "summary": "Jolanda vraagt u hulp voor medische behandelingen&nbsp;&nbsp;Steunactie",
+      "id": "2290f1149694",
+      "title": "Bloedonderzoek bij uveïtis: wat een tweede opvlamming verandert - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T02:30:23+00:00",
+      "summary": "Bloedonderzoek bij uveïtis: wat een tweede opvlamming verandert&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Steunactie",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbV9Mdkg4QktJOGQ2MUozYlBpWG4wTUN2T295M243ZldIUGdoNWhWX2UyOFpNMHlSSHgyTkZoZWhVYzVtRG5RMXc4cjFQOWs1eTBITzlid2l1aVlpTlBIXzAwY1hMLXdwRU9pMTFGUGhEdjZmQ2RhNnRxOHl1NnJ0OGZNVWhFRjZPQ2tHRDhfS1A?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzVLdjQ3Mmg4eFA3cUswQ09DR2hkMTFIbDJKbm5NM09oMGVQdVZDR0NJbmY2bmFPd1FiYXIxaWhCVWxxeWJtcUd6XzJaeW5tdHFqNXR3T2Jsc0hrUXRRY01WR2xjQzJ0MnJaUndQd1BQSl9BQVFqVEJVNzVyNmxuM0lra1o?oc=5"
         }
       ],
-      "query": "Kahler"
+      "query": "juveniele idiopathische artritis"
     },
     {
-      "id": "a75fab00df85",
-      "title": "Natuurslagerij met biologische webwinkel in Sellingen failliet - BioJournaal",
-      "published": "2026-12-14T12:07:02+00:00",
-      "summary": "Natuurslagerij met biologische webwinkel in Sellingen failliet&nbsp;&nbsp;BioJournaal",
+      "id": "6a29a20e8c19",
+      "title": "Artsen: wildgroei medische webshops gaat tot doden leiden - Drimble",
+      "published": "2026-12-11T08:54:59+00:00",
+      "summary": "Artsen: wildgroei medische webshops gaat tot doden leiden&nbsp;&nbsp;Drimble",
       "sources": [
         {
-          "name": "BioJournaal",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd1I2UWN2dS12RUVwbk9HVTF0d0I5SS1KWU1nR2ZPVXRtbkEwUWs5a0k3ZzNsNXl0VnpneGZGdGp3NHZ0aE5Yc1RhSWg4YlpQRUFLV05TcUs2WnpydlB1NzFqVkY0c0l2QjV4RnU3VFo3Qmd0QjJjbmFmYUdRWE5WUTlQWnhyUmp6ekhXaWhINktoeEREX2RPa3Y0MzRvblREWVlkQVdhRUF4QQ?oc=5"
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2tobG12azlMTXhNZFhMVjhHeF8yZmRDQVg5UGVJXzEteXQtYzNSZEpxUXhvQ2ItYV80Qjl5VXdsQmlQZnI3ZGM2SGlWaVN5QjRhU3pWb3BtRzUtdEFwVXF4cGJaMU8xUm02cXVvRTdwOE12Z21ma2RCaW1pSFRNdWEwU0phXzh2MkZESkdTMm9ocEtsYVlXcFhBUFpFX3dqZko1c0YteUxwVHF2YjNnVWhqSzEtUQ?oc=5"
         }
       ],
-      "query": "MRSA"
+      "query": "kaalheid"
     },
     {
-      "id": "05fc06aa1aaf",
-      "title": "Campylobacter komt op 98 procent varkensbedrijven voor - Nieuwe Oogst",
-      "published": "2026-12-09T13:44:00+00:00",
-      "summary": "Campylobacter komt op 98 procent varkensbedrijven voor&nbsp;&nbsp;Nieuwe Oogst",
-      "sources": [
-        {
-          "name": "Nieuwe Oogst",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc3dRRFhlNjB1cFJrNkpUYjFGZEpuXzd5SGlqNEdEUnBHZHFjSXV1OGVvMEd2WE1CWXJHYl9wd1RqNy1oSzkzVzhjQVo0cy1QM1lQd3ZOdHNHbjlvYk9JSVozai01M3llV0FGbXI4bWFpcXVpdnh0bTVKeVZkc2hmMDBZSUxERnJvNzU3ZHhvQ3E4anNDeHdyTTByU3RmNUZY?oc=5"
-        }
-      ],
-      "query": "MRSA"
-    },
-    {
-      "id": "995f07965bdf",
-      "title": "RIVM vindt minder MRSA en hepatitis E op biologische varkensbedrijven - BioJournaal",
-      "published": "2026-12-09T12:04:31+00:00",
-      "summary": "RIVM vindt minder MRSA en hepatitis E op biologische varkensbedrijven&nbsp;&nbsp;BioJournaal",
-      "sources": [
-        {
-          "name": "BioJournaal",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUhaSlZMYkxGRVdOTnJ6U25vSXJzdU9KYnFld1QxRnROYlBadDZFZTR0YTh6RmxvOW5uOFAyUE9aWjlHaGotTnlCVnR5angyanRCNkQyMEU1ZEdpUWNvQjE2VUJjM1kxMVB4UGt5QUtRSEdJNXNWdkgwMFNUcFp0dTN4WHUwZzlvOUtnZi1MRVFmclVzdHBtY255c2Y0NHA3bGUwZC1oU2wzS3dTb0VMZHNuZw?oc=5"
-        }
-      ],
-      "query": "MRSA"
-    },
-    {
-      "id": "ca18a73c41a9",
-      "title": "BeOne Medicines Ltd. kondigt resultaten aan van de fase 3-MANGROVE-studie waarin BRUKINSA plus rituximab wordt geëvalueerd tegenover bendamustine plus rituximab bij volwassenen met niet eerder behandeld mantelcellymfoom - MarketScreener Nederland",
+      "id": "3818d2ae5045",
+      "title": "Artsen: wildgroei medische webshops gaat tot doden leiden - Rijswijks Dagblad",
       "published": "2026-12-11T08:00:00+00:00",
-      "summary": "BeOne Medicines Ltd. kondigt resultaten aan van de fase 3-MANGROVE-studie waarin BRUKINSA plus rituximab wordt geëvalueerd tegenover bendamustine plus rituximab bij volwassenen met niet eerder behandeld mantelcellymfoom&nbsp;&nbsp;MarketScreener Nederland",
+      "summary": "Artsen: wildgroei medische webshops gaat tot doden leiden&nbsp;&nbsp;Rijswijks Dagblad",
       "sources": [
         {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnVXakstci1nejNBeGh4Nk5ETU9zSHRLZ3dVMVk1VXFYWFB5R0JmaGZ1Wjg2THB4V3YwRFFVU1BKcS05TnktZ0pTbXZDNzV0MEE3UTJuVzdvdzlKTmFmVHM0aGdsbExPNnotVXNfdEZUMS1tY04wMTZ2V2NjSTh3bExYMzJ6ZmY1RFY3UTh2RjJ0MWg2bXIyVXdab0lpX25zd0MxV2s2UFJJeDJ4Z2gzYmUxcUhxUk9LMXlic0dqY0VDaEs0N1o0cDZ1d0ZtVW44V010WWQ3ak03eEtibHUtWjRkUHhnZGlaZFRkN2o3TQ?oc=5"
+          "name": "Rijswijks Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFBFYXFuaW04ak9IR0xLMWlnVXZWOTJOa1BpNG5IS3AtODRRbmxhZVIwLXJvLXJvUmE5VWpFRExSbFc5aVktMjRJUnNkMFpsMDJNVUtZbFJLaXdZZG04RllVeEZpRWRwbFpaTHFKemYwNERqQjFZYkFUNHpMTzBmNG9rNnJPMnU1ZGVSME1JcWZmVTlZeF8yUjd3?oc=5"
         }
       ],
-      "query": "Mantelcellymfoom"
+      "query": "kaalheid"
     },
     {
-      "id": "a484f13a0830",
-      "title": "Nieuwe psychiatrische afdeling Sint-Franciscusziekenhuis pakt uit met unieke sporthal: “Je moet je lichaam activeren” - Nieuwsblad",
-      "published": "2026-12-10T23:59:00+00:00",
-      "summary": "Nieuwe psychiatrische afdeling Sint-Franciscusziekenhuis pakt uit met unieke sporthal: “Je moet je lichaam activeren”&nbsp;&nbsp;Nieuwsblad",
+      "id": "5209cdc1bec9",
+      "title": "Artsen waarschuwen: wildgroei aan medische webshops gaat zeker tot doden leiden - Vrij Nederland",
+      "published": "2026-12-11T04:09:33+00:00",
+      "summary": "Artsen waarschuwen: wildgroei aan medische webshops gaat zeker tot doden leiden&nbsp;&nbsp;Vrij Nederland",
+      "sources": [
+        {
+          "name": "Vrij Nederland",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamczUUZCTDhoRmx6VldXbGVkYUFmSEFRdDIzams1LTB2SFdIVDBINjR3M0ZfdkhaY2stdTBZM2puV3B4YnB6MkJnQl9jOXpuYWNSaHZubUxjOXMxVDFVSFpHNzdwUWNsUzExXzJrNDdpVGljQXltaDJrSGZHbVJBdHFCWHdZR3ppUTE1NHE4T1VkaG84bzVGWg?oc=5"
+        }
+      ],
+      "query": "kaalheid"
+    },
+    {
+      "id": "e381c916e56f",
+      "title": "Vrouw (71) vijf uur lang gemanipuleerd om spaarrekeningen leeg te roven: politie en parket op zoek naar twee verdachten - Nieuwsblad",
+      "published": "2026-12-10T14:05:00+00:00",
+      "summary": "Vrouw (71) vijf uur lang gemanipuleerd om spaarrekeningen leeg te roven: politie en parket op zoek naar twee verdachten&nbsp;&nbsp;Nieuwsblad",
       "sources": [
         {
           "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaUhYZzFId0tRXzZGLWh5bUhuZVd5VURrdlRoS2ZkNnhNY2t6T1B5STJFbklNRjRSM1NIOVlDbVBDUHRvTm5PRXRqakQ3Yll6MHJFcnNDVmhjTkY1b29PeTBLc3NWbUZCNWQxcDE1aHFVdDBqMlRCUFdwODNVV2JhRHRBSFJzVlRqbHhKRjNVOTF6a3J4Q0pFczIyNUVwaUVVemFTRlc0RUhjN2lqQmQxMUo1dVdIbkhVUFhRSHVCcGJMTnI0bmoxNmZqVFBDckE1aE9TRU80cUNCdE94ODlqa0lnUl9ZSElScnBMWUtTd090NHhhQ09QcjhBeUpRQ045Y2pVOXJqS2M1Rl96Q0VyNTVB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMGczQ2lWZTJJemcxOXNCb0I4NTV1ZGlUOG53aEV4Nmxpa2hwLXpTbTNJTTU5UHExUnN5QW0wdHV0ZWJOcFkwRWh0TXA4bmtNbkhYc1NuRUczZWZ1My03Y2NiQTl3Q3ZNbXpXa3Rua3dYT2xVTUd3dW0wSWxkcU5kR0tlN0xlbDJzUl8xbEtxWmpUNTBWWm1EUlEzejR2ZFhSZEZERVMwSHJ4REN3ZnJyTTh2YlpvemM2STJ4NkRGS0NQS1NJNzdBbzNwV1RoTWJWeDRwV2wwU1drSmdyRER2QWxTMUx2NU9kSmM3N1JYSFpuUXNXWHc5Rk1aLVJOVkN3Q0NJVXVUd3dtajh3TXdjbGRwRTlYbW42UEY2aGdyQ3dpMU96eTdsTUN3WQ?oc=5"
         }
       ],
-      "query": "Obsessief-compulsieve stoornis"
+      "query": "kaalheid"
     },
     {
-      "id": "08227815994e",
-      "title": "In Vietnam leven momenteel ongeveer 2,2 miljoen mensen met chronische obstructieve longziekte (COPD). - Vietnam.vn",
-      "published": "2026-12-14T10:25:10+00:00",
-      "summary": "In Vietnam leven momenteel ongeveer 2,2 miljoen mensen met chronische obstructieve longziekte (COPD).&nbsp;&nbsp;Vietnam.vn",
+      "id": "e99a91ac10eb",
+      "title": "Onderzoek naar persoonlijkere kankerzorg - UMC Utrecht",
+      "published": "2026-12-15T12:52:33+00:00",
+      "summary": "Onderzoek naar persoonlijkere kankerzorg&nbsp;&nbsp;UMC Utrecht",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVdDUWJZLUNIRWVmRC1Ia2VhYzdtWV9tVHRvVGMyUjctaTE5eDFQMTFDNElvTWJmakMxakhMSDdoTEUtN0ZhOHRYT28wZ3A4LTVEQ3JiQ01id1RWSzdqUV9jWnVZMHhZSmdyU1h5OTlPQmxuN0dqR0x2Z1dabEFyOUNXY1Bkcmt5VTB0QmxGM00yZ3JGTjYyMnpHc2VzY3pCaG1FeGVtS0FoX2RqX1E?oc=5"
+          "name": "UMC Utrecht",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSS1VcFpaRGJzVXVyY2lHSnBidXJPRHRLMV9hZll3dkxxdjBOOXp5WFRmZ1hPcWdDTDRDa1NyX3lUN1BLY2xtZDNESDlmcUNTWUFRWk5xYTlXU1FUMkFBZ25YWFhncXk4ajBlQVk5SDh2UTNsQU9LN2Zjejg2ZFZtdlJGb1g1ZTE5SUxRcGJHY0lWR1E?oc=5"
         }
       ],
-      "query": "Obstructieve longziekte"
+      "query": "kanker"
     },
     {
-      "id": "f36a7964df6d",
-      "title": "Da Nang biedt gratis medische onderzoeken aan meer dan 700 Laotiaanse burgers. - Vietnam.vn",
-      "published": "2026-12-14T06:27:36+00:00",
-      "summary": "Da Nang biedt gratis medische onderzoeken aan meer dan 700 Laotiaanse burgers.&nbsp;&nbsp;Vietnam.vn",
+      "id": "77a3a9999574",
+      "title": "Sentire, centrum voor leven met en na kanker - Goudse Post",
+      "published": "2026-12-15T12:00:42+00:00",
+      "summary": "Sentire, centrum voor leven met en na kanker&nbsp;&nbsp;Goudse Post",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0xUaVhCTTJRaWJvNkFCZHJLeXFWZG9zS0o3WG9wX25SMzFRWC1DWFlDZE5DSFpQeFdJOU1hMHpoMElvVV90UEVDQmo4NGFUT1RjZ3oyUDMxV0J2Z2pUSlcxWmZVU1VEM1Z3OFg3MW5MekQ3Ukg1dUtfaklybjNlQVBJa2hRdXN1NXY0?oc=5"
+          "name": "Goudse Post",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVlMYVE0MnE1Y2N6WU1ERGZqU0xyQzZfY2hSTTVUa3IxMkZmZXdyRnVCTDVMZExSZnRXMmdIeTFIci13cmp6NkVBNWhpNzVTTFdmbXFRSVV2MlRKNkRJaEdHMm9xZ1pLQjVvRzY3SmxaWWdoS2huaGppWTkxU0VYeVVKVElXQjBWVmtPX2F0b1BydVNaSjY5WVBn?oc=5"
         }
       ],
-      "query": "Obstructieve longziekte"
+      "query": "kanker"
     },
     {
-      "id": "f8f65c598108",
-      "title": "De knopen in de diagnose en behandeling van chronische obstructieve longziekte ontrafelen. - Vietnam.vn",
-      "published": "2026-12-12T15:08:26+00:00",
-      "summary": "De knopen in de diagnose en behandeling van chronische obstructieve longziekte ontrafelen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b412eec67443",
+      "title": "€15,4 miljoen voor 21 nieuwe onderzoeken naar beter begrip van kanker - KWF Kankerbestrijding",
+      "published": "2026-12-15T09:52:07+00:00",
+      "summary": "€15,4 miljoen voor 21 nieuwe onderzoeken naar beter begrip van kanker&nbsp;&nbsp;KWF Kankerbestrijding",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjlPR1F6Y01RUk1RNnMweEZscXlHQ19DYU1DVi1aTW1XNm04eEJOcVhIZF9XMkt6c0tlTEx0cFNtNlBJX1B3RGNjYW1lWGxJMTVaSVkwdWJ2TnlPUE01NlIxc3RYRjdEREpuRVhKTmM0WjJFMUtPR3hhYnRFbFFBV25sSHBSRXU0VGdwek03UExKTldHdFE?oc=5"
+          "name": "KWF Kankerbestrijding",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10VVJVTHRraFlfWHMwZVBGV2E5TkZkSk5rVTVudmlKWEFULUs5ZTIxSzQzTkFlOEpEaDRYNjJ6dWstRURwbHpSZ0NIUlZYdGNnaXI2UzVUVVhHeHVkV3ZHLTkwMzdFQQ?oc=5"
         }
       ],
-      "query": "Obstructieve longziekte"
+      "query": "kanker"
     },
     {
-      "id": "ab5581fe2225",
-      "title": "Onderzoek naar het verband tussen vaccinatie tegen gordelroos en de gezondheid van het hart- en vaatstelsel. - Vietnam.vn",
-      "published": "2026-12-12T06:34:29+00:00",
-      "summary": "Onderzoek naar het verband tussen vaccinatie tegen gordelroos en de gezondheid van het hart- en vaatstelsel.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUmF4RUdvVVZUODlhMXVtblpBVTR1UUJCYVNTWG40ZTBOSU1CRm5SNDRVdURqR05TV0tMUGhZY3IyR0tvTDJPWGRqYkp2bWJjUktPMFNld1JTQU9ZaEVVVGZBZ1loMld0dkNyM2tHZHo5QjVFcTdQUGZaU3l6RzZYc0tCMWNUOFd3a1pmMkkwdk5iRml0?oc=5"
-        }
-      ],
-      "query": "Obstructieve longziekte"
-    },
-    {
-      "id": "9797f04f1e7f",
-      "title": "Meer dan 38 miljoen mensen hebben hun medische gegevens en behandelinformatie opgeslagen in het elektronisch patiëntendossier VNeID. - Vietnam.vn",
-      "published": "2026-12-12T02:01:49+00:00",
-      "summary": "Meer dan 38 miljoen mensen hebben hun medische gegevens en behandelinformatie opgeslagen in het elektronisch patiëntendossier VNeID.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnREdmxjSGdDd3BEbDNiUWtBMlBVX0VHd0FLc1kxLXZJMVN6NVN1eWJlbDZPVkNsX2RSblg0RTMzOHNYMHY5OVBwZldwYkE4RF9XQnhRODVybmNoUDBmcUNuUkQ2d2JCRG5aTmk5MldiaWxxNUlQSktMVS1SRWFkR0ttdHNfckFiUS03OGh3VEl4d2lPaUZzQ3Ywd1JIekpQZS1XNTZR?oc=5"
-        }
-      ],
-      "query": "Obstructieve longziekte"
-    },
-    {
-      "id": "1f261b52b3fa",
-      "title": "Het bevorderen van beleid ter bestrijding van chronische obstructieve longziekte. - Vietnam.vn",
-      "published": "2026-12-11T10:24:41+00:00",
-      "summary": "Het bevorderen van beleid ter bestrijding van chronische obstructieve longziekte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzdzalFYTXFUb2lNNkN0SXd0eU5GSHg2TExsYTlTQXpvZlFIVzhOdWc1OGtTVzd6Zm5Edm5rVFRyR2hfSE5FTDJ1R19PZDNSTjl6Y2FXSnlMc2c5ZDJOVFFFU2RReUFMR1ZBTl9kU3g1SDdQNHRNZmJKc3o2dWdXRzlVdUFjOG1qaENXanE4RQ?oc=5"
-        }
-      ],
-      "query": "Obstructieve longziekte"
-    },
-    {
-      "id": "ab9e78c523ed",
-      "title": "Maatregelen ter voorkoming van het respiratoir syncytiaal virus - Vietnam.vn",
-      "published": "2026-12-10T14:04:44+00:00",
-      "summary": "Maatregelen ter voorkoming van het respiratoir syncytiaal virus&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JY2o5YjlNcWZSLUhqcDkyVG5COU5yVGZGRG8tclBYd2wtT2ZlY1hKZU44TDlVbXVrdVN4aFJ4aDRNRUp0Xzdoc2JQTVJMMU5XYkVFNXJOS01vZ2NQY3YxcFdBeEUyeU1hWDFVbzJCb2ZtYldyZUthNQ?oc=5"
-        }
-      ],
-      "query": "Obstructieve longziekte"
-    },
-    {
-      "id": "8d091ca81cc0",
-      "title": "Het is ten strengste verboden anderen aan te moedigen of te dwingen tabaksproducten te gebruiken. - Vietnam.vn",
-      "published": "2026-12-09T16:51:44+00:00",
-      "summary": "Het is ten strengste verboden anderen aan te moedigen of te dwingen tabaksproducten te gebruiken.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFB6ZXN5SnpvZFVqNlV3WU8wQllGNl84dnMzNENzcHNMdXRHYk8wc0ZmeTB6ZVlrNFlraEpmLThnMGhEd2k3U3FqSl92SWVkdXp2eUZ0VC1YT3VLNWY0OTU0bk5OdUU5N0FnaEJWS2JlanVXZ0tGWGhLMm5CMkV0QXVWQ0tEdFJaNk1rZ2dxXzVFNzg?oc=5"
-        }
-      ],
-      "query": "Obstructieve longziekte"
-    },
-    {
-      "id": "b3c29b85f73e",
-      "title": "Het implementeren van preventie en behandeling op \"contactpunten in de gemeenschap\" helpt de sterftecijfers door astma te verlagen. - Vietnam.vn",
-      "published": "2026-12-09T10:17:18+00:00",
-      "summary": "Het implementeren van preventie en behandeling op \"contactpunten in de gemeenschap\" helpt de sterftecijfers door astma te verlagen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVZXUFRSMFNabzdLV056UVNvdnlCMzBFZ1E4WVV4bUwxd195MW5LN180TTJkU1k1QTAzNnNSS19qMUVBZUdBWnFmcG9YM3lEOHo2Ti1ZNC13aDlWREp1NXFlczZoOWlUOXRfSl9jcllZOF9WdFlKb3lFdkhjdDh5c1hMQlMwSkJ3ODNRRkhIZjRFeDVPazlzbnF0VEZoQXlvVDBvaXJseUpsSXZWVm1IUUNSWTNDeFpKY1cxZXZ2cXNLY2s?oc=5"
-        }
-      ],
-      "query": "Obstructieve longziekte"
-    },
-    {
-      "id": "9e7c69f675f4",
-      "title": "\"Tijdbommen\" eisen jaarlijks het leven van meer dan 25.000 Vietnamezen: Long Chau werkt samen om het probleem van integrale preventie en bestrijding in de gemeenschap aan te pakken. - Vietnam.vn",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "\"Tijdbommen\" eisen jaarlijks het leven van meer dan 25.000 Vietnamezen: Long Chau werkt samen om het probleem van integrale preventie en bestrijding in de gemeenschap aan te pakken.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYW1zbEg4WGZ4OFE1NHhFS2wxWk0tVmxVUFgwQVF5clg1Tm9GbVlUS2lGMG1ZWlUyVnd4ZXRmQ2lVQi1ZaGVDYmRXT1NjWmhQNWdPZjg3WWVIek9icHAyU1prNmpPdkhFZFNMR2NIckZ1cDZncmZlSlhsaERUNVNMZ25Sb2tORGVGa0V2d3dGLURSa3loUkRzLXk0azdNa0FCOEYwbzVMd2ZuY1dmZVZuNGFqWE9jNV8tbjM1UmQ5Q1IxZERsTWgzdk8yeUN1eGtucnd0d0NuakFXZVp4WmZERDhmLXdqNHplWkx3QUZVbG1Sdk9n?oc=5"
-        }
-      ],
-      "query": "Obstructieve longziekte"
-    },
-    {
-      "id": "642ad0c66041",
-      "title": "Omwonenden plan Regiopark Oostburg met waslijst aan bezwaren naar de rechter - pzc.nl",
-      "published": "2026-12-14T14:30:28+00:00",
-      "summary": "Omwonenden plan Regiopark Oostburg met waslijst aan bezwaren naar de rechter&nbsp;&nbsp;pzc.nl",
-      "sources": [
-        {
-          "name": "pzc.nl",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUgzM3BHVmZSWHF0SDhOREs5QnBLM2pzd0JXNmdyUGI1Z1NxR2V6RXUwLTZtNmF5Vi1WU1dNNEFqTkJMUzNaY0hnY01udmh6RzNOQWIteXZFd2xMNEZEUzgtcWpUam45RHVPRUU5RFhqaHJmUHdfRmhKQWFOcUlCR01YU096bFFSYTVmcWEyQkpVLXI5SUZFUy00LTJ2MndpcTc2UTMxZk9NUVo4ajlaTQ?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "9bc6ce0e953b",
-      "title": "’Anti-PVV-plan’ dreigt te sneuvelen: twijfels bij sleutelpartij CDA gegroeid na stevige kritiek kabinet - De Telegraaf",
-      "published": "2026-12-14T13:48:43+00:00",
-      "summary": "’Anti-PVV-plan’ dreigt te sneuvelen: twijfels bij sleutelpartij CDA gegroeid na stevige kritiek kabinet&nbsp;&nbsp;De Telegraaf",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbHYtUEdydG9tYTVRXzQwUkY2cGdaLWphdW1KbWk1M3Zna3gydDJTbVVCdUpJalpYZlJaaDByUGtyODExQzNPcWlfM0VUaWcyV0xDNDJqMUJLbkxyVm8xbW01amZNYnIzaEhtQ2s4X3NXajUzZ2pLTFdUQnRqUWk4SkxINzVqZnFmTXN5VTktT2Y5V3JoaHVUY3NrcGk3TG45SG4weWhxR28xMGJDVjU5MTdOZVlMX1g0YUVWSHNHZlcyc0tIWEJPbXJLNFJZS3ZkSHYtRnlPcTY4VDdQN21MSFR5Yw?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "df06bcd66616",
-      "title": "Menzis: onderhandelingsresultaat sociaal plan - De Unie",
-      "published": "2026-12-14T12:59:45+00:00",
-      "summary": "Menzis: onderhandelingsresultaat sociaal plan&nbsp;&nbsp;De Unie",
-      "sources": [
-        {
-          "name": "De Unie",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRS1SNVFxLTF3cVFPLWRkbXNkUVF0ZVVmUDBqdkdWUHh4ZV9KQmpvQWE2WFotZWR5Vl9pRkNEU09hbnRKQTg4YlZHVUtQY0x4d25JeWN3T0VaNkprR2NUUXVvYzlCMzBVYXczbmUwOG1xQzRHNkJLU1ZHdEw0SjVlRnRzZE0zc2RNTVI1eA?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "7c3961ef8dbc",
-      "title": "OM eist 5,5 jaar cel voor ‘grootste goudroof ooit’ en wil 145 miljoen terug, goudrovers werkten half jaar aan ‘sluw plan’ - AD.nl",
-      "published": "2026-12-14T11:52:00+00:00",
-      "summary": "OM eist 5,5 jaar cel voor ‘grootste goudroof ooit’ en wil 145 miljoen terug, goudrovers werkten half jaar aan ‘sluw plan’&nbsp;&nbsp;AD.nl",
+      "id": "973caa4da7c3",
+      "title": "Simone en Sweta zijn lichtpuntjes in strijd tegen kanker: ‘Bloemen gaan dood. Maar dat wil je juist niet’ - AD.nl",
+      "published": "2026-12-15T09:00:25+00:00",
+      "summary": "Simone en Sweta zijn lichtpuntjes in strijd tegen kanker: ‘Bloemen gaan dood. Maar dat wil je juist niet’&nbsp;&nbsp;AD.nl",
       "sources": [
         {
           "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOajN1SnlveHZ0VUsyajNieGJ1bzl5am1SZmI5ZUtpanliNkZFcHJsNjd4SDlsdVU2b2t6WnpyVlBRbjVLamd1UEsxcl9mb240M2tpbVMxNUVlbGU3SE9HOVpyQ0EyVnFySExiMndSQkszUmZLQVhoZW9BT29kWTIwVC1xaEd1NVNKT3Zxbno3X0o5VHhKVWk4b0tSWjBySzA2bmN2a2hGMFl6SFRZcjNhZHhlVksxV29ES0Z1TDZLbDY3dGJubVRSbkR3WXNHbGt4NjJSaTk1SS0xbXhqdnhHUV8yM1VkZnlGR1VOVQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLUVPeG1MQ240NzhEbWU1R3NDOFU4Q1ZxTEVjem1jWHR6ME9Ja0xpYzBDN1hhTG05RjQ2UTkxTUt0ZzUyT0JPRjQxc0ZXSWhhazJNMXZ6YVJ1TVRMOHZqdnhXc3hXQ1NvRlBiczBOdWtlV21kMlgxX2x0R2ZGR3BVTS02ekpqOVhKMXBOSjE0YkNLWnJrY0VLS0JaeFJBNGIxWEFPVHZoZ21vdC04T3pXZkRIVjZST2VlSDc1UTVlMlE5RUh4azZMUS1IRGF6UHYtbjhqd2sweURLRmtRS3R0ZVZLajh3eElV?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "kanker"
     },
     {
-      "id": "ee28059a02ed",
-      "title": "Human rights and democracy: Council endorses EU Action Plan for 2028-2034 - Council, European Union",
-      "published": "2026-12-14T11:19:26+00:00",
-      "summary": "Human rights and democracy: Council endorses EU Action Plan for 2028-2034&nbsp;&nbsp;Council, European Union",
+      "id": "67d39f479d5a",
+      "title": "Simone en Sweta zijn lichtpuntjes in strijd tegen kanker: ‘Bloemen gaan dood. Maar dat wil je juist niet’ - pzc.nl",
+      "published": "2026-12-15T09:00:25+00:00",
+      "summary": "Simone en Sweta zijn lichtpuntjes in strijd tegen kanker: ‘Bloemen gaan dood. Maar dat wil je juist niet’&nbsp;&nbsp;pzc.nl",
       "sources": [
         {
-          "name": "Council, European Union",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1pvdDJLcllsX0xRRXJaV2x3eDBkN0RmWU9WMlF5QlEya09FNF9lYW5iWGNULWMweDA2T1Bfblpid3FjTEZRM3dicHBEUzEyaXZHd0pwTkRqRENtdHNDclF5OFZPZHI1bVh6cnhBZXliTjRFeTN6YWpxQzlXcVhfX1RPZGhjSmdUVWJVRHpkLXVZRWN4ZEk3WS1sb01vS2hjZFpvMllPZm9PMUswREREMnBCRHRKMkdQdEsxVFl6bXFhSnJPMVlGY29adEQ4ZnVMelZlMG9Taw?oc=5"
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRkQzZDdsMTV3cDB2WnRBeUprZHRON01obmE1ZGtVREhKSlc1RzFfSU9vRi1FY2gtYlpmQjFSOU5vdGMzcktVMnVqc3I5OFZIVEdqSks0ekluSmtCMVpxdkpCc1lsNzJnNnNyNEY1ckNXb21weV9LQ0VyVmFTWHhHT19YS0lpZ1hwUWtUUjY1S04yal9ILUJnZmFHNXJBNDdrVm9OQ3RlT2hCOGZESlFRQUhGRjFOYVM1MkxjeFhHczZrSlZmZE1kcHpkXzVWWjU3OFppRFc5M2w?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "kanker"
     },
     {
-      "id": "f4be8ea358c1",
-      "title": "Plan voor vernieuwing Tournoysveld stap verder - Woerdense Courant",
-      "published": "2026-12-14T10:51:46+00:00",
-      "summary": "Plan voor vernieuwing Tournoysveld stap verder&nbsp;&nbsp;Woerdense Courant",
+      "id": "0b464b3a3d14",
+      "title": "Simone en Sweta zijn lichtpuntjes in strijd tegen kanker: ‘Bloemen gaan dood. Maar dat wil je juist niet’ - BN DeStem",
+      "published": "2026-12-15T09:00:25+00:00",
+      "summary": "Simone en Sweta zijn lichtpuntjes in strijd tegen kanker: ‘Bloemen gaan dood. Maar dat wil je juist niet’&nbsp;&nbsp;BN DeStem",
       "sources": [
         {
-          "name": "Woerdense Courant",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLU5IaGFyWkFnaGNlUWFnb2FtUVM0ZlpORTBCVm9hNVJ5TmVYZ1I0N0ZZQXlrc2xiMDhPVUlqYzNEZVJiY0RvU2o3UVpFYTZCNDlfTGxkOV9LZXQ1Y214R3ZjWmpPTXByS0QtN1p5T3NSUWlSUWYtWWk0eTlDTXhiUDZyNVdsUC1CdnNpX1ZPc0JvdW1SNHA5UGNnZVZySTlE?oc=5"
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUllsYWJLRlVwcG9Bc1Uxb01DRjBBODFpbFROVEtsNFFEVXN2aHV6N3FJc0lNZ3ZvRHVTLUhWMUVLLVQ5MU0wSHZRVXRWRDZpbGVjaldOYkZVTjBlZVN0b1lvMkpvbnBGUWNsY2ZwTzlsTFJTT3VLM0NyVTFVYW5mR3YwcnE3SDdrbE1YYVJWdmp0RTRWQnhBbUF0ZWxaM2xvaHFZZmpCT3hMWEpkX3hqa3o0ZGMxaVlhSi1XX05hUVdCNWwyTWh3QjNHOW9UQ052a2piRnZkcHhDV1E?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "kanker"
     },
     {
-      "id": "5317ff12448e",
-      "title": "Onderzoek: medewerkers van plan looninformatie op te vragen - werkgevers nog niet klaar voor EU-richtlijn loontransparantie - HR Praktijk",
-      "published": "2026-12-14T10:44:11+00:00",
-      "summary": "Onderzoek: medewerkers van plan looninformatie op te vragen - werkgevers nog niet klaar voor EU-richtlijn loontransparantie&nbsp;&nbsp;HR Praktijk",
+      "id": "9e9dfe82cbc3",
+      "title": "Sweta verloor haar moeder aan kanker, maar vecht nu samen met Simone voor een lichtpuntje - pzc.nl",
+      "published": "2026-12-15T09:00:00+00:00",
+      "summary": "Sweta verloor haar moeder aan kanker, maar vecht nu samen met Simone voor een lichtpuntje&nbsp;&nbsp;pzc.nl",
       "sources": [
         {
-          "name": "HR Praktijk",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbEFDZ3hYVHhwS243SmVodkV2YjhzclFQQ2hGOTYtMFR2Z3VYb0NMYjJuQ2VJWTFCaHdWWFhrclRBTHpkOUhoOHZ6aG1ZeHVjZzZ1cFI1RlQyMWMxV2dySWVpQldpS0ZOXy1zSUQ0TkZYb25tUTV3N2xvNk9WSVVpLWlnd1IyMVVTMmVQTzRpV2VzaV9md1M0cUlqcGNIZ2dNODZNaTEzS0l3NThJeU1CVUlhVERBZzdfaTVnRGJUdUxObHZQNl93dF82LVl6TjRCT0tMaUJCRjJGWW9KZW9qaDgtRExuZWRIY0o5STl2cUJpakdBQzR0UGYwTkRzQWl3WmlvWU5wdw?oc=5"
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODRtYzVHTUVoM0paNFBNaW03dVBPWmVKalp3aEtUTXBUSHM2amdNeE02SU5zeGtsVHpCc1JCRG1uWHlTbXJfVUk3UkNiNzJZY0l0bkh1Q2JDQm9xeG1vT1AzRnMzcUZtS1E0SXN6QU5wWjlIR2ZGU2haVHpLVUd4V2VnRFVhdXlzSEFoTU9CblI3aXpMX2xseWVna2x5UTQ2VUh4Q0JmRC1LclJWNzJBSHhrT2otRlpJZ0VWNW1rc2p6QjlqamhZ?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "kanker"
     },
     {
-      "id": "07edd8aa703b",
-      "title": "Zorgtoeslag stijgt in 2027, maar verdwijnt mogelijk voor 4,8 miljoen huishoudens - Zorgwijzer",
-      "published": "2026-12-14T09:36:41+00:00",
-      "summary": "Zorgtoeslag stijgt in 2027, maar verdwijnt mogelijk voor 4,8 miljoen huishoudens&nbsp;&nbsp;Zorgwijzer",
+      "id": "7c79e547ef49",
+      "title": "Sweta verloor haar moeder aan kanker, maar vecht nu samen met Simone voor een lichtpuntje - BN DeStem",
+      "published": "2026-12-15T09:00:00+00:00",
+      "summary": "Sweta verloor haar moeder aan kanker, maar vecht nu samen met Simone voor een lichtpuntje&nbsp;&nbsp;BN DeStem",
       "sources": [
         {
-          "name": "Zorgwijzer",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHlUa1BTQVRVUk9iSmRKd3p1UHpMZmp0Z2pWQjhNc0pXaVNHWl9HdGRLLTRVXzBKR3BBSjNkTkhJVEdjNlJDNUFLYkpSakpWMmVOcVdYQmVWVjNTb3VqVW9VUlRjblpSeFI5N3F0SktubnYwZlBWNmROSFpSMVhDd1ZfNlhwNWx6WnNmZ0RRbURRR0hFeGRRWXhPWFphY0NDZG5ZNEFROVhTd1JON2cwMnI4dkhpUUlWSU0yWmVPQ2lOQk4y?oc=5"
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejBkdmpDX0wxU29jNzBUeXlXaXJrYzNRdUt2NHAwZTYwQWZ2SzFtSkF3VC1iejdCc1Nzc2dqWFlNWVk0bmlDemFiNjNxZzZrcHhIalRidjNfRUpUempkS2Vwa1QwOUlQa1RlN1JIXzM3V2w5eUtlbU83aTdxZmhpWHhFZG91Sk1iZ0tWY3ZCTGdpbG1jN0c3c0tldld5T29WY3JUNml2LWlOdl9BckpjWDQxYUZGVGQ3SUptb2NZWGhSTlFPZVN2UXZR?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "kanker"
     },
     {
-      "id": "d94178e11f67",
-      "title": "Plan Brink Bathmen krijgt meer tijd dankzij agendering CDA Deventer - Het Deventer Nieuws",
-      "published": "2026-12-14T08:32:25+00:00",
-      "summary": "Plan Brink Bathmen krijgt meer tijd dankzij agendering CDA Deventer&nbsp;&nbsp;Het Deventer Nieuws",
+      "id": "83406e0628b5",
+      "title": "Korte broek-actie voor KiKa op Hooglandse school De Kosmos - Vereniging Dorpsbelangen Hoogland",
+      "published": "2026-12-15T07:32:17+00:00",
+      "summary": "Korte broek-actie voor KiKa op Hooglandse school De Kosmos&nbsp;&nbsp;Vereniging Dorpsbelangen Hoogland",
       "sources": [
         {
-          "name": "Het Deventer Nieuws",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEo4alhlREpENUVnOVY0a3gzbzZjZUs2U3hKbFFxU041R21fQlV6OWt2VjRjNTBxM3NYbklTeUM0SGxFT0l6cmMtbF8yaGNGWmFaT3UyWGkySTFlMGdkNExzcEdMWnd4NjAwQmdubXZvVF8zSWs3ZUdqN28yYXcwNlpWcEs3N2dsVERZWHZtSjQ5aFF6QmpJWUlyZjdCcm4teHlIQi1GV0tsUENHaFB2UElB?oc=5"
+          "name": "Vereniging Dorpsbelangen Hoogland",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdEVweVFVWGZubDRtaHVoUXRQUUFxZ2sxWG1BdVhsYTBNSmdGV0ZubURKakw5TWFaZGFYcTFHajJMdFlEZWlCMjRHOThET2V5VjVGTHMwNDBXM1liYjRjelhsUmlVSWVnUFgwYm9tQTR4bDlVM1BESmJXVEtILVA1V1hHcUZkb0h4UUN4bkpLUkdOVVhidkpjY2hUbjdWelhISWpveWw3cw?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "kanker"
     },
     {
-      "id": "e5faf51ec3ad",
-      "title": "Overheid moet eind 2027 plan voor digitale autonomie hebben - Computable.nl",
-      "published": "2026-12-14T06:15:00+00:00",
-      "summary": "Overheid moet eind 2027 plan voor digitale autonomie hebben&nbsp;&nbsp;Computable.nl",
+      "id": "73a3741b738e",
+      "title": "Geen infuus, maar een fijne nevel: UZ Gent en UGent onderzoeken andere aanpak van kanker - Headliner.nl",
+      "published": "2026-12-15T06:21:00+00:00",
+      "summary": "Geen infuus, maar een fijne nevel: UZ Gent en UGent onderzoeken andere aanpak van kanker&nbsp;&nbsp;Headliner.nl",
       "sources": [
         {
-          "name": "Computable.nl",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVnM0Q3d5dVFhMTlJMWlmalJ5YjlsUXNKWVVVZnRkYnRTWldTWlVwNWwydElMQjN6T01SRHVIMndYRzNhbnRIZkRjUnBJUW1vc0syQnJtZk85cjI3dFU3Wkl2bm1ySi0ySHY5eU9DOU1Gdk85WUxHRWdyd3BPdndmYzd4R0drWDEyM3N4OUNiWXZUN3kteFZicDNrYkl2dw?oc=5"
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdml2VnZsRmtsY3Z4ZjM3OGh5RGZrd3hJbndacjByVnlhazhZc19TVU9kcnhEMDZGNkpTMjNhLXZHSzVsREZWSHg2Slc5YkE1MzkyWFhaVENjeHhpYjZpcVVvaThCNmFfc0VXTkZacGFuUUdKWjZ3T2JfWjdaSkJGNVNCSEJhdVpZNjlxREtPS0NKRjdZaWVrX3ZyUHZSNHNuZjRKU09kNDh5LXBCWGIzZWM2MDVhNEFBbk11dDVqMGJpbzdicnc?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "kanker"
     },
     {
-      "id": "7a8aedfd6f31",
-      "title": "The first drop in purchasing power in years: what employees and pensioners can expect from the economy - Het Parool",
-      "published": "2026-12-14T14:00:11+00:00",
-      "summary": "The first drop in purchasing power in years: what employees and pensioners can expect from the economy&nbsp;&nbsp;Het Parool",
-      "sources": [
-        {
-          "name": "Het Parool",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWTJyOEFyS0xBM3BNYzBSdkJBTkktYm1UbHJGS25PdDYtQWtOSUc2VUNaZ0hMRENPcV9obExsWlFEZ1gxTm1HWU5jbnc5Y2VyUjdMU2NubjVDcHc3RC1udUZZOWxYSGl2X2otbEw5b0xMbE5OYXc0YlZOSWd5ZFVjUnRoSHdWYkxBcXpIajNTcmYxNl9rUUtUdkFycG5RNHNsRi1feGV4N203NWE0LXVSM0xnd3FsY0lwd3lyWUpweDFPeWZzWkZBS2JQOTFOWE42WFNFb2haVnE0SmtGY2tJak13?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "0961f756f27f",
-      "title": "Fotowedstrijd over bijzondere ervaringen met water - Brummens Nieuws",
-      "published": "2026-12-13T12:47:00+00:00",
-      "summary": "Fotowedstrijd over bijzondere ervaringen met water&nbsp;&nbsp;Brummens Nieuws",
-      "sources": [
-        {
-          "name": "Brummens Nieuws",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQWNtSlIzT3FRakkwZ2Y0dm5hcmRXcjE1d2pmdEhEZWNtajhna1I1NHF0MGxtNFpNRms2bWhERHpoOUlGd2NtQzVEMHVteWdybWtOV0NWZ0J6eUN4ZVBseVd3NmtLb0h2cVk3d1pqYkFQLW1KR3BIT0Fld2pLSGtMcWZQandWSWowQ3BjbmJUWVhnVVdHNWlMVnY0V1F1bWhCcVNYcUx3RQ?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "c1496e8b8965",
-      "title": "Hekelgem nog steeds zonder overwinning na verlies tegen CS Machelen - Nieuwsblad",
-      "published": "2026-12-12T22:46:40+00:00",
-      "summary": "Hekelgem nog steeds zonder overwinning na verlies tegen CS Machelen&nbsp;&nbsp;Nieuwsblad",
+      "id": "f70ebc246999",
+      "title": "Wat met Wetstraat-poes Maximus, nu regering-De Wever I gevallen is? - Nieuwsblad",
+      "published": "2026-12-13T20:27:41+00:00",
+      "summary": "Wat met Wetstraat-poes Maximus, nu regering-De Wever I gevallen is?&nbsp;&nbsp;Nieuwsblad",
       "sources": [
         {
           "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMjNLcDhOUGM3YUl4SnpHVEx0dGM0OTZqMnJqdGRMRE1EaEhGUFYxVTctbG15WG9GSm1LM3Mtb0djMjBGUXN5YVJzenFCdHlLMzdST3dKel9ncDJQdFBqNzJwVXBWMFZuZEtqa2tKREdKemJuaGd2RVlGMmtyeV90U3E1NUV6QlpaM0s0alpJYy1iZFhSclhjSTlRM2taSkpyeERxZmdVTnFWcE0yVEVGV3RfakptV084elNCaW9QUnhwQVcyN3JPYUNDaEZxOVByblk4NC1nUDZXdF9HRlFHNUczOHZhdUZhbEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSzljejZCZFNWNHAzYUo3S1pJMDdCZi1yYm9jdzRNMnh0UnhIUGd5MXJZZmY3aGFUNVQ4eGt1NmJhNm9LUkdyc3J1anFMaWgybWF0SnVCa0NHN0xfZGJOOHAwcU51RlVNaWZRbHhQQVVnWE01MWhxUUUxV0U4ZkRWd2ZnVXNsNThsdXl3NEc0dzB4OVVqbm1ETnQ4NHFZUnR4MXRtSXZwMFU4VVp0Uk5UY3Yzcw?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "kattenaids"
     },
     {
-      "id": "07162ceaab92",
-      "title": "Luca Brecel stoot door bij de Shoot Out - trakteert snookerfans op enkele fraaie pots - Eurosport",
-      "published": "2026-12-09T16:50:00+00:00",
-      "summary": "Luca Brecel stoot door bij de Shoot Out - trakteert snookerfans op enkele fraaie pots&nbsp;&nbsp;Eurosport",
+      "id": "30764fa70441",
+      "title": "Topschaatser Kjeld Nuis dacht aan opvallend besluit na teleurstellend weekend in Thialf: 'Hier train ik niet voor' - Sportnieuws.nl",
+      "published": "2026-12-10T18:56:54+00:00",
+      "summary": "Topschaatser Kjeld Nuis dacht aan opvallend besluit na teleurstellend weekend in Thialf: 'Hier train ik niet voor'&nbsp;&nbsp;Sportnieuws.nl",
       "sources": [
         {
-          "name": "Eurosport",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZE9kMUNZUy1Ea1llMmJXVUpGMkhQUTNRVzV3a3U2MFROcTlVMnhKQ3hoVl9TOWFHYmpUTWUyZFUzS1MtSHFsT3lLN2s2VlhqUTF1M0wtYTRqRXQzVjZ2YjE3M3VzRlcxTmFWRGh3eDg5Mmplalp4eTZDR2NsZGhxWHItVG5YWFVlOWdKZUFSc1hxTHl5STRSQ2FUY0NBVVZ5X1NtZS1ScUUweHNYMUlnbDVfS2VxOHc3YlNoUjBoRmlSVlhnUE1TOEZnUFg2RG1xdDZvQVhRYWt6RTVmTXo5b1ZGZzhiQVd1RDBjQnN4bWsyX2VFRmlMQTZwUmYtQlpJMDR2WXJ2NXo?oc=5"
+          "name": "Sportnieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWFROdFNvYk04ejZkOWVhTDVDeFNOS1FxaGZpT25lSm5KNGpGRE8tWFprVFM5UFBFZFRaeGdxeUxtWm5kTm8wdFA1TGxIRkw4TmtDTjhDNm1CNEdzeFdRdjJRMkVWb0NJMHQwaFduZmtrVG5ZOG4tdmRZUjlPTzRWUjRMRVI1LURzb0ZBTFZLSVRwVFJqYXc0eTh4c0Rub29GTFl2SGhsWjAyb0hfRnpVekY4UmRLWTVtWGxBYzRqcHdKWFN0SGFQYVV5NllzaUJWM05Ma1V0ZWg1QUxRUklDakZ5bmJ2aGczQlpJUDBOZ2w2MFRsTnE5R19hay1Ccml4ZWc?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "keelontsteking"
     },
     {
-      "id": "6955c40be007",
-      "title": "Nicolò Tresoldi medetopschutter in de Champions League: “Maar hij had ook al een hattrick kunnen hebben” - HLN",
-      "published": "2026-12-08T21:09:00+00:00",
-      "summary": "Nicolò Tresoldi medetopschutter in de Champions League: “Maar hij had ook al een hattrick kunnen hebben”&nbsp;&nbsp;HLN",
+      "id": "0b4e9eaa613c",
+      "title": "Tobbende Nuis dacht erover Stavanger te laten lopen: 'Hier train ik niet voor' - NOS",
+      "published": "2026-12-10T17:39:25+00:00",
+      "summary": "Tobbende Nuis dacht erover Stavanger te laten lopen: 'Hier train ik niet voor'&nbsp;&nbsp;NOS",
       "sources": [
         {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX1Q0WmIycV82em9XZVFUZ2U4TVh2aFpMTVVXZG9qVTFEUUJ1TDhPc29JSS1HcVVwRWdwV19pZXZrX3YtcnZWQlpVa0tneDFXLVdvaGh4Q3U5S19Ya2FhUHJlUWZ1cnhlVnBpRWF3WFJXVkttV3kwNFZjVEdWb1FVaDFBOE52T0xscTJUck8wMlhmZVp6M0dqdERZUlJKempaUGVpY0VSeDdqajVTcEt4eURSdTRqUnVTelBOVGFVXzZQUVBlRk1zQUQ0R1ZJTjgzUkRuSVdQSlRZV3VjQzZlOHJB?oc=5"
+          "name": "NOS",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXllQzNvUktsZ2l6SlRKbWhCS2pDOWdKSm5nQnJoVE1raXhRMzh5a01LRE5keXlSWGpOa0Zzd04ybEExT0E5ejlFekI4Wm8yOXBROVppbTRnUHgyNmpzVlh5Nzd6dFlJNU9IZVZMMXIxZWJXUmF0b2hhZWtPRndZdjhXcmxiTEZDWFZwNG52ZmRUamhLV2cxdk90ZFhuckFCeWlMU2tqWVpEdw?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "keelontsteking"
     },
     {
-      "id": "8b7548396ca7",
-      "title": "KIJK. Een doelpunt dat Freddie Potts zich mag aanrekenen: Rasmus Højlund scoort na fout van Club-middenvelder - HLN",
-      "published": "2026-12-08T20:23:00+00:00",
-      "summary": "KIJK. Een doelpunt dat Freddie Potts zich mag aanrekenen: Rasmus Højlund scoort na fout van Club-middenvelder&nbsp;&nbsp;HLN",
+      "id": "7d559cf2443d",
+      "title": "Nuvation Bio stijgt bijna 5% na EU-steun voor longkankermiddel Door Investing.com - Investing.com",
+      "published": "2026-12-11T16:23:29+00:00",
+      "summary": "Nuvation Bio stijgt bijna 5% na EU-steun voor longkankermiddel Door Investing.com&nbsp;&nbsp;Investing.com",
       "sources": [
         {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRnNTQ01MekRjS3dvOTZJTm9aQVF5RHZhS0xaVnFlS1U4RUMwTllLa1BJUlVtYkJtV09KX0sxNjN0am83dGlDY1pDYW5KSjN5TVM4ZGZ6OGlTODI2aENlX1doX3FabkNISEdnT2tYdXFybVdDTjhOcGRoRWZJLTJRQWpFaWZpNk1mWXBzaVM2TzFWLUtROTFleDRxeDU4cmxXSlphU19JMDVIMmtYNW05cEFVQ2pxWlhyVlZXWjlYQjhSVS1yRjZJRmp0cGhLUG5yLWdaTy05Q1V4cFRQaWlSd20yN25pMndnS1E?oc=5"
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOV9sem1GNzVyeEdLWWp1REhjbk5admFiVS1ad1FhN3FzaFI0MGxOZTR2THZkX2tMd1VSckI0MlFUOEVSU2xJckphV0RELUNRbEFkUWxoQjIza3VleVZGRkdvQVR3WE9DcDlEaEVPdUJDNE9BOWV2eTNfdndxM0FSMlpCaGxwUlRibTdNNjJENVhRd3hKUFdRdkZCU0xSZ1ZjQlZ1Z1RjM21OZm4wNVNMcHpPSTlfdw?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "kleincellig longcarcinoom"
     },
     {
-      "id": "e247d3ec8229",
-      "title": "Guido Pot benoemt tot nieuwe directeur Vereniging Elektrische Rijders - BusinessWise",
-      "published": "2026-12-08T09:18:42+00:00",
-      "summary": "Guido Pot benoemt tot nieuwe directeur Vereniging Elektrische Rijders&nbsp;&nbsp;BusinessWise",
+      "id": "578a66124b91",
+      "title": "Daiichi Sankyo kondigt aan dat de DS-7300 Fase 2 studie is gestart bij patiënten met een voorbehandelde ernstige vorm van kleincellige longkanker. - MarketScreener Nederland",
+      "published": "2026-12-14T06:27:23+00:00",
+      "summary": "Daiichi Sankyo kondigt aan dat de DS-7300 Fase 2 studie is gestart bij patiënten met een voorbehandelde ernstige vorm van kleincellige longkanker.&nbsp;&nbsp;MarketScreener Nederland",
       "sources": [
         {
-          "name": "BusinessWise",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWGlWQ2huU1pVcXBZWWhFR3RCMW9fNzU5ZjByWWtBclptNHVvX2dndV93a1VrNHpDWld3WEZvYUVGQTk1bnZzbHVoOVJ5Q1ZWS3lkZUowdWhNdmFqbVRYMG16YUE3ZHpjaU51NEhpeFpTUS1HSVBvRnJDVHB6bUZITmgyamItbU9PQ19sa1Z4Q0NaNS1wb202cmZWV0V0V2lWRFhsMkl6c1A?oc=5"
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQS3FnUXBQMkpranR0SjRIc3RWSnFrYWVIbG5yd09uRHdBLWJLNUZISWxZc1RXMTNYQmhCMnBFVm5Ma2RLaVZSZzBQZUxxYThFODdRNElhMjNLaUc4dmZocFBLTDg5cUdHMVloMXo5d1BYR3JGNnYyYXdMZWtSZmw4Tjd0bC1EQ3dFSW9kYnRhWHJYNXBHajAxaGdpS0UwMUdJaTFoRERqdUM1YTZWRTM0YU9qVjAxNEwyYzZ1VmZpamNPTVlXZndFZEdJVWRmODRqS0dob2hHR3dnbkk2LWZiYzFnb3pqUUNzbWNJSGNfaWx3cDYxWU55aDdLQzZtWVFEcjZFekpjMkRmX3dUbXFJOHBJYjhodkFNZWs1VDAzNA?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "kleincellige longkanker"
+    },
+    {
+      "id": "1c437856e222",
+      "title": "CStone bereikt overeenstemming met FDA over twee voorgestelde CS2009-onderzoeken naar longkanker - Securities.io",
+      "published": "2026-12-14T04:33:09+00:00",
+      "summary": "CStone bereikt overeenstemming met FDA over twee voorgestelde CS2009-onderzoeken naar longkanker&nbsp;&nbsp;Securities.io",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzFYaVFidjJ4djZlM2s1dGhXSHRQc18wTG5tN2xZSzZFbXJPcmlOYWxycm81WWNFVHUxZE5uN0xYLTlGUEFGZGdrY2ptNi1oTFpTcUF2ZWVERXgyUmo1WkttOTc1Ulk2U1lSSFVjMDFzZW5ENWVoYk92WFd1TFRmSWN2alV0U2dFejI1UkVDV0NCZENhSjd5VlJn?oc=5"
+        }
+      ],
+      "query": "kleincellige longkanker"
+    },
+    {
+      "id": "051bcdc4ef3b",
+      "title": "Marianneke Bout-Boertien (40) op hartverscheurende wijze overleden in Limburg - Headliner.nl",
+      "published": "2026-12-12T19:39:00+00:00",
+      "summary": "Marianneke Bout-Boertien (40) op hartverscheurende wijze overleden in Limburg&nbsp;&nbsp;Headliner.nl",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVlhBc1pLS2VsWmV6RGJjS3RvX2hOT2xVMzBONUx4WU5XUUxac3hkdTlTRWV1TGVZZkNuczdzVGdZSVZJd1VGX1FpXzRQY1FabXZkbzkwbEdGWm1BaVVYTnBablotelNIRHJRVjZtaU9RTEJpc3c2UXM1VFZhc0Jzam9XTDNoMW9COUl5bEVDYmVOR2I3MVhpX0N4WnJMMHVaM1FxaFQ2bkxRSkNjSDF2NEZZLVdsZktYTDBMd3NuVHk0aDF0c3c?oc=5"
+        }
+      ],
+      "query": "kleincellige longkanker"
+    },
+    {
+      "id": "2e1da3689fae",
+      "title": "Marianneke Bout-Boertien overleden: leeftijd, doodsoorzaak, kinderen - Socialnieuws.nl",
+      "published": "2026-12-12T19:26:50+00:00",
+      "summary": "Marianneke Bout-Boertien overleden: leeftijd, doodsoorzaak, kinderen&nbsp;&nbsp;Socialnieuws.nl",
+      "sources": [
+        {
+          "name": "Socialnieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVBRTGFGcWJkWXc2bnU5S00wOTMxQVZJQmt6azN1YXZ5dFM3VVVGdnNfdEhMQ2NTRVV4RWxtYVRHUDBJSUp0ZWNwaXZoRFpydS16bDE3X2pXbm42eVRtU1FiOHd4XzBVOEczdnpSTHY4Z3hPbHA5dXdlOTEyQ0U2Yko0Sk8xQ0lhUFVZSFpYUnFlblIxTllrc0YyMXE2c3I1VVpUN3RDeHJVMzJ6dXo3dQ?oc=5"
+        }
+      ],
+      "query": "kleincellige longkanker"
+    },
+    {
+      "id": "dbb634a6499b",
+      "title": "Nieuwe behandeling houdt specifieke vorm van longkanker langer onder controle - Medi-Sfeer",
+      "published": "2026-12-10T14:47:40+00:00",
+      "summary": "Nieuwe behandeling houdt specifieke vorm van longkanker langer onder controle&nbsp;&nbsp;Medi-Sfeer",
+      "sources": [
+        {
+          "name": "Medi-Sfeer",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM1VsNTVabndON3BwZ29HaXcwcnprRUlTTlk2NXd1MDF1QjFrUmVRNXNPQzVDTTExMWtaeUhpTHh2bXc2bXN0VWFlUHpucEFKZXlGWXYyMU1tUnlYYllyVWI3eXJtRWZYcEtHbjRJdjlxdENKY0t3bV9hTDNsOXVCQjFBVWdNbE5qSm9xUDV6Q2ZxbHpXYnlsc1lyb0ZQNnVvYnV0U1ZiT0dndy1NRjVZamRvUjZOeEhoamc?oc=5"
+        }
+      ],
+      "query": "kleincellige longkanker"
+    },
+    {
+      "id": "e3e71d0b55ae",
+      "title": "Top2000-dienst in Odulphuskerk in Meliskerke - AD.nl",
+      "published": "2026-12-11T17:57:00+00:00",
+      "summary": "Top2000-dienst in Odulphuskerk in Meliskerke&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTA3ZFpQNzBZRUhlMnBHa2g2azF4U1ZMSlQ1MzFZZGVzMXZfQ29YTWxVLTZ1U0xJSWFCUWh5MHNXMVhSTzdveFVBTy1XN0YwSEdyejUwc2VYQWFteGJBLTBSLThHTWpjNkxkWUZ5WWhiNjE4ckRYdjdrOHVVem5FQ1dpNEY?oc=5"
+        }
+      ],
+      "query": "korsakov"
+    },
+    {
+      "id": "ebd9f1b212ee",
+      "title": "Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit - pzc.nl",
+      "published": "2026-12-10T11:14:00+00:00",
+      "summary": "Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit&nbsp;&nbsp;pzc.nl",
+      "sources": [
+        {
+          "name": "pzc.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RnVWlnd2JLTndIRGRUMDh5LWg1TWQ3MzM5VW5YMkc2LXk1NEFqZjRFYU1DWUc1RG1pRVJqcEtHc2hOOGl5QlY0UkdXcDhvQ2duSzh4MjRtZ2xlZ0IwN3VuSFAyckVuMjVMOENpbUxBTEdkV2ltWUpDMmJGeHhja0xjbjZubXFDUFl4TmJqNlQyR3JiWFFLMXhhYTlka1dkazh6azdmNWtMbEdIaFRORm43QWNtUk9qQTdtQkhEbEZ6UQ?oc=5"
+        }
+      ],
+      "query": "korsakov"
+    },
+    {
+      "id": "a08eddd8b918",
+      "title": "Agenda Ondernemingskamer 22 december 2026 - De Rechtspraak",
+      "published": "2026-12-14T10:57:39+00:00",
+      "summary": "Agenda Ondernemingskamer 22 december 2026&nbsp;&nbsp;De Rechtspraak",
+      "sources": [
+        {
+          "name": "De Rechtspraak",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdFFKRFVOQUhHcTVnLVN2dHJ2QVc4NE8tQ0xkdXRsS1NCS2ZYdmVNOGJGSElONTU5YkJ6NlQ4NVJmVzVfR3N5ejZTM0hzOXdYSm9aSkloQ2VrZXpvajVzQmw5dThwdGlfM2hMc0thRTRfOGtPLWg1QXdjVDF2Y3hOalYwRGdaeHhsR2N5a2xYVXNXZURYSTg0V29yeEpQTVpMOG9Bd3dnV05laDdWZ19sc3Rrb2pnUzlacXJDeWNRZk9xWW5mcWV5MkZ3cW4tSTRXMlhiQXU1R21oeDNZMm15LTJRRV91M29ySEE?oc=5"
+        }
+      ],
+      "query": "kroep"
+    },
+    {
+      "id": "6e8d44ebb091",
+      "title": "Hun lunchroom draait door terwijl zoon Daley (12) vecht tegen kanker: ‘We zeggen zelf: 100 procent kans op herstel’ - BN DeStem",
+      "published": "2026-12-10T16:00:31+00:00",
+      "summary": "Hun lunchroom draait door terwijl zoon Daley (12) vecht tegen kanker: ‘We zeggen zelf: 100 procent kans op herstel’&nbsp;&nbsp;BN DeStem",
+      "sources": [
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZE50ZW10RVk1RFBiU0ItNzFWWkNFdDlSRjBScThtSlM3NExkblpBSHpidjVpSTloUlBHZlc3bW50SVVmOFZlTEFLRW5vZXpWcnNCMlp2aTJLNFJ1R1I4VHZTY1N2VjloNm9oVUVLSEZJYWFGNmFBNTBzRU1ZQmpNbUMzT1EtdVVkSWZuX3ZVN3Btb0JYeHBweWlMa3VaMy1WZ09zaGZmLUdMM1lyWExSZS00U29zQS1QeEdTMzVLZzNfTnFiTW9HUVR6czV2QUZxUm9vS2ZOZFVIaTVKcUZ2TlFzLWotZw?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "2ba513be93c5",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - AD.nl",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ1ZOU09EUHRnQmNFSFBjcDB1ZmNHZkJCeHRXWThnSDZHc0NhRnBVZHhqajJxV0ZYUWRXMDBtRVBqanRGMjhPLVR3OTl2QTVSbF82MXlQaGZfdEJyM3NuSThDT0ZGSHlQZlo3ZENIdnBqalNlQ2lCNktsZG1IQjRZSkpsMGtrLWM0N2FqczVaMGpDTXg1QWtoZFRMSld4TC1VaU42SzN5NWphZ1hIYXJ1M3VWR0NlMnNDUmNQck5qejY2cWVvRkRrMS16Vmo5WDk2cjVlRWNfbWk?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "4b5366e082f4",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - Eindhovens Dagblad",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;Eindhovens Dagblad",
+      "sources": [
+        {
+          "name": "Eindhovens Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRUTUlyTDlRTm1oblg3WlNJT0UxY2E2emtheDFVdWhxZkJDUGxlSnJRakhWZFRtUWl2SVBFaWNYM2hXckROSkVUOFEwVlRmcEJwWjgwankyMkRadDdqMDVnVENxSDlHR3VmbVBlbTlFcVZ3cE9fNW5WakRaZkdVUWpuSmdsOExOTjNrSXdOa0NULUVxTlN3akJ3ckxPSjNCeFB4aXZsa2Z2d1hYVjU0dm9ieEtLdGJSMDZrMy1lYlMxWUgtMXZFUl80SnhsaDAtRGNFRFlxMHQ?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "8c9c96caf54c",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - Brabants Dagblad",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;Brabants Dagblad",
+      "sources": [
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1ladDRnaDB6dlFPWDlPRnExbDBKUS13UExlVGF6cmV4RFZCOEw2MzhtNFV2QWEwVVN6bWZkNGxQVDlZSXpyNE9IMHVVOUlPT1U3R2lMYzJiVUVTZ05vME5wQ1BpWEo0OVhYbnlqSGl1dTgxUWhOd2RqQVlQOXBTOXFUQkFDLVZqSjQ2cnh6V0ZYM1ZpLXN3QjEzdUw2RTltSktXNVU0SGVzVWJIV0lnQ3ROSEU0eUxKeDluNUNPb2ItZWNNdWthdHVuaUtqMzNnSExwVWJjNjk?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "9df61eebb367",
+      "title": "Daley (12) heeft zeldzame kanker aan zijn oog en staat een lange chemo te wachten - De Gelderlander",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Daley (12) heeft zeldzame kanker aan zijn oog en staat een lange chemo te wachten&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYmVmRE94X1l2anQxVlIxZ1JZel96RkpXR3JYa2VBZzM5SGJTeTZEdWdBU0lyRDIwd29UU0hSN1VzaDFXWFlfYlJZS09ITFczaXozX2tCRWhCQkdhbDBYMnlUeXg4VlNwLWFNZEZQTE1XWmNtYXFVQkFvQTJncTRJZDR5TUhlUUJReEUza3c3M21KUVh2TUE5QlVNZXVtVks4ZHh4azl4VDFYcDdpTVJ6QkNKWlFUb0tIQ094U2M1TG1IQ2s?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "bfb34fbc672b",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - Tubantia",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;Tubantia",
+      "sources": [
+        {
+          "name": "Tubantia",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZkxvaENFNktHTGhZS2ZZNnhFN1dRWEZhb3JxWWR4R0VDcC1ta2htdEFCMkg4T3Y1T0tSWGYwU2d0NHJJNV9wNGpLRHFGU0paUTdQMF9DUk1YXzFIeENjVlFnQVpqal9qYjRTRWhPRVVLY0xSMTlrdWdhQ25CYXVIQUlwU2k3WkdzZFEwWGk2Mml0SW82bjJUSEtsWW5rVDhMRUprTnl4TVhscnpFOGRoZW5odWJueEJ2YWVVc3VmMHhGMVlSbW0zUDVzbGt0VTRWZVhLY2htRXZRV1ozeWVJeTNITlA?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "311176aa863b",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - BN DeStem",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;BN DeStem",
+      "sources": [
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVEFRRGNGWlR2S1JDZGRyb0R6N3V0aWJUdGF5eDV4OGRKa3VMOTREekN3SHlkbV9JdWI3NHN1M0EtN05NRmtTSk5xTERvNW5ZT0diaGRTRUN6LVM3N1pXTnNHMXRSVkp6cHpOZG1HNTV0a3d2d05MZzFGbUJ5LWxQVTdyejNkMGwweUNyUndRWGV3N3FoTnA1T0NYTkNRUzNpMTVqbjNEU1RIX2E4QkNPZFhjdHZ3aEdTb0ExdThHTWpKVU96SGRpVFcyZ2ZMdkdGVzFXUWQyVTRrZkxwcmlWUA?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "341500b4c2b5",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - AD.nl",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRE1ZbGdEZW1KZnV1RXFQRUVNSzlVdjMwbjY5VW9vWVNRcThWS0dVMDUwRHRmVG8zZUtBU2VwQ0VCWml1eGQ2RXRBVU1oV0tScEFpeDF3ZVVHbVRMWVRpVkszSVkzVlp0OWpaV09fc3BsOUhTdjYyeGJPX1JVc0djS1k0TGdLRlZhVnZabXJHM2VnUEtlZjh5WHBRZ042dUFYWEJkVnZTaE4tekN4OHZhVmIxNmlTM0RfcklsT2FreDZQMVVMblNXTVRoMTZUQU5TYVJ6RnRLOUIzQ3lYYVRYRXhwN0hxcy00WkdRTkppcy0?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "b077b9936891",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - Brabants Dagblad",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;Brabants Dagblad",
+      "sources": [
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQclI4TTdaWk1oMGFkWDRqcXctWEJTQngwRWdydXZEX0MwUjE2QVRTcEh5ZXExNkdHZjdFSThDczdVdTVmSnVCMzJBbDZQRGdCdnh5WEhtSktmd3VUdFg5UjRJekpuck1mb2pFT2xyMHFFbWJybExoeU5ad3JoaHA2d2FCY2xVUk5fRDl2TXV3amtmTWsyeFZuTmlkTTMxSGFsSDdWNFVTVmZ4bDZCZm5GZWdHS18xRGJZRHlyQkl4SmhVRlZkTHBWN1o3eU9QUmRKX01fSnRwRW9BWkRMT1F6eWwyX2lQdkpQMnZoQklRWTg?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "2cc0910cf6cd",
+      "title": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan - BN DeStem",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie uit Someren op zijn kop: nog 52 chemo’s te gaan&nbsp;&nbsp;BN DeStem",
+      "sources": [
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeWt5OG5NRGN6b2d3eno4c0YzbEN1T1VnTzJEN1dDQXBHai1qSlFvUEVObHRXQk4zc1l1ZVJWUXJwQ1Z5bkhMSUV5cmQ3LWZ3NVVVM0N0MHZZeTNUcDlmYjhnejZVRVgxcmtCVlJfLURMS3RVdEIxQnZTN0c3UVJkdV9VYzBwYUNmcnJSN0pHTVdoY0taZGdtb19FQjJvRS14WnJoaUNJZzYxZGIxcC1iOVU5Nm41QTl6WFQ1U21IcnRYRHRWS0dRTmw2NlFnb2lRN1VfZVNGWnBzb0RLTFRiZUpBaUJkTDNLTHZ3N2MyRDJMWXQ4QllUaA?oc=5"
+        }
+      ],
+      "query": "kwaadaardige tumor"
+    },
+    {
+      "id": "9a5f34f9b156",
+      "title": "Met het overlijden van Raoni verdwijnt “de stem van het Amazonewoud” - De Standaard",
+      "published": "2026-12-14T22:03:05+00:00",
+      "summary": "Met het overlijden van Raoni verdwijnt “de stem van het Amazonewoud”&nbsp;&nbsp;De Standaard",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjN3RTZxQURJdDdoNkdhVmpYSlh6LXV5bG1hLUQ4eWRlSU9RZDFabmhPWkxNOTM5Tk9Ha3F2WjhlWHRGUzhOdXloaXdMTGlJTnFEMlloSEF2eENyZXh0aFVSYk5IelhvZFVDMVA1T0d4eHpVaURyNHp0SG9peVZuQ0RIZ1o4ZTR3UWJtamNnLThnVXg0cnhYcF9lYm1tNXVtOGxtQi00U3FNejJBZ2x5eTRDTk1xV3Ru?oc=5"
+        }
+      ],
+      "query": "lage bloeddruk"
+    },
+    {
+      "id": "d3bdb7ccc19e",
+      "title": "Jolanda ontdekte Guo Lin qigong tijdens haar kankerbehandeling - Omroep Archipel",
+      "published": "2026-12-14T11:26:51+00:00",
+      "summary": "Jolanda ontdekte Guo Lin qigong tijdens haar kankerbehandeling&nbsp;&nbsp;Omroep Archipel",
+      "sources": [
+        {
+          "name": "Omroep Archipel",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDJJbHRhekpVWTZDWVBkRjJPTGJURXN2ZzBuZFlrRklNeHlfZGt5SFhKSVBtWVM3Q3ZKMEdrM0luLVp3TmVNMUZpWnVOUWlNRVJRYzkzbW5RcmRrMV9yeFF1a3V4M05vUVlFY0N3X3owVThXaTJ4ZUlUYUg4cGRXUVhoZ0ZvZ1pqd2thN1kzU2c4VXI5aVA3M0luTldYZENPc29Z?oc=5"
+        }
+      ],
+      "query": "lage bloeddruk"
+    },
+    {
+      "id": "a6f60320438a",
+      "title": "Necrotiserende weke-deleninfecties: van kleine wonden tot levensbedreigend ledemaatverlies. - Vietnam.vn",
+      "published": "2026-12-11T12:48:06+00:00",
+      "summary": "Necrotiserende weke-deleninfecties: van kleine wonden tot levensbedreigend ledemaatverlies.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFZUUm5PUFpMZTdGSGR3MXUwSFRkSmphZVBfNTgtMlhpNWtOZU1rQ3MtWk9iOGlMeEtlVkRhd0ZJLUtFRlllZlZOTmxvRVl2ZS1vcVhXZmZVcTdhbVRpNXVZVWNFX3ZLWXM5TkJYZzYycmx0eDBzMVVNYmtMNW11bTNFbWh5STlya21MenY4LTBvWi1WWC1pZ0hpMnR4a1JPWWQ0anFOaV9LUTA?oc=5"
+        }
+      ],
+      "query": "lage bloeddruk"
+    },
+    {
+      "id": "bb113a131e5a",
+      "title": "Gods liefde is ook voor os en ezel – en voor vleeskuikens - Trouw",
+      "published": "2026-12-11T21:00:53+00:00",
+      "summary": "Gods liefde is ook voor os en ezel – en voor vleeskuikens&nbsp;&nbsp;Trouw",
+      "sources": [
+        {
+          "name": "Trouw",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZzM1QWNWcWdEOUtUcHdDdktCQmJpaHpkVy01MmIxbjh3WVBTWHROQUYwYnFEY01jRmNjcFE1MVhlTDZJaHdfLXdKSlJhMGh3T1NFZ2ptbUh3aHU4STNMdS1nZFV2SkExVU5xRXZBS2NvQ2pzT1pIV2pDQ2ZGbVVGT0pVQTZsVlNhN0xOX0toMXBhcXdJMGVMZy15OXdSMzlhaENNMGUzUQ?oc=5"
+        }
+      ],
+      "query": "langdurige covid"
+    },
+    {
+      "id": "602d90e66148",
+      "title": "Novo Nordisk en NIH gaan samenwerken aan onderzoek naar semaglutide als mogelijke behandeling voor langdurige COVID - MarketScreener Nederland",
+      "published": "2026-12-10T14:24:44+00:00",
+      "summary": "Novo Nordisk en NIH gaan samenwerken aan onderzoek naar semaglutide als mogelijke behandeling voor langdurige COVID&nbsp;&nbsp;MarketScreener Nederland",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbGx5QW5sR0Y1dlVkNnotWlV5WkNEM3h5SXg3cjBkeU1Qak5fSkRNR3BJTGFLRXdVa3BDcTJ4dG9feXF4UWNKRklWMXUzZXU1d0RmdWRVYUhvajE4MGVhalNMM1MzLVVheG5JX2NnR2FQTWt5U0FtdXdGRkZPVnZGWUlNSzlEdmhKanpZRk0wT2IzN2k5VzB1RlVUZnk5aXRtNGZUb3JVZ3l5RU9XQU5JdUNJUklaSzFaeEVET0F6Z3poSjB6YncyUWZfd01md1V4R1hFdThjQzh1eHBqTXpnR0RmYmlHOEF3MmJTTzFNWEo?oc=5"
+        }
+      ],
+      "query": "langdurige covid"
+    },
+    {
+      "id": "62f2ea240299",
+      "title": "Oliebollen bakken voor Lepra genezing - Drimble",
+      "published": "2026-12-15T13:24:26+00:00",
+      "summary": "Oliebollen bakken voor Lepra genezing&nbsp;&nbsp;Drimble",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN2M3ZxVjRKMU5yS2Vfc2lLYWVjektOWjl1cEFVZ0JpcHlvNUxNZndGdWFiV1l2ZUd6ZkFBeE54c1dpOGdhemtQWkZqejMyLXdMNWM1YzRtTHYxd0JQc2VVWm1LTUh2WmgxbG41T3VvWmNwejlMMFNBNk5yY201WFUtamZhOWM4S21tMWdwSkRqNDFBLUJGNFk?oc=5"
+        }
+      ],
+      "query": "lepra"
+    },
+    {
+      "id": "b8e05ad0b7f3",
+      "title": "Als kinderen langdurig last hebben van bot- en gewrichtspijn, moeten ouders alert zijn op tekenen van acute leukemie. - Vietnam.vn",
+      "published": "2026-12-15T12:23:45+00:00",
+      "summary": "Als kinderen langdurig last hebben van bot- en gewrichtspijn, moeten ouders alert zijn op tekenen van acute leukemie.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmpTVXAxOTc1MFZxdUp1c3dtTHdDNDdXYWdJczRmMTJmTi1HUk1EaEZmaHpQYmRxVG5DdzkxajFaQUJDR0JjV2pwVlNXZGNMQWNrV3Q3ckRSandJOGVLSjVqRTZjaVd3ejdLc0Z1TXRPWDE1ZHp3SmdSSTl2elNHaHlzN1ZvZDN4NlBhYTc2SXlEcENFVExVWURHQUR6WmRieTZPU3dzSQ?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "bfcbf5c41fef",
+      "title": "Klasgenoten van zieke James (9) trotseren de kou: 'We missen hem heel erg' - RTV Oost",
+      "published": "2026-12-14T18:00:24+00:00",
+      "summary": "Klasgenoten van zieke James (9) trotseren de kou: 'We missen hem heel erg'&nbsp;&nbsp;RTV Oost",
+      "sources": [
+        {
+          "name": "RTV Oost",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSlZ5czZ5aktKaHJ2U2Zkb3M2eFlrTGMzbkh3aF9hdWlWaFVfV1hXQkdIQWE3M05RNVo0UXNyd0owRF94Wm1Ja1FYMGJDd1Jic1VQOS1tZUJGTk1yaTEzcG5iYWVINFU1SjZmSlZJdWVRZ3Z3blBmS1hBMzZJdHJjY0Jva1ZwZ3ZLdDI1WFZ2NGNlNkliRC1NM0tNQkhpdUpYWll3SWZZMA?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "b3969b73c457",
+      "title": "Klasgenoten van zieke James (9) halen al 6.543 euro op met Korte Broekenweek - Head Topics",
+      "published": "2026-12-14T17:58:00+00:00",
+      "summary": "Klasgenoten van zieke James (9) halen al 6.543 euro op met Korte Broekenweek&nbsp;&nbsp;Head Topics",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXU4bEJyUngwNVBFRXlxZktiRTdhb1VUSW92bVRmNTRzd0dOSmRCOEhDTFF5RDJocmxER2tNdlpjRkt3bG15akNVT1BDMnhUZEVkN2VkdWlIUFc4aENUYWlzaWUteHBaeUFObkxpa0doaWpKZi1QOHFNQ1J4Q0dnZ3lQY1dPM1JQUTdtdXZPQWVkUFk?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "fc599f4281f7",
+      "title": "Bente (8) uit Weesp overwon leukemie en doet nu met haar school mee aan de KiKa Korte Broek Actie - Noordhollands Dagblad",
+      "published": "2026-12-14T14:00:00+00:00",
+      "summary": "Bente (8) uit Weesp overwon leukemie en doet nu met haar school mee aan de KiKa Korte Broek Actie&nbsp;&nbsp;Noordhollands Dagblad",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeVcySjdnM252V2hObUZtTDBkWUliUVdhOFpWaTZJUHhLSG9OX0l2OWFKbzZ5aXEyS1VsOGJzMDZvRkUtaTc0MklFNHFtNWxTYThydmtMaEdLM2dOSVJXanlnczJ4TVFqOVdsMHlPWTg4Vmc2bWJ3NmpMZ3dtcWhrMHRBZl9BYjhQMmRWSU1lSXNtYVozZWs2UkNkQkRWdVJPMG1MRVRNNlpaM2x0Ql9FOWVBSFVaLVdRVXBIRDE2NkRjMjcwamhFVnNzVWdjdXNxb1dYSURRanl0VjlBUk5lS3ZYVHdVQlJFNVEzSDJR?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "9a7a992e5a94",
+      "title": "Betere behandeling in zicht voor deel patiënten met leukemie - Amazing Erasmus MC",
+      "published": "2026-12-14T13:51:00+00:00",
+      "summary": "Betere behandeling in zicht voor deel patiënten met leukemie&nbsp;&nbsp;Amazing Erasmus MC",
+      "sources": [
+        {
+          "name": "Amazing Erasmus MC",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ29Ka00tdExPTzRDZnd4NGNWZ0pPUk5nSWhFWmVBdUJfQWEzWjhkRVFzdWVXU056MHhFcEowV1RWaV9GajRaMmk1WTZIZTUtRGZDNFRqd2tqV1ljeVdDakFPWFQ4YXhSR2lETnpNcG1rcUd0SnJOZVJ4SENvdVpSeEowRUdXSlZ4YWszVFFleFdFVTBIQS1uWExDNU45dDVE?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "2d736270f50a",
+      "title": "Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’ - AD.nl",
+      "published": "2026-12-14T10:13:00+00:00",
+      "summary": "Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1I5WXVKYzlJc0otc3RrSkZtQndHbFNBQ0Z3OW54UEREMGp2V1hOYTdHZ19FZ3FpQWVveHdSbjM2aXQxR3pfbmJGRVNfc2tTaTRaT0JmRWsySENDczdBYVRVa2c1ZEdQeV9TR20zZHJsbVF0a1RoUFhUUTFLb0JVS0lablA2ZXBiOVBfOUxNNHdnTGQyU21lZUhKQldJYUFaaXJiNWR6aWc2b29xYXFXOV82bDJYZWxweHhFT2w4eVVIby1RRU91Qw?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "32230e8b74a9",
+      "title": "Laat opblijven, bubble tea drinken, 's nachts douchen... veroorzaken deze dingen echt leukemie? - Vietnam.vn",
+      "published": "2026-12-13T03:39:10+00:00",
+      "summary": "Laat opblijven, bubble tea drinken, 's nachts douchen... veroorzaken deze dingen echt leukemie?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVvYmNzSjd0Q3V3aVYwR3VVVFdfd3RDaDFCVFp4a3RBejk1a1B3d0ZrZjlZMURGVzQyeXBtdUNJcUllZk84UFFrTEpNd3BzajY5ck9WZEZEaEkyVlAySlFTcFNVdUI0M0wzWG5DbndFd1dRNmNrVjhodGN2WGV3eGdORzFycUd0Tw?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "77a3db6138da",
+      "title": "De behandeling van Hau Hoang tegen leukemie: 'Een remedie' van Khanh Van en 1000 beroemde fans. - Vietnam.vn",
+      "published": "2026-12-13T03:24:13+00:00",
+      "summary": "De behandeling van Hau Hoang tegen leukemie: 'Een remedie' van Khanh Van en 1000 beroemde fans.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTms5OVFYMU8wQU8tNEhtSGVRMWp4TzhJZU41N3lZOFRjVllydkJrZFlCV2pNVUxxQjJMcFRzYXN5TDNUaTlRSy13UnVncXpkTzhBS2ljNGxvOWM1YXkxa2FrSWZNQnNBSHRtV21QUkxHRmxtNzJMeWNzUVBScVlOaEVlNlUyaVF0UGZSUVVEXzNPZUItMEhyazBSaHQ4RFpuYWpR?oc=5"
+        }
+      ],
+      "query": "leukemie"
+    },
+    {
+      "id": "e3957ebb1c0a",
+      "title": "Updates over de vooruitgang in de diagnose en behandeling van virale hepatitis en leverkanker. - Vietnam.vn",
+      "published": "2026-12-14T04:29:21+00:00",
+      "summary": "Updates over de vooruitgang in de diagnose en behandeling van virale hepatitis en leverkanker.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzJFQkZCaHB1aWZnZGZCU3JlYlVRbzRKMGtQa29teEI2ak1PTTB3S0hkbm1PRFVoY3JicVJhRFBRT29nM1JhZlRsWlF3ZU1nZFdoMURZTWJFcWhmd2FTVDdKaDg4NWRZWFJtNERVdV9Oc0hoVjBONU84eXRfSVhhOW12eEpOMVVDb1phWk5JZzhEMFN2bzc1dm9GMmthZw?oc=5"
+        }
+      ],
+      "query": "leverkanker"
+    },
+    {
+      "id": "f0fbcf551a41",
+      "title": "Blue Cap maakt indruk op de APAAACI 2026 Internationale Medische Conferentie. - Vietnam.vn",
+      "published": "2026-12-11T08:24:20+00:00",
+      "summary": "Blue Cap maakt indruk op de APAAACI 2026 Internationale Medische Conferentie.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFF5aXFzU0ZXRGt2ekxrN1ZMVUxfUWw0cFR4amM3elVQdk5SWEpfNDZIRXpxYWVES1gtcEhFazJTUGtvRkotT0ZGdkRqRHBRT2pfWm9LdmZQU0F2MTA2RmdqWksxV2U0b1VyLWIyQ3BibUh2blVJNU9FZWt3UXlKYmhfQWIxTllHUHFrMG5XLTNvenBSQV9iVA?oc=5"
+        }
+      ],
+      "query": "leverkanker"
+    },
+    {
+      "id": "7aa4737de7fa",
+      "title": "Bacteriestof remt gevaarlijke schimmel - medischdossier.org",
+      "published": "2026-12-10T13:43:20+00:00",
+      "summary": "Bacteriestof remt gevaarlijke schimmel&nbsp;&nbsp;medischdossier.org",
+      "sources": [
+        {
+          "name": "medischdossier.org",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OWGV3TmwyQlBqMmN4YmRWYXM3dklRSzlOc2RJY19lcDk3N1NwQnJ4dUFfcnpiUHdXbGdpa0NRRThFbUV2LVhuc1Z4NUhIU041M1ZOc3h1aTdIN3RkcXZ2ek90dXBidmc5T082VGdQSC1ackNB?oc=5"
+        }
+      ],
+      "query": "leverkanker"
+    },
+    {
+      "id": "b4c6889476ef",
+      "title": "Sandra heeft long covid en ligt hele dag in bed: 'Van dit gesprek moet ik bijkomen' - Rijnmond",
+      "published": "2026-12-13T08:29:00+00:00",
+      "summary": "Sandra heeft long covid en ligt hele dag in bed: 'Van dit gesprek moet ik bijkomen'&nbsp;&nbsp;Rijnmond",
+      "sources": [
+        {
+          "name": "Rijnmond",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHVCMzlkcXBLbDl3LVRPanpHaGJzTEVtUEFmeXlmdlNGd3VINTZiRXczTnJleGlSLVFVZ09kUmdiaGl0U2F3c3J1WHl2Q1hLZHRrU1drWTJnOUdWa0RkVy1NOHl2aE5ab0xaYkt0YmpZcHNPa2tpMHVuVm1iYVFOaTZVTzE1LU1XT0V5OVMxV0JENGlVR2M3NGU0LTFPRmhnMnBlRHRIVEMyUWJFYm40ZVhleV8yOG03ZERF?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "a9eed6063196",
+      "title": "Sandra van der Willigen-Schouten overweegt euthanasie door uitzichtloze long covid - Head Topics",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Sandra van der Willigen-Schouten overweegt euthanasie door uitzichtloze long covid&nbsp;&nbsp;Head Topics",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTdsVmFiRzhhSDJkMWxRUGxSajV2VFgzclVCWkpsMy13RDE1M3FtMl83QWQzX2VIdk4tV3oxV3ZLNXgxdEN1ZWlMU2dRWTFHUmdMUC1NZEl0LXJNMlk2OG5aaFFpWURxOWtCYXlXbFBob0hsbXBjN0NtdGhqdE9iWVdpSWxUQXVzWmFuTGZsVFg4RHR6TlZWOQ?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "23536d94eea3",
+      "title": "Novo Nordisk gaat semaglutide testen voor de behandeling van long covid - MarketScreener Nederland",
+      "published": "2026-12-11T07:07:24+00:00",
+      "summary": "Novo Nordisk gaat semaglutide testen voor de behandeling van long covid&nbsp;&nbsp;MarketScreener Nederland",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2ZiWnNWM1pvMUpNeENIUjNZM0ZzbE9mRUZyVXpDd3d2VHN2QTRaYkpnNWxWU1c5elhKOVl3YjJvUHFGYTlMSVE4a3pnUXlKanVSeHh1NDBkaXVKWjIxRkFTeG5NYzdXRk9QSU04VmRnNmxLYV9yS0pXR1FMMGVOemFJZEczUVoyZFBSMjhjSU05eU5sdU1CMTJxWk8ydUhOVmlFU1dzOV8tOVFiSElCNXBaNzRFODhXd3JWczdKdEdTdVozdktabHVn?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "4573e1644bdf",
+      "title": "Wat we nog missen in de visie van de minister voor patiënten - PostCovid NL",
+      "published": "2026-12-11T01:35:20+00:00",
+      "summary": "Wat we nog missen in de visie van de minister voor patiënten&nbsp;&nbsp;PostCovid NL",
+      "sources": [
+        {
+          "name": "PostCovid NL",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHc3Zkg4UXAwdmlPQll6VUwzUWxZOVJwUnFmV19yNWtKb0FjMkpSYzJLcl9tRkswZzVQblV4bFFYZ3JTdDd0SFp0bVFjMGJXT2Q3MS1zNmN6UFJObXg4NktMLVd4T1hSUzAzZ0NoM0s2LV9NaEVRa2RJVEVnVEZ2aEZLNDAydTJtZEJsR2lpUmw3bHg5ckE?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "e292f52ef106",
+      "title": "Can Ozempic Treat Long COVID? US NIH And Novo Nordisk Launch Trial To Find Out - Health and Me",
+      "published": "2026-12-10T18:00:00+00:00",
+      "summary": "Can Ozempic Treat Long COVID? US NIH And Novo Nordisk Launch Trial To Find Out&nbsp;&nbsp;Health and Me",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSXJJbVAtSmhqd0YtckNJbUdBdmFsdjkwQk4wTEN6WjBjWEEtRkRGQ01mZmRmS3FDemo3UHZOcEs0ZUNlaWNBU1pLc2VhT2ZCeE16Y1Y1N2JSR2Z0eWwtQmZqa1hIaXh6eEdGSXU5MG5Udngxb01oMzJwMHpkYU1yTXZnTkJxNFF0MDBUdWF0dFVJejE1cWE5QVpScEtxSU55bWs2aFRERF9lLXp5c0xaRXljb1QxQlRrQlB0U2ZSU2pOUVA5R3JRSGctSXVoQ1BCcklaWVNCNUtrUlU0MXpUVVVoNEV1eWwwWmIxMzI2QQ?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "070e7498e795",
+      "title": "Post-covid expertisecentra open tot eind 2029: ‘Voor mensen met long covid zijn deze centra een lichtpuntje’ - MAX Meldpunt",
+      "published": "2026-12-10T16:50:05+00:00",
+      "summary": "Post-covid expertisecentra open tot eind 2029: ‘Voor mensen met long covid zijn deze centra een lichtpuntje’&nbsp;&nbsp;MAX Meldpunt",
+      "sources": [
+        {
+          "name": "MAX Meldpunt",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS0ZmVzh3czBBSlRpaThmTWxacVBEWkctNkV6YTk0d2JmV2xrZlEtcGtGcldSMU1oVXJYVmx4MHZYQUw4V2VlalRWckRLR2JVVXRFdDd4ZGNoemNiZWlzalZGekNqazU4LUlSaGRLS29RSUxHaXFqTXc0Z3dJcFhYQ0toazlGVlBuT1JTbDlMd3JsUm5JY1RJUlUtcU44ejdUblJjeTd5b3hNVkd2a1pHM1RLRERPYWpWZTJjeEIwb2I0TmtqV3JpLV9MUG5JeDBlZTRJd0R3b3JxYTds?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "5fb8e36f8894",
+      "title": "Postcovidcentra tot zeker eind 2029 open na steun Tweede Kamer - RTL.nl",
+      "published": "2026-12-10T11:37:17+00:00",
+      "summary": "Postcovidcentra tot zeker eind 2029 open na steun Tweede Kamer&nbsp;&nbsp;RTL.nl",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanVIaW10RUtUQ0VCY1FXcVVaT0ZzenpCNGxtOXZzWlBRS2NIbjhJTzJTa2tGNjJvcmVzQ3N6c0hCUFhaS2NqalpwWVBXVXprOHk3Ymd3bkphX2E0VzVWUmVyT3ZyTlNCNXFnZUpSeW8taUJPR0x3U25fTUNkTE5SU1JiRkJDQ0xZQWUyeDhVTXpjN0JEenpnbU5uSWRVdw?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "deba2f5294bc",
+      "title": "Tweede Kamer redt postcovidcentra tot en met 2029 met 8 miljoen euro extra - AD.nl",
+      "published": "2026-12-10T08:38:32+00:00",
+      "summary": "Tweede Kamer redt postcovidcentra tot en met 2029 met 8 miljoen euro extra&nbsp;&nbsp;AD.nl",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVZkNkEtVXFOM25vWldwblhBNTJ2UUtkQ2hsZHU0QlV3WEFONHZGX0FzdHl0YVNtYm9QR3FvbmZPcTRxOEdrZ0x1VjM3WFM2eVhZYkVaTlZLSUFoN0pmYnpUVi1rbEpJOWtUTDF4bDhKUVpGRWEzZWp5aG9LLTVwV0EybTEwOFJqMUxUd000WmRSLXBVckV3cUdEcWcxTlBLTThhMkFiSzYxZ19fZjl3bA?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "b8c0e82fcd46",
+      "title": "Behoud onderzoek en publicatie van COVID-19 in het rioolwater door het RIVM - Petities.nl",
+      "published": "2026-12-10T07:47:59+00:00",
+      "summary": "Behoud onderzoek en publicatie van COVID-19 in het rioolwater door het RIVM&nbsp;&nbsp;Petities.nl",
+      "sources": [
+        {
+          "name": "Petities.nl",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGhZdkFGUUZWNjdTMElTN2VmUk9DQzBlTEZ0TjZQTi1oLTU5M09ManhuckZBYUpHMWVIeU1XMGU5UlJHLWNTVnFpVS12a3hXVktSYmVEeElobkg2N0o0ZjhCbEgzYXlqRDNwRG5UX2VDZk1yQVpKa2ZWRWxnWlJnU2NmRWdUbDNGN2d5TXI1NWtmZ1RfVzhFb2xSWHVRd21OdHpDWXdGdw?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "4792d5150cdf",
+      "title": "FamilieKERSTconcert Choir4Hope in Barneveld - Barneveldse Krant",
+      "published": "2026-12-15T02:02:45+00:00",
+      "summary": "FamilieKERSTconcert Choir4Hope in Barneveld&nbsp;&nbsp;Barneveldse Krant",
+      "sources": [
+        {
+          "name": "Barneveldse Krant",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZ6a1FmTkcyRFFOb1NQaUlRanc1eC1VZGF4bnNxbWZ4bXRubW0wVEFTeEY2SE1BZDNJNFVxNWswXzRhZ1NibTR5OF9jNzFvZVJ2dnUweEl6cFBCZlZLYTRtZ0pMOG81SjBtVDhUaXpwMkJiakpTb2FNdjhuMmpLd2FSWTkzdE5ndEhleUdsdlVtV21HMVNpM1plVG10by1EbHJV?oc=5"
+        }
+      ],
+      "query": "longkanker"
+    },
+    {
+      "id": "143f423682a9",
+      "title": "Renée (57) heeft uitgezaaide longkanker en leeft met de dag: ’Dan is het klaar’ - De Telegraaf",
+      "published": "2026-12-14T08:45:00+00:00",
+      "summary": "Renée (57) heeft uitgezaaide longkanker en leeft met de dag: ’Dan is het klaar’&nbsp;&nbsp;De Telegraaf",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQOTgzVmp4aUJJTTVUWnJoX0d6RmdYWDY0clBIeW02ZGpZdHZkVnoyTTZHcHg2ZmxtTnZ4elpXWFNuLU1wYUg4eVRFM1c2ZHlhWFlrNEg5cjJ1Y1JLVEJDYnBXSm9Wckl4bDZzMk9tRFZ3RGlVemVfM0h2dm9NMTQ0NWw1bndVeDNFXzRYcF8xQi1KV1M0eUNUdE9Oc2lUbW9MenhTamszT2V4RXpxODV3Y05IWC1hcnVUSDFlQjNwcDZKc0pSRzhnNUFtUDZPcU1iY1VldUxidHVFQUY4eUpPRGRxMUJrdG5qMlJPTzBxT0k0LVlMOFQ4c1F5eWhsa1NxSjEwQWpMQk8yNFdtRFE?oc=5"
+        }
+      ],
+      "query": "longkanker"
+    },
+    {
+      "id": "9b71bc1ca961",
+      "title": "Panningse huisarts die zelf patiënt werd overleden - L1 Nieuws",
+      "published": "2026-12-12T18:03:05+00:00",
+      "summary": "Panningse huisarts die zelf patiënt werd overleden&nbsp;&nbsp;L1 Nieuws",
+      "sources": [
+        {
+          "name": "L1 Nieuws",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFc2bDFfZVJIMjhrVE52dkJ2NnVjNnI4b0ktN2pNbVRWbzlkN0FTNkFVOXJOajhyalFjN2VVbHR3T05hd1pFRnRFdm9LZ1lSY1gzVk5Cd3k4blBNYVlUNUdMMFl0LWE3LWVlVWFoLURoQlMwN2ViUS1Wc1UxbzlHaUJxZTR4Q0hiSlBxUmRJdnAyMnhwQUh2WA?oc=5"
+        }
+      ],
+      "query": "longkanker"
+    },
+    {
+      "id": "88b830f1bcfd",
+      "title": "Marianneke Bout-Boertien overleden, de huisarts uit Panningen die haar belangrijkste consult als patiënt gaf - De Limburger",
+      "published": "2026-12-12T17:13:27+00:00",
+      "summary": "Marianneke Bout-Boertien overleden, de huisarts uit Panningen die haar belangrijkste consult als patiënt gaf&nbsp;&nbsp;De Limburger",
+      "sources": [
+        {
+          "name": "De Limburger",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRUZPUVoyWUZCMWZPYWJKa1BZd1pfQ1AwOUN3QTdBMnkyVGFla0NXemRLdUJQd2pQWHJsdDJrTzNkZ1QyMklBX3ZIelpKWlhSOWZaYXpZV1FYdlg2WGppNmxoMHdVamdwdjV6UEphZFZFT3lWTTdWbjNvZ2xRZFdJWkhUdGQ3Vzl4bzlvTm5IemtIWVMwZ2dPaEw5T3p0di1reUhkNkxnSVVGS0J1eDZCTG15bkhzWmN1QlRxR0F1SHRsYllrODhsMldoeGlEdFdTdDdwUVFJZUhTYi0tSGd1ZlotdVNMZENFTU5tNEloaTNLclZHWmV6cTJQZmNOcW8yRHhEQ3psOA?oc=5"
+        }
+      ],
+      "query": "longkanker"
+    },
+    {
+      "id": "3ae8d7c67f3f",
+      "title": "Australië: \"The Pink Man\" zamelt al meer dan 20 jaar geld in ter ondersteuning van kankerpatiënten. - Vietnam.vn",
+      "published": "2026-12-12T00:23:12+00:00",
+      "summary": "Australië: \"The Pink Man\" zamelt al meer dan 20 jaar geld in ter ondersteuning van kankerpatiënten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXc1TjhFT3lqSW9mR3hJREE0X1p2TFBReHZndXQ0QUZqV2xtMXVSU21TVm5LYmJ3QTBEdDRySEpWeWhkSVZJekZxUHU1MkRwMDZmWmFSSlBnVlZNV05Wa3YyVWJ1ZVZnV3VaTUFLUWFyd1lrcWNUODBkcjVVUkZDRE1uTWRwM0lILXl5WTMtUlVqTDJiRnpwcnFwNHllc2JSVEY5bQ?oc=5"
+        }
+      ],
+      "query": "longkanker"
+    },
+    {
+      "id": "c7c3aa5e4f48",
+      "title": "Aantal gevallen van longkanker stijgt onder niet-rokers, blijkt uit nieuw onderzoek - Newsmonkey -",
+      "published": "2026-12-11T09:00:44+00:00",
+      "summary": "Aantal gevallen van longkanker stijgt onder niet-rokers, blijkt uit nieuw onderzoek&nbsp;&nbsp;Newsmonkey -",
+      "sources": [
+        {
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndvSXBFUFA5R2tibmk3VUV4bEdyTzNHVE1aTXY5UjJQRlU5aW55N2dVYlZzMTVnaUxsaVFIdlBxWkRydWtOb0RtZHE2OFlQYUtoWkpIbmFDbGs3aFlZNXFrNTk0OUVSVHRrWWxqN2o2N2pSb2RxUFVydUVyVzdPQkJJSjFuT0EybWVUbmh5UVBxQnFiWEJ4N3BnMkVfa09IeUstYWFZa2Q?oc=5"
+        }
+      ],
+      "query": "longkanker"
     }
   ]
 }

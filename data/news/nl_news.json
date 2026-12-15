@@ -1,29 +1,53 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-14T14:50:00.575134+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-15T14:22:14.561342+00:00",
+  "count": 5,
   "news": [
     {
-      "id": "eea258e830f0",
-      "title": "Griep, corona en verkoudheidsvirussen waren rond: ‘Piek moet nog komen’ - Het Parool",
-      "published": "2026-12-14T10:59:00+00:00",
-      "summary": "Griep, corona en verkoudheidsvirussen waren rond: ‘Piek moet nog komen’&nbsp;&nbsp;Het ParoolMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "7ccfd6391f64",
+      "title": "De griep grijpt om zich heen, wacht ons een piek tijdens de kerst? ‘We zijn de coronaregels een beetje vergeten’ - De Limburger",
+      "published": "2026-12-15T08:45:00+00:00",
+      "summary": "De griep grijpt om zich heen, wacht ons een piek tijdens de kerst? ‘We zijn de coronaregels een beetje vergeten’&nbsp;&nbsp;De LimburgerMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "Het Parool",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHVJUG50UUxydy1PSWRhd2tndDZsLTdjSGdDS1JXZWI4aXRKczBsa1o0NzlxVEVqRGxEXy02MnBJRkF1dHlMN2M2UElDRUt3Zi1QbzZLSVBzSnU3OS1KOEN0UTE4bnVVYUxSSUVUWWxsX1BEM283SkFIZG9RUnFlX0RaWmRrb2xjS2ZUTTFxZ3JLblhVbjhNQkVES2F2ekNDa2ZTSU1nMDIxdGg0UkE?oc=5"
+          "name": "De Limburger",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWDB1bDlpQ3VKREdlNHVocVlEbHVZY0Izd2t2MnBuZmh2U3Q4WFZ1ZHJsMTlmbXZrb0NPcG9jYkZzVS05bGxmNjJrT2FuYnFNcUphaGQxXzQyN29ZZUtleVQtbTlSbjdlT2huMVJsSWdJU0dKcVJJeFFSZ3h2OFE0ZVp5cTB4UjgxQkg3MEdtU1VjOGtWekpCV0d2aHhQVVhUSFpGek84OU5KOWZyZDhfaXdiVDdwc18wN2Q3Uk84TlQydUN4dWhPN2VpYmtmWmVHRzk4MC1CRTcteTNJTVBTZGU1dXNXaUJKUGpLS0NZVGp4WHEt?oc=5"
         }
       ]
     },
     {
-      "id": "635b990ffb19",
-      "title": "Bijna-doodervaringen vertonen opvallende patronen - Scientias.nl",
-      "published": "2026-12-12T12:00:35+00:00",
-      "summary": "Bijna-doodervaringen vertonen opvallende patronen&nbsp;&nbsp;Scientias.nlHet mooiste wat een mens kan overkomen: doodgaan&nbsp;&nbsp;EWmagazine.nlOnderzoek onthult het mysterie van tunnels bij bijna-doodervaringen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e4d780626d91",
+      "title": "De koe als volgende gastheer van vogelgriep - Nieuwe Oogst",
+      "published": "2026-12-14T11:30:00+00:00",
+      "summary": "De koe als volgende gastheer van vogelgriep&nbsp;&nbsp;Nieuwe OogstMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnVVQ2x5RHNZdzZvNGc1M01oR0FVVkNaMDA0SlpGbWZvVGxpd0xYLVRMb3huNDM2SC13VHZfWmFBQlNPajFnaE9hS3BMaE9Na0RZb2t6YXFVNTlNc19WZENyNnplaEpxd3lrUlBUOGZhcVh4MkhRSDl3VU1DbUZ0MkU1QQ?oc=5"
+          "name": "Nieuwe Oogst",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkozN1JqVVU2bzVTZ1dfS29aQlUyTmVVMjhwTm1zNzZjQld4R2pIZ3lYWkxRdS00bHVSaThtQkZFaWJLWXIydkc4VXhIMGFMME5MbzU3TXcwa2htWHc1RzliUjVaRmNfanRKNkVqN1JXZ3Juc2dTZFZwTklBRF9KTlJQUThoR01PR3JyUVotZzUwQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4fcc637b290a",
+      "title": "Ademhalingsoefeningen: zo helpt rustig ademen tegen gezondheidsklachten - De Telegraaf",
+      "published": "2026-12-14T19:30:00+00:00",
+      "summary": "Ademhalingsoefeningen: zo helpt rustig ademen tegen gezondheidsklachten&nbsp;&nbsp;De Telegraaf",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaW9fdHRtMGFHbFM4MXJoS1RrMy1VWllCcWJPcFZ2VHh0MXJGSmJLSDd4NDdSdi1TdVdneHZiLUdVdEFELWFtek5DMmFOX0lIaUlqcWtxdkNFTVl3V3BPSzJ0WDRMZ0J6eDFCbFNBT1NWTmxoSWtRVjh1V3BnV3JqWUFMd1JSZ2MySXpDSFdzZk5jdXRwbU5tRTlwRF9KaHdQRWF1am9VMGRoRVFQVXIxWkh2SG5NZVNobkRpZjRMcUk1akdMbDg1Vi1HQTRqRlNGWEhfMGM4bkpuR2hZdUdjV1lqc2tnSmkwS0g0cXlTeDNwNjVTNUFoanRHMGt5Z0Vkc29qR05SdVRGc0NuNlpkZS1HOUJ6WGc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6d58ab5af812",
+      "title": "Glucosamine slikken? Onderzoekers zien verband met dementie - Welingelichte Kringen",
+      "published": "2026-12-08T14:43:00+00:00",
+      "summary": "Glucosamine slikken? Onderzoekers zien verband met dementie&nbsp;&nbsp;Welingelichte Kringen",
+      "sources": [
+        {
+          "name": "Welingelichte Kringen",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTlUYlJSbHcyZXh3aG5QOGUyYlpuTUdVQk5RejBhYTdPQkZSdGh4UFlIaDFmem9BTVdwR0RHSHZLLXhvNnIzUzBpdjYxVnJ6SkVTbFNwTHZETjFaV1gwVkU4eDBFajJ2X3d6emF5S1BQRGdYM0tTY1pOTmNhZG10Nmp3?oc=5"
         }
       ]
     },
@@ -36,54 +60,6 @@
         {
           "name": "L1 Nieuws",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a909d5f1b575",
-      "title": "Op kerstavond krijgen opvallend veel mensen een hartaanval. Hoe komt dat? - Scientias.nl",
-      "published": "2026-12-13T12:01:05+00:00",
-      "summary": "Op kerstavond krijgen opvallend veel mensen een hartaanval. Hoe komt dat?&nbsp;&nbsp;Scientias.nlOPROEP. Had jij al eens last van een ‘holiday heart’ tijdens de feestdagen? Deel jouw verhaal met HLN&nbsp;&nbsp;HLNJe Hart Bonst – Maar Niet van de Wijn&nbsp;&nbsp;tScheldt",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmE5MVlZMWJiSUduZHNIcFVXUGMwZmNyOWNrWTBpMFlyX0pFaHUySG5EcHdSNXYyeUJfXzhZc2RZeV95dnpPLWN6VUZGOXNMbXdZOUpHU2ZXSTZpQmRwR2RzaGVvWjNWU0lZQy1YN3Z0Sk5nMFczai1qUW1WLXZNcS1hQWZqWVFMM0czMXNmUUlPNVFwMzgwTw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fdf35ab1a398",
-      "title": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert - gezondheidenwetenschap.be",
-      "published": "2026-12-10T04:07:46+00:00",
-      "summary": "Geen bewijs dat glucosamine dementie veroorzaakt of verergert&nbsp;&nbsp;gezondheidenwetenschap.be",
-      "sources": [
-        {
-          "name": "gezondheidenwetenschap.be",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDRUN2pFOW9Ud0c2SU0yRHZtRHVCUVBEWVU1SmItYjZybFUwZ21tVjdXMnBidEhYbnp5R3I5WVQ5QXkzT0N5NVpEcGRNRW1heTBScUctd2hxNk53bWhWaVh5MjJrMk9yREQ0ZDZNWDVPMHhjYmtNWGNWUHRHTHZaNXhldnY1V29xRlhFTS14d0FSU2JwYWtTT2tvU0JVLVd5QXZhbG1jMklISEhnY0J1MXl0OVNyRGNOTXR3UGtUQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3e63489be8d1",
-      "title": "Nieuw onderzoek: Twee simpele gewoonten zijn cruciaal als je tot op hoge leeftijd een goed geheugen wilt houden - wibnet.nl",
-      "published": "2026-12-12T19:30:18+00:00",
-      "summary": "Nieuw onderzoek: Twee simpele gewoonten zijn cruciaal als je tot op hoge leeftijd een goed geheugen wilt houden&nbsp;&nbsp;wibnet.nl",
-      "sources": [
-        {
-          "name": "wibnet.nl",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaTdWVVZ5NTZ3SXhoOEM3NHNWb2xmSnRLUGRybjFCZWY0cUhCS2ROaEFtalhhb2d2aVhKQUpLNnhuUGdjTmtiR082QWdwZE02U2pXbHdIVU92UmxLZDJsbkNhSWVNZkVoejFXd0N6RGZ2VnZoS3ZGLS1QWGJPaWVMcjBhSm50TklvS3pyMm1Ma1BKdmN0QmsxY3p0Y0JPU19FdC03OE1XcmZrOXc2WmZ3MGFkM3pic1lNd0JBaFFxNzlieEVDM203aGw3YWo4SWtHM3g5d1hR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "691b359e3e3e",
-      "title": "Drie wintervirussen samen in opmars: “Voor het eerst dat we dit zien” - Nieuwsblad",
-      "published": "2026-12-10T03:00:00+00:00",
-      "summary": "Drie wintervirussen samen in opmars: “Voor het eerst dat we dit zien”&nbsp;&nbsp;NieuwsbladCorona, griep en RSV in omloop, ZOL in Genk anticipeert op drukte&nbsp;&nbsp;TV Limburg",
-      "sources": [
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEhZREdFR1l2b0pCTzJ3WTd3MUdmc2RvNkJkQlFxODE5QjFsay1wckx2MmVZci1OTVVVOE9XSExRWmUzSUNSTHRadFoycHN4YzVULTdDUjZUa0w1WkhhNlkxR1JQTmpZUDdEeXN1T3hucldpLXFQbTJfTU9ZWVE0dnZkMTFUVFJPWGpIcXZJZXRSeWpiNFZ2elNhS2pxZGF6NnBDNWlhN1JGQWg2SW1ETU9vb2twLTJ4ZEE?oc=5"
         }
       ]
     }

@@ -15,12 +15,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Nieuws over Acyclovir",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 10
+      "count": 12
     }
   ],
   "/drugs/alprazolam/": [
@@ -64,16 +64,28 @@
       "count": 1
     }
   ],
+  "/drugs/amylmetacresol/": [
+    {
+      "url": "/news/amylmetacresol/",
+      "title": "Nieuws over Amylmetacresol",
+      "count": 1
+    },
+    {
+      "url": "/news/uveitis/",
+      "title": "Nieuws over uveïtis (uveitis)",
+      "count": 1
+    }
+  ],
   "/drugs/anastrozole/": [
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 17
+      "count": 23
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/neuroblastoma/",
@@ -140,12 +152,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 30
+      "count": 38
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -157,7 +169,7 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/female-breast-carcinoma/",
@@ -167,7 +179,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Nieuws over lepra (leprosy)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -251,12 +263,17 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 8
+      "count": 11
+    },
+    {
+      "url": "/news/non-small-cell-lung-carcinoma/",
+      "title": "Nieuws over longkanker (non-small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -379,29 +396,34 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Nieuws over Cyclosporine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "Nieuws over hersenaneurysma (brain aneurysm)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 38
+      "count": 49
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 8
+      "count": 11
+    },
+    {
+      "url": "/news/non-small-cell-lung-carcinoma/",
+      "title": "Nieuws over longkanker (non-small cell lung carcinoma)",
+      "count": 1
     },
     {
       "url": "/news/neuroblastoma/",
@@ -471,17 +493,17 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/droperidol/": [
@@ -558,17 +580,22 @@
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 24
+      "count": 33
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 8
+      "count": 11
+    },
+    {
+      "url": "/news/non-small-cell-lung-carcinoma/",
+      "title": "Nieuws over longkanker (non-small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/ethambutol/": [
@@ -599,24 +626,24 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     }
   ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/chickenpox/",
@@ -664,12 +691,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 30
+      "count": 38
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -693,12 +720,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Nieuws over Fluorouracil",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/fulvestrant/": [
@@ -806,12 +833,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 31
+      "count": 39
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -893,12 +920,12 @@
     {
       "url": "/news/lynestrenol/",
       "title": "Nieuws over Lynestrenol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/leprosy/",
       "title": "Nieuws over lepra (leprosy)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
@@ -1062,12 +1089,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     }
   ],
   "/drugs/oxazepam/": [
@@ -1408,17 +1435,17 @@
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/neuroblastoma/",

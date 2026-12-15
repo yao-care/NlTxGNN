@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over long covid (sequela of covid-19)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over long covid (sequela of covid-19). 10 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over long covid (sequela of covid-19). 12 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Nieuws over long covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>10 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (10)
+## Gerelateerd nieuws (12)
+
+### [Sandra heeft long covid en ligt hele dag in bed: 'Van dit gesprek moet ik bijkomen'](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHVCMzlkcXBLbDl3LVRPanpHaGJzTEVtUEFmeXlmdlNGd3VINTZiRXczTnJleGlSLVFVZ09kUmdiaGl0U2F3c3J1WHl2Q1hLZHRrU1drWTJnOUdWa0RkVy1NOHl2aE5ab0xaYkt0YmpZcHNPa2tpMHVuVm1iYVFOaTZVTzE1LU1XT0V5OVMxV0JENGlVR2M3NGU0LTFPRmhnMnBlRHRIVEMyUWJFYm40ZVhleV8yOG03ZERF?oc=5)
+
+2026-12-13
+
+Bron: [Rijnmond](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHVCMzlkcXBLbDl3LVRPanpHaGJzTEVtUEFmeXlmdlNGd3VINTZiRXczTnJleGlSLVFVZ09kUmdiaGl0U2F3c3J1WHl2Q1hLZHRrU1drWTJnOUdWa0RkVy1NOHl2aE5ab0xaYkt0YmpZcHNPa2tpMHVuVm1iYVFOaTZVTzE1LU1XT0V5OVMxV0JENGlVR2M3NGU0LTFPRmhnMnBlRHRIVEMyUWJFYm40ZVhleV8yOG03ZERF?oc=5)
+
+---
+
+### [Sandra van der Willigen-Schouten overweegt euthanasie door uitzichtloze long covid - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTdsVmFiRzhhSDJkMWxRUGxSajV2VFgzclVCWkpsMy13RDE1M3FtMl83QWQzX2VIdk4tV3oxV3ZLNXgxdEN1ZWlMU2dRWTFHUmdMUC1NZEl0LXJNMlk2OG5aaFFpWURxOWtCYXlXbFBob0hsbXBjN0NtdGhqdE9iWVdpSWxUQXVzWmFuTGZsVFg4RHR6TlZWOQ?oc=5)
+
+2026-12-13
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTdsVmFiRzhhSDJkMWxRUGxSajV2VFgzclVCWkpsMy13RDE1M3FtMl83QWQzX2VIdk4tV3oxV3ZLNXgxdEN1ZWlMU2dRWTFHUmdMUC1NZEl0LXJNMlk2OG5aaFFpWURxOWtCYXlXbFBob0hsbXBjN0NtdGhqdE9iWVdpSWxUQXVzWmFuTGZsVFg4RHR6TlZWOQ?oc=5)
+
+---
 
 ### [Novo Nordisk gaat semaglutide testen voor de behandeling van long covid - MarketScreener Nederland](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2ZiWnNWM1pvMUpNeENIUjNZM0ZzbE9mRUZyVXpDd3d2VHN2QTRaYkpnNWxWU1c5elhKOVl3YjJvUHFGYTlMSVE4a3pnUXlKanVSeHh1NDBkaXVKWjIxRkFTeG5NYzdXRk9QSU04VmRnNmxLYV9yS0pXR1FMMGVOemFJZEczUVoyZFBSMjhjSU05eU5sdU1CMTJxWk8ydUhOVmlFU1dzOV8tOVFiSElCNXBaNzRFODhXd3JWczdKdEdTdVozdktabHVn?oc=5)
 

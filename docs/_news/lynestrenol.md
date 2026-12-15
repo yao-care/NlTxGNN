@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lynestrenol. 4 voorspelde indicaties."
 permalink: /news/lynestrenol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Nieuws over Lynestrenol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lynestrenol?">
-<strong>Lynestrenol</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Lynestrenol</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lynestrenol met het
 <p><a href="{{ '/drugs/lynestrenol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [Oliebollen bakken voor Lepra genezing](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN2M3ZxVjRKMU5yS2Vfc2lLYWVjektOWjl1cEFVZ0JpcHlvNUxNZndGdWFiV1l2ZUd6ZkFBeE54c1dpOGdhemtQWkZqejMyLXdMNWM1YzRtTHYxd0JQc2VVWm1LTUh2WmgxbG41T3VvWmNwejlMMFNBNk5yY201WFUtamZhOWM4S21tMWdwSkRqNDFBLUJGNFk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lepra</span>
+
+<span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
+
+Bron: [Drimble](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN2M3ZxVjRKMU5yS2Vfc2lLYWVjektOWjl1cEFVZ0JpcHlvNUxNZndGdWFiV1l2ZUd6ZkFBeE54c1dpOGdhemtQWkZqejMyLXdMNWM1YzRtTHYxd0JQc2VVWm1LTUh2WmgxbG41T3VvWmNwejlMMFNBNk5yY201WFUtamZhOWM4S21tMWdwSkRqNDFBLUJGNFk?oc=5)
+
+---
 
 ### [De man liep lepra op na bijna twee jaar aanhoudende huidlaesies.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjBaTjF0R2Zkc3R0V2ppVHRmNjljMVpCcTRmWkgxUFhBQXYxWWpMYlJWaEdHV0g4ZE9GN0d2QlNnMzliblg5UGZpTUw4bGZJTkEzTzluSHNDU1cwN3Ayc20wcEtRSGJtUmlmS0ZHRjNndFVONUxXN2ZJenBIdHkyQ3daNFdvVFpSWHpVamxsbkFfRkNaVU9tUXRDbw?oc=5)
 

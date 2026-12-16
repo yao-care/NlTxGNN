@@ -3,6 +3,11 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Nieuws over Acetylcysteine",
+      "count": 2
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Nieuws over droge ogen (dry eye syndrome)",
       "count": 1
     },
     {
@@ -152,12 +157,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -169,12 +174,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 27
+      "count": 23
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 23
+      "count": 19
     },
     {
       "url": "/news/leprosy/",
@@ -239,12 +244,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 1
+      "count": 7
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 1
+      "count": 7
     }
   ],
   "/drugs/cefazolin/": [
@@ -292,7 +297,12 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Nieuws over Ciclesonide",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/contact-dermatitis/",
+      "title": "Nieuws over contacteczeem (contact dermatitis)",
+      "count": 1
     },
     {
       "url": "/news/asthma/",
@@ -408,12 +418,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -498,7 +508,7 @@
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -626,12 +636,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     }
   ],
   "/drugs/famciclovir/": [
@@ -691,12 +701,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -744,24 +754,24 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 1
+      "count": 7
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 1
+      "count": 7
     }
   ],
   "/drugs/glimepiride/": [
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/granisetron/": [
@@ -833,12 +843,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 39
+      "count": 38
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -937,12 +947,12 @@
     {
       "url": "/news/mannitol/",
       "title": "Nieuws over Mannitol",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/heart-failure/",
       "title": "Nieuws over hartfalen (heart failure)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/memantine/": [
@@ -1089,12 +1099,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     }
   ],
   "/drugs/oxazepam/": [
@@ -1257,17 +1267,17 @@
     {
       "url": "/news/spironolactone/",
       "title": "Nieuws over Spironolactone",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nieuws over hoge bloeddruk (hypertension)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/heart-failure/",
       "title": "Nieuws over hartfalen (heart failure)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sulfasalazine/": [
@@ -1296,19 +1306,19 @@
   ],
   "/drugs/thiopental/": [
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
-    },
-    {
       "url": "/news/thiopental/",
       "title": "Nieuws over Thiopental",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nieuws over verslaving (substance abuse/dependence)",
-      "count": 1
+      "title": "Nieuws over drugsverslaving (substance abuse/dependence)",
+      "count": 3
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 2
     }
   ],
   "/drugs/tizanidine/": [
@@ -1334,12 +1344,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 23
+      "count": 19
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 23
+      "count": 19
     }
   ],
   "/drugs/tramadol/": [
@@ -1435,7 +1445,7 @@
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over kanker",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/myeloid-leukemia/",

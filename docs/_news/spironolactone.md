@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Spironolactone. 2 voorspelde indicaties."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over Spironolactone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Spironolactone?">
-<strong>Spironolactone</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Spironolactone</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (6)
+
+### [Patiënten met hoge bloeddruk en diabetes in Can Tho zullen worden behandeld in lokale gezondheidscentra.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hoge bloeddruk</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Verband: “hoge bloeddruk” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
+
+---
 
 ### [Gezondheidsnieuwsupdate 11 december: Wees alert op het risico op een beroerte door hoge bloeddruk tijdens het koude seizoen.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHNSQnJVZm83enF6Yk5lNzBTWUxuRUVFWE9VWlFabEtfc3RBQWpXVzBra2VKTTVieFRWNDBJVTV5M1lORV9rRVRia0Q2ZkQ2dDJCYkZZMnBWMVNwQ1RnMTY2c05scmRGVl9Bb3Z1VTVVYTlLRGhPWWl3OHN5NnVLdTJIZUtabE1HTXJiWnRaQTJBcTBtTTFGdm1UMU9JSDNhT2hEWU9IQjVZQmJlNFAxYQ?oc=5)
 
@@ -43,6 +53,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <span class="news-basis">Verband: “hoge bloeddruk” → oorspronkelijke indicatie</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHNSQnJVZm83enF6Yk5lNzBTWUxuRUVFWE9VWlFabEtfc3RBQWpXVzBra2VKTTVieFRWNDBJVTV5M1lORV9rRVRia0Q2ZkQ2dDJCYkZZMnBWMVNwQ1RnMTY2c05scmRGVl9Bb3Z1VTVVYTlLRGhPWWl3OHN5NnVLdTJIZUtabE1HTXJiWnRaQTJBcTBtTTFGdm1UMU9JSDNhT2hEWU9IQjVZQmJlNFAxYQ?oc=5)
+
+---
+
+### [Oura AI hartfalen: ARPA-H-project CONDUIT-HF uitgelegd](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXJUZl9rT3l2ZlF1c2ZaVlF1R25kY1AwZERJMlE0Q1N0OEVDa1J3V19sYnlEcFlzQXdVU3U2amlKbmNxWFY4TzJLSHNXUnlSNlByRWRWM2l6alVEUDl1R2RhN0kxUEY5WVBzVkZOZmF5OFc3dG5nemdDMG5RYmk2djh3NzJTcFZ3TlNQeVFvUDhHNnBsNUtxanlCOHVRUV9LY1pZTTkwRDB2bUJG?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hartfalen</span>
+
+<span class="news-basis">Verband: “hartfalen” → oorspronkelijke indicatie</span>
+
+Bron: [NeoTeo](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXJUZl9rT3l2ZlF1c2ZaVlF1R25kY1AwZERJMlE0Q1N0OEVDa1J3V19sYnlEcFlzQXdVU3U2amlKbmNxWFY4TzJLSHNXUnlSNlByRWRWM2l6alVEUDl1R2RhN0kxUEY5WVBzVkZOZmF5OFc3dG5nemdDMG5RYmk2djh3NzJTcFZ3TlNQeVFvUDhHNnBsNUtxanlCOHVRUV9LY1pZTTkwRDB2bUJG?oc=5)
 
 ---
 

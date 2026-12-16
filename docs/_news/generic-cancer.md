@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over kanker"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over kanker. 37 berichten, 8 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over kanker. 36 berichten, 8 gerelateerde geneesmiddelen."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over kanker
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over kanker?">
-<strong>kanker</strong> heeft momenteel <strong>37 nieuwsberichten</strong> en 8 gerelateerde geneesmiddelen.
+<strong>kanker</strong> heeft momenteel <strong>36 nieuwsberichten</strong> en 8 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “kanker” en toont afz
 </ul>
 </div>
 
-## Gerelateerd nieuws (37)
+## Gerelateerd nieuws (36)
+
+### [Dagelijkse gewoontes kunnen het risico op kanker verlagen.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5)
+
+2026-12-16
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5)
+
+---
 
 ### [Sentire, centrum voor leven met en na kanker - Goudse Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVlMYVE0MnE1Y2N6WU1ERGZqU0xyQzZfY2hSTTVUa3IxMkZmZXdyRnVCTDVMZExSZnRXMmdIeTFIci13cmp6NkVBNWhpNzVTTFdmbXFRSVV2MlRKNkRJaEdHMm9xZ1pLQjVvRzY3SmxaWWdoS2huaGppWTkxU0VYeVVKVElXQjBWVmtPX2F0b1BydVNaSjY5WVBn?oc=5)
 
@@ -79,11 +87,27 @@ Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdml2Vn
 
 ---
 
+### [Een meisje uit groep 7, bij wie kanker is vastgesteld, heeft haar ouders geschokt door de gewoonte om twee van 'iedereens favoriete' gerechten te eten in plaats van rijst.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1JKZjQ5b3FCdGZKRWg1aTJDQ3BLSVQxZGtEZE1YRVJ1QmtvNWRkaXJDSkdMVUtwcVlXVjZXQlducjV2ZmVyQlVfbk5qckFldHJzbDFrTEpQSTJWRmI4ZVRIUzBMajB0WmU5bXdRNnZUQWNFTEZPWEZzRUpoTVVwZU96bDN4LWkwYnhuekhvZ3FYbEZub0duXzJicmdWU2xYbHZoSUtZRGItdE1INEE?oc=5)
+
+2026-12-13
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1JKZjQ5b3FCdGZKRWg1aTJDQ3BLSVQxZGtEZE1YRVJ1QmtvNWRkaXJDSkdMVUtwcVlXVjZXQlducjV2ZmVyQlVfbk5qckFldHJzbDFrTEpQSTJWRmI4ZVRIUzBMajB0WmU5bXdRNnZUQWNFTEZPWEZzRUpoTVVwZU96bDN4LWkwYnhuekhvZ3FYbEZub0duXzJicmdWU2xYbHZoSUtZRGItdE1INEE?oc=5)
+
+---
+
 ### [Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
 
 2026-12-13
 
 Bron: [L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
+
+---
+
+### [Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker'](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5)
+
+2026-12-13
+
+Bron: [L1](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5)
 
 ---
 
@@ -300,38 +324,6 @@ Bron: [RTL.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxObXQ3b1BIREZG
 2026-11-19
 
 Bron: [Libelle](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkotSzlxbnFNUUYwODkyT0g0dmV5UHRQekI2Q3JzZFZDMGFiMnZ3SlpzXzF2RmxLSEl0R0VMOVo3TWpNNEJnWl95RHVlcWFSWEJhTmdsNmsydnFmTW4ybnNOZWJKS3pabHRVcE40THVJU1dMVlVKVWJBNXZPa0JVMGtmazQ4b0t1bFRYemZLZFhwaVFFclpBbjZ5S0dncTVpY3lSaFBTMnRCMTRYLVNFLTJaMzlDNmZPZXc?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: ‘Borstkanker is meer dan woekerende cellen in je lichaam’ - Het Parool](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzZZV1c1NXV3X09IMjVPc2ZxQzNVZXBJUFhzN0Q5ZWlPSWRNT0FQX2Zabmd3LU5kUXRiNjN1UVN4S0UwSDlnZ2kyUUwyMldxQUIwOWJKYXZqUlJhNkhpU3BYMlF4R0FjV0FsMmNOMklnU2hWUU9kYjBCeXdEd1pBMTJoMzJKZjhzd3RYTkhkOW54S19CNjRKeE16Sl81R2pxdE90Yjd1dEFQVkMtV3diU3prNlNxMUVmZVlIdFV4dFFEejhDZ1UxLURET1JpY1JqaXJTUHE4WmQzemYtc3FXTS1JUQ?oc=5)
-
-2026-11-16
-
-Bron: [Het Parool](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzZZV1c1NXV3X09IMjVPc2ZxQzNVZXBJUFhzN0Q5ZWlPSWRNT0FQX2Zabmd3LU5kUXRiNjN1UVN4S0UwSDlnZ2kyUUwyMldxQUIwOWJKYXZqUlJhNkhpU3BYMlF4R0FjV0FsMmNOMklnU2hWUU9kYjBCeXdEd1pBMTJoMzJKZjhzd3RYTkhkOW54S19CNjRKeE16Sl81R2pxdE90Yjd1dEFQVkMtV3diU3prNlNxMUVmZVlIdFV4dFFEejhDZ1UxLURET1JpY1JqaXJTUHE4WmQzemYtc3FXTS1JUQ?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkxPMnN1alpmZGVFNEdEcVRJSmdVM094YjJrTHJEOUptbUp1R1BmbFZKSDVsbFY4YURtSnBFcXNzWTVQekI4T2hod1BSdjNuak5jZm1mbjMzMDh5NkJDTy0xYXkxWjRFYmdPTDJEM3dYUjBHV25KWEloeWtGMW1pNzZSMV9tMElUNTBmUGFjdlBPNHZ2cE1DaW42eXZmbHNoa21SQ183UWVKbGlTdDlwbEQ4dF9zS0wzcUpKTkJHbi11VHNhRE1Oc1VFQTlhTnM4XzF5dzJPQmgwUQ?oc=5)
-
-2026-11-16
-
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkxPMnN1alpmZGVFNEdEcVRJSmdVM094YjJrTHJEOUptbUp1R1BmbFZKSDVsbFY4YURtSnBFcXNzWTVQekI4T2hod1BSdjNuak5jZm1mbjMzMDh5NkJDTy0xYXkxWjRFYmdPTDJEM3dYUjBHV25KWEloeWtGMW1pNzZSMV9tMElUNTBmUGFjdlBPNHZ2cE1DaW42eXZmbHNoa21SQ183UWVKbGlTdDlwbEQ4dF9zS0wzcUpKTkJHbi11VHNhRE1Oc1VFQTlhTnM4XzF5dzJPQmgwUQ?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam - BN DeStem](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnFQRkxvQk5TUHBQbHRVY2plbkl3QUdMNFZWbm5XZ0pid0RSdGlxSUVBbGQybGRrWEJCaGJvdjAzdlZCTHRZaDRRdUVXb0hEZ1FBeXNKSDNwcTJNOGl0Y0NDdXBPZ21xTHhaNUhJVjB3cUdMRlU1ekRnRW16ZGVSZEJjdlNLMjJqdW1zVndmUUgzdm9VN1cxemVCMGhPa1BtTm5RNjRLeUFhaVAzVzBkM2xqbDdKUzdWREoyT2VyT1FLbER5djFVMzBVVjBibHFOeHZCYWFUZk5FMXlwaTItZ2ZB?oc=5)
-
-2026-11-16
-
-Bron: [BN DeStem](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnFQRkxvQk5TUHBQbHRVY2plbkl3QUdMNFZWbm5XZ0pid0RSdGlxSUVBbGQybGRrWEJCaGJvdjAzdlZCTHRZaDRRdUVXb0hEZ1FBeXNKSDNwcTJNOGl0Y0NDdXBPZ21xTHhaNUhJVjB3cUdMRlU1ekRnRW16ZGVSZEJjdlNLMjJqdW1zVndmUUgzdm9VN1cxemVCMGhPa1BtTm5RNjRLeUFhaVAzVzBkM2xqbDdKUzdWREoyT2VyT1FLbER5djFVMzBVVjBibHFOeHZCYWFUZk5FMXlwaTItZ2ZB?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam - Brabants Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHNOTmhUbU1OSnNWTkpnZGV0VW9rdy1pX2NwWW13RlRjQUx2NXFsZ05NbHd6dm1EbXA2MWl6X1VMQ0hUdmt1ODZDa1lJQ3ZjdC0wNl9DUVdaMGhOOG9FTlZxbnZXTXo2RVFYVjE3SVZweU9IdTBVdjlNVlQtbWs1dTRGSEIwR3VjZ0dvb3dlTGtWQ29rMDJ2VlBSOUFLOVJTTEpHMWhvZ2dZVUdSVEFyMGttdXNycWVNNHRWTV80ZUYyaGpYN0IyWHA3SUxrYktGc09CbjhVakVTUQ?oc=5)
-
-2026-11-15
-
-Bron: [Brabants Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHNOTmhUbU1OSnNWTkpnZGV0VW9rdy1pX2NwWW13RlRjQUx2NXFsZ05NbHd6dm1EbXA2MWl6X1VMQ0hUdmt1ODZDa1lJQ3ZjdC0wNl9DUVdaMGhOOG9FTlZxbnZXTXo2RVFYVjE3SVZweU9IdTBVdjlNVlQtbWs1dTRGSEIwR3VjZ0dvb3dlTGtWQ29rMDJ2VlBSOUFLOVJTTEpHMWhvZ2dZVUdSVEFyMGttdXNycWVNNHRWTV80ZUYyaGpYN0IyWHA3SUxrYktGc09CbjhVakVTUQ?oc=5)
 
 ---
 

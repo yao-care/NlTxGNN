@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Thiopental. 8 voorspelde indicaties."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Thiopental?">
-<strong>Thiopental</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Thiopental</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Thiopental met het 
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [Nghe An biedt mensen die herstellen van een drugsverslaving de mogelijkheid tot herstel door middel van werkgelegenheid.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWZSQ1lldmZ2MThUQjlXVjNfUVlGSGpVUjNXM1dYLWR1dzdCRVpMcGdEQnAyYXhYVVl5OUx5bV9uNWtMOXZkQVVZcnRiR0ZxcWtoeTBSazJQN3dvSHVpemdXZzBJaVZMUkpXS0RCMlF5UEFTR2lwSWstWk9XYjRsVmY2WTNaOTNRb3FTN1B4dzlCNGM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">drugsverslaving</span>
+
+<span class="news-basis">Verband: “drugsverslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWZSQ1lldmZ2MThUQjlXVjNfUVlGSGpVUjNXM1dYLWR1dzdCRVpMcGdEQnAyYXhYVVl5OUx5bV9uNWtMOXZkQVVZcnRiR0ZxcWtoeTBSazJQN3dvSHVpemdXZzBJaVZMUkpXS0RCMlF5UEFTR2lwSWstWk9XYjRsVmY2WTNaOTNRb3FTN1B4dzlCNGM?oc=5)
+
+---
+
+### [Van digitale verslaving kom je moeilijker af dan van drugs en alcohol](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkc5X3EwVmxkamtkRlFWV0l2eG9RR19EcWh4aXU3b0FVX2dCVEtGM1MzQmxqYkNWVTNoS0M3NHRBZUJoQ3N6MGlZTmVxNk1fSm1YRkxqTVBMb0pMQl9sTU5yVEQ4eXo3U0ZsS2tOd2NyeWZ3dTVtS05pQmtFWHc3aUY3SlNtTGhYYnM1T1FtcnBCN2ppNldHSXhEZEh4ek5KTkxGWkJuT0w3bnM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Trouw](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkc5X3EwVmxkamtkRlFWV0l2eG9RR19EcWh4aXU3b0FVX2dCVEtGM1MzQmxqYkNWVTNoS0M3NHRBZUJoQ3N6MGlZTmVxNk1fSm1YRkxqTVBMb0pMQl9sTU5yVEQ4eXo3U0ZsS2tOd2NyeWZ3dTVtS05pQmtFWHc3aUY3SlNtTGhYYnM1T1FtcnBCN2ppNldHSXhEZEh4ek5KTkxGWkJuT0w3bnM?oc=5)
+
+---
 
 ### [Hypnose is geen podiumtruc: dit kan het doen bij pijn, angst en verslaving](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW5oYlVZajFqTGRNdnczMjhVZmRWRG45emx4T1NraUg3Sjg5XzNzaHVHRmpqOG1leS1IR3FneHFSZ2dOTVlsM0xnZ0tVNmhUQm41U3FhWGh4TTJxdnU2MUFwellfdXdPdDVYOWROYXJ2WVNMZi1ValV5UXpVLUNycmV0YjJQb3BNNnYxSlpDM2pKYkVCbGxOMDZ6QnFQSC05T1BNaWVzLWtWUDA?oc=5)
 

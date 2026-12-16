@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over hartfalen (heart failure)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over hartfalen (heart failure). 1 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over hartfalen (heart failure). 2 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over hartfalen (heart failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over hartfalen (heart failure)?">
-<strong>hartfalen (heart failure)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>hartfalen (heart failure)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “hartfalen” en toont 
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Oura AI hartfalen: ARPA-H-project CONDUIT-HF uitgelegd](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXJUZl9rT3l2ZlF1c2ZaVlF1R25kY1AwZERJMlE0Q1N0OEVDa1J3V19sYnlEcFlzQXdVU3U2amlKbmNxWFY4TzJLSHNXUnlSNlByRWRWM2l6alVEUDl1R2RhN0kxUEY5WVBzVkZOZmF5OFc3dG5nemdDMG5RYmk2djh3NzJTcFZ3TlNQeVFvUDhHNnBsNUtxanlCOHVRUV9LY1pZTTkwRDB2bUJG?oc=5)
+
+2026-12-09
+
+Bron: [NeoTeo](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXJUZl9rT3l2ZlF1c2ZaVlF1R25kY1AwZERJMlE0Q1N0OEVDa1J3V19sYnlEcFlzQXdVU3U2amlKbmNxWFY4TzJLSHNXUnlSNlByRWRWM2l6alVEUDl1R2RhN0kxUEY5WVBzVkZOZmF5OFc3dG5nemdDMG5RYmk2djh3NzJTcFZ3TlNQeVFvUDhHNnBsNUtxanlCOHVRUV9LY1pZTTkwRDB2bUJG?oc=5)
+
+---
 
 ### [Nieuwe richtlijn betere zorg bij hartfalen - UMC Utrecht](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWZVb3I4VGZFMVdWbkdBXy1OZ19JZjdobGZXTjBFdktsSzJpM0dmdEthVmFfd2lRMVdxcWMxeENtZWpSSURZTi1iZE8xRk9HTHVJNF9kNEdLVWhFVDFLdXVDZFB1U0ZaR0k5Y1ZrWU5DTi1kSEstUmx3TGpLNkZmMHI1ekloMUJuRm9F?oc=5)
 

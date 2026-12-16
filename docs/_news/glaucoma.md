@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over glaucoom (glaucoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over glaucoom (glaucoma). 1 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over glaucoom (glaucoma). 2 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over glaucoom (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over glaucoom (glaucoma)?">
-<strong>glaucoom (glaucoma)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>glaucoom (glaucoma)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “glaucoom” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Glaucoom: hebben cartéolol en timolol hetzelfde cardiovasculaire profiel?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
+
+2026-12-14
+
+Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
+
+---
 
 ### [ViaLase maakt positieve resultaten over vijf jaar bekend uit een eerste klinische studie bij mensen van de nieuwe FLIGHT-procedure bij glaucoom - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xYUlOZHNzazJ2MGpYa1BtMlVnc3dFcms0Zl82c2JnQWtyck1mWUt6WG1jS3g2Z0tYM3hMYjRoSEJLOHNEUTJfRWh2WmEzYjRxZEg0QkZaUE9NWHAxZnpfazZtWTJ6Xzg?oc=5)
 

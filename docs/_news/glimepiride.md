@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Glimepiride?">
-<strong>Glimepiride</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Glimepiride</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Glimepiride met het
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
 
 ### [Patiënten met hoge bloeddruk en diabetes in Can Tho zullen worden behandeld in lokale gezondheidscentra.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
 
@@ -50,6 +50,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Glimepiride met het
 <span class="news-basis">Verband: “diabetes” → oorspronkelijke indicatie</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
+
+---
+
+### [FDA geeft groen licht voor Foundayo-tablet van Eli Lilly bij diabetes en vooruitgang in de oncologie - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">oncologie</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Verband: “diabetes” → oorspronkelijke indicatie</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over borstkanker (female breast carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 19 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 20 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over borstkanker (female breast carcinoma)?">
-<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>19 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>20 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “borstkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (19)
+## Gerelateerd nieuws (20)
+
+### ['3-in-1'-operatie redt vrouw van wanhoop door borstkanker.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
+
+2026-12-15
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
+
+---
 
 ### [Nieuwe borst met eigen vet bij borstkanker: Tergooi MC Hilversum en Antoni van Leeuwenhoek samenwerken - De Gooi- en Eemlander](https://news.google.com/rss/articles/CBMimwJBVV95cUxNUF81RjQzWk1rejg1YldObVBDckZkMDBLbWhGQmgydWxqcWVxVlNTRnF2S2VqS3RRLUtObkl4X0l2V05ibFVseXd3VDRRQi1WTTkwVnUtRW43WERwMHMtOEJCX3JsM3JMWE5aWGRtZ0lleGJwVnh3eXVKMG4tZ2t3LV9XdlhzcVM3Qm8yRUI4NWdscUttanJoTlJNV3Noang0REhNa3FFWF9ic3FMQU1vbG55SlRuRFhOLVZZQlFSRE52aEFNbGlxcHk3NTVlNTJkTkNDWHRkLUxpZHU5WWxSQUFRb2U1UDNXczRpYXJ3VFk0WDhjOUNTeTZneEN1QTR2bTJfTk5MSDhhVXZsbkZFbmN0NDlwTFFFN2dV?oc=5)
 

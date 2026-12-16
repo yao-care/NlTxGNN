@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fludarabine?">
-<strong>Fludarabine</strong> heeft momenteel <strong>37 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fludarabine</strong> heeft momenteel <strong>45 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (37)
+## Gerelateerd nieuws (45)
+
+### [HEALTH ROUNDS - Pfizer-medicijn helpt ziekteprogressie te stoppen bij patiënten met recidiverend multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDJiZUR5Z2hRYVpnUjlBVHpPVUxkS2s3TXFVTWJuNkNzVG5GVFk0UTdFemRlSU5DcjdiV2tOSkI0M2ttU25wOG1TTDJWc0MtVGlLeWV5eVJQWTMteFZnM3pGeDhmdDU2M0w5OUwxNXY0QkF0Wk1vVW5RVnJOZGZOczdCbFRKRGdBV1QzVVV1bTlkeTFaQWFTMjFtbzVqQm1CQW5CSDBzaEFocmNIeWVHNzJpSVlrTTFjQzc2SFF3NUNrUlVqd2F0cDNRYnFsTlppMmRJQVVnQXRvUnZvRmpDdUJhVmFsdnZxMG5yTnhn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multipel myeloom</span>
+
+<span class="news-basis">Verband: “multipel myeloom” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDJiZUR5Z2hRYVpnUjlBVHpPVUxkS2s3TXFVTWJuNkNzVG5GVFk0UTdFemRlSU5DcjdiV2tOSkI0M2ttU25wOG1TTDJWc0MtVGlLeWV5eVJQWTMteFZnM3pGeDhmdDU2M0w5OUwxNXY0QkF0Wk1vVW5RVnJOZGZOczdCbFRKRGdBV1QzVVV1bTlkeTFaQWFTMjFtbzVqQm1CQW5CSDBzaEFocmNIeWVHNzJpSVlrTTFjQzc2SFF3NUNrUlVqd2F0cDNRYnFsTlppMmRJQVVnQXRvUnZvRmpDdUJhVmFsdnZxMG5yTnhn?oc=5)
+
+---
+
+### [Lotgenoten die strijden tegen kanker creatief aan de slag met wol, stof en draad: “Iets betekenen voor medemens en wereld beetje mooier maken”](https://news.google.com/rss/articles/CBMiswJBVV95cUxQSlkxMlpFTnRELWNGVVA4VkFxMDYxc3MxYW9zMXp2WXZQSU15Z0RNRi1YLUVnR1NvRVV1TS1jaHVCTElORnJ0OVVheEp4TGlXYXdYMkVXOVlrRjdYX0FKYV9tV085NTZwZWk0RFJrekJSN29Rc1EyR2NEb3hRTk5rdlNmVDcxR0Q4OEdUQ0R4RTdrWWE5NHVsekNXQVdrS1NDaWVheGVjQWoxRjZmZzFOYnRESEtIcFNlMTBjLVJ5LWQzT0FQa1I0SnNaTFROaVFMQkxtYUljdDh6SEZjdmFINjBfVDg1Q3lFSlFzWWEtZnNGODlTNGVnZXZ3amJKdHBudW5Xc3BxeHN5dnY5Qzc4V1hKclFMb2JqQTZ4MEhGT2U5eFJBb3R3VjhsMFlKcUZWOUhN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiswJBVV95cUxQSlkxMlpFTnRELWNGVVA4VkFxMDYxc3MxYW9zMXp2WXZQSU15Z0RNRi1YLUVnR1NvRVV1TS1jaHVCTElORnJ0OVVheEp4TGlXYXdYMkVXOVlrRjdYX0FKYV9tV085NTZwZWk0RFJrekJSN29Rc1EyR2NEb3hRTk5rdlNmVDcxR0Q4OEdUQ0R4RTdrWWE5NHVsekNXQVdrS1NDaWVheGVjQWoxRjZmZzFOYnRESEtIcFNlMTBjLVJ5LWQzT0FQa1I0SnNaTFROaVFMQkxtYUljdDh6SEZjdmFINjBfVDg1Q3lFSlFzWWEtZnNGODlTNGVnZXZ3amJKdHBudW5Xc3BxeHN5dnY5Qzc4V1hKclFMb2JqQTZ4MEhGT2U5eFJBb3R3VjhsMFlKcUZWOUhN?oc=5)
+
+---
+
+### [Spreekuurassistent Poli Interne Geneeskunde-Oncologie | Drachten](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVQ0VkZlNHk4UTZGaV9iTXpjM3VWLUplMzVhYUliRHVzeDlTdnF2dmFhNVRCSk50dlR0UEdjYlFiODVjRS1VaDFKRG0wc2lXbGRsUUpsdk1oOUlXaEZVNzNheFp1Q21uYWEyd3hxMHI3WF9rWDBncmhTbFBGTHZ4UlBzc2RUYVJzTkVqUm9qRC1vQUlqajhLLTV6OHpRNVVJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVQ0VkZlNHk4UTZGaV9iTXpjM3VWLUplMzVhYUliRHVzeDlTdnF2dmFhNVRCSk50dlR0UEdjYlFiODVjRS1VaDFKRG0wc2lXbGRsUUpsdk1oOUlXaEZVNzNheFp1Q21uYWEyd3hxMHI3WF9rWDBncmhTbFBGTHZ4UlBzc2RUYVJzTkVqUm9qRC1vQUlqajhLLTV6OHpRNVVJ?oc=5)
+
+---
 
 ### [Dagelijkse gewoontes kunnen het risico op kanker verlagen.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5)
 
@@ -51,6 +81,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5)
+
+---
+
+### [Pfizers Elrexfio bereikt primair eindpunt in fase 3-studie MagnetisMM-32 naar multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYm5jOHhpTk9MWkY3RTY5UU5EdjNPejh2VWpSWDdKalhxcGI2Q0ZQSXBfTFMySHE1X3BoOVZIa2ZaRkY2UXRnZkxwNkJlMExHOTYzb0lTbGdfLWVNdXAwNnlfcDFRRjh3SVB5b3ByQXFjMXVIQUx3bWh0U0h4NkZzd1V6QTkyUHNLX2E5LW9xOWlySG4zTmtNREpRRzdYQnJ5dC1PcUJtNUJ6N2xRZ1pIMXJld2VBNkt4cW1rT0VEaGt3eXZBcUo2a0RjS3NRcWVBa2RtT1Bpak1UcjNhaUV3dm5FeU0zWVBw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">multipel myeloom</span>
+
+<span class="news-basis">Verband: “multipel myeloom” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYm5jOHhpTk9MWkY3RTY5UU5EdjNPejh2VWpSWDdKalhxcGI2Q0ZQSXBfTFMySHE1X3BoOVZIa2ZaRkY2UXRnZkxwNkJlMExHOTYzb0lTbGdfLWVNdXAwNnlfcDFRRjh3SVB5b3ByQXFjMXVIQUx3bWh0U0h4NkZzd1V6QTkyUHNLX2E5LW9xOWlySG4zTmtNREpRRzdYQnJ5dC1PcUJtNUJ6N2xRZ1pIMXJld2VBNkt4cW1rT0VEaGt3eXZBcUo2a0RjS3NRcWVBa2RtT1Bpak1UcjNhaUV3dm5FeU0zWVBw?oc=5)
 
 ---
 
@@ -104,6 +144,26 @@ Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdml2Vn
 
 ---
 
+### [Veel te doen in de binnenstad en mooie opbrengst voor het Maxima oncologie centrum [video]](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2FOREtBbjkwdFY2Y2dBNXluZW51ZHlWRFZJc182eVNGaWt0WlQyTVFHQmlJY0VGWk5zY2R4bm4wcW85NmJfaW93aU1qbDFjNmxKZmZaOTAwenBuOTEzNlNMTTh0T1VodUJVVGUxRGl0dGZDcVhvYTRhZlNDLXJ6a0FpRGZ6clJuNVdnck41VGhzZVBfamlneWd2ZERURWpCSFk0Y18wY2dJVmMzUTRMXzBrLTA1cXYwWjBrMm5zYXBRXy1pci1zYkRqSEg5ZTJrWWpic3cyWXdVQ2tVOVBSbWlsaw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Drimble](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2FOREtBbjkwdFY2Y2dBNXluZW51ZHlWRFZJc182eVNGaWt0WlQyTVFHQmlJY0VGWk5zY2R4bm4wcW85NmJfaW93aU1qbDFjNmxKZmZaOTAwenBuOTEzNlNMTTh0T1VodUJVVGUxRGl0dGZDcVhvYTRhZlNDLXJ6a0FpRGZ6clJuNVdnck41VGhzZVBfamlneWd2ZERURWpCSFk0Y18wY2dJVmMzUTRMXzBrLTA1cXYwWjBrMm5zYXBRXy1pci1zYkRqSEg5ZTJrWWpic3cyWXdVQ2tVOVBSbWlsaw?oc=5)
+
+---
+
+### [FDA geeft groen licht voor Foundayo-tablet van Eli Lilly bij diabetes en vooruitgang in de oncologie - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">oncologie</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
+
+---
+
 ### [Een meisje uit groep 7, bij wie kanker is vastgesteld, heeft haar ouders geschokt door de gewoonte om twee van 'iedereens favoriete' gerechten te eten in plaats van rijst.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1JKZjQ5b3FCdGZKRWg1aTJDQ3BLSVQxZGtEZE1YRVJ1QmtvNWRkaXJDSkdMVUtwcVlXVjZXQlducjV2ZmVyQlVfbk5qckFldHJzbDFrTEpQSTJWRmI4ZVRIUzBMajB0WmU5bXdRNnZUQWNFTEZPWEZzRUpoTVVwZU96bDN4LWkwYnhuekhvZ3FYbEZub0duXzJicmdWU2xYbHZoSUtZRGItdE1INEE?oc=5)
 
 2026-12-13 <span class="news-indication-tag">kanker</span>
@@ -131,6 +191,26 @@ Bron: [L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQY
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [L1](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5)
+
+---
+
+### [Behandeling met Johnson & Johnson bij multipel myeloom biedt na zes jaar voordeel in progressievrije overleving](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTBzRzBVanBGR3NiVmVzUVp3VFBpeG9VMllFcjk2NkFxblF6dXRuU0t2cnhIN20wUzlYNVdhVnV3NHI4ZFZuV181X2UtMGFjNmF5N0xpM1ByMFFwSTItWUNZYklrc29NSFJSZzVNUmtMV1IyMjNjcGxDQk5nWEpsc19iVnlZU1RhTzhVaDhvTVU1M0NzX0Rr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">multipel myeloom</span>
+
+<span class="news-basis">Verband: “multipel myeloom” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Securities.io](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTBzRzBVanBGR3NiVmVzUVp3VFBpeG9VMllFcjk2NkFxblF6dXRuU0t2cnhIN20wUzlYNVdhVnV3NHI4ZFZuV181X2UtMGFjNmF5N0xpM1ByMFFwSTItWUNZYklrc29NSFJSZzVNUmtMV1IyMjNjcGxDQk5nWEpsc19iVnlZU1RhTzhVaDhvTVU1M0NzX0Rr?oc=5)
+
+---
+
+### [Voor naasten van kankerpatiënten: Eenmalig gratis zorgmassage (herbalanceringsmassage) - Huis 9 - Hasselt - Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQW5saFl1RWxFeGU3R0VJclJjUl9qcHlUWjR5ajRIeDY4S212VWptMU1vOVlIcWZuNFFzU0ItOVpESl82NGQ3MFM2TEE0eUx1UUl5WE5ZQXV4SkpmcnFNdExpMUFJQ3g1RXVKZm5YX04zZzdleHM5YmpkUmVIbEhUSU1GYWFXcDZJTi0tWFdDRjhnQWF6NTBySlIxZHQ0cW9KVDhTcms1QlJWRWNka1R0VnVZbS1SeEJJOC1yNVI2dGJlV2I5NHM0Z0tGeGZuNFoyQWNtTmdMckFnNTdwQ05pUlIwaUVZb2tZVm1wSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQW5saFl1RWxFeGU3R0VJclJjUl9qcHlUWjR5ajRIeDY4S212VWptMU1vOVlIcWZuNFFzU0ItOVpESl82NGQ3MFM2TEE0eUx1UUl5WE5ZQXV4SkpmcnFNdExpMUFJQ3g1RXVKZm5YX04zZzdleHM5YmpkUmVIbEhUSU1GYWFXcDZJTi0tWFdDRjhnQWF6NTBySlIxZHQ0cW9KVDhTcms1QlJWRWNka1R0VnVZbS1SeEJJOC1yNVI2dGJlV2I5NHM0Z0tGeGZuNFoyQWNtTmdMckFnNTdwQ05pUlIwaUVZb2tZVm1wSQ?oc=5)
 
 ---
 

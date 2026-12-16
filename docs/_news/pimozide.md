@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Pimozide. 10 voorspelde indicaties."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over Pimozide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Pimozide?">
-<strong>Pimozide</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Pimozide</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Pimozide met het la
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (6)
+
+### [Aanhoudende postherpetische neuralgie: Wees alert op complicaties die slapeloosheid kunnen veroorzaken.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11Z1Z0RFlVVG1YM0MzdDFvRU5yOG5rUUp3VUVxY3hjLVlyeVlZak10SzBndmRMb0RsWHpDbHl5bnRXOVBqNDdXOW1ZRmZVOXBfbGhXMngwOTZQQ25POGJLZ3IzX0Qycy1Zelg3N1Q1Vk9JckpQMTFvWExydTl5QnBsNnlNaXU1U1d4Y1ZNX2FrRXpidS04c1NuTVhDUzh6Ng?oc=5)
+
+2026-12-16 <span class="news-indication-tag">slapeloosheid</span> <span class="news-indication-tag">neuralgie</span>
+
+<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11Z1Z0RFlVVG1YM0MzdDFvRU5yOG5rUUp3VUVxY3hjLVlyeVlZak10SzBndmRMb0RsWHpDbHl5bnRXOVBqNDdXOW1ZRmZVOXBfbGhXMngwOTZQQ25POGJLZ3IzX0Qycy1Zelg3N1Q1Vk9JckpQMTFvWExydTl5QnBsNnlNaXU1U1d4Y1ZNX2FrRXpidS04c1NuTVhDUzh6Ng?oc=5)
+
+---
 
 ### [Na meer dan 3000 hersenscans: Onderzoekers doen een opzienbarende ontdekking over de oorzaak van ADHD en autisme](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTVyTTQtb055M2pZNG9FbElmd3hkVXFkUXhBU2RaeW9GMkdpV0hTZUhrNFY3UlU1SkNpMC1XbFY2ZDgwZWZrc1NoQnNSZ24zak1Za0pEczh6ZGZQTzZSN0VBcjRmNlc2Uy1BdkNNb0xoa3JuNkVWWEpPM0Z4TGlRcFlLS0xyZUpNMkxmcnQxaUJqQ1NBZXBKY2s5bV8ydml4SU9KZllpMXNtbUJVYjJMSWhpSnA2Ym1hRWVnUlJnVjZGUEcxWFBidzBqSWNvOFk?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over multipel myeloom (plasma cell myeloma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over multipel myeloom (plasma cell myeloma). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over multipel myeloom (plasma cell myeloma). 4 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over multipel myeloom (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over multipel myeloom (plasma cell myeloma)?">
-<strong>multipel myeloom (plasma cell myeloma)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>multipel myeloom (plasma cell myeloma)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “multipel myeloom” en
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (4)
+
+### [HEALTH ROUNDS - Pfizer-medicijn helpt ziekteprogressie te stoppen bij patiënten met recidiverend multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDJiZUR5Z2hRYVpnUjlBVHpPVUxkS2s3TXFVTWJuNkNzVG5GVFk0UTdFemRlSU5DcjdiV2tOSkI0M2ttU25wOG1TTDJWc0MtVGlLeWV5eVJQWTMteFZnM3pGeDhmdDU2M0w5OUwxNXY0QkF0Wk1vVW5RVnJOZGZOczdCbFRKRGdBV1QzVVV1bTlkeTFaQWFTMjFtbzVqQm1CQW5CSDBzaEFocmNIeWVHNzJpSVlrTTFjQzc2SFF3NUNrUlVqd2F0cDNRYnFsTlppMmRJQVVnQXRvUnZvRmpDdUJhVmFsdnZxMG5yTnhn?oc=5)
+
+2026-12-16
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDJiZUR5Z2hRYVpnUjlBVHpPVUxkS2s3TXFVTWJuNkNzVG5GVFk0UTdFemRlSU5DcjdiV2tOSkI0M2ttU25wOG1TTDJWc0MtVGlLeWV5eVJQWTMteFZnM3pGeDhmdDU2M0w5OUwxNXY0QkF0Wk1vVW5RVnJOZGZOczdCbFRKRGdBV1QzVVV1bTlkeTFaQWFTMjFtbzVqQm1CQW5CSDBzaEFocmNIeWVHNzJpSVlrTTFjQzc2SFF3NUNrUlVqd2F0cDNRYnFsTlppMmRJQVVnQXRvUnZvRmpDdUJhVmFsdnZxMG5yTnhn?oc=5)
+
+---
+
+### [Pfizers Elrexfio bereikt primair eindpunt in fase 3-studie MagnetisMM-32 naar multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYm5jOHhpTk9MWkY3RTY5UU5EdjNPejh2VWpSWDdKalhxcGI2Q0ZQSXBfTFMySHE1X3BoOVZIa2ZaRkY2UXRnZkxwNkJlMExHOTYzb0lTbGdfLWVNdXAwNnlfcDFRRjh3SVB5b3ByQXFjMXVIQUx3bWh0U0h4NkZzd1V6QTkyUHNLX2E5LW9xOWlySG4zTmtNREpRRzdYQnJ5dC1PcUJtNUJ6N2xRZ1pIMXJld2VBNkt4cW1rT0VEaGt3eXZBcUo2a0RjS3NRcWVBa2RtT1Bpak1UcjNhaUV3dm5FeU0zWVBw?oc=5)
+
+2026-12-15
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYm5jOHhpTk9MWkY3RTY5UU5EdjNPejh2VWpSWDdKalhxcGI2Q0ZQSXBfTFMySHE1X3BoOVZIa2ZaRkY2UXRnZkxwNkJlMExHOTYzb0lTbGdfLWVNdXAwNnlfcDFRRjh3SVB5b3ByQXFjMXVIQUx3bWh0U0h4NkZzd1V6QTkyUHNLX2E5LW9xOWlySG4zTmtNREpRRzdYQnJ5dC1PcUJtNUJ6N2xRZ1pIMXJld2VBNkt4cW1rT0VEaGt3eXZBcUo2a0RjS3NRcWVBa2RtT1Bpak1UcjNhaUV3dm5FeU0zWVBw?oc=5)
+
+---
+
+### [Behandeling met Johnson & Johnson bij multipel myeloom biedt na zes jaar voordeel in progressievrije overleving](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTBzRzBVanBGR3NiVmVzUVp3VFBpeG9VMllFcjk2NkFxblF6dXRuU0t2cnhIN20wUzlYNVdhVnV3NHI4ZFZuV181X2UtMGFjNmF5N0xpM1ByMFFwSTItWUNZYklrc29NSFJSZzVNUmtMV1IyMjNjcGxDQk5nWEpsc19iVnlZU1RhTzhVaDhvTVU1M0NzX0Rr?oc=5)
+
+2026-12-12
+
+Bron: [Securities.io](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTBzRzBVanBGR3NiVmVzUVp3VFBpeG9VMllFcjk2NkFxblF6dXRuU0t2cnhIN20wUzlYNVdhVnV3NHI4ZFZuV181X2UtMGFjNmF5N0xpM1ByMFFwSTItWUNZYklrc29NSFJSZzVNUmtMV1IyMjNjcGxDQk5nWEpsc19iVnlZU1RhTzhVaDhvTVU1M0NzX0Rr?oc=5)
+
+---
 
 ### [FDA keurt teclistamab goed voor recidiverend of refractair multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1NDb2Y4cGNpREZwVDZhZzV1UGlPaC1QTXd4TXhVNW04SzR1OTN0UTFfOXF1Z2JvZU14S2dXSURrWnZDSFh4NVl5dFZwblBHTEl5cE85Z1NoRmc0WDRUdnNyR1FuZWdqWHJpZ28wMWVxUjhqZjUtR01yeEp1aDVIcEx2MFhLWHlUbkZfcUJ0Q3JhN3FzUmR1U1gtRzdsbzM3SG5IMlFELTJwZzZVSnFCdFFPWUFSWW9XUDZ1Y2ZGbHRreXYxZHIzMnlnREg2a0E?oc=5)
 

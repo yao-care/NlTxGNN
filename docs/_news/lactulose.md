@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lactulose. 8 voorspelde indicaties."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lactulose?">
-<strong>Lactulose</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Lactulose</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lactulose met het l
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (4)
+
+### [Kan bruisend mineraalwater nierstenen veroorzaken? Een arts geeft antwoord.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">nierstenen</span>
+
+<span class="news-basis">Verband: “nierstenen” → voorspelde indicatie “nephrolithiasis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5)
+
+---
+
+### [De boosdoener in uw voeding zou nierstenen kunnen veroorzaken.](https://news.google.com/rss/articles/CBMif0FVX3lxTE84LWhvR216aGVxbEptM0lUemM2LXp6bnE4SEo2cTFwMGwxcVRDVW01QXU2Z2hxM3BIYjkzaUxlRVJkcWhPRnhyMERXRmt1MjdQYzhjZlBhTU1RbWpkY3d0TmJTcnlaSmtYZFJFVHBDcXB1STZ6V0dFUUc5Z0xpckk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">nierstenen</span>
+
+<span class="news-basis">Verband: “nierstenen” → voorspelde indicatie “nephrolithiasis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE84LWhvR216aGVxbEptM0lUemM2LXp6bnE4SEo2cTFwMGwxcVRDVW01QXU2Z2hxM3BIYjkzaUxlRVJkcWhPRnhyMERXRmt1MjdQYzhjZlBhTU1RbWpkY3d0TmJTcnlaSmtYZFJFVHBDcXB1STZ6V0dFUUc5Z0xpckk?oc=5)
+
+---
 
 ### [De angst voor nierstenen leidt ertoe dat mensen zichzelf behandelen door calcium over te slaan: Pas op, want het kan leiden tot verzwakte botten en nog steeds geen bescherming voor je nieren.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over nierstenen (nephrolithiasis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over nierstenen (nephrolithiasis). 2 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over nierstenen (nephrolithiasis). 4 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over nierstenen (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over nierstenen (nephrolithiasis)?">
-<strong>nierstenen (nephrolithiasis)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>nierstenen (nephrolithiasis)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “nierstenen” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (4)
+
+### [Kan bruisend mineraalwater nierstenen veroorzaken? Een arts geeft antwoord.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5)
+
+2026-12-16
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5)
+
+---
+
+### [De boosdoener in uw voeding zou nierstenen kunnen veroorzaken.](https://news.google.com/rss/articles/CBMif0FVX3lxTE84LWhvR216aGVxbEptM0lUemM2LXp6bnE4SEo2cTFwMGwxcVRDVW01QXU2Z2hxM3BIYjkzaUxlRVJkcWhPRnhyMERXRmt1MjdQYzhjZlBhTU1RbWpkY3d0TmJTcnlaSmtYZFJFVHBDcXB1STZ6V0dFUUc5Z0xpckk?oc=5)
+
+2026-12-13
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE84LWhvR216aGVxbEptM0lUemM2LXp6bnE4SEo2cTFwMGwxcVRDVW01QXU2Z2hxM3BIYjkzaUxlRVJkcWhPRnhyMERXRmt1MjdQYzhjZlBhTU1RbWpkY3d0TmJTcnlaSmtYZFJFVHBDcXB1STZ6V0dFUUc5Z0xpckk?oc=5)
+
+---
 
 ### [De angst voor nierstenen leidt ertoe dat mensen zichzelf behandelen door calcium over te slaan: Pas op, want het kan leiden tot verzwakte botten en nog steeds geen bescherming voor je nieren.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3MFNuMS1sMGdUUldZZFlBRjBGb1JGNlBzX0NhMTZyeU9URGIxeHdlUmxYY3lGTHZlcXlGLVBsc2dBNXpQRWp6YlVxM0huWmhyYUMzeThidnVoY1FBLVFsMzZ3NzNsS0FCUnphS25Pd0tuS3FFTlNNNmplQ0VkUXV2LWZkcFFOT3dlVkczMS1IUzBfWnJn?oc=5)
 

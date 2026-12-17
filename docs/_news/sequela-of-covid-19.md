@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over long covid (sequela of covid-19)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over long covid (sequela of covid-19). 12 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over long covid (sequela of covid-19). 16 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over long covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (12)
+## Gerelateerd nieuws (16)
+
+### [Platform voor patiënten met long covid stopt: 'Ik ben bang dat dit een tweede toe­sla­gen­af­fai­re wordt' - Evangelische Omroep](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZl9tOTRLY3JzWjFIZUo0THhKaVpBS0ZVQzlLTlFETUJZTkNGMU90N2xCTnhPWjVHbGNlbHdPckFYVFFaWHF3MlJ0NWJ1UU9QY0p5dWJla0VFa1N5aUVBa0Q5T3B5VWdSM3VnQWFDamV3MlpSTXFLeW1pRnlhVWdWTjg2QzE5QlNPa1M5RzRfam9TdEYxa1NnSHJMMEhtQ3BhcjhDcnNnUnYwRGJLVlV3Tkx6QUVVYWswNW5jMWx6LXFpTDNVSEM4YkRjLTFzaTg?oc=5)
+
+2026-12-16
+
+Bron: [Evangelische Omroep](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZl9tOTRLY3JzWjFIZUo0THhKaVpBS0ZVQzlLTlFETUJZTkNGMU90N2xCTnhPWjVHbGNlbHdPckFYVFFaWHF3MlJ0NWJ1UU9QY0p5dWJla0VFa1N5aUVBa0Q5T3B5VWdSM3VnQWFDamV3MlpSTXFLeW1pRnlhVWdWTjg2QzE5QlNPa1M5RzRfam9TdEYxa1NnSHJMMEhtQ3BhcjhDcnNnUnYwRGJLVlV3Tkx6QUVVYWswNW5jMWx6LXFpTDNVSEM4YkRjLTFzaTg?oc=5)
+
+---
+
+### [Kamerleden luisteren naar zorgen over PAIS - PostCovid NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZnc01UUEM1Ui1mcV94ZWlwdldfNGIyTnkzeGhFVVZsRHA3UEdWc3ZxcmlXamozemxHNTFHZEl5YjAwd2ZmcmtDaFluSW9lUXN1d1hPczBQbGFrSDBzU1A1R3RQYkFJSHhaSE5heFFCMzBPZndLbk5GcS05c2dwdXBB?oc=5)
+
+2026-12-16
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZnc01UUEM1Ui1mcV94ZWlwdldfNGIyTnkzeGhFVVZsRHA3UEdWc3ZxcmlXamozemxHNTFHZEl5YjAwd2ZmcmtDaFluSW9lUXN1d1hPczBQbGFrSDBzU1A1R3RQYkFJSHhaSE5heFFCMzBPZndLbk5GcS05c2dwdXBB?oc=5)
+
+---
+
+### [Familie maakt van jaarlijkse kerstloop een sponsorloop, voor Stichting Long COVID - De Drontenaar](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSW1sMC1VSTdjaVRIWnBBUEZnS3RUTlZFQWV6dGUzQWZ2eVZsQWdMSWdMdDBBQm1Xbm43VTJTSHpGemx1TEJZMGo0UGVNbDNtM0ZjcTJNVHhzOGd0Z1ZJTzRHLUxiMi1OeW16ZU5YRlkwVjlOV2pJQkNEdUVneUstUUxTS1Rma0lwazdEeXNOMkRHYjA4OVlTN29oQml3Vk5uVkJSMjRsN2dzRGdodzlDajlqZUJfTzVlOVJPaEkzalhhSnNrbWNR?oc=5)
+
+2026-12-15
+
+Bron: [De Drontenaar](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSW1sMC1VSTdjaVRIWnBBUEZnS3RUTlZFQWV6dGUzQWZ2eVZsQWdMSWdMdDBBQm1Xbm43VTJTSHpGemx1TEJZMGo0UGVNbDNtM0ZjcTJNVHhzOGd0Z1ZJTzRHLUxiMi1OeW16ZU5YRlkwVjlOV2pJQkNEdUVneUstUUxTS1Rma0lwazdEeXNOMkRHYjA4OVlTN29oQml3Vk5uVkJSMjRsN2dzRGdodzlDajlqZUJfTzVlOVJPaEkzalhhSnNrbWNR?oc=5)
+
+---
+
+### [De kosten van long covid zijn enorm. Neem de langetermijngevolgen eindelijk eens serieus - Nederlands Dagblad](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWw5ODBPUXhSeFM3aVhkN1RGZmIwODBIQ0h3RXNiTTIwUzJqYVRZYldWcWRjSURsWUhMbmRLMmhMem9aNnZPeGM5ZFpEWG41RGo2U3lOaFY1RnFxcHNKODBHSWNpaThYUFd3a3ZzcURHem5mWGFIZVBwdmNJLTJhVFJDSmVxY0NGcjRuWmFfZlFTcEswTEtCT0Flb2pDQnRwSkFVV05SMll2cU5Lb1NvTFdSZmxLRGk3NnctQUw5WGVqcHhYbXc?oc=5)
+
+2026-12-14
+
+Bron: [Nederlands Dagblad](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWw5ODBPUXhSeFM3aVhkN1RGZmIwODBIQ0h3RXNiTTIwUzJqYVRZYldWcWRjSURsWUhMbmRLMmhMem9aNnZPeGM5ZFpEWG41RGo2U3lOaFY1RnFxcHNKODBHSWNpaThYUFd3a3ZzcURHem5mWGFIZVBwdmNJLTJhVFJDSmVxY0NGcjRuWmFfZlFTcEswTEtCT0Flb2pDQnRwSkFVV05SMll2cU5Lb1NvTFdSZmxLRGk3NnctQUw5WGVqcHhYbXc?oc=5)
+
+---
 
 ### [Sandra heeft long covid en ligt hele dag in bed: 'Van dit gesprek moet ik bijkomen'](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHVCMzlkcXBLbDl3LVRPanpHaGJzTEVtUEFmeXlmdlNGd3VINTZiRXczTnJleGlSLVFVZ09kUmdiaGl0U2F3c3J1WHl2Q1hLZHRrU1drWTJnOUdWa0RkVy1NOHl2aE5ab0xaYkt0YmpZcHNPa2tpMHVuVm1iYVFOaTZVTzE1LU1XT0V5OVMxV0JENGlVR2M3NGU0LTFPRmhnMnBlRHRIVEMyUWJFYm40ZVhleV8yOG03ZERF?oc=5)
 

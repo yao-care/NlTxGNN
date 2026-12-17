@@ -1,13 +1,13 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-16T21:21:22.582981+00:00",
+  "fetched_at": "2026-12-17T06:30:15.108672+00:00",
   "count": 7,
   "news": [
     {
       "id": "61caadae38e1",
       "title": "RIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
       "published": "2026-12-16T17:57:14+00:00",
-      "summary": "RIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekGriepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlLandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands DagbladGriepgolf komt deze winter vroeg: relatief veel mensen met klachten&nbsp;&nbsp;NUGriepgolf in Neder",
+      "summary": "RIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekGriepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlGriepgolf komt deze winter vroeg: relatief veel mensen met klachten&nbsp;&nbsp;NULandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands DagbladDe griep grijpt om",
       "sources": [
         {
           "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
@@ -18,8 +18,8 @@
     {
       "id": "69a11913f41b",
       "title": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen - HBVL",
-      "published": "2026-12-15T19:28:23+00:00",
-      "summary": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLHoe herken je RSV bij je kind en wanneer moet je naar de dokter? Kinderpneumologe legt uit en roept op thuis te blijven als je ziek bent&nbsp;&nbsp;HLNHet blijft belangrijk om RS-virusinfecties te monitoren&nbsp;&nbsp;ZorgKrant.nlRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;NieuwsbladRSV veroorzaakt grote drukte bij ziekenhuizen: \"Piek valt samen met griep en ",
+      "published": "2026-12-15T18:28:00+00:00",
+      "summary": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLDrie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLNHet blijft belangrijk om RS-virusinfecties te monitoren&nbsp;&nbsp;ZorgKrant.nlRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;NieuwsbladRSV veroorzaakt grote drukte bij ziekenhuizen: \"Piek valt samen met griep en covid\"&nbsp;&nbsp;GVA",
       "sources": [
         {
           "name": "HBVL",
@@ -40,18 +40,6 @@
       ]
     },
     {
-      "id": "23ac62034273",
-      "title": "Waarom neemt je spierkracht af als je ouder wordt? - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "published": "2026-12-16T09:23:33+00:00",
-      "summary": "Waarom neemt je spierkracht af als je ouder wordt?&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVI1VlRtLUJENzNadVFZbHZyMFJCTGNTWGV3dGdXOUJMN2F0SGcyX3EzanppbmVkQi1MVW1faU9qSHotNXpsMVU5TW1qejlreGl5clZBWDgta0ZNc0JhU0VYMThNNlhiREhydGV0ZHR5Ylh2cUllaEh4bjRMVm1fV2JUaFhneUc2enhJYU1GckI0X2JrZjZXQ3JmNA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "dea6bf28bc7f",
       "title": "RIVM stopt met rioolwater monitoren op corona, kwetsbare groepen zijn bezorgd - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
       "published": "2026-12-15T18:34:30+00:00",
@@ -64,14 +52,14 @@
       ]
     },
     {
-      "id": "fa94295e1259",
-      "title": "Nieuwe coronagolf: waar moeten we met de feestdagen op letten? En andere vragen beantwoord - EenVandaag",
-      "published": "2026-12-13T15:30:30+00:00",
-      "summary": "Nieuwe coronagolf: waar moeten we met de feestdagen op letten? En andere vragen beantwoord&nbsp;&nbsp;EenVandaagLaat u preventief vaccineren om het verhoogde risico op luchtwegaandoeningen aan het einde van het jaar te vermijden.&nbsp;&nbsp;Vietnam.vnNieuwe coronavariant PJ.2.1 nu ook in Nederland: dit weten RIVM en WHO over het gevaar&nbsp;&nbsp;Welingelichte KringenGriep en Covid verspreiden zich tijdens feestdagen: zo bescherm je je gezin&nbsp;&nbsp;Newsmonkey -",
+      "id": "4986ec3af1bf",
+      "title": "Nieuwe coronavariant PJ.2.1 nu ook in Nederland: dit weten RIVM en WHO over het gevaar - Welingelichte Kringen",
+      "published": "2026-12-14T10:57:00+00:00",
+      "summary": "Nieuwe coronavariant PJ.2.1 nu ook in Nederland: dit weten RIVM en WHO over het gevaar&nbsp;&nbsp;Welingelichte KringenNieuwe coronagolf: waar moeten we met de feestdagen op letten? En andere vragen beantwoord&nbsp;&nbsp;EenVandaagLaat u preventief vaccineren om het verhoogde risico op luchtwegaandoeningen aan het einde van het jaar te vermijden.&nbsp;&nbsp;Vietnam.vnGriep en Covid verspreiden zich tijdens feestdagen: zo bescherm je je gezin&nbsp;&nbsp;Newsmonkey -",
       "sources": [
         {
-          "name": "EenVandaag",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQk1KZVpZQmxHSFh3Q2FTTVc5ZVlKczRNY0NNSjNLcjVSZkI2WVNMTmlOel94NlNSMzg3RmR0T25HbGlmSGJTUTRoaTgxRWVXeGdmUG9BMTJJU3lCTkpVN1NBTlVxb3J5V2xKQ2wxVXBHcm1pQjU5cTU5LWlsV2x0V0VXdnpWdXMxUllTNEtOMTEwcEp1NjFTREZvXy14UEg0eDlIZVBRR09LSlZJR294NXgzNUVVQzN4UHVYaUM1ZWZnVlkySzJ4UHFOQWdNdFU?oc=5"
+          "name": "Welingelichte Kringen",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMTVKQU40d3l1X0g4ZEV3SjdSODA3T2lFWmtqSDZiajY2NDRMck9QLVVfYWdqTENjSnhZd1M2aHVUbXJhbFYyREs2dnNtYmFqNmZTSUwtNmMzU3RDT3l2X2xLbnN1cVc1d1R5aWl3MVpRZFRVNDBBWFM0SDIxUXlsNUpBTk5XOGk4?oc=5"
         }
       ]
     },
@@ -84,6 +72,18 @@
         {
           "name": "L1",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "38b56359cb55",
+      "title": "Viroloog Steven Van Gucht nu griep, RSV én corona tegelijk in opmars zijn: “Toch wel uitzonderlijk” - HLN",
+      "published": "2026-12-10T11:00:00+00:00",
+      "summary": "Viroloog Steven Van Gucht nu griep, RSV én corona tegelijk in opmars zijn: “Toch wel uitzonderlijk”&nbsp;&nbsp;HLNGriepepidemie is officieel begonnen, RSV en covid blijven in opmars&nbsp;&nbsp;VRTRSV rukt op: zo herken je de ziekte. “Typisch is die snelle, piepende ademhaling met gekraak op de longen”&nbsp;&nbsp;HLNGriep, covid en RSV doen samen de ronde, en dat is ongewoon: ‘Het ritme van luchtweginfecties is minder voorspelbaar geworden’&nbsp;&nbsp;De MorgenGriepvirus circuleert uitzonderlijk ",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTloT01kVjdSX2lfdUhVZTdXcGdSUGJuTXNqY1RDSzQtVVRWaFR1WkVkY3oybmxocFRuNWdHRm1SV0pFekhvMzcxSlZVdWxBN1lxWTNFdGlfN083cDdMWHdScEcwSndfSVBIRVZMQmlDVVdfdjlldVFwSmRTaGVqaVJ2a2wxalUtUGVDSzlacUg2NGRKOTFKaVBzZXFyUlNoVW1IT3lhamwyZFlQMV8wRUdQd2ZfOWctTFo5X3RRRUh4QmdoTHF0a214Y0FNRUI0?oc=5"
         }
       ]
     }

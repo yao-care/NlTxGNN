@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epirubicin. 7 voorspelde indicaties."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over Epirubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Epirubicin?">
-<strong>Epirubicin</strong> heeft momenteel <strong>33 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Epirubicin</strong> heeft momenteel <strong>37 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epirubicin met het 
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (33)
+## Gerelateerd nieuws (37)
+
+### [Aanhoudende gewrichtspijn: let op waarschuwingssignalen van acute leukemie.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkZMamRNU2pJOGRDNzNQbFlOQ3Y2bE5tNXo4QkJDc1RleG9wNUN6ZG9aUUFkcDdFUU1aNXVaVGlmZUVUU1VZcmFfcW5YenlLNXNQTXdxMUNvQjlpd2pXR3RkSTY4ejNyWW45WnZPVHY2WXh6ckdSbUNtclgzOXdCNVFUZDRORXJYVm5MTDhSUklFT1lCUGYtNUJR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkZMamRNU2pJOGRDNzNQbFlOQ3Y2bE5tNXo4QkJDc1RleG9wNUN6ZG9aUUFkcDdFUU1aNXVaVGlmZUVUU1VZcmFfcW5YenlLNXNQTXdxMUNvQjlpd2pXR3RkSTY4ejNyWW45WnZPVHY2WXh6ckdSbUNtclgzOXdCNVFUZDRORXJYVm5MTDhSUklFT1lCUGYtNUJR?oc=5)
+
+---
+
+### [Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’ - Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ25kdU1MekZyLWwzRTkya0hVY2Y1bEFWSHNlZDY0OFR0MVNyQXpQa21WakU4dzlMYTdnREhyemdRc3RQekNTSGE3SjdfSGdLOTVoX29uNFZuNGd1RkNSd0MxNWNLdlVtTWN2Mm1MTTVrSzM5cHhmVEpfQXB4dXRvYnFfQzROakxZWmNDSWVjR010dlpPcXlTa2s4a0Jfemc2RDV2VUtnTndfSVNld0U2X0oxTUpDUW5Kb2ZnY2hGSXI5MDVZUmxPaWNCRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ25kdU1MekZyLWwzRTkya0hVY2Y1bEFWSHNlZDY0OFR0MVNyQXpQa21WakU4dzlMYTdnREhyemdRc3RQekNTSGE3SjdfSGdLOTVoX29uNFZuNGd1RkNSd0MxNWNLdlVtTWN2Mm1MTTVrSzM5cHhmVEpfQXB4dXRvYnFfQzROakxZWmNDSWVjR010dlpPcXlTa2s4a0Jfemc2RDV2VUtnTndfSVNld0U2X0oxTUpDUW5Kb2ZnY2hGSXI5MDVZUmxPaWNCRQ?oc=5)
+
+---
+
+### [Wees alert op acute leukemie op basis van botpijnsymptomen bij kinderen.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
+
+---
 
 ### [Als kinderen langdurig last hebben van bot- en gewrichtspijn, moeten ouders alert zijn op tekenen van acute leukemie.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmpTVXAxOTc1MFZxdUp1c3dtTHdDNDdXYWdJczRmMTJmTi1HUk1EaEZmaHpQYmRxVG5DdzkxajFaQUJDR0JjV2pwVlNXZGNMQWNrV3Q3ckRSandJOGVLSjVqRTZjaVd3ejdLc0Z1TXRPWDE1ZHp3SmdSSTl2elNHaHlzN1ZvZDN4NlBhYTc2SXlEcENFVExVWURHQUR6WmRieTZPU3dzSQ?oc=5)
 
@@ -48,6 +78,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epirubicin met het 
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmpTVXAxOTc1MFZxdUp1c3dtTHdDNDdXYWdJczRmMTJmTi1HUk1EaEZmaHpQYmRxVG5DdzkxajFaQUJDR0JjV2pwVlNXZGNMQWNrV3Q3ckRSandJOGVLSjVqRTZjaVd3ejdLc0Z1TXRPWDE1ZHp3SmdSSTl2elNHaHlzN1ZvZDN4NlBhYTc2SXlEcENFVExVWURHQUR6WmRieTZPU3dzSQ?oc=5)
+
+---
+
+### [Langdurige bot- en gewrichtspijn bij kinderen: let op tekenen van leukemie.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW5oR2Q2WXpsODZmMlJuQjRvV0J6dWNpajZGeWlfR3A3cjhDcEdJS3I2XzctTVhGbFM1OVdmbmNOOVhrODFpcnUwRUxvMFdFM2NZQkJMVE16ekpBSFFWTnliRVk3VWF5YmJGOGxhSkhzcHdSUnFwOTFUX09zUmx4eF9taXRVSUNWUTAw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW5oR2Q2WXpsODZmMlJuQjRvV0J6dWNpajZGeWlfR3A3cjhDcEdJS3I2XzctTVhGbFM1OVdmbmNOOVhrODFpcnUwRUxvMFdFM2NZQkJMVE16ekpBSFFWTnliRVk3VWF5YmJGOGxhSkhzcHdSUnFwOTFUX09zUmx4eF9taXRVSUNWUTAw?oc=5)
 
 ---
 

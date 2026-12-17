@@ -486,12 +486,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/alopecia/",
@@ -727,7 +727,7 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "title": "Nieuws over angst (anxiety disorder)",
       "count": 50
     }
   ],
@@ -910,7 +910,7 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "title": "Nieuws over angst (anxiety disorder)",
       "count": 50
     }
   ],
@@ -952,12 +952,12 @@
     {
       "url": "/news/mannitol/",
       "title": "Nieuws over Mannitol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/heart-failure/",
       "title": "Nieuws over hartfalen (heart failure)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/memantine/": [
@@ -1074,7 +1074,7 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "title": "Nieuws over angst (anxiety disorder)",
       "count": 50
     },
     {
@@ -1173,7 +1173,7 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "title": "Nieuws over angst (anxiety disorder)",
       "count": 50
     }
   ],
@@ -1289,7 +1289,7 @@
     {
       "url": "/news/spironolactone/",
       "title": "Nieuws over Spironolactone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -1299,7 +1299,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "Nieuws over hartfalen (heart failure)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/sulfasalazine/": [
@@ -1384,6 +1384,18 @@
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
       "count": 4
+    }
+  ],
+  "/drugs/travoprost/": [
+    {
+      "url": "/news/travoprost/",
+      "title": "Nieuws over Travoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "Nieuws over SCAD (idiopathic spontaneous coronary artery dissection)",
+      "count": 1
     }
   ],
   "/drugs/tretinoin/": [

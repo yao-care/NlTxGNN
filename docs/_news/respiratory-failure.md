@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over ademhalingsfalen (respiratory failure)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 2 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 3 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over ademhalingsfalen (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over ademhalingsfalen (respiratory failure)?">
-<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “ademhalingsfalen” en
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Een 63-jarige vrouw verkeert in kritieke toestand door ademhalingsfalen nadat ze in contact is gekomen met haar kleinkind dat influenza A had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjE1NFA5bzNSdTdJN084U2RwYkYxRXFsZTVEaWFSODlIMnNGdURTR0V6dlhSSUtaZnh1VnRSZVhrOUszLXpOenpMcklyemNjTjZnS1pBNFZGT21Sc0lMa21obFl1WkZicDQ0REh3RnNYbHJjN0RIOGZMd2Rld1pmVEl5RVZqNUFXV2twNEdRRWwwR1FSX09UaEVFS01Mbjg?oc=5)
+
+2026-12-13
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjE1NFA5bzNSdTdJN084U2RwYkYxRXFsZTVEaWFSODlIMnNGdURTR0V6dlhSSUtaZnh1VnRSZVhrOUszLXpOenpMcklyemNjTjZnS1pBNFZGT21Sc0lMa21obFl1WkZicDQ0REh3RnNYbHJjN0RIOGZMd2Rld1pmVEl5RVZqNUFXV2twNEdRRWwwR1FSX09UaEVFS01Mbjg?oc=5)
+
+---
 
 ### [Acuut ademhalingsfalen na 2 dagen infectie met influenza A.](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fMC1zMWlnUDJoa05NbUQzMi1hS3l1NUxRTjNBSFNkS1Nxc2prN1F3NTdKb0tKd1VNYUtBR2dydmZZWU9KY0htNWxneGJHQk5VekRybTFPeVZWQkVIVTlzaWtTMkVVU1pDZ00xa2VB?oc=5)
 

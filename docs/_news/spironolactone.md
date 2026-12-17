@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Spironolactone. 2 voorspelde indicaties."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over Spironolactone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Spironolactone?">
-<strong>Spironolactone</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Spironolactone</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
 
 ### [Patiënten met hoge bloeddruk en diabetes in Can Tho zullen worden behandeld in lokale gezondheidscentra.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
 
@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <span class="news-basis">Verband: “hoge bloeddruk” → oorspronkelijke indicatie</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
+
+---
+
+### [Na slechts twee dagen koorts en hoest ontwikkelde de vrouw ernstig hartfalen, met een slechte prognose.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkdpTGhTeVB6dXk3bFhJUW9ybHBkYmN0UG04TVZ0NUZJQzlET25DTDlmanJBb3p3Z3E0WlN6X2hwNUlhXy1rM2lsMUJMaHNzV3R5clpnbHhQYWNTY1ZWakZPbk1MQjhhZzZ3SnhsQkVpcGk4bUVrNzlEc1Zkd2E0cFlBckszV0JZNlhzbkE5WktjdEFMQ1FR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hartfalen</span>
+
+<span class="news-basis">Verband: “hartfalen” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkdpTGhTeVB6dXk3bFhJUW9ybHBkYmN0UG04TVZ0NUZJQzlET25DTDlmanJBb3p3Z3E0WlN6X2hwNUlhXy1rM2lsMUJMaHNzV3R5clpnbHhQYWNTY1ZWakZPbk1MQjhhZzZ3SnhsQkVpcGk4bUVrNzlEc1Zkd2E0cFlBckszV0JZNlhzbkE5WktjdEFMQ1FR?oc=5)
 
 ---
 

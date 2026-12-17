@@ -1,22 +1,142 @@
 {
-  "generated": "2026-12-17T13:43:09.553534+00:00",
-  "count": 325,
+  "generated": "2026-12-17T22:27:41.564255+00:00",
+  "count": 335,
   "news": [
     {
-      "id": "fba0f29e5b44",
-      "title": "Jongeren met een angststoornis hebben een ouder brein - Mare Online",
-      "published": "2026-12-17T11:07:45+00:00",
+      "id": "823d76a791f4",
+      "title": "Vrouw Frans Duijts emotioneel over angst na hartinfarct",
+      "published": "2026-12-17T22:14:17+00:00",
       "sources": [
         {
-          "name": "Mare Online",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1ZOcnNJaS1jM2p3UFpOdnJpYmVnUUtzLVlrWXpwSjY2eXc0SDhyUFk4M3ptNTIyWlRsLVhsUjFQSjdOQU9pZnplbGZvMmtNS2VfLXFNRHZYaGhITlhXSGVNYWFobmtZZ3UxYzczRVZtampoSXpja2ZsZVA2SVZ6ek5Sd1BrU25UTHBNZS1NSUlKMmQz?oc=5"
+          "name": "Shownieuws",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1VlaERRbWs5WDQwa1VNZHBELU5KX09VdHpLeTJsUmtjMmNzUkRzNnFWeWstVnRvVW5yU0dENWpfMHh2aXliVlBHM0U0WEJqdGkyZS1VWE9TR1Vxa2ZuUEJGall6V3lMZHEtSWZBY2JacTl5elowVWJEcWdDQUFyWnJBT3BaRWFRYzFHbk01U3BFdTQxVDZXWm9ZVllUZURTUGNGbC0tZnRza1MtaXkxdDV3?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
           "name": "anxiety disorder",
-          "keyword": "angststoornis",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc3201c277f8",
+      "title": "Teaux Bae vertelt Dennis over transitie in De Bondgenoten: 'Mijn grootste angst en trots tegelijk'",
+      "published": "2026-12-17T19:43:19+00:00",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1J3LW5PNHlkbXU4U2d3dzdLSjJmWi1iS003b0hMTi00RGtDaVBPUV9iRTJ6NGRzczZkZmNqWmcyVVkzNnJvSzJpZUh1WXh1M1hoaU1mRGlaeFRGOFRBUHRGN3dhZ0o5cWZOU3otOUdYNHd3c25rQ1JjeFNOcDFZb2hwSDIxdUhBMFVraXdkckk5QUdfbnV4SGdoOXhzRzNGRUh3VkxCVmxpaXlQQmlzWVNZc1dRZ2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f7d356b3675",
+      "title": "SRO: 85 medewerkers melden angst- en zwijgcultuur - Noordhollands Dagblad",
+      "published": "2026-12-17T17:06:07+00:00",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUEI1MTRWVDZmMGdwdVF0NzJaMjNvQU00TGRvUjg4eGxJQVpxRFN1eHV5TDVQVEhTVHhtNzExWTA1ME5fanFSX2JEQmJNb29nUHY3UjZzcGliMkdNMDlkVlN6eWZ0dU5XVkFQYTBVMzlsc3dKSWFqWlpscTYzbVl0M1ZqSV9yY0Y3dVF6RzJqdGxLaHc3WXh1RzFkRFpRV0xnOHFTaElUVFlOczlPbFlwRVh4dVlEcGpJRGpFQXZKTzV2QnhnUmNIS3FvUjA5N1FzeEF4T0ZKM29aUlRxbXlSdE1qZ04ycE1oUG9sZzlRYlpvQTlxS1dmY2oyWG53c3pCLU1fZ0g5SV9KUnNfQmUzYWhSSTdqS00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e40250dd0bb0",
+      "title": "Minder antisemitisme gemeld, angst blijft: 'Dochter koopt dropjes onder politie-escorte' - Evangelische Omroep",
+      "published": "2026-12-17T17:02:44+00:00",
+      "sources": [
+        {
+          "name": "Evangelische Omroep",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdHpvSE1SYzB4R3AtYXBNaFFkZlRXUHBUNFRsZU9SZnpxT012NW45UXpYRThkSUpicHJaNmJQbjM1Y2pEOFRwendmVU9fOXNQSUM5UjJzOG9hNjZzRHlSbTkyRUhtNHFzeTIzaHBFNElCbUZaX2xiOEU1RW84TTdtNXd5eGNiMGJKaGNZRUZXaWZxQm83M2cwVUgwVlY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8671886264a5",
+      "title": "Geen angst voor vuurwerk, maar voor het verlies van zijn baasje: dit kinderlied wint Willem Wilminkprijs",
+      "published": "2026-12-17T14:21:44+00:00",
+      "sources": [
+        {
+          "name": "1Twente",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYk1hRnNRNENsMWppbFM0Xzg3S01lUzFoMlV4OEdCdmlXd0FsLXROMDdJVmswV3NRazcyTUFIUERDcFQzbXF1Vi1lQkoxeXZDblF4NzBTRmZmMnVXZm1UYjF0dUlxMUVtU2pUNWtzUDdvWlBVRG9COG9ZYXRKcWw2Q0gzVExCMW9sdkhJaHFzRGM0dWtYNnVvSkQ4Q2NRUWRTZTh5N2haM3NQUkJldy15QUlmaFJKU1l3aUkyZ1FiSGs2NEpHaUtqODJRTE53czlDVVJkYVA4Wk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
           "related_drugs": [
             {
               "slug": "flunitrazepam",
@@ -57,6 +177,31 @@
               "slug": "lormetazepam",
               "name": "Lormetazepam",
               "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3561819ca5c",
+      "title": "SCAD: niets doen is vaak beter dan behandelen - Care 4 Cure",
+      "published": "2026-12-17T10:03:37+00:00",
+      "sources": [
+        {
+          "name": "Care 4 Cure",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByS3FBLVduX25NQVdjbWNVeGtYbWtJNzhmRHQ5OE0zYTA0OVdQSXQyOVNLcWNuV3NyR0pLajd1V0thZDBmd3hTcXBsV1hyRnZlWWg4MUc4MDhKdFNfNTZYcEI0WW1pX1doNEd5Nk5jdTEzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -107,6 +252,344 @@
           "type": "indication",
           "name": "anxiety disorder",
           "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7fc541a05bb",
+      "title": "Opvang voor queer jongeren dreigt te verdwijnen: 'Je ziet veel angst en verdriet' - Den Haag FM",
+      "published": "2026-12-17T07:04:05+00:00",
+      "sources": [
+        {
+          "name": "Den Haag FM",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEpRM0tvSWFfbUd5LWo3c1Znemp6MldyOWJXaHkzeGVacjBKajVpSE1BZTYyVmEwamVBX0c0UldoTzRySFA4d0NtbjIyRGoxa1BnSTg2SDVsWUs3OEhrWGsyMTVPVWNqTUlSX29veUNBX1l6ZnlZTXJlNTZ3MDRuT2VDTTQyd1ZleGVzSUg3dXJjRmtLZ0hwNEFfTl9KR3ladEJsQnRITVJHTThfbllLV21RRVIzemc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a988280e6a30",
+      "title": "Moderne waarschuwing voor de geestelijke gezondheid - Deel 2: Angststoornissen veroorzaakt door zelfonvolkomenheden en zelfopgelegde emoties",
+      "published": "2026-12-17T05:17:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2c5M1lHNmlBTDNmLUdjSEpQRHhCQUZhTlRYSDhUUENiVXdDUlRkUTVvbWxnX3pJWFlKVHBWZVlYWHZYd1M0UElacXhHc180Y1BtUjJFRzdkeWc4eVlkSl8ySS1JLWpyREtSajFtTE5wd05BaHk5cEl3aGVoSlJPd21wRmVZQXJOOTZnMTJIUFk5WmdwRlNSNGxnc3gyZkpTal9lVW5jelRfY3FuSHBSTDgwTHBFUnN6MlZmNVNoM3FmZnFuV1dxMDduTkJLZXZUNHRKVnlJVnZ3cjdXRFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angststoornissen",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aef80ca6afa",
+      "title": "Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant",
+      "published": "2026-12-16T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6f40e397eeaa",
+      "title": "Onderzoek naar colchicine als artrosemedicijn - De Brug Nijmegen",
+      "published": "2026-12-16T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "De Brug Nijmegen",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFWZmtOdGFXd3l4ZkVPZDNSclNxSDQwczdxcEZ1T2p4NTRuVkp2ZEZ2NW10WElZN05RMnBsaHY2V19Mdk1ZbGZERmFKWTlDTjBBVkNZZ0xxUWlIS1EwWnp0N2RIaWNzelV5b0NRekdEYnlRQTMwQkRlbmpNdDVaNE5ucUk3WFpXNGI1bUlpRlZDVGNOc0xuc3J3ZFg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "colchicine",
+          "name": "Colchicine",
+          "slug": "colchicine",
+          "url": "/drugs/colchicine/"
+        }
+      ]
+    },
+    {
+      "id": "753b0341f6c3",
+      "title": "Een tumor van bijna 10 cm is in de buikholte van een 6 maanden oude jongen gescheurd.",
+      "published": "2026-12-16T11:37:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2826553e7c4",
+      "title": "Kan bruisend mineraalwater nierstenen veroorzaken? Een arts geeft antwoord.",
+      "published": "2026-12-16T10:29:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "nierstenen",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bef664787f7",
+      "title": "Een bijensteek veroorzaakte een anafylactische shock bij een 91-jarige man.",
+      "published": "2026-12-16T08:46:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcmM5WEF1cFNxNEI3Z245TFFYTXhFQkMwbXpZU2xQMTlpY0ZleU81d1VDUkZkUlA1VW5rMGFnQi1IalBuVUdRTmZoMmJZMW14MGZrRmlQd09BaFBOSGdsMk0xNkMyNXlZN1pOWUhzRzlJUGRzbGEzTnFlZ1JlZ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische shock",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9eaa01d4d302",
+      "title": "Een bejaarde man heeft een ernstige anafylactische shock opgelopen na een bijensteek.",
+      "published": "2026-12-15T13:31:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1d1VTM1ZkWllQanc3bGFUTll5QWNDMEVoM3VFSWRWZEM1Vmh2aUxCUkIyS3BIYjk0dXNRQk5reUgtQTJmQVkyU3lHUWRxOTdfazNlVEx1dWtkeXNqUzRrYUk1aU5ldllPdVZoX3R1cHBQYUJsZVFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische shock",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ecb0a275814",
+      "title": "Wat is een angststoornis? - NPO Kennis",
+      "published": "2026-12-14T11:24:31+00:00",
+      "sources": [
+        {
+          "name": "NPO Kennis",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVbzBtOUZ0c3JoYjlCeFI1Zk5wQnBUZVA3N0NNdE5saHFPZENGSGxNNHRQdWozRFhvWS1zSHNyaVNzRTNoLWNnSnMtbUwzZE1STnRsaFF6bzlmbkNhX2hsVmdTdjVnUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angststoornis",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf2f2f41ce64",
+      "title": "Na slechts twee dagen koorts en hoest ontwikkelde de vrouw ernstig hartfalen, met een slechte prognose.",
+      "published": "2026-12-13T10:26:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkdpTGhTeVB6dXk3bFhJUW9ybHBkYmN0UG04TVZ0NUZJQzlET25DTDlmanJBb3p3Z3E0WlN6X2hwNUlhXy1rM2lsMUJMaHNzV3R5clpnbHhQYWNTY1ZWakZPbk1MQjhhZzZ3SnhsQkVpcGk4bUVrNzlEc1Zkd2E0cFlBckszV0JZNlhzbkE5WktjdEFMQ1FR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "hartfalen",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "72d9f1409e8a",
+      "title": "Een 63-jarige vrouw verkeert in kritieke toestand door ademhalingsfalen nadat ze in contact is gekomen met haar kleinkind dat influenza A had.",
+      "published": "2026-12-13T01:22:48+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjE1NFA5bzNSdTdJN084U2RwYkYxRXFsZTVEaWFSODlIMnNGdURTR0V6dlhSSUtaZnh1VnRSZVhrOUszLXpOenpMcklyemNjTjZnS1pBNFZGT21Sc0lMa21obFl1WkZicDQ0REh3RnNYbHJjN0RIOGZMd2Rld1pmVEl5RVZqNUFXV2twNEdRRWwwR1FSX09UaEVFS01Mbjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fba0f29e5b44",
+      "title": "Jongeren met een angststoornis hebben een ouder brein - Mare Online",
+      "published": "2026-12-17T11:07:45+00:00",
+      "sources": [
+        {
+          "name": "Mare Online",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1ZOcnNJaS1jM2p3UFpOdnJpYmVnUUtzLVlrWXpwSjY2eXc0SDhyUFk4M3ptNTIyWlRsLVhsUjFQSjdOQU9pZnplbGZvMmtNS2VfLXFNRHZYaGhITlhXSGVNYWFobmtZZ3UxYzczRVZtampoSXpja2ZsZVA2SVZ6ek5Sd1BrU25UTHBNZS1NSUlKMmQz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angststoornis",
           "related_drugs": [
             {
               "slug": "flunitrazepam",
@@ -179,45 +662,6 @@
               "url": "/drugs/lormetazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6aef80ca6afa",
-      "title": "Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant",
-      "published": "2026-12-16T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6f40e397eeaa",
-      "title": "Onderzoek naar colchicine als artrosemedicijn - De Brug Nijmegen",
-      "published": "2026-12-16T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "De Brug Nijmegen",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFWZmtOdGFXd3l4ZkVPZDNSclNxSDQwczdxcEZ1T2p4NTRuVkp2ZEZ2NW10WElZN05RMnBsaHY2V19Mdk1ZbGZERmFKWTlDTjBBVkNZZ0xxUWlIS1EwWnp0N2RIaWNzelV5b0NRekdEYnlRQTMwQkRlbmpNdDVaNE5ucUk3WFpXNGI1bUlpRlZDVGNOc0xuc3J3ZFg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "colchicine",
-          "name": "Colchicine",
-          "slug": "colchicine",
-          "url": "/drugs/colchicine/"
         }
       ]
     },
@@ -701,36 +1145,6 @@
       ]
     },
     {
-      "id": "0ecb0a275814",
-      "title": "Wat is een angststoornis? - NPO Kennis",
-      "published": "2026-12-14T11:24:31+00:00",
-      "sources": [
-        {
-          "name": "NPO Kennis",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVbzBtOUZ0c3JoYjlCeFI1Zk5wQnBUZVA3N0NNdE5saHFPZENGSGxNNHRQdWozRFhvWS1zSHNyaVNzRTNoLWNnSnMtbUwzZE1STnRsaFF6bzlmbkNhX2hsVmdTdjVnUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "angststoornis",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "70998b84e6e4",
       "title": "Bij een kind met buikpijn werd een snoer magneten aangetroffen dat de dunne darm had geperforeerd en buikvliesontsteking had veroorzaakt.",
       "published": "2026-12-14T07:27:37+00:00",
@@ -1123,66 +1537,6 @@
       ]
     },
     {
-      "id": "753b0341f6c3",
-      "title": "Een tumor van bijna 10 cm is in de buikholte van een 6 maanden oude jongen gescheurd.",
-      "published": "2026-12-16T11:37:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "06da0e67fe33",
       "title": "Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’ - Brabants Dagblad",
       "published": "2026-12-16T10:07:50+00:00",
@@ -1247,31 +1601,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8bef664787f7",
-      "title": "Een bijensteek veroorzaakte een anafylactische shock bij een 91-jarige man.",
-      "published": "2026-12-16T08:46:32+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcmM5WEF1cFNxNEI3Z245TFFYTXhFQkMwbXpZU2xQMTlpY0ZleU81d1VDUkZkUlA1VW5rMGFnQi1IalBuVUdRTmZoMmJZMW14MGZrRmlQd09BaFBOSGdsMk0xNkMyNXlZN1pOWUhzRzlJUGRzbGEzTnFlZ1JlZ1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylactische shock",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -1452,31 +1781,6 @@
               "slug": "fludarabine",
               "name": "Fludarabine",
               "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9eaa01d4d302",
-      "title": "Een bejaarde man heeft een ernstige anafylactische shock opgelopen na een bijensteek.",
-      "published": "2026-12-15T13:31:09+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1d1VTM1ZkWllQanc3bGFUTll5QWNDMEVoM3VFSWRWZEM1Vmh2aUxCUkIyS3BIYjk0dXNRQk5reUgtQTJmQVkyU3lHUWRxOTdfazNlVEx1dWtkeXNqUzRrYUk1aU5ldllPdVZoX3R1cHBQYUJsZVFR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylactische shock",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -2578,31 +2882,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c2826553e7c4",
-      "title": "Kan bruisend mineraalwater nierstenen veroorzaken? Een arts geeft antwoord.",
-      "published": "2026-12-16T10:29:43+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "nierstenen",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
             }
           ]
         }

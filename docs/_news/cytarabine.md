@@ -73,6 +73,26 @@ Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxP
 
 ---
 
+### [WHO zet AI in om alcohol en kanker bespreekbaar te maken bij de arts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [MAROKKO.nl](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
+
+---
+
+### [Een Vietnamese vrouw heeft de finale bereikt van een videowedstrijd in Japan die vrouwen aanmoedigt om zich te laten screenen op kanker.](https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1QwMWROUHN5aGNJWTJPT0ZxUGxUcXluZWppQzd0dlF4eVJkZ2d6UDdIUDE4YzB4VldOZnc5UnhiaUZ3SWo3aTQ4b0s1WTZwM2diMXMxMGR2Y0h5a1BpU2xUVXdYbU84elkwcTZNb1VwX3dzZ256bkxXSUNWcW5Gbkphczk0RzZ4dm51T0EwaUxzVkpfN3l2emdienFnN3NkNmNHWnZBbmNZYmxGTTcwdW84V19VM2tWRFJWZmMtSEJlY1BHRGRr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1QwMWROUHN5aGNJWTJPT0ZxUGxUcXluZWppQzd0dlF4eVJkZ2d6UDdIUDE4YzB4VldOZnc5UnhiaUZ3SWo3aTQ4b0s1WTZwM2diMXMxMGR2Y0h5a1BpU2xUVXdYbU84elkwcTZNb1VwX3dzZ256bkxXSUNWcW5Gbkphczk0RzZ4dm51T0EwaUxzVkpfN3l2emdienFnN3NkNmNHWnZBbmNZYmxGTTcwdW84V19VM2tWRFJWZmMtSEJlY1BHRGRr?oc=5)
+
+---
+
 ### [Dagelijkse gewoontes kunnen het risico op kanker verlagen.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">kanker</span>
@@ -520,26 +540,6 @@ Bron: [VRT](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkhqVUYwQVFid3g
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [bnr.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzRpTFo2UXFrNVphWDV1TjJjUjMta05nanQ3bUhDVGRweVdra1dqYlFqcGQ4YXZUTi1yVHVNd20xdmxpazF2S3JuOEg2LU1oRV9IYklnOTZrQWxaSU9PWm82N2ZncE5jTURMUXgzRjRNUW1kby1ZRzNoWlRvSnh0dTlEYkpMdm1kaGxkbEVlQ2RrdjdJMDZVMFBTa240MlRxaXB1WGMtVklWWEowUzdXVG9RN1lzaDhiRDlWTEMybEpFd2Iw?oc=5)
-
----
-
-### [Deze vreemde vorm van huidjeuk kan een waarschuwingssignaal zijn voor kanker.](https://news.google.com/rss/articles/CBMifEFVX3lxTE1zQzZsQlpSSGo4dDgtVGR1cW1pZFdkeUh3WkZuMTdSenZZSTFDbUtHTTN5SnBFMXNyOTVxT2RLbGlBX1lYNHJPS0x0X0VlQWo3S29ncWUtb3d6SloyS1ZENk9DeUJ3X3V0SmhLT1dmbUVzQ2lzZTN6aUNwZVE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE1zQzZsQlpSSGo4dDgtVGR1cW1pZFdkeUh3WkZuMTdSenZZSTFDbUtHTTN5SnBFMXNyOTVxT2RLbGlBX1lYNHJPS0x0X0VlQWo3S29ncWUtb3d6SloyS1ZENk9DeUJ3X3V0SmhLT1dmbUVzQ2lzZTN6aUNwZVE?oc=5)
-
----
-
-### ['Ouders hebben recht om zelf te beslissen over vaccinatie van hun kind'](https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Q4UkhObllOaVBSRHlRVENySmtrc0l4ZkxtS0pVSWJMaWp1cXJCQUZCVnJPSmppYnkzVEtRd3ZkR3h3TXJYdmFzSDNFTnhCUVgyTkhYQnAyeXFjb3NWdjItYy0wVjZ5dHp2UFRlM3NTbEozOGxaTjdTTjNPaC1DdkxNbzJ4UTZFZDFRVEgwRG41MjJ4SWE1MFdmV0VPUFJhbVpDcUpYOGM3dGxtWEtZUw?oc=5)
-
-2026-11-24 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [NU](https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Q4UkhObllOaVBSRHlRVENySmtrc0l4ZkxtS0pVSWJMaWp1cXJCQUZCVnJPSmppYnkzVEtRd3ZkR3h3TXJYdmFzSDNFTnhCUVgyTkhYQnAyeXFjb3NWdjItYy0wVjZ5dHp2UFRlM3NTbEozOGxaTjdTTjNPaC1DdkxNbzJ4UTZFZDFRVEgwRG41MjJ4SWE1MFdmV0VPUFJhbVpDcUpYOGM3dGxtWEtZUw?oc=5)
 
 ---
 

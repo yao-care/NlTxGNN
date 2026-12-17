@@ -92,6 +92,16 @@ Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxP
 
 ---
 
+### [WHO zet AI in om alcohol en kanker bespreekbaar te maken bij de arts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [MAROKKO.nl](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
+
+---
+
 ### [Wees alert op acute leukemie op basis van botpijnsymptomen bij kinderen.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">leukemie</span>
@@ -99,6 +109,16 @@ Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxP
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
+
+---
+
+### [Een Vietnamese vrouw heeft de finale bereikt van een videowedstrijd in Japan die vrouwen aanmoedigt om zich te laten screenen op kanker.](https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1QwMWROUHN5aGNJWTJPT0ZxUGxUcXluZWppQzd0dlF4eVJkZ2d6UDdIUDE4YzB4VldOZnc5UnhiaUZ3SWo3aTQ4b0s1WTZwM2diMXMxMGR2Y0h5a1BpU2xUVXdYbU84elkwcTZNb1VwX3dzZ256bkxXSUNWcW5Gbkphczk0RzZ4dm51T0EwaUxzVkpfN3l2emdienFnN3NkNmNHWnZBbmNZYmxGTTcwdW84V19VM2tWRFJWZmMtSEJlY1BHRGRr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1QwMWROUHN5aGNJWTJPT0ZxUGxUcXluZWppQzd0dlF4eVJkZ2d6UDdIUDE4YzB4VldOZnc5UnhiaUZ3SWo3aTQ4b0s1WTZwM2diMXMxMGR2Y0h5a1BpU2xUVXdYbU84elkwcTZNb1VwX3dzZ256bkxXSUNWcW5Gbkphczk0RzZ4dm51T0EwaUxzVkpfN3l2emdienFnN3NkNmNHWnZBbmNZYmxGTTcwdW84V19VM2tWRFJWZmMtSEJlY1BHRGRr?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Bron: [HLN](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0pnQkxQTU1kNzV
 <span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Medi-Sfeer](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0owYUxsZTIycXB6TlhsTmhwSmxXSkhtX1hLamRCSkxNY19SUnlZUmZPYUFBcUJ1dmJfY1pYTV9ITFY2VXpnN0E3bV9FelhvdkxaU2U3c0hDblIxYkJDUVBMaGdNYnNoZ0k1TmxyamNNOU5HaDVLellUNnRwYUNodjNkOEk4RExFNDNmQWZUVl9Tb3BtSGc3aHZWMGFxbTc0a3hQR3BTYzh2UG9IWGpiVEZlQ1l5Z2c4Q2JXNGc3eTdEYzF3Y2d0WWJLY19QNVE?oc=5)
-
----
-
-### [Hau Hoang, die tijdens haar behandeling voor leukemie veel beledigende opmerkingen te verduren kreeg, spreekt zich uit.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUNnRlBGQjdDZndOX0hiSmh0SDhOX3l3ZzFmbXlQYlVCbW11QjJ2aVhmd0NhOTN5NFJIenJiR3JmdUpBTFJRX0dhaXpPV0tDakFUVVFXVjk4QnZFTGdJdFF5Qmp3alhJYlE2ZDdRQXVGTE5FbGx4S3YtMG5zX0pzcXVBTDhkZVE5MmlVdnpHZjlTQzBwYXlZWlJwTW0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUNnRlBGQjdDZndOX0hiSmh0SDhOX3l3ZzFmbXlQYlVCbW11QjJ2aVhmd0NhOTN5NFJIenJiR3JmdUpBTFJRX0dhaXpPV0tDakFUVVFXVjk4QnZFTGdJdFF5Qmp3alhJYlE2ZDdRQXVGTE5FbGx4S3YtMG5zX0pzcXVBTDhkZVE5MmlVdnpHZjlTQzBwYXlZWlJwTW0?oc=5)
-
----
-
-### [Pageant Aficionado meldt dat TikToker Dan Thy op 23-jarige leeftijd is overleden na een strijd tegen leukemie.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5)
 
 ---
 

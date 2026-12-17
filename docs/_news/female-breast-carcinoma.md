@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over borstkanker (female breast carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 20 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 22 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over borstkanker (female breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over borstkanker (female breast carcinoma)?">
-<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>20 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “borstkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (20)
+## Gerelateerd nieuws (22)
+
+### [Gerdien Voorwinden was 37 toen ze borstkanker kreeg](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHQ1NVo1ZWhQRjBxOG5ORTdvZ1R1NWtpdEZJSE5PSlB6ZmZJQU5pR1U0QkNTNzRrVm5DcnBpRjNyUDI2T1E0RXNxWjBSa0dDT3FCOVlnOG02aHlSQzBHdG5oYmNUUjVEczVOYk11MXprWkJKZUJYWUxaNTYwQkVaRkZoQ2luR3BMQ3A4eg?oc=5)
+
+2026-12-15
+
+Bron: [Terdege](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHQ1NVo1ZWhQRjBxOG5ORTdvZ1R1NWtpdEZJSE5PSlB6ZmZJQU5pR1U0QkNTNzRrVm5DcnBpRjNyUDI2T1E0RXNxWjBSa0dDT3FCOVlnOG02aHlSQzBHdG5oYmNUUjVEczVOYk11MXprWkJKZUJYWUxaNTYwQkVaRkZoQ2luR3BMQ3A4eg?oc=5)
+
+---
 
 ### ['3-in-1'-operatie redt vrouw van wanhoop door borstkanker.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
 
 2026-12-15
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
+
+---
+
+### [Borstkanker bij jonge vrouwen neemt lichtjes toe, maar blijft zeldzaam](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ25MUlVkbEtQVG43WDdXY2ZsaFY0aGp2QzhydXZNQlNBY1p3d2JkRnlBMTBlLUdFazAyQnJ1Q09TNTh4U3BXaDBLS2NSNlRVTm1KNTJaNlQ0SGRzNGNkTGZ1OE9IM1d1NUpnRmdpSzRnRjJCcEFhWE8tajJTRkYyVnFXa2lubW9kQzN3alppa1djbzR3d3htNGxrMWhnYk9MbTllQ2dGSUNWMDEzSDNDSzVDeENDSVVKRFI1MzRtYkMwUC00aVcteTN3?oc=5)
+
+2026-12-14
+
+Bron: [gezondheidenwetenschap.be](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ25MUlVkbEtQVG43WDdXY2ZsaFY0aGp2QzhydXZNQlNBY1p3d2JkRnlBMTBlLUdFazAyQnJ1Q09TNTh4U3BXaDBLS2NSNlRVTm1KNTJaNlQ0SGRzNGNkTGZ1OE9IM1d1NUpnRmdpSzRnRjJCcEFhWE8tajJTRkYyVnFXa2lubW9kQzN3alppa1djbzR3d3htNGxrMWhnYk9MbTllQ2dGSUNWMDEzSDNDSzVDeENDSVVKRFI1MzRtYkMwUC00aVcteTN3?oc=5)
 
 ---
 

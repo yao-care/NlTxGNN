@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Colchicine. 2 voorspelde indicaties."
 permalink: /news/colchicine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over Colchicine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Colchicine?">
-<strong>Colchicine</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Colchicine</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Colchicine met het 
 <p><a href="{{ '/drugs/colchicine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Onderzoek naar colchicine als artrosemedicijn - De Brug Nijmegen](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFWZmtOdGFXd3l4ZkVPZDNSclNxSDQwczdxcEZ1T2p4NTRuVkp2ZEZ2NW10WElZN05RMnBsaHY2V19Mdk1ZbGZERmFKWTlDTjBBVkNZZ0xxUWlIS1EwWnp0N2RIaWNzelV5b0NRekdEYnlRQTMwQkRlbmpNdDVaNE5ucUk3WFpXNGI1bUlpRlZDVGNOc0xuc3J3ZFg?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Colchicine</span>
+
+<span class="news-basis">Verband: “colchicine” → het nieuws noemt dit geneesmiddel</span>
+
+Bron: [De Brug Nijmegen](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFWZmtOdGFXd3l4ZkVPZDNSclNxSDQwczdxcEZ1T2p4NTRuVkp2ZEZ2NW10WElZN05RMnBsaHY2V19Mdk1ZbGZERmFKWTlDTjBBVkNZZ0xxUWlIS1EwWnp0N2RIaWNzelV5b0NRekdEYnlRQTMwQkRlbmpNdDVaNE5ucUk3WFpXNGI1bUlpRlZDVGNOc0xuc3J3ZFg?oc=5)
+
+---
 
 ### [Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVMySFh3Y053VFpvZ2JRTFJOcWdQeEVfZUJ1dGlYMmR2TjgxLWZzSHFNdm9IVTE5LW9sSUFaTG9semVKMW1KamktUXcxVGFZNWEwT3h2dmRodUFmbkhpS29ONlMwZmFsQnhpeTFWMkJqcFlVUnpfYmZvWld3UWZHVWdKZVFvUTBQcjRKc0FMVGtpcHFFaGJDV3lwcw?oc=5)
 

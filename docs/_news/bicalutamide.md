@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>24 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (24)
+## Gerelateerd nieuws (26)
 
 ### [Oliebollen bakken voor Lepra genezing](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN2M3ZxVjRKMU5yS2Vfc2lLYWVjektOWjl1cEFVZ0JpcHlvNUxNZndGdWFiV1l2ZUd6ZkFBeE54c1dpOGdhemtQWkZqejMyLXdMNWM1YzRtTHYxd0JQc2VVWm1LTUh2WmgxbG41T3VvWmNwejlMMFNBNk5yY201WFUtamZhOWM4S21tMWdwSkRqNDFBLUJGNFk?oc=5)
 
@@ -54,6 +54,16 @@ Bron: [Drimble](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN
 
 ---
 
+### [Gerdien Voorwinden was 37 toen ze borstkanker kreeg](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHQ1NVo1ZWhQRjBxOG5ORTdvZ1R1NWtpdEZJSE5PSlB6ZmZJQU5pR1U0QkNTNzRrVm5DcnBpRjNyUDI2T1E0RXNxWjBSa0dDT3FCOVlnOG02aHlSQzBHdG5oYmNUUjVEczVOYk11MXprWkJKZUJYWUxaNTYwQkVaRkZoQ2luR3BMQ3A4eg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Terdege](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHQ1NVo1ZWhQRjBxOG5ORTdvZ1R1NWtpdEZJSE5PSlB6ZmZJQU5pR1U0QkNTNzRrVm5DcnBpRjNyUDI2T1E0RXNxWjBSa0dDT3FCOVlnOG02aHlSQzBHdG5oYmNUUjVEczVOYk11MXprWkJKZUJYWUxaNTYwQkVaRkZoQ2luR3BMQ3A4eg?oc=5)
+
+---
+
 ### ['3-in-1'-operatie redt vrouw van wanhoop door borstkanker.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
 
 2026-12-15 <span class="news-indication-tag">borstkanker</span>
@@ -61,6 +71,16 @@ Bron: [Drimble](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN
 <span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
+
+---
+
+### [Borstkanker bij jonge vrouwen neemt lichtjes toe, maar blijft zeldzaam](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ25MUlVkbEtQVG43WDdXY2ZsaFY0aGp2QzhydXZNQlNBY1p3d2JkRnlBMTBlLUdFazAyQnJ1Q09TNTh4U3BXaDBLS2NSNlRVTm1KNTJaNlQ0SGRzNGNkTGZ1OE9IM1d1NUpnRmdpSzRnRjJCcEFhWE8tajJTRkYyVnFXa2lubW9kQzN3alppa1djbzR3d3htNGxrMWhnYk9MbTllQ2dGSUNWMDEzSDNDSzVDeENDSVVKRFI1MzRtYkMwUC00aVcteTN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [gezondheidenwetenschap.be](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ25MUlVkbEtQVG43WDdXY2ZsaFY0aGp2QzhydXZNQlNBY1p3d2JkRnlBMTBlLUdFazAyQnJ1Q09TNTh4U3BXaDBLS2NSNlRVTm1KNTJaNlQ0SGRzNGNkTGZ1OE9IM1d1NUpnRmdpSzRnRjJCcEFhWE8tajJTRkYyVnFXa2lubW9kQzN3alppa1djbzR3d3htNGxrMWhnYk9MbTllQ2dGSUNWMDEzSDNDSzVDeENDSVVKRFI1MzRtYkMwUC00aVcteTN3?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ethambutol?">
-<strong>Ethambutol</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Ethambutol</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,14 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ethambutol met het 
 <li>epiglottitis</li>
 <li>laryngitis</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningokokkenziekte</span></li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 buikvliesontsteking</span></li>
 <li>Infectieuze otitis media (infectious otitis media)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (12)
 
 ### [Bescherm kinderen proactief tegen het risico op meningokokkenziekte.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2RwQWNkbUxKNHhnY0dyNjh4V0FrcDYzcklnUEN1UUNvbndmQXdaN2JuX05vLXZ6a2hyeVBCblBJYXZBQzIxNmVEUUpkdGowa0pJc0QtWnlKbE96eFlyeS1mUWktSEhqQTV6V2NTUm9qRF93dFVJaTZ6TnNfMVhFLVV2UVpTZw?oc=5)
 
@@ -86,6 +86,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEROVW1v
 <span class="news-basis">Verband: “meningokokkenziekte” → voorspelde indicatie “meningococcal infection” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVExaTZzUEtSNUZTRVpacEx0UGlVdV92TlpQeWVEajdXUk9nMF9PdlQxcmgwYnpXY3Nma3dXNFkyS0UzLUp0b29LZEtYVGRBdnNIZW5PRHVwV2VGbXFETE4xX3BOSDBXWDlabTJGZWhyVVhGTUREVktScGZPOEl3eV9nQlMwaGhQQldtMVdYdUVnaHc?oc=5)
+
+---
+
+### [Bij een kind met buikpijn werd een snoer magneten aangetroffen dat de dunne darm had geperforeerd en buikvliesontsteking had veroorzaakt.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzM0a2xJbjl3ZkZaUktiYUw2Mm94eEhQUVhTaVhGSm5PbFAwUWUxQ1BNdzkzWmtaN1BMVC0ybTVPY2M2Q0lYVFNNZTJrX0YxUkZ1NmNnRTc1NGlYamlQSGV0eXVTQU51c3lRRFBrLWowTE9SaHdYRWhhRFVWdUV6dWFrOHZkS2FWODhKMUJqTHFsVjNGU21SOTZRQjI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">buikvliesontsteking</span>
+
+<span class="news-basis">Verband: “buikvliesontsteking” → voorspelde indicatie “peritonitis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzM0a2xJbjl3ZkZaUktiYUw2Mm94eEhQUVhTaVhGSm5PbFAwUWUxQ1BNdzkzWmtaN1BMVC0ybTVPY2M2Q0lYVFNNZTJrX0YxUkZ1NmNnRTc1NGlYamlQSGV0eXVTQU51c3lRRFBrLWowTE9SaHdYRWhhRFVWdUV6dWFrOHZkS2FWODhKMUJqTHFsVjNGU21SOTZRQjI?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over diabetes (diabetes mellitus)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 5 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 6 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “diabetes” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (6)
+
+### [Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5)
+
+2026-12-16
+
+Bron: [de Volkskrant](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5)
+
+---
 
 ### [Patiënten met hoge bloeddruk en diabetes in Can Tho zullen worden behandeld in lokale gezondheidscentra.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
 

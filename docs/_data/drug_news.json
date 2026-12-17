@@ -157,12 +157,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -174,12 +174,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/leprosy/",
@@ -394,7 +394,7 @@
     {
       "url": "/news/colchicine/",
       "title": "Nieuws over Colchicine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
@@ -423,7 +423,7 @@
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -508,7 +508,7 @@
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -612,12 +612,17 @@
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
       "count": 11
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "Nieuws over buikvliesontsteking (peritonitis)",
+      "count": 1
     }
   ],
   "/drugs/etoricoxib/": [
@@ -636,12 +641,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/famciclovir/": [
@@ -701,12 +706,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -718,12 +723,12 @@
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "count": 50
     }
   ],
   "/drugs/fluorouracil/": [
@@ -766,12 +771,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/granisetron/": [
@@ -843,12 +848,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -901,12 +906,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "count": 50
     }
   ],
   "/drugs/lubiprostone/": [
@@ -1069,8 +1074,8 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1099,12 +1104,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/oxazepam/": [
@@ -1164,12 +1169,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "title": "Nieuws over angststoornis (anxiety disorder)",
+      "count": 50
     }
   ],
   "/drugs/prilocaine/": [
@@ -1361,12 +1366,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 20
+      "count": 22
     }
   ],
   "/drugs/tramadol/": [
@@ -1462,7 +1467,7 @@
     {
       "url": "/news/generic-cancer/",
       "title": "Nieuws over tumor",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",

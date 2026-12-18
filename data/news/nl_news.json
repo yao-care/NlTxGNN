@@ -1,7 +1,7 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-18T05:50:45.291458+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-18T13:16:01.430587+00:00",
+  "count": 12,
   "news": [
     {
       "id": "c72554a58d00",
@@ -16,9 +16,69 @@
       ]
     },
     {
+      "id": "655e573e477f",
+      "title": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel - De Gelderlander",
+      "published": "2026-12-18T07:05:00+00:00",
+      "summary": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmV0SXFMWWxhT29qQ0dOSF9ZdnBybjlReWtPNExLUm4tWF9MMFU5MF9lWHhlb05CR05zY2dTOURLdnd0T2doMVJUZ0s4R3J3VVFNVWE0WXg4VkVOSkVUZGdVYnM4WDdtTzg3dVFDbzRwUTdLZHZvN2JLWXFWaEp2bnNBckN4LWJYekxDS1cwOVlycGJ3eHJXNjl6VDVzUC1ZVHNERktvR3ZrYWNkZGZOWm9CbldtcjNsTl92Tw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "920cac94dda4",
+      "title": "Vroege griepgolf en veel corona in Nederland - Westlanders.nu",
+      "published": "2026-12-17T17:31:06+00:00",
+      "summary": "Vroege griepgolf en veel corona in Nederland&nbsp;&nbsp;Westlanders.nuMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "Westlanders.nu",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92TkotUFdzUVNMa3hXemUxSWhVQ3F5LXgyVDNwdlV1ZzBQY3ZtR3I1c2VZRzJ6N0R5Mk5nMGE0YU5iXzZqMm9WcXNac2Z3ZENIZjRtMHh1UFN6TWJ0QjFNbzdPdEZJOGxxUVlxQXo4Q2tVRkg5Xzc3ZWpNd2l5UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ef1b4b104242",
+      "title": "Code oranje voor luchtweginfecties afgekondigd - De Standaard",
+      "published": "2026-12-18T09:41:29+00:00",
+      "summary": "Code oranje voor luchtweginfecties afgekondigd&nbsp;&nbsp;De StandaardCode oranje voor luchtweginfecties: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;VRTWaarschuwingsniveau voor luchtweginfecties naar code oranje: mondmaskers opnieuw aanbevolen op openbaar vervoer&nbsp;&nbsp;HLNBelgië kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraZiekenhuizen in onze regio schakelen over naar code oranje&nbsp;&nbsp;ROBtv",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZW9FQVgwMjh3X1RmQ21UUU13R3RDbHFNSWNoeGxkX0hfWEJNVk5fS0hraURpcnRGYldPaVNMT1ctbjNtYzIxYmJCbFZHRnZRaEdWQ3pnalFIQXBvRGpkbVJKWDRuckpLTWl1R3VnVzRBc2NvNWhLemNCTkNpTDRJV1dvbmtHdDRlRmM4eTVxQ1BObU4ydnZucVlWTURaQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "55d579ada742",
+      "title": "De stof die de wereldwijde aardappeloogst redde, líjkt onschadelijk voor jonge hersenen – door gerommel met onderzoeksdata - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "published": "2026-12-17T21:00:00+00:00",
+      "summary": "De stof die de wereldwijde aardappeloogst redde, líjkt onschadelijk voor jonge hersenen – door gerommel met onderzoeksdata&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "sources": [
+        {
+          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYllTV0lLRVI3MzVDQm5LTnNUS2pUUTJacmdxVU5Ybmlxb3BQYkNCSnZTT0FsUEFDbmhCRTl4d0dkdExmUXc0M0FFdndwWXl0Y2dFaUh3Wk9RQ0hTdkw0elpvYUNFNGV3NnRXQlQ1NHRYVDRiUngybmNhMWE4STFFYWFNelJ2ei14ek5OTzNJSlpSVkNqNy1zR0Nqbk1vaWVoX2RMdTZLLU1zVVdYd3hxa21YUXpta3k4eUZCYUlvcE9MTTdVM2FqRF9JWnVKdTNRQ1kzSXNCNFZkM3hNSmRvTU1JSFBXTTlsaWdZWnZXQ2x1MDVDeDM3cQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ad7e1a8ba3d6",
+      "title": "Griep en corona gaan rond: zo verklein je de kans dat je vlak voor de feestdagen ziek wordt - de Stentor",
+      "published": "2026-12-18T07:30:56+00:00",
+      "summary": "Griep en corona gaan rond: zo verklein je de kans dat je vlak voor de feestdagen ziek wordt&nbsp;&nbsp;de StentorNieuwe coronagolf: waar moeten we met de feestdagen op letten? En andere vragen beantwoord&nbsp;&nbsp;EenVandaagGriepseizoen: vaccinatie is de beste bescherming, meldt de WHO&nbsp;&nbsp;upday NewsLaat u preventief vaccineren om het verhoogde risico op luchtwegaandoeningen aan het einde van het jaar te vermijden.&nbsp;&nbsp;Vietnam.vnGriepseizoen: waarom jaarlijks vaccineren en thuisbl",
+      "sources": [
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHA3WG1wQk8yaTd3cl9Nb3VQWmtJdFo3Q084YmdqM3BTclhUMERodHljNDNNQnNvREZYVVp2X0k4aXZpdHFZWkNCOFFxaExaNXpYTWdZMjItT0otWWFJaUxPS0ctNlBWbFBFUXZKR0MtbmRFbGhfMno4QjBMLWpIaDJncEhkeWZvaVp5SmwzN0tLMmdyYkh3VWQxQUlrREpaM2JDb2FJOFpjV2swOHJPZ2pFV0FHOFFTMmRES2plOVN4dU5XTVRfNjNtejQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ac151827284b",
       "title": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt - Rijnmond",
-      "published": "2026-12-17T07:28:48+00:00",
+      "published": "2026-12-17T14:23:00+00:00",
       "summary": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt&nbsp;&nbsp;RijnmondVirusuitbraak in woonzorgcentrum De Waard, streep door kerstdiners: ‘We begrijpen dat dit een teleurstelling is’&nbsp;&nbsp;AD.nlKerstdiners in Alblasserdams verpleeghuis geschrapt vanwege virusbesmettingen; 16 bewoners ziek&nbsp;&nbsp;Alblasserdamsnieuws.nlKerstdiners geschrapt in verpleeghuis in Alblasserdam vanwege virusbesmettingen&nbsp;&nbsp;Het KontaktVerpleeghuis in Alblasserdam schrapt kerstdiners vanweg",
       "sources": [
         {
@@ -28,14 +88,14 @@
       ]
     },
     {
-      "id": "f194035f4cd9",
-      "title": "Vaak gestoken door muggen? Dit kan de oorzaak zijn - Omroep Gelderland",
-      "published": "2026-12-14T06:30:02+00:00",
-      "summary": "Vaak gestoken door muggen? Dit kan de oorzaak zijn&nbsp;&nbsp;Omroep GelderlandMuggen aangetrokken tot bierdrinkers en mensen die seks hebben gehad&nbsp;&nbsp;NUDit is waarom de een wordt lekgeprikt door muggen en de ander niet&nbsp;&nbsp;RTL.nlAltijd de pineut bij muggen? Volgens onderzoek maken deze gewoontes je aantrekkelijker voor de prikkende beestjes&nbsp;&nbsp;Metronieuws.nlDrink je bier of gebruik je cannabis? Dan ben je extra aantrekkelijk voor muggen&nbsp;&nbsp;Nationale Zorggids",
+      "id": "6659857ccb8a",
+      "title": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed - Scientias.nl",
+      "published": "2026-12-17T07:30:14+00:00",
+      "summary": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed&nbsp;&nbsp;Scientias.nl",
       "sources": [
         {
-          "name": "Omroep Gelderland",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0hpVXBCNkpGbzdpMzYwWEFVbXZXVXF3U3pjRkQ1RHVRN01BMFdIMVRsaHZQamVxLVN3OFdXQVdmaVBVck9YeS0yV2F1Mk1VOHpHelBqNW9ZVHF0OUFVT0xscFZlaUxULVozLWhYRmZtVklvSVQxVUpNSW4yMFh5bG1DWFB2UnhzWF9Z?oc=5"
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2hiNUlmUkFleV9HM0hheDBLLW5RUWMyMHdzMk9mb2pUd2REanJ2SGpyVnJIWjN0LUppTXBQd0MwY1pyVVN5cHlZTndlbGNzZkN3WmNhX0lfVnZ2cUN5TjFNY2NGc3JHZEpIUHU4WXJBWldHY29qQ1NSTG5Bdk9kcnJHeUZGUDVHaFktRzd1bTd6VTFOb25rVzNRQ0JLSU1kcVNSd1NDbERqV1l5RGtz?oc=5"
         }
       ]
     },
@@ -64,14 +124,26 @@
       ]
     },
     {
-      "id": "cc71e4603525",
-      "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Libelle",
-      "published": "2026-12-17T05:02:51+00:00",
-      "summary": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’&nbsp;&nbsp;Libelle",
+      "id": "a5142f607767",
+      "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Flair",
+      "published": "2026-12-17T18:04:05+00:00",
+      "summary": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’&nbsp;&nbsp;Flair",
       "sources": [
         {
-          "name": "Libelle",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWczVU9PWXJydUtDQ2J1dkNnVENidjBDaDVTX2laeHdsMjJPSEVwUzN5Q2tiQlFhU21IS1ZKTHVMMVg2S3VERWVZSlRQQ3labE1IX0JRRV9BT0FodWV5VEN0LVJ3TnBOT2NmNVVzMFlNNjdSQWZ3Z2JvRE5yWm5YalkyMjlnMmdBaVlFMw?oc=5"
+          "name": "Flair",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjdYbGFFX1gzQ2FMT0ZGY3Y2WFNNUWpIdGREYmlmS3doempTQm5PQlR3RDRjT1JPSDhFcGo2bUV2dlV2MDc4OHlkaW53WFZzRDBzOXR3WGRZQXlOYWxrVUhNb3hGWnNQT3pOTXVLLTFBd2tZRFFaeVFyeVFFQTZTM0xNcHAweWFyZnFtV3ExbnllV2JwYUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bc3322354538",
+      "title": "Griepepidemie is officieel begonnen: ziekenhuisopnames wegens acute luchtweginfectie stijgen - HLN",
+      "published": "2026-12-16T16:28:00+00:00",
+      "summary": "Griepepidemie is officieel begonnen: ziekenhuisopnames wegens acute luchtweginfectie stijgen&nbsp;&nbsp;HLN“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLGriepvirus circuleert uitzonderlijk vroeg: virologe roept op tot vaccinatie&nbsp;&nbsp;ArtsenkrantRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;NieuwsbladRSV veroorzaakt grote drukte bij ziekenhuizen: \"Piek valt samen met griep en covid\"&nbsp;&nbsp;GVA",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcEw1a085U2FrcFF3c1ZRT1Q5akJwMTBRX1VDOTdKN1pHbmZCMzYtQ3JNVk9QYXoybWtOTzAwb0loWllVYmNPS09XM29OaVFMSG1sZ2pHbnZoaXZCektaN2pWQ1h3aDhmX2R6WTV1Ul9ld205ZU1DaUtkSi1uaHJUdjdxVER2S25yd1BTMVRTWDhuZGNBSFdqNDRaN0ROa04zSWxKa1NmOTdqQUd2Y256RmNpNWtwb3E4YkN5OFJ5cU9nWjYtRS1SU0I3OA?oc=5"
         }
       ]
     }

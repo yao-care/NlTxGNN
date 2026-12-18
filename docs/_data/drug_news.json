@@ -20,12 +20,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Nieuws over Acyclovir",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 16
+      "title": "Nieuws over postcovid (sequela of covid-19)",
+      "count": 18
     }
   ],
   "/drugs/alprazolam/": [
@@ -653,12 +653,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 16
+      "title": "Nieuws over postcovid (sequela of covid-19)",
+      "count": 18
     },
     {
       "url": "/news/chickenpox/",

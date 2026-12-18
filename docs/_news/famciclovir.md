@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>24 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (22)
+## Gerelateerd nieuws (24)
+
+### [Narita Saija te gast bij Met Mandy! op NPO Radio 1: aandacht voor post-covid - PostCovid NL](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5)
+
+2026-12-17 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Verband: “postcovid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5)
+
+---
+
+### [Kamer wil zekerheid voor PAIS-patiënten, debat is nog niet afgerond - PostCovid NL](https://news.google.com/rss/articles/CBMingFBVV95cUxQTnBqbHB3SzAtazc4S01RRlNzUFZHWi05WnRsU1dZMVBzdjhFZlk0bUFoZGFLNVJVY21mTm45d0ZqUFY2am55QUEyVlIzc0k3ck9GU3J1eW1PU05jT1BWSDE4TlJfT2FCU2RVY3JMdVNxUEJBakNoamtuLWNMTlYySWFtOTAzeGlER0hRSEpXdHVpZDliOWlDTjEwYzFtZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Verband: “postcovid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMingFBVV95cUxQTnBqbHB3SzAtazc4S01RRlNzUFZHWi05WnRsU1dZMVBzdjhFZlk0bUFoZGFLNVJVY21mTm45d0ZqUFY2am55QUEyVlIzc0k3ck9GU3J1eW1PU05jT1BWSDE4TlJfT2FCU2RVY3JMdVNxUEJBakNoamtuLWNMTlYySWFtOTAzeGlER0hRSEpXdHVpZDliOWlDTjEwYzFtZw?oc=5)
+
+---
 
 ### [Platform voor patiënten met long covid stopt: 'Ik ben bang dat dit een tweede toe­sla­gen­af­fai­re wordt' - Evangelische Omroep](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZl9tOTRLY3JzWjFIZUo0THhKaVpBS0ZVQzlLTlFETUJZTkNGMU90N2xCTnhPWjVHbGNlbHdPckFYVFFaWHF3MlJ0NWJ1UU9QY0p5dWJla0VFa1N5aUVBa0Q5T3B5VWdSM3VnQWFDamV3MlpSTXFLeW1pRnlhVWdWTjg2QzE5QlNPa1M5RzRfam9TdEYxa1NnSHJMMEhtQ3BhcjhDcnNnUnYwRGJLVlV3Tkx6QUVVYWswNW5jMWx6LXFpTDNVSEM4YkRjLTFzaTg?oc=5)
 

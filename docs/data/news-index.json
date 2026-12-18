@@ -1,7 +1,116 @@
 {
-  "generated": "2026-12-18T05:51:58.149441+00:00",
-  "count": 342,
+  "generated": "2026-12-18T13:17:30.857366+00:00",
+  "count": 344,
   "news": [
+    {
+      "id": "711c5ae63a9b",
+      "title": "Narita Saija te gast bij Met Mandy! op NPO Radio 1: aandacht voor post-covid - PostCovid NL",
+      "published": "2026-12-17T14:35:16+00:00",
+      "sources": [
+        {
+          "name": "PostCovid NL",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d3b697654e9",
+      "title": "Kamer wil zekerheid voor PAIS-patiënten, debat is nog niet afgerond - PostCovid NL",
+      "published": "2026-12-17T13:45:12+00:00",
+      "sources": [
+        {
+          "name": "PostCovid NL",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnBqbHB3SzAtazc4S01RRlNzUFZHWi05WnRsU1dZMVBzdjhFZlk0bUFoZGFLNVJVY21mTm45d0ZqUFY2am55QUEyVlIzc0k3ck9GU3J1eW1PU05jT1BWSDE4TlJfT2FCU2RVY3JMdVNxUEJBakNoamtuLWNMTlYySWFtOTAzeGlER0hRSEpXdHVpZDliOWlDTjEwYzFtZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aef80ca6afa",
+      "title": "Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant",
+      "published": "2026-12-16T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "352d2b3e2a7d",
+      "title": "Kamerleden luisteren naar zorgen over PAIS - PostCovid NL",
+      "published": "2026-12-16T09:40:32+00:00",
+      "sources": [
+        {
+          "name": "PostCovid NL",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZnc01UUEM1Ui1mcV94ZWlwdldfNGIyTnkzeGhFVVZsRHA3UEdWc3ZxcmlXamozemxHNTFHZEl5YjAwd2ZmcmtDaFluSW9lUXN1d1hPczBQbGFrSDBzU1A1R3RQYkFJSHhaSE5heFFCMzBPZndLbk5GcS05c2dwdXBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a49e0259636d",
       "title": "Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.",
@@ -358,25 +467,6 @@
               "url": "/drugs/thiopental/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6aef80ca6afa",
-      "title": "Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant",
-      "published": "2026-12-16T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -2017,36 +2107,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "352d2b3e2a7d",
-      "title": "Kamerleden luisteren naar zorgen over PAIS - PostCovid NL",
-      "published": "2026-12-16T09:40:32+00:00",
-      "sources": [
-        {
-          "name": "PostCovid NL",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZnc01UUEM1Ui1mcV94ZWlwdldfNGIyTnkzeGhFVVZsRHA3UEdWc3ZxcmlXamozemxHNTFHZEl5YjAwd2ZmcmtDaFluSW9lUXN1d1hPczBQbGFrSDBzU1A1R3RQYkFJSHhaSE5heFFCMzBPZndLbk5GcS05c2dwdXBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "postcovid",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }

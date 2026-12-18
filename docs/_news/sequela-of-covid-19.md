@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over long covid (sequela of covid-19)"
+title: "Nieuws over postcovid (sequela of covid-19)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over long covid (sequela of covid-19). 16 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over postcovid (sequela of covid-19). 18 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Nieuws over long covid (sequela of covid-19)
+# Nieuws over postcovid (sequela of covid-19)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over postcovid (sequela of covid-19)?">
+<strong>postcovid (sequela of covid-19)</strong> heeft momenteel <strong>18 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “postcovid” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (16)
+## Gerelateerd nieuws (18)
+
+### [Narita Saija te gast bij Met Mandy! op NPO Radio 1: aandacht voor post-covid - PostCovid NL](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5)
+
+2026-12-17
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5)
+
+---
+
+### [Kamer wil zekerheid voor PAIS-patiënten, debat is nog niet afgerond - PostCovid NL](https://news.google.com/rss/articles/CBMingFBVV95cUxQTnBqbHB3SzAtazc4S01RRlNzUFZHWi05WnRsU1dZMVBzdjhFZlk0bUFoZGFLNVJVY21mTm45d0ZqUFY2am55QUEyVlIzc0k3ck9GU3J1eW1PU05jT1BWSDE4TlJfT2FCU2RVY3JMdVNxUEJBakNoamtuLWNMTlYySWFtOTAzeGlER0hRSEpXdHVpZDliOWlDTjEwYzFtZw?oc=5)
+
+2026-12-17
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMingFBVV95cUxQTnBqbHB3SzAtazc4S01RRlNzUFZHWi05WnRsU1dZMVBzdjhFZlk0bUFoZGFLNVJVY21mTm45d0ZqUFY2am55QUEyVlIzc0k3ck9GU3J1eW1PU05jT1BWSDE4TlJfT2FCU2RVY3JMdVNxUEJBakNoamtuLWNMTlYySWFtOTAzeGlER0hRSEpXdHVpZDliOWlDTjEwYzFtZw?oc=5)
+
+---
 
 ### [Platform voor patiënten met long covid stopt: 'Ik ben bang dat dit een tweede toe­sla­gen­af­fai­re wordt' - Evangelische Omroep](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZl9tOTRLY3JzWjFIZUo0THhKaVpBS0ZVQzlLTlFETUJZTkNGMU90N2xCTnhPWjVHbGNlbHdPckFYVFFaWHF3MlJ0NWJ1UU9QY0p5dWJla0VFa1N5aUVBa0Q5T3B5VWdSM3VnQWFDamV3MlpSTXFLeW1pRnlhVWdWTjg2QzE5QlNPa1M5RzRfam9TdEYxa1NnSHJMMEhtQ3BhcjhDcnNnUnYwRGJLVlV3Tkx6QUVVYWswNW5jMWx6LXFpTDNVSEM4YkRjLTFzaTg?oc=5)
 

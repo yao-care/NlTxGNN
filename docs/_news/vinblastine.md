@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vinblastine. 10 voorspelde indicaties."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over Vinblastine
@@ -44,6 +44,56 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 
 ## Gerelateerd nieuws (50)
 
+### [Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leverkanker</span>
+
+<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5)
+
+---
+
+### [Case45 haalt $7,4 miljoen op in seedronde voor uitbreiding van zero-shot-AI voor oncologie](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5)
+
+---
+
+### [Nieuwe bloedtest belooft tumor-DNA in vier uur op te sporen](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEl0c1Z6NkpSdWhRTklub1NUN1dQOHI5QmVkRHZCZGhGUW5uSjY2ajdlcHlNVjNQUUxPb3V4RHVwV1QxWUVtOTRvR0tTbVFBX2xvQ0d6U1hNZW9yVUtKZGhBbTV0WW1IMlp2NGdyUFBIeDFYSTJadUh2SEtjcmwwYnc4dnQ0RGpmcXpYZjdKbw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [IO+](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEl0c1Z6NkpSdWhRTklub1NUN1dQOHI5QmVkRHZCZGhGUW5uSjY2ajdlcHlNVjNQUUxPb3V4RHVwV1QxWUVtOTRvR0tTbVFBX2xvQ0d6U1hNZW9yVUtKZGhBbTV0WW1IMlp2NGdyUFBIeDFYSTJadUh2SEtjcmwwYnc4dnQ0RGpmcXpYZjdKbw?oc=5)
+
+---
+
+### [Belgische ‘warmtecabine’ tegen pancreaskanker mikt op doorbraak: “Bij 41,5 graden raakt de tumor beschadigd”](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGtpTDdUUWR2X0tRWjJmR2xtT1dFTW9PRGhESFVJeWdKdW5XNncybURGNWpkXzJXSmRabFYxMmpBTTd2Q01rb1dZcVd5YVlSODNUeVp6M3FwMGlmTW5DYzFqOU9aVGtlVXVtbEVVYTdmb1dQZmFNTkY1b3Q5SXVtNEFPcGdDNjAtbld4clZRUzFoYU8wdmMzc2VvM2pqZ3A5NFVzbTZRcG5rQkFodUNhTkEwWl9BZGdqYlJld25PZ0Z4S09ISlNXcXJ2Uk1MYmZjV2UtLXVhcTU1bFk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGtpTDdUUWR2X0tRWjJmR2xtT1dFTW9PRGhESFVJeWdKdW5XNncybURGNWpkXzJXSmRabFYxMmpBTTd2Q01rb1dZcVd5YVlSODNUeVp6M3FwMGlmTW5DYzFqOU9aVGtlVXVtbEVVYTdmb1dQZmFNTkY1b3Q5SXVtNEFPcGdDNjAtbld4clZRUzFoYU8wdmMzc2VvM2pqZ3A5NFVzbTZRcG5rQkFodUNhTkEwWl9BZGdqYlJld25PZ0Z4S09ISlNXcXJ2Uk1MYmZjV2UtLXVhcTU1bFk?oc=5) · [HLN](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRVRfdnMzUHZQdWN4VjM5ejZiajNRN05TbEtOSFBuS0xVTG1VRFRId05pOVB5cjBjN0g4N2l6NWZxVmRreDluNHoyd3d5ZDJoc0FpUUpGUWJ1dGJQbXJFcTVXZWdpQ0VsY1BkREQ4b0tZWHJZcUlOUTZ6UTFjSlVqd2VTOVVaYU9xOHpmSm5kWnZVU05hSlY2S1BybDJMNEJiUGEycEVtbGdHU01JZkNOVlU3MG5HZktJaDR3TEZDUW52YXpOVVBBRXlRTS1EUHVSM1B5ZXZ2SDhPcWFjdFE?oc=5)
+
+---
+
+### [Een 20-jarige man ontdekt een zeldzame kwaadaardige tumor na dagenlange pijn op de borst.](https://news.google.com/rss/articles/CBMingFBVV95cUxQTVlJZDFEZEx3eEFrSnJYeVR0OXpSNEhIOVp0UUNNWUE1Mk5SOTNjSE9WX2F2NTdWdU9jaE9xcDNwZEh0UmhGQnFUWlRqemlVa3hyaUFOcEY2dzloRTZZT2dWRjNHRTBmemYxWUNLaG4yaDFmckdaODQzTmliZUdmY2p6LUhXMk9oME5BODdXUDRrdzZRdGVHdmg0dW9XUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQTVlJZDFEZEx3eEFrSnJYeVR0OXpSNEhIOVp0UUNNWUE1Mk5SOTNjSE9WX2F2NTdWdU9jaE9xcDNwZEh0UmhGQnFUWlRqemlVa3hyaUFOcEY2dzloRTZZT2dWRjNHRTBmemYxWUNLaG4yaDFmckdaODQzTmliZUdmY2p6LUhXMk9oME5BODdXUDRrdzZRdGVHdmg0dW9XUQ?oc=5)
+
+---
+
 ### [Een zes maanden oude jongen verkeert in kritieke toestand nadat een levertumor in zijn buikholte is gescheurd.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5)
 
 2026-12-17 <span class="news-indication-tag">levertumor</span>
@@ -51,6 +101,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 <span class="news-basis">Verband: “levertumor” → voorspelde indicatie “liver sarcoma” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5)
+
+---
+
+### [Het leven redden van een 6 maanden oude baby met een gescheurde levertumor.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSnlVcFNqYWZEQXpzTVZON3BteF9KV3ZqNDM3bWN1MWk4NXc5QVRwODdxY18xNDBHV1lsbU42OHVUUTZmb2xrdXNBSF9NWVVnQjhWR0lJUzAtdlZvS2tvbTZBSDdsLWJ4Mmo4UEV2RVRtWXd3dXpV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">levertumor</span>
+
+<span class="news-basis">Verband: “levertumor” → voorspelde indicatie “liver sarcoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSnlVcFNqYWZEQXpzTVZON3BteF9KV3ZqNDM3bWN1MWk4NXc5QVRwODdxY18xNDBHV1lsbU42OHVUUTZmb2xrdXNBSF9NWVVnQjhWR0lJUzAtdlZvS2tvbTZBSDdsLWJ4Mmo4UEV2RVRtWXd3dXpV?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0t5T3JNVWUtTklaVnVYYUc4OW1QZkJFcHU1cGFlYUY4aVhDaW5WM0lwS253bkEzUTJJZ3UtczJzcXBlNy1Bd1Z4T3BGTjNFbGlIOE1CNzR1UldiYzhCSENYSXJ4VEZqUUdVQUJBMWFTV2RDandYc3IwX080Ulo5MEVoTQ?oc=5)
-
----
-
-### [Gezondheidsnieuwsupdate 9 december: Waarschuwing over het risico op leverkanker bij mensen met chronische hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkpBQklCTjQ5a0dVT19qWUNPZHJxd2NqeXBSTjFnT3dwbHE5UUNWZm1sY2NWUXhiU1Rnbm5wSG9aTGNaWlY2dTNnNzNDeFlkaGE0NzV1b0tOX3c5UmhKNmZRR0UtV1FZc01HeFI4RnVrRG5pcUUxZ0NQbkpmSElHbjdzTVJFdkV6MEJhNHg4djQ5VU9sVWVHX0puRDNfbG0yazl5YmR1VXJxVlgzMHc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leverkanker</span> <span class="news-indication-tag">chronische hepatitis B</span>
-
-<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkpBQklCTjQ5a0dVT19qWUNPZHJxd2NqeXBSTjFnT3dwbHE5UUNWZm1sY2NWUXhiU1Rnbm5wSG9aTGNaWlY2dTNnNzNDeFlkaGE0NzV1b0tOX3c5UmhKNmZRR0UtV1FZc01HeFI4RnVrRG5pcUUxZ0NQbkpmSElHbjdzTVJFdkV6MEJhNHg4djQ5VU9sVWVHX0puRDNfbG0yazl5YmR1VXJxVlgzMHc?oc=5)
-
----
-
-### [Veel jongeren ontwikkelen leukemie: artsen wijzen op vroege waarschuwingssignalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5)
-
----
-
-### [Longkanker en leverkanker zijn de belangrijkste doodsoorzaken in Vietnam.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPai1ldHVPb2xnOUhWUVlmZVdkVE50YzdVQ1pfR2pqTGVVdzFWMTV1dXRZRnY1TVN5WlVWLXFTVC11ME11aGVQbkwyY19uSWdkQ3dVbENNbDM3TURaWDdORkp2NWk3M2IxcHk0VEk5dTR3VjN1dFBiZ3BIX0NTbDdoOUphNU43SExkMzVfZXRR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">longkanker</span> <span class="news-indication-tag">leverkanker</span>
-
-<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPai1ldHVPb2xnOUhWUVlmZVdkVE50YzdVQ1pfR2pqTGVVdzFWMTV1dXRZRnY1TVN5WlVWLXFTVC11ME11aGVQbkwyY19uSWdkQ3dVbENNbDM3TURaWDdORkp2NWk3M2IxcHk0VEk5dTR3VjN1dFBiZ3BIX0NTbDdoOUphNU43SExkMzVfZXRR?oc=5)
-
----
-
-### [Artsen beantwoorden vragen over de vraag of het verven van haar en laat opblijven leukemie veroorzaken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0tzUHBKQ1gxMi1nQW9NZlBPdjRadU9ZVFdsM0RSc0xUZXRWS09TRVZQYUdzaWlEal9hTExQbUl4WFJWVjBCS0J1bnFvTUp2UUdjd1F1UG5xZ29VTFY1Vjhod1lUX09qcmtJQVkyUEw5c1RzMW1JOWhPQlBaZllfNFBtOE41TEVkRm43N0ZVOUc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0tzUHBKQ1gxMi1nQW9NZlBPdjRadU9ZVFdsM0RSc0xUZXRWS09TRVZQYUdzaWlEal9hTExQbUl4WFJWVjBCS0J1bnFvTUp2UUdjd1F1UG5xZ29VTFY1Vjhod1lUX09qcmtJQVkyUEw5c1RzMW1JOWhPQlBaZllfNFBtOE41TEVkRm43N0ZVOUc?oc=5)
-
----
-
-### [Een 48-jarige man ontdekte dat hij leverkanker had als gevolg van een veelgemaakte fout onder Vietnamezen.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHhEVVVIaDU3cHV6VExDangtSW9Ob0tOcWxuV0x1Nm1FYVdKSlJveFhSQVZzRjViZGp2NFl5V0J5aVFKbk52TV9XR2Y3blZFRkg1cFpaZEdvWERjYU1nUktiMzZqSUV2dmRtX1F4R0JhRzJMZUFUR1FQbUNTMDlrbWlDNG9UNHlUZEdod05hWHYtRld2S205SU9pRWwxVnp6S1RZU0ZnaS1qQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leverkanker</span>
-
-<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHhEVVVIaDU3cHV6VExDangtSW9Ob0tOcWxuV0x1Nm1FYVdKSlJveFhSQVZzRjViZGp2NFl5V0J5aVFKbk52TV9XR2Y3blZFRkg1cFpaZEdvWERjYU1nUktiMzZqSUV2dmRtX1F4R0JhRzJMZUFUR1FQbUNTMDlrbWlDNG9UNHlUZEdod05hWHYtRld2S205SU9pRWwxVnp6S1RZU0ZnaS1qQQ?oc=5)
-
----
-
-### [Hoe rode wijn een medicijn werd en je er na 2023 kanker van krijgt](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
-
-2026-12-08 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [Foodlog](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
 
 ---
 

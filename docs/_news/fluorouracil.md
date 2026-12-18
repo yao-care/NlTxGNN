@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fluorouracil. 10 voorspelde indicaties."
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over Fluorouracil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fluorouracil?">
-<strong>Fluorouracil</strong> heeft momenteel <strong>10 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fluorouracil</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fluorouracil met he
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (10)
+## Gerelateerd nieuws (12)
+
+### [Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leverkanker</span>
+
+<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5)
+
+---
 
 ### [Een zes maanden oude jongen verkeert in kritieke toestand nadat een levertumor in zijn buikholte is gescheurd.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5)
 
@@ -51,6 +61,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fluorouracil met he
 <span class="news-basis">Verband: “levertumor” → voorspelde indicatie “liver sarcoma” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5)
+
+---
+
+### [Het leven redden van een 6 maanden oude baby met een gescheurde levertumor.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSnlVcFNqYWZEQXpzTVZON3BteF9KV3ZqNDM3bWN1MWk4NXc5QVRwODdxY18xNDBHV1lsbU42OHVUUTZmb2xrdXNBSF9NWVVnQjhWR0lJUzAtdlZvS2tvbTZBSDdsLWJ4Mmo4UEV2RVRtWXd3dXpV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">levertumor</span>
+
+<span class="news-basis">Verband: “levertumor” → voorspelde indicatie “liver sarcoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSnlVcFNqYWZEQXpzTVZON3BteF9KV3ZqNDM3bWN1MWk4NXc5QVRwODdxY18xNDBHV1lsbU42OHVUUTZmb2xrdXNBSF9NWVVnQjhWR0lJUzAtdlZvS2tvbTZBSDdsLWJ4Mmo4UEV2RVRtWXd3dXpV?oc=5)
 
 ---
 

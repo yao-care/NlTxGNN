@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over levertumor (liver sarcoma)"
+title: "Nieuws over leverkanker (liver sarcoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over levertumor (liver sarcoma). 10 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over leverkanker (liver sarcoma). 12 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Nieuws over levertumor (liver sarcoma)
+# Nieuws over leverkanker (liver sarcoma)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over levertumor (liver sarcoma)?">
-<strong>levertumor (liver sarcoma)</strong> heeft momenteel <strong>10 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over leverkanker (liver sarcoma)?">
+<strong>leverkanker (liver sarcoma)</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “levertumor” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “leverkanker” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,29 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “levertumor” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (10)
+## Gerelateerd nieuws (12)
+
+### [Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5)
+
+2026-12-18
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5)
+
+---
 
 ### [Een zes maanden oude jongen verkeert in kritieke toestand nadat een levertumor in zijn buikholte is gescheurd.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5)
 
 2026-12-17
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5)
+
+---
+
+### [Het leven redden van een 6 maanden oude baby met een gescheurde levertumor.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSnlVcFNqYWZEQXpzTVZON3BteF9KV3ZqNDM3bWN1MWk4NXc5QVRwODdxY18xNDBHV1lsbU42OHVUUTZmb2xrdXNBSF9NWVVnQjhWR0lJUzAtdlZvS2tvbTZBSDdsLWJ4Mmo4UEV2RVRtWXd3dXpV?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSnlVcFNqYWZEQXpzTVZON3BteF9KV3ZqNDM3bWN1MWk4NXc5QVRwODdxY18xNDBHV1lsbU42OHVUUTZmb2xrdXNBSF9NWVVnQjhWR0lJUzAtdlZvS2tvbTZBSDdsLWJ4Mmo4UEV2RVRtWXd3dXpV?oc=5)
 
 ---
 

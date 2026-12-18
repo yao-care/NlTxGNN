@@ -1,7 +1,502 @@
 {
-  "generated": "2026-12-17T22:27:41.564255+00:00",
-  "count": 335,
+  "generated": "2026-12-18T05:51:58.149441+00:00",
+  "count": 342,
   "news": [
+    {
+      "id": "a49e0259636d",
+      "title": "Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.",
+      "published": "2026-12-18T00:45:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f515b6e35df",
+      "title": "Case45 haalt $7,4 miljoen op in seedronde voor uitbreiding van zero-shot-AI voor oncologie",
+      "published": "2026-12-17T13:39:08+00:00",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "oncologie",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23ffa464e46a",
+      "title": "Nieuwe bloedtest belooft tumor-DNA in vier uur op te sporen",
+      "published": "2026-12-17T08:16:07+00:00",
+      "sources": [
+        {
+          "name": "IO+",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEl0c1Z6NkpSdWhRTklub1NUN1dQOHI5QmVkRHZCZGhGUW5uSjY2ajdlcHlNVjNQUUxPb3V4RHVwV1QxWUVtOTRvR0tTbVFBX2xvQ0d6U1hNZW9yVUtKZGhBbTV0WW1IMlp2NGdyUFBIeDFYSTJadUh2SEtjcmwwYnc4dnQ0RGpmcXpYZjdKbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab02d296ff27",
+      "title": "Belgische ‘warmtecabine’ tegen pancreaskanker mikt op doorbraak: “Bij 41,5 graden raakt de tumor beschadigd”",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGtpTDdUUWR2X0tRWjJmR2xtT1dFTW9PRGhESFVJeWdKdW5XNncybURGNWpkXzJXSmRabFYxMmpBTTd2Q01rb1dZcVd5YVlSODNUeVp6M3FwMGlmTW5DYzFqOU9aVGtlVXVtbEVVYTdmb1dQZmFNTkY1b3Q5SXVtNEFPcGdDNjAtbld4clZRUzFoYU8wdmMzc2VvM2pqZ3A5NFVzbTZRcG5rQkFodUNhTkEwWl9BZGdqYlJld25PZ0Z4S09ISlNXcXJ2Uk1MYmZjV2UtLXVhcTU1bFk?oc=5"
+        },
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRVRfdnMzUHZQdWN4VjM5ejZiajNRN05TbEtOSFBuS0xVTG1VRFRId05pOVB5cjBjN0g4N2l6NWZxVmRreDluNHoyd3d5ZDJoc0FpUUpGUWJ1dGJQbXJFcTVXZWdpQ0VsY1BkREQ4b0tZWHJZcUlOUTZ6UTFjSlVqd2VTOVVaYU9xOHpmSm5kWnZVU05hSlY2S1BybDJMNEJiUGEycEVtbGdHU01JZkNOVlU3MG5HZktJaDR3TEZDUW52YXpOVVBBRXlRTS1EUHVSM1B5ZXZ2SDhPcWFjdFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8d8927c10e1",
+      "title": "Een 20-jarige man ontdekt een zeldzame kwaadaardige tumor na dagenlange pijn op de borst.",
+      "published": "2026-12-17T07:30:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVlJZDFEZEx3eEFrSnJYeVR0OXpSNEhIOVp0UUNNWUE1Mk5SOTNjSE9WX2F2NTdWdU9jaE9xcDNwZEh0UmhGQnFUWlRqemlVa3hyaUFOcEY2dzloRTZZT2dWRjNHRTBmemYxWUNLaG4yaDFmckdaODQzTmliZUdmY2p6LUhXMk9oME5BODdXUDRrdzZRdGVHdmg0dW9XUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b16e746c341",
+      "title": "Een zes maanden oude jongen verkeert in kritieke toestand nadat een levertumor in zijn buikholte is gescheurd.",
+      "published": "2026-12-17T05:16:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "levertumor",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c0a6862658d",
+      "title": "Het leven redden van een 6 maanden oude baby met een gescheurde levertumor.",
+      "published": "2026-12-17T05:13:48+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wSnlVcFNqYWZEQXpzTVZON3BteF9KV3ZqNDM3bWN1MWk4NXc5QVRwODdxY18xNDBHV1lsbU42OHVUUTZmb2xrdXNBSF9NWVVnQjhWR0lJUzAtdlZvS2tvbTZBSDdsLWJ4Mmo4UEV2RVRtWXd3dXpV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "levertumor",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b18b58a2ee7e",
+      "title": "Het creëren van bestaansmogelijkheden voor mensen die herstellen van een verslaving, zodat ze weer in de samenleving kunnen integreren.",
+      "published": "2026-12-17T04:31:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLU4yX3N5bUxYWUdteFBMS3dZN3h1azVuZWhrbm9KVGJHTXZKY0g5T05nWDZuSHdWamJ5azA0djRGUVJvNGJ4WkpMLVBMaFlNT0FmRFU4WC1paDZfSXl0OXQ4WkstR3BQLTJ3Wkg4a241ZHJrMXBwazNVb3Nad3RKeXdvR3R6eFN2NnBvbUpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aef80ca6afa",
+      "title": "Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant",
+      "published": "2026-12-16T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "55390b236165",
+      "title": "Aanhoudende postherpetische neuralgie: Wees alert op complicaties die slapeloosheid kunnen veroorzaken.",
+      "published": "2026-12-16T04:58:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11Z1Z0RFlVVG1YM0MzdDFvRU5yOG5rUUp3VUVxY3hjLVlyeVlZak10SzBndmRMb0RsWHpDbHl5bnRXOVBqNDdXOW1ZRmZVOXBfbGhXMngwOTZQQ25POGJLZ3IzX0Qycy1Zelg3N1Q1Vk9JckpQMTFvWExydTl5QnBsNnlNaXU1U1d4Y1ZNX2FrRXpidS04c1NuTVhDUzh6Ng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "slapeloosheid",
+          "related_drugs": [
+            {
+              "slug": "alprazolam",
+              "name": "Alprazolam",
+              "url": "/drugs/alprazolam/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "oxazepam",
+              "name": "Oxazepam",
+              "url": "/drugs/oxazepam/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "vecuronium",
+              "name": "Vecuronium",
+              "url": "/drugs/vecuronium/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgie",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2290f1149694",
+      "title": "Bloedonderzoek bij uveïtis: wat een tweede opvlamming verandert - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T02:30:23+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzVLdjQ3Mmg4eFA3cUswQ09DR2hkMTFIbDJKbm5NM09oMGVQdVZDR0NJbmY2bmFPd1FiYXIxaWhCVWxxeWJtcUd6XzJaeW5tdHFqNXR3T2Jsc0hrUXRRY01WR2xjQzJ0MnJaUndQd1BQSl9BQVFqVEJVNzVyNmxuM0lra1o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveïtis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "823d76a791f4",
       "title": "Vrouw Frans Duijts emotioneel over angst na hartinfarct",
@@ -324,25 +819,6 @@
               "url": "/drugs/lormetazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6aef80ca6afa",
-      "title": "Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant",
-      "published": "2026-12-16T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -1299,36 +1775,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7b16e746c341",
-      "title": "Een zes maanden oude jongen verkeert in kritieke toestand nadat een levertumor in zijn buikholte is gescheurd.",
-      "published": "2026-12-17T05:16:31+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZTbUlNSi1MMlJjOWIzLWgyT3JhY1VFZTZGYW9FcUNNUmg2Y3RyVlV5Y3NpMEJoNE1EVFNkcGJkNE5vTnN1UkxDZ1NPNFlBR0JPUVdkV21ZT1ZSNFJ1M3lHaFYxdUZJZ0NrUVJqWlZUZ19Ud3U5RFNIUVRobUFnU0xlUFFCN2lf?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "levertumor",
-          "related_drugs": [
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -2948,98 +3394,6 @@
       ]
     },
     {
-      "id": "55390b236165",
-      "title": "Aanhoudende postherpetische neuralgie: Wees alert op complicaties die slapeloosheid kunnen veroorzaken.",
-      "published": "2026-12-16T04:58:09+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11Z1Z0RFlVVG1YM0MzdDFvRU5yOG5rUUp3VUVxY3hjLVlyeVlZak10SzBndmRMb0RsWHpDbHl5bnRXOVBqNDdXOW1ZRmZVOXBfbGhXMngwOTZQQ25POGJLZ3IzX0Qycy1Zelg3N1Q1Vk9JckpQMTFvWExydTl5QnBsNnlNaXU1U1d4Y1ZNX2FrRXpidS04c1NuTVhDUzh6Ng?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "slapeloosheid",
-          "related_drugs": [
-            {
-              "slug": "alprazolam",
-              "name": "Alprazolam",
-              "url": "/drugs/alprazolam/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            },
-            {
-              "slug": "lynestrenol",
-              "name": "Lynestrenol",
-              "url": "/drugs/lynestrenol/"
-            },
-            {
-              "slug": "midazolam",
-              "name": "Midazolam",
-              "url": "/drugs/midazolam/"
-            },
-            {
-              "slug": "modafinil",
-              "name": "Modafinil",
-              "url": "/drugs/modafinil/"
-            },
-            {
-              "slug": "oxazepam",
-              "name": "Oxazepam",
-              "url": "/drugs/oxazepam/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            },
-            {
-              "slug": "vecuronium",
-              "name": "Vecuronium",
-              "url": "/drugs/vecuronium/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgie",
-          "related_drugs": [
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d99a988d79a5",
       "title": "Veel te doen in de binnenstad en mooie opbrengst voor het Maxima oncologie centrum [video]",
       "published": "2026-12-14T22:31:00+00:00",
@@ -3986,31 +4340,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2290f1149694",
-      "title": "Bloedonderzoek bij uveïtis: wat een tweede opvlamming verandert - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T02:30:23+00:00",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzVLdjQ3Mmg4eFA3cUswQ09DR2hkMTFIbDJKbm5NM09oMGVQdVZDR0NJbmY2bmFPd1FiYXIxaWhCVWxxeWJtcUd6XzJaeW5tdHFqNXR3T2Jsc0hrUXRRY01WR2xjQzJ0MnJaUndQd1BQSl9BQVFqVEJVNzVyNmxuM0lra1o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "uveitis",
-          "keyword": "uveïtis",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
             }
           ]
         }

@@ -157,12 +157,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -422,8 +422,8 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -507,8 +507,8 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -641,12 +641,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 45
+      "count": 49
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     }
   ],
   "/drugs/famciclovir/": [
@@ -706,12 +706,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -735,12 +735,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Nieuws over Fluorouracil",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/liver-sarcoma/",
-      "title": "Nieuws over levertumor (liver sarcoma)",
-      "count": 10
+      "title": "Nieuws over leverkanker (liver sarcoma)",
+      "count": 12
     }
   ],
   "/drugs/fulvestrant/": [
@@ -848,12 +848,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -1104,12 +1104,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 45
+      "count": 49
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     }
   ],
   "/drugs/oxazepam/": [
@@ -1330,12 +1330,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nieuws over Thiopental",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nieuws over drugsverslaving (substance abuse/dependence)",
-      "count": 3
+      "title": "Nieuws over verslaving (substance abuse/dependence)",
+      "count": 4
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1478,8 +1478,8 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 45
+      "title": "Nieuws over oncologie",
+      "count": 49
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1488,8 +1488,8 @@
     },
     {
       "url": "/news/liver-sarcoma/",
-      "title": "Nieuws over levertumor (liver sarcoma)",
-      "count": 10
+      "title": "Nieuws over leverkanker (liver sarcoma)",
+      "count": 12
     },
     {
       "url": "/news/neuroblastoma/",

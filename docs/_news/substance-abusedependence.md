@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over drugsverslaving (substance abuse/dependence)"
+title: "Nieuws over verslaving (substance abuse/dependence)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over drugsverslaving (substance abuse/dependence). 3 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over verslaving (substance abuse/dependence). 4 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# Nieuws over drugsverslaving (substance abuse/dependence)
+# Nieuws over verslaving (substance abuse/dependence)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over drugsverslaving (substance abuse/dependence)?">
-<strong>drugsverslaving (substance abuse/dependence)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over verslaving (substance abuse/dependence)?">
+<strong>verslaving (substance abuse/dependence)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “drugsverslaving” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “verslaving” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “drugsverslaving” en 
 </ul>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [Het creëren van bestaansmogelijkheden voor mensen die herstellen van een verslaving, zodat ze weer in de samenleving kunnen integreren.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLU4yX3N5bUxYWUdteFBMS3dZN3h1azVuZWhrbm9KVGJHTXZKY0g5T05nWDZuSHdWamJ5azA0djRGUVJvNGJ4WkpMLVBMaFlNT0FmRFU4WC1paDZfSXl0OXQ4WkstR3BQLTJ3Wkg4a241ZHJrMXBwazNVb3Nad3RKeXdvR3R6eFN2NnBvbUpn?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLU4yX3N5bUxYWUdteFBMS3dZN3h1azVuZWhrbm9KVGJHTXZKY0g5T05nWDZuSHdWamJ5azA0djRGUVJvNGJ4WkpMLVBMaFlNT0FmRFU4WC1paDZfSXl0OXQ4WkstR3BQLTJ3Wkg4a241ZHJrMXBwazNVb3Nad3RKeXdvR3R6eFN2NnBvbUpn?oc=5)
+
+---
 
 ### [Nghe An biedt mensen die herstellen van een drugsverslaving de mogelijkheid tot herstel door middel van werkgelegenheid.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWZSQ1lldmZ2MThUQjlXVjNfUVlGSGpVUjNXM1dYLWR1dzdCRVpMcGdEQnAyYXhYVVl5OUx5bV9uNWtMOXZkQVVZcnRiR0ZxcWtoeTBSazJQN3dvSHVpemdXZzBJaVZMUkpXS0RCMlF5UEFTR2lwSWstWk9XYjRsVmY2WTNaOTNRb3FTN1B4dzlCNGM?oc=5)
 

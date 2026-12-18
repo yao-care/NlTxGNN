@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Thiopental. 8 voorspelde indicaties."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Thiopental?">
-<strong>Thiopental</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Thiopental</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Thiopental met het 
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [Het creëren van bestaansmogelijkheden voor mensen die herstellen van een verslaving, zodat ze weer in de samenleving kunnen integreren.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLU4yX3N5bUxYWUdteFBMS3dZN3h1azVuZWhrbm9KVGJHTXZKY0g5T05nWDZuSHdWamJ5azA0djRGUVJvNGJ4WkpMLVBMaFlNT0FmRFU4WC1paDZfSXl0OXQ4WkstR3BQLTJ3Wkg4a241ZHJrMXBwazNVb3Nad3RKeXdvR3R6eFN2NnBvbUpn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLU4yX3N5bUxYWUdteFBMS3dZN3h1azVuZWhrbm9KVGJHTXZKY0g5T05nWDZuSHdWamJ5azA0djRGUVJvNGJ4WkpMLVBMaFlNT0FmRFU4WC1paDZfSXl0OXQ4WkstR3BQLTJ3Wkg4a241ZHJrMXBwazNVb3Nad3RKeXdvR3R6eFN2NnBvbUpn?oc=5)
+
+---
 
 ### [Nghe An biedt mensen die herstellen van een drugsverslaving de mogelijkheid tot herstel door middel van werkgelegenheid.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWZSQ1lldmZ2MThUQjlXVjNfUVlGSGpVUjNXM1dYLWR1dzdCRVpMcGdEQnAyYXhYVVl5OUx5bV9uNWtMOXZkQVVZcnRiR0ZxcWtoeTBSazJQN3dvSHVpemdXZzBJaVZMUkpXS0RCMlF5UEFTR2lwSWstWk9XYjRsVmY2WTNaOTNRb3FTN1B4dzlCNGM?oc=5)
 

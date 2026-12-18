@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cytarabine met het 
 
 ## Gerelateerd nieuws (50)
 
+### [zUndagsrijders schenken twee keer 5.500 euro aan goede doelen die strijden tegen kanker](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5) · [HLN](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1I5N2tGV3ZPcndFNWd6Sm5CZHBHWF9sVF9BZDV4RWx2Um1Xem9mVmVfYWNMZ1VJaG1DRkFDTHN1cDkwRk00ekRGUkpUc25rVGpoeWVjZGVVU0ItMEhZQ250WVZiRGdnaVZIWl9EblpTUXAtRGNXVGFrSlAwQmJ0Y2pVbm02bUdPYWU1VVBjaDBSV3lVakJJYTlGai1HMEVYMU1zMTNGOVd5Q2JNRDd5eXA3R2V5WUVCZG1kSEhQV0JyR3Rn?oc=5)
+
+---
+
 ### [Case45 haalt $7,4 miljoen op in seedronde voor uitbreiding van zero-shot-AI voor oncologie](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">oncologie</span>
@@ -83,6 +93,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQTVlJZDFE
 
 ---
 
+### [Leven vrouwen met longkanker langer dan mannen? Longarts Guus van den Heuvel zocht het uit - Longkanker Nederland](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFJrcEk1TGdoRkpob2lGd29LdnBObHdTN2lGMzFMYzBhck9xQkpGeFluX2lZNUpBR0xPQkI3QXBzYTVuajRmWGE2SEdtdFNBWG1SWHdLMU9xMEtXTlJzT0ZheDJ2SVVMckxTczZ6cGNkNENjQUpKdVducWgwS1NOeC1IVU4yRXZHSWt3ODVBRVE0UVZ0bG1OWjVDREFfZ1F1U0VWNXhucFc0OFF0QWNZZTdVVFBLUkJQbE1MWTNLMUI2VU5sRmh3TWZ0Yw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Longkanker Nederland](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFJrcEk1TGdoRkpob2lGd29LdnBObHdTN2lGMzFMYzBhck9xQkpGeFluX2lZNUpBR0xPQkI3QXBzYTVuajRmWGE2SEdtdFNBWG1SWHdLMU9xMEtXTlJzT0ZheDJ2SVVMckxTczZ6cGNkNENjQUpKdVducWgwS1NOeC1IVU4yRXZHSWt3ODVBRVE0UVZ0bG1OWjVDREFfZ1F1U0VWNXhucFc0OFF0QWNZZTdVVFBLUkJQbE1MWTNLMUI2VU5sRmh3TWZ0Yw?oc=5)
+
+---
+
 ### [Een tumor van bijna 10 cm is in de buikholte van een 6 maanden oude jongen gescheurd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">tumor</span>
@@ -100,6 +120,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNu
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiswJBVV95cUxQSlkxMlpFTnRELWNGVVA4VkFxMDYxc3MxYW9zMXp2WXZQSU15Z0RNRi1YLUVnR1NvRVV1TS1jaHVCTElORnJ0OVVheEp4TGlXYXdYMkVXOVlrRjdYX0FKYV9tV085NTZwZWk0RFJrekJSN29Rc1EyR2NEb3hRTk5rdlNmVDcxR0Q4OEdUQ0R4RTdrWWE5NHVsekNXQVdrS1NDaWVheGVjQWoxRjZmZzFOYnRESEtIcFNlMTBjLVJ5LWQzT0FQa1I0SnNaTFROaVFMQkxtYUljdDh6SEZjdmFINjBfVDg1Q3lFSlFzWWEtZnNGODlTNGVnZXZ3amJKdHBudW5Xc3BxeHN5dnY5Qzc4V1hKclFMb2JqQTZ4MEhGT2U5eFJBb3R3VjhsMFlKcUZWOUhN?oc=5)
+
+---
+
+### [Advies - niet vergoeden amivantamab (Rybrevant®) in combinatie met chemotherapie voor de behandeling van gevorderde niet-kleincellige longkanker - Zorginstituut Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGJPNlFkbW1fNTdzaGotLTdRWEhMUm5Cb2EzRGRFNWNwNGJ2MlgwTnRVY3JKVGE4REo2SDcwY0lfaTRoUVJ4RVFFWm9RZkFnTkdHNTNpd1ZTcjZHZVQ2QTRzZXlkV0gwQjJWV3c5Z2pvOHUxRmFfbkd3WDlkOHNXaXh1ak1GM0JENldRU3N3Z2NOcGNjSllOdFp3dTE3bF9KVV9fRXhqbkEtREN0UlJxV3h2RHQ0bTlNd1FfLUdpVkFxNUxFdkE2NTVzSTJNSUp3UWNxbm1BVDlaS0hJWEVhZUo5U3RHNE1Q?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kleincellige longkanker</span> <span class="news-indication-tag">niet-kleincellige longkanker</span>
+
+<span class="news-basis">Verband: “kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3); “niet-kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Zorginstituut Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGJPNlFkbW1fNTdzaGotLTdRWEhMUm5Cb2EzRGRFNWNwNGJ2MlgwTnRVY3JKVGE4REo2SDcwY0lfaTRoUVJ4RVFFWm9RZkFnTkdHNTNpd1ZTcjZHZVQ2QTRzZXlkV0gwQjJWV3c5Z2pvOHUxRmFfbkd3WDlkOHNXaXh1ak1GM0JENldRU3N3Z2NOcGNjSllOdFp3dTE3bF9KVV9fRXhqbkEtREN0UlJxV3h2RHQ0bTlNd1FfLUdpVkFxNUxFdkE2NTVzSTJNSUp3UWNxbm1BVDlaS0hJWEVhZUo5U3RHNE1Q?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Bron: [AD.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vN
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5)
-
----
-
-### [Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO - De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
-
-2026-12-05 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWV6YmY1djBmQ1FmcklpNjBaUlVYNGc2OTlXY3F3WDU4NVctTnRfQTI2VUp6dmFRRjFqc1l0YmZlYWxyQ2tnZGNLSWkzTE1NMnB0TzEyS2ZzZ0ZYWGZoYi1hTUdHM0FIQXlLbUI4QnBEVVRyMDIybDAwWmVMcEo2NEZuNjRxbkNzTFBoMllVZjhxYUhtVkVDMDZ1SmItZk55R3U1LWxieGotcW9sOTlnRldiUjRoYTVqRk5lazA5MGtwTkZPYkc1RE1zNWFtWGxL?oc=5)
-
----
-
-### [Kanker treft steeds jongere mensen, en veel Vietnamese patiënten krijgen de diagnose pas in een laat stadium.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWdCSWphd0paTGpXaDZKOXFOOE1fdGNmVHFUcC1Hd0RDT0FoOFdOOTltZDYxNnNYTy1INDRNS2dNaThHTkRaMXlRWE1ZUzhwcXhLQTFwZ1ppeHRmQmtmQThSVkJjdGFTbzVxVXJ6Z0tOMTBiNlR5ZWlmbGpiT0tWZWRDSGJLODFUVFpQbUt2ZnJpN3pJN2NlZDkyNWlsVzF1?oc=5)
-
-2026-12-05 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWdCSWphd0paTGpXaDZKOXFOOE1fdGNmVHFUcC1Hd0RDT0FoOFdOOTltZDYxNnNYTy1INDRNS2dNaThHTkRaMXlRWE1ZUzhwcXhLQTFwZ1ppeHRmQmtmQThSVkJjdGFTbzVxVXJ6Z0tOMTBiNlR5ZWlmbGpiT0tWZWRDSGJLODFUVFpQbUt2ZnJpN3pJN2NlZDkyNWlsVzF1?oc=5)
-
----
-
-### [Vader van zieke Amanda (39) werd niet getest op erfelijke kanker: nu vreest zij ook voor haar 2 kinderen](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pFMmE2M3ZSeUsxNzl2U1JOQllqYS1lOTJLdXJNd0kzd0p6SGtTeXF1SzcwQ0lLU1dWNDR6SlVjOXVlRGlDbnhOR1lzLUhsRHlGV2lZdUw1eWN3UXhFMmllQTRxYnZnczMzQ1ZUMVE3aGoyYjRqX1QwRjhacy1XZjRobmdVbXdlQTJGdVN3c2lseDRrX180Uno4OC1pV1JsQ3FtQTBrVHZfeTBOLUoxNHdaWk9jbXl3Rk5kaW5rVQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Metronieuws.nl](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0pFMmE2M3ZSeUsxNzl2U1JOQllqYS1lOTJLdXJNd0kzd0p6SGtTeXF1SzcwQ0lLU1dWNDR6SlVjOXVlRGlDbnhOR1lzLUhsRHlGV2lZdUw1eWN3UXhFMmllQTRxYnZnczMzQ1ZUMVE3aGoyYjRqX1QwRjhacy1XZjRobmdVbXdlQTJGdVN3c2lseDRrX180Uno4OC1pV1JsQ3FtQTBrVHZfeTBOLUoxNHdaWk9jbXl3Rk5kaW5rVQ?oc=5)
 
 ---
 

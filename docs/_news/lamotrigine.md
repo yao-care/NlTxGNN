@@ -36,6 +36,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lamotrigine met het
 
 ## Gerelateerd nieuws (50)
 
+### [zUndagsrijders schenken twee keer 5.500 euro aan goede doelen die strijden tegen kanker](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5) · [HLN](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1I5N2tGV3ZPcndFNWd6Sm5CZHBHWF9sVF9BZDV4RWx2Um1Xem9mVmVfYWNMZ1VJaG1DRkFDTHN1cDkwRk00ekRGUkpUc25rVGpoeWVjZGVVU0ItMEhZQ250WVZiRGdnaVZIWl9EblpTUXAtRGNXVGFrSlAwQmJ0Y2pVbm02bUdPYWU1VVBjaDBSV3lVakJJYTlGai1HMEVYMU1zMTNGOVd5Q2JNRDd5eXA3R2V5WUVCZG1kSEhQV0JyR3Rn?oc=5)
+
+---
+
 ### [Case45 haalt $7,4 miljoen op in seedronde voor uitbreiding van zero-shot-AI voor oncologie](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">oncologie</span>
@@ -523,16 +533,6 @@ Bron: [NOS](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWxadGlLeTNVV19
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
 
 Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQzd0UXh4VEpzTkMxTkxuNXpLaFpEYUxnZFVMZGNGY3lZZG1BQkNDNUtfUUtCa1FteVhMSlQ2cEVYN0dab0ltSUx2dDJ2cnBoOHZKRXJzUjNLeW5Xd2d3bUJyaExtR3ZVZ085cEI5TmpoanJRZjI0U0VCSkNHbHFkQzB3UndQUXlMQWlMSzBPVC02bHBIR1dJWmg5WW9SckpmVm1NZzFkZlE2WERWQWlpd0pYTnFIRE5UcFVRd20weVp1SmtMaEp1MHJzQjFaQ1kycjdWY2Y1UmdDNDZlemtUWXMxM1NnaGcxT2dxVEN3VDEwdw?oc=5)
-
----
-
-### [Nieuw medicijn tegen alvleesklierkanker 'grote doorbraak' voor patiënten](https://news.google.com/rss/articles/CBMinAFBVV95cUxObXQ3b1BIREZGeVNRTVRTYlo0d05oYUgxMGxFcDRfaVRqOWk3UC1DWGlEbkxJNU5aeEN5cV9tbjZJdUVBeTJmUm92YjBZYTVmOGQ4YzVqYjdUNXZ4dlAxeTNiNEVQTk45TTA5M1hkMU4xQmdzanNwQXBReXpqY2p4N0FaeTJnSHZCVzhUTGYtQUxRUnRNazlZTlFtUTA?oc=5)
-
-2026-11-20 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
-
-Bron: [RTL.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxObXQ3b1BIREZGeVNRTVRTYlo0d05oYUgxMGxFcDRfaVRqOWk3UC1DWGlEbkxJNU5aeEN5cV9tbjZJdUVBeTJmUm92YjBZYTVmOGQ4YzVqYjdUNXZ4dlAxeTNiNEVQTk45TTA5M1hkMU4xQmdzanNwQXBReXpqY2p4N0FaeTJnSHZCVzhUTGYtQUxRUnRNazlZTlFtUTA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over leukemie (myeloid leukemia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over leukemie (myeloid leukemia). 26 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over leukemie (myeloid leukemia). 30 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over leukemie (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over leukemie (myeloid leukemia)?">
-<strong>leukemie (myeloid leukemia)</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<strong>leukemie (myeloid leukemia)</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,39 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “leukemie” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (26)
+## Gerelateerd nieuws (30)
+
+### [Deskundigen wijzen op waarschuwingssignalen van leukemie die veel mensen gemakkelijk over het hoofd zien.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzJaMEp0dS10dnRZVFBsVTVXMjUwTk1MeTBZVHpBS3pFVVpBWkdMYzhDNnFGMkY0S2F5Q0dFZDhDMXpYOU9rWkEtdEpJZklMR1ROYjVzLXUtbTZib0MzY2piNl9MRkdDUUdsMVU3MTVYMDJ3a3h6X3hMVWg4MU9XRTk5UElXSjhIa0lvX0cxa09jTDVmNjB0dWJmM2phelZ2X2NR?oc=5)
+
+2026-12-18
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzJaMEp0dS10dnRZVFBsVTVXMjUwTk1MeTBZVHpBS3pFVVpBWkdMYzhDNnFGMkY0S2F5Q0dFZDhDMXpYOU9rWkEtdEpJZklMR1ROYjVzLXUtbTZib0MzY2piNl9MRkdDUUdsMVU3MTVYMDJ3a3h6X3hMVWg4MU9XRTk5UElXSjhIa0lvX0cxa09jTDVmNjB0dWJmM2phelZ2X2NR?oc=5)
+
+---
+
+### [Zes groepen mensen lopen een verhoogd risico op het ontwikkelen van leukemie.](https://news.google.com/rss/articles/CBMifkFVX3lxTFBZMUtUR1ZUXzVxT2RfTGZadEtDSzZibDBvUGlSMFdPQnRXR2FxSXNoMFJvbjgwaUo1ZHY2OEt4a3BkR0g4LWM0Q2F6SHZ5Y0lpRTlabFBNZ2xNR2VLY1Zicm51M0Q4cVBFZ0w1cWVkQkZyWDVrNVVobmJNdEpRUQ?oc=5)
+
+2026-12-18
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBZMUtUR1ZUXzVxT2RfTGZadEtDSzZibDBvUGlSMFdPQnRXR2FxSXNoMFJvbjgwaUo1ZHY2OEt4a3BkR0g4LWM0Q2F6SHZ5Y0lpRTlabFBNZ2xNR2VLY1Zicm51M0Q4cVBFZ0w1cWVkQkZyWDVrNVVobmJNdEpRUQ?oc=5)
+
+---
+
+### [Verhoogt laat opblijven en veel bubble tea drinken het risico op leukemie?](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHhpdm1NSUhRb2dFd1NxWDEwWWdTMTdFcmtZeTBMQjloOVVxdGZtYnB5LWpYd3N0bWpIZ1Njb2YwZDFzQVdRSkNKQ3N4dktFUmxDWk90SDVjZHJ0WG9FYmhPc3QzNzVwdm9LLWF1UFhsU01Vblk0ZGIxNGExUk1sV1NhVnROT1h1SXAySGNneHI?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHhpdm1NSUhRb2dFd1NxWDEwWWdTMTdFcmtZeTBMQjloOVVxdGZtYnB5LWpYd3N0bWpIZ1Njb2YwZDFzQVdRSkNKQ3N4dktFUmxDWk90SDVjZHJ0WG9FYmhPc3QzNzVwdm9LLWF1UFhsU01Vblk0ZGIxNGExUk1sV1NhVnROT1h1SXAySGNneHI?oc=5)
+
+---
+
+### [Voor deel patiënten met leukemie betere behandeling in zicht](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEg1U1N0NDRheHlXdmZqd2h2X1UydWlTQjl3U0laZ29sWUhMUkxCYzlBRDM4dXZhSURmTVVpbzliWWgxODJwcDdWTWlrWG1hV0cySWVrZ0Q0dk5qRmFJb215YlR6RkZhXy1uUXJBdDY3T21uV0cwNkFQbkpMdVJJTUVOZmNNZ1JTT0ZEUmFFUUJsYTBUWHRzNVV1SUZabkpQWURpRg?oc=5)
+
+2026-12-17
+
+Bron: [ZorgKrant.nl](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEg1U1N0NDRheHlXdmZqd2h2X1UydWlTQjl3U0laZ29sWUhMUkxCYzlBRDM4dXZhSURmTVVpbzliWWgxODJwcDdWTWlrWG1hV0cySWVrZ0Q0dk5qRmFJb215YlR6RkZhXy1uUXJBdDY3T21uV0cwNkFQbkpMdVJJTUVOZmNNZ1JTT0ZEUmFFUUJsYTBUWHRzNVV1SUZabkpQWURpRg?oc=5)
+
+---
 
 ### [Aanhoudende gewrichtspijn: let op waarschuwingssignalen van acute leukemie.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkZMamRNU2pJOGRDNzNQbFlOQ3Y2bE5tNXo4QkJDc1RleG9wNUN6ZG9aUUFkcDdFUU1aNXVaVGlmZUVUU1VZcmFfcW5YenlLNXNQTXdxMUNvQjlpd2pXR3RkSTY4ejNyWW45WnZPVHY2WXh6ckdSbUNtclgzOXdCNVFUZDRORXJYVm5MTDhSUklFT1lCUGYtNUJR?oc=5)
 

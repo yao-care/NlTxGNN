@@ -85,12 +85,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/neuroblastoma/",
@@ -161,8 +161,8 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -268,17 +268,17 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
-      "title": "Nieuws over longkanker (non-small cell lung carcinoma)",
-      "count": 1
+      "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
+      "count": 2
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -422,18 +422,18 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
-      "title": "Nieuws over longkanker (non-small cell lung carcinoma)",
-      "count": 1
+      "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
+      "count": 2
     },
     {
       "url": "/news/neuroblastoma/",
@@ -507,13 +507,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 26
+      "count": 30
     }
   ],
   "/drugs/droperidol/": [
@@ -590,34 +590,34 @@
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 37
+      "count": 43
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
-      "title": "Nieuws over longkanker (non-small cell lung carcinoma)",
-      "count": 1
+      "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
+      "count": 2
     }
   ],
   "/drugs/ethambutol/": [
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/peritonitis/",
@@ -641,12 +641,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     }
   ],
   "/drugs/famciclovir/": [
@@ -710,8 +710,8 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -836,12 +836,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Nieuws over Lactulose",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Nieuws over nierstenen (nephrolithiasis)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/lamotrigine/": [
@@ -852,8 +852,8 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -1104,12 +1104,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     }
   ],
   "/drugs/oxazepam/": [
@@ -1478,13 +1478,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
-      "count": 49
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/liver-sarcoma/",

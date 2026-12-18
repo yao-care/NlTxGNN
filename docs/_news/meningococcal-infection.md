@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over meningokokkenziekte (meningococcal infection)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over meningokokkenziekte (meningococcal infection). 11 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over meningokokkenziekte (meningococcal infection). 13 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over meningokokkenziekte (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over meningokokkenziekte (meningococcal infection)?">
-<strong>meningokokkenziekte (meningococcal infection)</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>meningokokkenziekte (meningococcal infection)</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “meningokokkenziekte”
 </ul>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (13)
+
+### [Proactieve preventie en beheersing van het risico op verspreiding van meningokokkenziekte.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFEwR0RYTUpXUVR5dVpvYVRKUXVlaFg1R01aa2VjTkxHdnVXR3BLZWh2V1p3a0R2M2ZhRXV6WXNzMUxRc1o3ODhsVEZWb0RlZ0xtWkRRbEZzSDFSV1UwZ2MzT0tNbEZlRFlkaGxWNS1VOHdxOVNUOWgxR1drckxhS0NSRFdERHo2S3I1Sk5ZZzg?oc=5)
+
+2026-12-18
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFEwR0RYTUpXUVR5dVpvYVRKUXVlaFg1R01aa2VjTkxHdnVXR3BLZWh2V1p3a0R2M2ZhRXV6WXNzMUxRc1o3ODhsVEZWb0RlZ0xtWkRRbEZzSDFSV1UwZ2MzT0tNbEZlRFlkaGxWNS1VOHdxOVNUOWgxR1drckxhS0NSRFdERHo2S3I1Sk5ZZzg?oc=5)
+
+---
+
+### [Preventieve vaccinatie: het creëren van een "schild" tegen de ziekte en het minimaliseren van de nare gevolgen van een meningokokkeninfectie.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTRJTTVMcW9JNzZtcUx1UW9udmhlYVVJbHQxNWZ3eHJESGFERkswbXpVM2VOZFhVeEw2ZVhEcnRWOG9WemNGSnZxamw5emhJRzdxTXlWSVZZeU5qT2ZqY1JPcDhDc3g2a0NaTzRKdlZuRGtObUlQSDZ6T0ZWUjNnb1RQalJucXpWUTBpaGMtckFHRHNST054MXVDQ2hMT0VaUmZ5OGxTbEZBVkpWNWp6WlAxdw?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTRJTTVMcW9JNzZtcUx1UW9udmhlYVVJbHQxNWZ3eHJESGFERkswbXpVM2VOZFhVeEw2ZVhEcnRWOG9WemNGSnZxamw5emhJRzdxTXlWSVZZeU5qT2ZqY1JPcDhDc3g2a0NaTzRKdlZuRGtObUlQSDZ6T0ZWUjNnb1RQalJucXpWUTBpaGMtckFHRHNST054MXVDQ2hMT0VaUmZ5OGxTbEZBVkpWNWp6WlAxdw?oc=5)
+
+---
 
 ### [Bescherm kinderen proactief tegen het risico op meningokokkenziekte.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2RwQWNkbUxKNHhnY0dyNjh4V0FrcDYzcklnUEN1UUNvbndmQXdaN2JuX05vLXZ6a2hyeVBCblBJYXZBQzIxNmVEUUpkdGowa0pJc0QtWnlKbE96eFlyeS1mUWktSEhqQTV6V2NTUm9qRF93dFVJaTZ6TnNfMVhFLVV2UVpTZw?oc=5)
 

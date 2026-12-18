@@ -1,6 +1,6 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-18T13:16:01.430587+00:00",
+  "fetched_at": "2026-12-18T22:23:07.968525+00:00",
   "count": 12,
   "news": [
     {
@@ -12,18 +12,6 @@
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnQyMTA5eFU4ckxRU1pJWF92d0E2d1pmaWVoSEowamRyXzM5OVJITHRLNDl4TUR3bG9hYlIzQ0Y2MC00aEVrSTEwc0xfWEl6TnBEMVRFZ2pyd3cwaHlnc25BdXJyRWRuRkUtOXpfekNmd0NSS0d4VS1oN3Z0ZzhvVnBVSzUtOUg1SzhzekNqVktacjJtOWJITXYzelgtM0JxSy1TSA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "655e573e477f",
-      "title": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel - De Gelderlander",
-      "published": "2026-12-18T07:05:00+00:00",
-      "summary": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel&nbsp;&nbsp;De Gelderlander",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmV0SXFMWWxhT29qQ0dOSF9ZdnBybjlReWtPNExLUm4tWF9MMFU5MF9lWHhlb05CR05zY2dTOURLdnd0T2doMVJUZ0s4R3J3VVFNVWE0WXg4VkVOSkVUZGdVYnM4WDdtTzg3dVFDbzRwUTdLZHZvN2JLWXFWaEp2bnNBckN4LWJYekxDS1cwOVlycGJ3eHJXNjl6VDVzUC1ZVHNERktvR3ZrYWNkZGZOWm9CbldtcjNsTl92Tw?oc=5"
         }
       ]
     },
@@ -40,10 +28,22 @@
       ]
     },
     {
+      "id": "655e573e477f",
+      "title": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel - De Gelderlander",
+      "published": "2026-12-18T07:05:00+00:00",
+      "summary": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel&nbsp;&nbsp;De Gelderlander",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmV0SXFMWWxhT29qQ0dOSF9ZdnBybjlReWtPNExLUm4tWF9MMFU5MF9lWHhlb05CR05zY2dTOURLdnd0T2doMVJUZ0s4R3J3VVFNVWE0WXg4VkVOSkVUZGdVYnM4WDdtTzg3dVFDbzRwUTdLZHZvN2JLWXFWaEp2bnNBckN4LWJYekxDS1cwOVlycGJ3eHJXNjl6VDVzUC1ZVHNERktvR3ZrYWNkZGZOWm9CbldtcjNsTl92Tw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ef1b4b104242",
       "title": "Code oranje voor luchtweginfecties afgekondigd - De Standaard",
-      "published": "2026-12-18T09:41:29+00:00",
-      "summary": "Code oranje voor luchtweginfecties afgekondigd&nbsp;&nbsp;De StandaardCode oranje voor luchtweginfecties: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;VRTWaarschuwingsniveau voor luchtweginfecties naar code oranje: mondmaskers opnieuw aanbevolen op openbaar vervoer&nbsp;&nbsp;HLNBelgië kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraZiekenhuizen in onze regio schakelen over naar code oranje&nbsp;&nbsp;ROBtv",
+      "published": "2026-12-18T16:33:05+00:00",
+      "summary": "Code oranje voor luchtweginfecties afgekondigd&nbsp;&nbsp;De StandaardViroloog Marc Van Ranst verwacht piek van luchtweginfecties rond Nieuwjaar&nbsp;&nbsp;HLNBelgië kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraDaar zijn de mondmaskers weer: ziekenhuizen nemen al maatregelen nu luchtweginfecties toenemen&nbsp;&nbsp;De MorgenCode oranje voor luchtweginfecties: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;VRT",
       "sources": [
         {
           "name": "De Standaard",
@@ -64,6 +64,18 @@
       ]
     },
     {
+      "id": "ac151827284b",
+      "title": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt - Rijnmond",
+      "published": "2026-12-17T07:28:48+00:00",
+      "summary": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt&nbsp;&nbsp;RijnmondVirusuitbraak in woonzorgcentrum De Waard, streep door kerstdiners: ‘We begrijpen dat dit een teleurstelling is’&nbsp;&nbsp;AD.nlKerstdiners in Alblasserdams verpleeghuis geschrapt vanwege virusbesmettingen; 16 bewoners ziek&nbsp;&nbsp;Alblasserdamsnieuws.nlKerstdiners geschrapt in verpleeghuis in Alblasserdam vanwege virusbesmettingen&nbsp;&nbsp;Het KontaktVerpleeghuis in Alblasserdam schrapt kerstdiners vanweg",
+      "sources": [
+        {
+          "name": "Rijnmond",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTE4ekk3ZkhIdmNFZ0gxV0E3TS1EbkNuVy1OUS1Vb0dpc2hEa2Q2MUhaWFBFc1IteTQzdTJzOUtNOXBtVFRDWG1HWk0zV3VqSzlfU3BwckRvNjhDS2pYb1dmR2pUWWlTandYMFI5VE13NGtPVkhMckRVNFZpSE51V1VLdjZxR0piSENKWjNhTGhFYjladzJpYUIzbERaRzlSZ3ZaQg?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ad7e1a8ba3d6",
       "title": "Griep en corona gaan rond: zo verklein je de kans dat je vlak voor de feestdagen ziek wordt - de Stentor",
       "published": "2026-12-18T07:30:56+00:00",
@@ -76,38 +88,14 @@
       ]
     },
     {
-      "id": "ac151827284b",
-      "title": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt - Rijnmond",
-      "published": "2026-12-17T14:23:00+00:00",
-      "summary": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt&nbsp;&nbsp;RijnmondVirusuitbraak in woonzorgcentrum De Waard, streep door kerstdiners: ‘We begrijpen dat dit een teleurstelling is’&nbsp;&nbsp;AD.nlKerstdiners in Alblasserdams verpleeghuis geschrapt vanwege virusbesmettingen; 16 bewoners ziek&nbsp;&nbsp;Alblasserdamsnieuws.nlKerstdiners geschrapt in verpleeghuis in Alblasserdam vanwege virusbesmettingen&nbsp;&nbsp;Het KontaktVerpleeghuis in Alblasserdam schrapt kerstdiners vanweg",
+      "id": "288dd4364148",
+      "title": "Drie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte - HLN",
+      "published": "2026-12-16T10:00:00+00:00",
+      "summary": "Drie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLNGriepepidemie is officieel begonnen: ziekenhuisopnames wegens acute luchtweginfectie stijgen&nbsp;&nbsp;HLN“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLRSV vormt een bedreiging voor premature baby's.&nbsp;&nbsp;Vietnam.vnRSV veroorzaakt grote drukte bij ziekenhuizen: \"Piek valt samen met griep en covid\"&nbsp;&nbsp;GVA",
       "sources": [
         {
-          "name": "Rijnmond",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTE4ekk3ZkhIdmNFZ0gxV0E3TS1EbkNuVy1OUS1Vb0dpc2hEa2Q2MUhaWFBFc1IteTQzdTJzOUtNOXBtVFRDWG1HWk0zV3VqSzlfU3BwckRvNjhDS2pYb1dmR2pUWWlTandYMFI5VE13NGtPVkhMckRVNFZpSE51V1VLdjZxR0piSENKWjNhTGhFYjladzJpYUIzbERaRzlSZ3ZaQg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6659857ccb8a",
-      "title": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed - Scientias.nl",
-      "published": "2026-12-17T07:30:14+00:00",
-      "summary": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed&nbsp;&nbsp;Scientias.nl",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2hiNUlmUkFleV9HM0hheDBLLW5RUWMyMHdzMk9mb2pUd2REanJ2SGpyVnJIWjN0LUppTXBQd0MwY1pyVVN5cHlZTndlbGNzZkN3WmNhX0lfVnZ2cUN5TjFNY2NGc3JHZEpIUHU4WXJBWldHY29qQ1NSTG5Bdk9kcnJHeUZGUDVHaFktRzd1bTd6VTFOb25rVzNRQ0JLSU1kcVNSd1NDbERqV1l5RGtz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e90e8e470369",
-      "title": "De keerzijde van botox en fillers: 'Complicaties worden gebagatelliseerd' - NPO Radio 1",
-      "published": "2026-12-15T16:01:35+00:00",
-      "summary": "De keerzijde van botox en fillers: 'Complicaties worden gebagatelliseerd'&nbsp;&nbsp;NPO Radio 1Sietske Atsma (44) deed pr voor de cosmetische industrie, nu komt ze op voor patiënten bij wie iets misging: ‘De meldingen die ik krijg gaan vaak over dezelfde artsen’&nbsp;&nbsp;Het ParoolSteeds meer complicaties na fillerbehandelingen&nbsp;&nbsp;MednetVSAPS: Van personeelsherstructurering tot een strategie om de Vietnamese cosmetische chirurgie naar een hoger niveau te tillen.&nbsp;&nbsp;Vietnam.vnW",
-      "sources": [
-        {
-          "name": "NPO Radio 1",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1JzUV9QdGpUV200bEc0dzZVb2RmNUVIRkgtdzVvcU9mdU5LR1VTSmdydHlXTFZoYVIxcDdwdnp5a3RheHc0N3lBS29uRFU1eS1BV0hYelpDZ2l1Wmk5YWxLWllhbVQzZW4yZ2FTa3VINE5yNkdIWG1ZcGh0M3hDN2syRnRDSEdlTzBMdmctQW85YnRmVGp0X3NTQllOakZhQVQ3R3JKRk40aGtqMGpST2EzczJFbWFsbFlyOWt2ZnN2cDhXWmY2SVFKb25IRXBXLW91YU4yMXUwSU1LVk01REkwRVFIZw?oc=5"
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSmRhalZENmRDQWlncjVnZWJ3anpMZmp1cEF6TWRYZWEydkYxU0tCQ2V4Y2o0NEJTWjZxcjc4T25ldE1kX0lFV2x6bDJPN0l1SG80LXowMWs1RHVqdW5ncVpGbmJNYkNLRVlZODZnTXFSZlhzblpLTVVGenVlOXRDU0sza1pwMGp2SWZoWWZRUXFhbHYzU01hak5mMURDcEhsZ052M1JCdGl0QzRyWnIxN3ZqeW9wWE5sQ0k0SUlRZVVFWWhDZGlMdlh3TUlUV1NhRDF0Q3FGWW5GejMy?oc=5"
         }
       ]
     },
@@ -124,6 +112,18 @@
       ]
     },
     {
+      "id": "6659857ccb8a",
+      "title": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed - Scientias.nl",
+      "published": "2026-12-17T07:30:14+00:00",
+      "summary": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed&nbsp;&nbsp;Scientias.nl",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2hiNUlmUkFleV9HM0hheDBLLW5RUWMyMHdzMk9mb2pUd2REanJ2SGpyVnJIWjN0LUppTXBQd0MwY1pyVVN5cHlZTndlbGNzZkN3WmNhX0lfVnZ2cUN5TjFNY2NGc3JHZEpIUHU4WXJBWldHY29qQ1NSTG5Bdk9kcnJHeUZGUDVHaFktRzd1bTd6VTFOb25rVzNRQ0JLSU1kcVNSd1NDbERqV1l5RGtz?oc=5"
+        }
+      ]
+    },
+    {
       "id": "a5142f607767",
       "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Flair",
       "published": "2026-12-17T18:04:05+00:00",
@@ -136,14 +136,14 @@
       ]
     },
     {
-      "id": "bc3322354538",
-      "title": "Griepepidemie is officieel begonnen: ziekenhuisopnames wegens acute luchtweginfectie stijgen - HLN",
-      "published": "2026-12-16T16:28:00+00:00",
-      "summary": "Griepepidemie is officieel begonnen: ziekenhuisopnames wegens acute luchtweginfectie stijgen&nbsp;&nbsp;HLN“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLGriepvirus circuleert uitzonderlijk vroeg: virologe roept op tot vaccinatie&nbsp;&nbsp;ArtsenkrantRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;NieuwsbladRSV veroorzaakt grote drukte bij ziekenhuizen: \"Piek valt samen met griep en covid\"&nbsp;&nbsp;GVA",
+      "id": "c34f7c48851c",
+      "title": "Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker'&nbsp;&nbsp;L1",
       "sources": [
         {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcEw1a085U2FrcFF3c1ZRT1Q5akJwMTBRX1VDOTdKN1pHbmZCMzYtQ3JNVk9QYXoybWtOTzAwb0loWllVYmNPS09XM29OaVFMSG1sZ2pHbnZoaXZCektaN2pWQ1h3aDhmX2R6WTV1Ul9ld205ZU1DaUtkSi1uaHJUdjdxVER2S25yd1BTMVRTWDhuZGNBSFdqNDRaN0ROa04zSWxKa1NmOTdqQUd2Y256RmNpNWtwb3E4YkN5OFJ5cU9nWjYtRS1SU0I3OA?oc=5"
+          "name": "L1",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5"
         }
       ]
     }

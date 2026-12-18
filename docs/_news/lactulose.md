@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lactulose. 8 voorspelde indicaties."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lactulose?">
-<strong>Lactulose</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Lactulose</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lactulose met het l
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [Om te voorkomen dat nierstenen terugkeren, let dan op een bepaald signaal in uw urine.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzhYTloyVUE2TjFjZkFGLU5OdmNpOWl6QnhjMzBSV3d0cUVkU1ZYMXpyUlp3WFNxQm9BMEp6M0I0WUQtZk1HTkZFLU16TEtuSWFKcTZEWlQ3NG1XV3hyc0lBYXZRNlM4R29vMmduQUJldE1XeUhNUXhNZ1plRjlnREx2Tks3ckZ5SEFnNnN1YTV3ZnR6TkM4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nierstenen</span>
+
+<span class="news-basis">Verband: “nierstenen” → voorspelde indicatie “nephrolithiasis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzhYTloyVUE2TjFjZkFGLU5OdmNpOWl6QnhjMzBSV3d0cUVkU1ZYMXpyUlp3WFNxQm9BMEp6M0I0WUQtZk1HTkZFLU16TEtuSWFKcTZEWlQ3NG1XV3hyc0lBYXZRNlM4R29vMmduQUJldE1XeUhNUXhNZ1plRjlnREx2Tks3ckZ5SEFnNnN1YTV3ZnR6TkM4?oc=5)
+
+---
 
 ### [Kan bruisend mineraalwater nierstenen veroorzaken? Een arts geeft antwoord.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5)
 

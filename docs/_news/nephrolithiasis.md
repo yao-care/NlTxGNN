@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over nierstenen (nephrolithiasis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over nierstenen (nephrolithiasis). 4 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over nierstenen (nephrolithiasis). 5 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over nierstenen (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over nierstenen (nephrolithiasis)?">
-<strong>nierstenen (nephrolithiasis)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>nierstenen (nephrolithiasis)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “nierstenen” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [Om te voorkomen dat nierstenen terugkeren, let dan op een bepaald signaal in uw urine.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzhYTloyVUE2TjFjZkFGLU5OdmNpOWl6QnhjMzBSV3d0cUVkU1ZYMXpyUlp3WFNxQm9BMEp6M0I0WUQtZk1HTkZFLU16TEtuSWFKcTZEWlQ3NG1XV3hyc0lBYXZRNlM4R29vMmduQUJldE1XeUhNUXhNZ1plRjlnREx2Tks3ckZ5SEFnNnN1YTV3ZnR6TkM4?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzhYTloyVUE2TjFjZkFGLU5OdmNpOWl6QnhjMzBSV3d0cUVkU1ZYMXpyUlp3WFNxQm9BMEp6M0I0WUQtZk1HTkZFLU16TEtuSWFKcTZEWlQ3NG1XV3hyc0lBYXZRNlM4R29vMmduQUJldE1XeUhNUXhNZ1plRjlnREx2Tks3ckZ5SEFnNnN1YTV3ZnR6TkM4?oc=5)
+
+---
 
 ### [Kan bruisend mineraalwater nierstenen veroorzaken? Een arts geeft antwoord.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFlTnY0bzBfX0tTa01OQWRiV01PRHJKdVdRS0dhU3VkdlVLNWk0RUFhSGxPeDZOSDdueWVtdWxIdUE5aGt6MkZTMjBmUHo5Z0tuWXZSSDF6ZFZnNnY2RVlBTW5ZdEVlNjlKRGxJd1ZMQ1dvNExZM3pwcllEallVcA?oc=5)
 

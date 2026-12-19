@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over diabetes (diabetes mellitus)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 6 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 7 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “diabetes” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Een zittende levensstijl en het risico op obesitas en diabetes.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVVvb01qOWpZMlBWaG90eG1KdThjdGlITFY2N19FMGozb3FMbkxVWldFYnM1eGphUEZudnJncTYwc3FNRTdWV2RFTzE1WmZTZmxvdlBRWVdDc2ZvemtidW1wZExrNjBWT1drNktRUDlvempHTWt0VkdYZ1lEb1NqbE9uTEV5THdw?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVVvb01qOWpZMlBWaG90eG1KdThjdGlITFY2N19FMGozb3FMbkxVWldFYnM1eGphUEZudnJncTYwc3FNRTdWV2RFTzE1WmZTZmxvdlBRWVdDc2ZvemtidW1wZExrNjBWT1drNktRUDlvempHTWt0VkdYZ1lEb1NqbE9uTEV5THdw?oc=5)
+
+---
 
 ### [Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5)
 

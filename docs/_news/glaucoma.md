@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over glaucoom (glaucoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over glaucoom (glaucoma). 2 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over glaucoom (glaucoma). 4 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over glaucoom (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over glaucoom (glaucoma)?">
-<strong>glaucoom (glaucoma)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>glaucoom (glaucoma)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “glaucoom” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (4)
+
+### [Glaucoom: een minder belastende behandeling om beter te behandelen op lange termijn](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5)
+
+2026-12-18
+
+Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5)
+
+---
+
+### [AI-model voorspelt ziekteprogressie bij glaucoom](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5)
+
+2026-12-15
+
+Bron: [Mednet](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5)
+
+---
 
 ### [Glaucoom: hebben cartéolol en timolol hetzelfde cardiovasculaire profiel?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
 

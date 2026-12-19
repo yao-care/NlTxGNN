@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Glimepiride. 9 voorspelde indicaties."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Glimepiride?">
-<strong>Glimepiride</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Glimepiride</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Glimepiride met het
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Een zittende levensstijl en het risico op obesitas en diabetes.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVVvb01qOWpZMlBWaG90eG1KdThjdGlITFY2N19FMGozb3FMbkxVWldFYnM1eGphUEZudnJncTYwc3FNRTdWV2RFTzE1WmZTZmxvdlBRWVdDc2ZvemtidW1wZExrNjBWT1drNktRUDlvempHTWt0VkdYZ1lEb1NqbE9uTEV5THdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Verband: “diabetes” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVVvb01qOWpZMlBWaG90eG1KdThjdGlITFY2N19FMGozb3FMbkxVWldFYnM1eGphUEZudnJncTYwc3FNRTdWV2RFTzE1WmZTZmxvdlBRWVdDc2ZvemtidW1wZExrNjBWT1drNktRUDlvempHTWt0VkdYZ1lEb1NqbE9uTEV5THdw?oc=5)
+
+---
 
 ### [Opinie: Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg? - de Volkskrant](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1dxaWp1R2xyWjBqVjJRZEdad29Ma2dIZ1d0eHFzamh0TFowRGpRYWc4bDhMNG5scDNTMzJEQktXYm1yMkJ2SE5tZ29IVnk4OFQxZm80NXQ4VjBZdERTbTgyTmlPS1lOZUhsWjdzd0YzcEM4Z3Uzbjcyd3ZiMTlLWVNZV0wteE9obnp1dDZCNHR6b0dJQzBkeE1pTE0xSUxwODlwZEZ2WU1haUxvN2t6aEZ4Zm1jOXVwVHd5YlNhOGp1SW5OclIwV2dLX0FxWWNoem0wTmR4UUp5Zw?oc=5)
 

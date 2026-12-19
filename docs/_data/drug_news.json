@@ -56,12 +56,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Nieuws over Amiodarone",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/gout/",
-      "title": "Nieuws over gout",
-      "count": 1
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -85,12 +85,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 30
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     },
     {
       "url": "/news/neuroblastoma/",
@@ -102,12 +102,12 @@
     {
       "url": "/news/articaine/",
       "title": "Nieuws over Articaine",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/gout/",
-      "title": "Nieuws over gout",
-      "count": 1
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
     }
   ],
   "/drugs/atomoxetine/": [
@@ -232,12 +232,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Nieuws over Cabergoline",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nieuws over glaucoom (glaucoma)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/carboplatin/": [
@@ -268,12 +268,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -335,6 +335,18 @@
       "url": "/news/salmonellosis/",
       "title": "Nieuws over salmonella (salmonellosis)",
       "count": 1
+    }
+  ],
+  "/drugs/clobazam/": [
+    {
+      "url": "/news/clobazam/",
+      "title": "Nieuws over Clobazam",
+      "count": 4
+    },
+    {
+      "url": "/news/febrile-infection-related-epilepsy-syndrome/",
+      "title": "Nieuws over FIRES (febrile infection-related epilepsy syndrome)",
+      "count": 4
     }
   ],
   "/drugs/clonazepam/": [
@@ -399,12 +411,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Nieuws over Colchicine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/gout/",
-      "title": "Nieuws over gout",
-      "count": 1
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
     }
   ],
   "/drugs/cyclosporine/": [
@@ -433,7 +445,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -517,8 +529,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 30
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     }
   ],
   "/drugs/droperidol/": [
@@ -583,29 +595,29 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nieuws over Epinephrine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nieuws over Obstructieve longziekte (obstructive lung disease)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/epirubicin/": [
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 30
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -776,12 +788,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/granisetron/": [
@@ -870,12 +882,12 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Nieuws over Levocarnitine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/gout/",
-      "title": "Nieuws over gout",
-      "count": 1
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1260,12 +1272,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nieuws over Rivastigmine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nieuws over glaucoom (glaucoma)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/ropinirole/": [
@@ -1500,8 +1512,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 30
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     },
     {
       "url": "/news/liver-sarcoma/",

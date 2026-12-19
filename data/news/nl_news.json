@@ -1,8 +1,20 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-19T05:40:44.388979+00:00",
-  "count": 12,
+  "fetched_at": "2026-12-19T12:42:22.315577+00:00",
+  "count": 11,
   "news": [
+    {
+      "id": "920cac94dda4",
+      "title": "Vroege griepgolf en veel corona in Nederland - Westlanders.nu",
+      "published": "2026-12-17T17:31:06+00:00",
+      "summary": "Vroege griepgolf en veel corona in Nederland&nbsp;&nbsp;Westlanders.nu'Met griepverschijnselen op werk verschijnen is onverantwoord'&nbsp;&nbsp;NUBlijf jij thuis als je (griep)klachten hebt?&nbsp;&nbsp;BN DeStemLandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands DagbladRIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;NRC - Nieuws, acht",
+      "sources": [
+        {
+          "name": "Westlanders.nu",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92TkotUFdzUVNMa3hXemUxSWhVQ3F5LXgyVDNwdlV1ZzBQY3ZtR3I1c2VZRzJ6N0R5Mk5nMGE0YU5iXzZqMm9WcXNac2Z3ZENIZjRtMHh1UFN6TWJ0QjFNbzdPdEZJOGxxUVlxQXo4Q2tVRkg5Xzc3ZWpNd2l5UQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "c72554a58d00",
       "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
@@ -12,18 +24,6 @@
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnQyMTA5eFU4ckxRU1pJWF92d0E2d1pmaWVoSEowamRyXzM5OVJITHRLNDl4TUR3bG9hYlIzQ0Y2MC00aEVrSTEwc0xfWEl6TnBEMVRFZ2pyd3cwaHlnc25BdXJyRWRuRkUtOXpfekNmd0NSS0d4VS1oN3Z0ZzhvVnBVSzUtOUg1SzhzekNqVktacjJtOWJITXYzelgtM0JxSy1TSA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "920cac94dda4",
-      "title": "Vroege griepgolf en veel corona in Nederland - Westlanders.nu",
-      "published": "2026-12-17T17:31:06+00:00",
-      "summary": "Vroege griepgolf en veel corona in Nederland&nbsp;&nbsp;Westlanders.nuMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92TkotUFdzUVNMa3hXemUxSWhVQ3F5LXgyVDNwdlV1ZzBQY3ZtR3I1c2VZRzJ6N0R5Mk5nMGE0YU5iXzZqMm9WcXNac2Z3ZENIZjRtMHh1UFN6TWJ0QjFNbzdPdEZJOGxxUVlxQXo4Q2tVRkg5Xzc3ZWpNd2l5UQ?oc=5"
         }
       ]
     },
@@ -40,6 +40,18 @@
       ]
     },
     {
+      "id": "13e9384b0477",
+      "title": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers - bnnvara",
+      "published": "2026-12-18T10:15:18+00:00",
+      "summary": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraWaarschuwingsniveau voor luchtweginfecties verhoogd naar code oranje: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;De MorgenViroloog Marc Van Ranst verwacht piek van luchtweginfecties rond Nieuwjaar&nbsp;&nbsp;HLNCode oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen”&nbsp;&nbsp;GVACode oranje voor luchtweginfecties: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;",
+      "sources": [
+        {
+          "name": "bnnvara",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmZpclRYbTZ1ZEg1dFpURGRKMlh3U2l0bGhoVng5YXA0WGpLS2VoSGNUaWNWSVVuTVZSbUFMN3RGaUNIRjBYVlZodk5IY2VzajJHemhyVHpwWVloTHdXYmlacnlKWTRDdjFXcnVCU2ZTSlY3U0RIeG9JQ2FaWDRId3lFMHdFcUlTRHQ2YWtoQXduTmlycmVQc3VNTkhMdEV5M1VTZDRFRHVkZW9zYk13UFJhQVNibFRPRkVv?oc=5"
+        }
+      ]
+    },
+    {
       "id": "cba83ce36748",
       "title": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken - Scientias.nl",
       "published": "2026-12-18T10:00:17+00:00",
@@ -48,18 +60,6 @@
         {
           "name": "Scientias.nl",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "13e9384b0477",
-      "title": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers - bnnvara",
-      "published": "2026-12-18T10:15:18+00:00",
-      "summary": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraViroloog Marc Van Ranst verwacht piek van luchtweginfecties rond Nieuwjaar&nbsp;&nbsp;HLNDaar zijn de mondmaskers weer: ziekenhuizen nemen al maatregelen nu luchtweginfecties toenemen&nbsp;&nbsp;De MorgenCode oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen”&nbsp;&nbsp;NieuwsbladCode oranje voor luchtweginfecties afgekondigd&nbsp;&nbsp;De Standaard",
-      "sources": [
-        {
-          "name": "bnnvara",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmZpclRYbTZ1ZEg1dFpURGRKMlh3U2l0bGhoVng5YXA0WGpLS2VoSGNUaWNWSVVuTVZSbUFMN3RGaUNIRjBYVlZodk5IY2VzajJHemhyVHpwWVloTHdXYmlacnlKWTRDdjFXcnVCU2ZTSlY3U0RIeG9JQ2FaWDRId3lFMHdFcUlTRHQ2YWtoQXduTmlycmVQc3VNTkhMdEV5M1VTZDRFRHVkZW9zYk13UFJhQVNibFRPRkVv?oc=5"
         }
       ]
     },
@@ -124,22 +124,10 @@
       ]
     },
     {
-      "id": "c34f7c48851c",
-      "title": "Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker'&nbsp;&nbsp;L1",
-      "sources": [
-        {
-          "name": "L1",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5"
-        }
-      ]
-    },
-    {
       "id": "288dd4364148",
       "title": "Drie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte - HLN",
       "published": "2026-12-16T10:00:00+00:00",
-      "summary": "Drie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLN“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLNu de seizoenen veranderen in de Mekongdelta, waarschuwt het kinderziekenhuis van Can Tho voor een toename van luchtwegaandoeningen.&nbsp;&nbsp;Vietnam.vnHet blijft belangrijk om RS-virusinfecties te monitoren&nbsp;&nbsp;ZorgKrant.nlRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we ",
+      "summary": "Drie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLN“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLHet blijft belangrijk om RS-virusinfecties te monitoren&nbsp;&nbsp;ZorgKrant.nlPasgeborene verkeert in kritieke toestand door RSV; artsen waarschuwen voor ernstige ziekte.&nbsp;&nbsp;Vietnam.vnRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;Nie",
       "sources": [
         {
           "name": "HLN",

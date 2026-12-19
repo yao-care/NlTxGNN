@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over gout"
+title: "Nieuws over jicht (gout)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over gout. 1 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over jicht (gout). 3 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/gout/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
-# Nieuws over gout
+# Nieuws over jicht (gout)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over gout?">
-<strong>gout</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over jicht (gout)?">
+<strong>jicht (gout)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “gout” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “jicht” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “gout” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [Het combineren van traditionele en moderne geneeskunde bij de behandeling van jicht en beroerte.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
+
+---
+
+### [Patiënten met jicht ontwikkelen gewrichtsmisvormingen en bijnierinsufficiëntie als gevolg van het gebruik van niet-gereguleerde medicijnen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlhKU2lERTFVQ3BBNHZjc211ZDBUV0JTYlVtSTVPUUxKY3B5VkxKQXIySnpmV0ROOGtRSnNxc3pUWUFJYkZNMjFSZGdFd2lHVlowdGt5WTFlUjlkTElHd3EtZzYzM2lPRC1NQkRpRzdWWW03YmtRLWZhMW9GWWZuUmlIUG9VN1hQZmhQN2FaNWpfOGs?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlhKU2lERTFVQ3BBNHZjc211ZDBUV0JTYlVtSTVPUUxKY3B5VkxKQXIySnpmV0ROOGtRSnNxc3pUWUFJYkZNMjFSZGdFd2lHVlowdGt5WTFlUjlkTElHd3EtZzYzM2lPRC1NQkRpRzdWWW03YmtRLWZhMW9GWWZuUmlIUG9VN1hQZmhQN2FaNWpfOGs?oc=5)
+
+---
 
 ### [Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVMySFh3Y053VFpvZ2JRTFJOcWdQeEVfZUJ1dGlYMmR2TjgxLWZzSHFNdm9IVTE5LW9sSUFaTG9semVKMW1KamktUXcxVGFZNWEwT3h2dmRodUFmbkhpS29ONlMwZmFsQnhpeTFWMkJqcFlVUnpfYmZvWld3UWZHVWdKZVFvUTBQcjRKc0FMVGtpcHFFaGJDV3lwcw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epinephrine. 3 voorspelde indicaties."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Epinephrine?">
-<strong>Epinephrine</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 3 voorspelde indicaties.
+<strong>Epinephrine</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 3 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epinephrine met het
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (6)
+
+### [Tabak – de belangrijkste oorzaak van chronische obstructieve longziekte (COPD).](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFBjWEd0blVFcTdjY2JKLXZRRklXb09DOGE4UWdVckgyWkJ6VVgxNmlleTRLZ3N6VzJna1plLXIyT1lRcHBfdEppYUlFWDBzSUJMSVN4b1pJUUE5ZGhkWGhaNmlNMjZ4WC1KRXduY1dQazdIY3VVSUxlbktjYV9xZ2pGLS1QVU8tNnVhazBn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Obstructieve longziekte</span>
+
+<span class="news-basis">Verband: “Obstructieve longziekte” → voorspelde indicatie “Obstructieve longziekte (obstructive lung disease)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFBjWEd0blVFcTdjY2JKLXZRRklXb09DOGE4UWdVckgyWkJ6VVgxNmlleTRLZ3N6VzJna1plLXIyT1lRcHBfdEppYUlFWDBzSUJMSVN4b1pJUUE5ZGhkWGhaNmlNMjZ4WC1KRXduY1dQazdIY3VVSUxlbktjYV9xZ2pGLS1QVU8tNnVhazBn?oc=5)
+
+---
 
 ### [In Vietnam leven momenteel ongeveer 2,2 miljoen mensen met chronische obstructieve longziekte (COPD).](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVdDUWJZLUNIRWVmRC1Ia2VhYzdtWV9tVHRvVGMyUjctaTE5eDFQMTFDNElvTWJmakMxakhMSDdoTEUtN0ZhOHRYT28wZ3A4LTVEQ3JiQ01id1RWSzdqUV9jWnVZMHhZSmdyU1h5OTlPQmxuN0dqR0x2Z1dabEFyOUNXY1Bkcmt5VTB0QmxGM00yZ3JGTjYyMnpHc2VzY3pCaG1FeGVtS0FoX2RqX1E?oc=5)
 
@@ -44,6 +54,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epinephrine met het
 <span class="news-basis">Verband: “Obstructieve longziekte” → voorspelde indicatie “Obstructieve longziekte (obstructive lung disease)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVdDUWJZLUNIRWVmRC1Ia2VhYzdtWV9tVHRvVGMyUjctaTE5eDFQMTFDNElvTWJmakMxakhMSDdoTEUtN0ZhOHRYT28wZ3A4LTVEQ3JiQ01id1RWSzdqUV9jWnVZMHhZSmdyU1h5OTlPQmxuN0dqR0x2Z1dabEFyOUNXY1Bkcmt5VTB0QmxGM00yZ3JGTjYyMnpHc2VzY3pCaG1FeGVtS0FoX2RqX1E?oc=5)
+
+---
+
+### [Het bevorderen van beleid voor de behandeling van chronische obstructieve longziekte (COPD) en het uitbreiden van vroege behandeling om de kosten van 2,6 biljoen VND te verlagen.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHFzYzFBeXVtMDJkOHlHTnBob0JfeUVlM05temx6RjRHZTFITmlaLVE3OVlJNDMwUDZLOU5vX1dwVEk0bHZ3RWpQOU0xQXk1TVNibS02d0h5WkJ6cTg4Ull5UEdGaHhMQjkzRlVTNWhWalNhdXA2bzlBS25XTkdpSXdhWFU0b013UW9hQ3h3eFJQVHFMTU4wTHFTclJSd1MtczBXd3lvSU92LW9KUjF6LVhSTDlZRnVsVThsZGxoVGhJZEJ5VGlMQ05wUGdSVjE0OHZmWllR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Obstructieve longziekte</span>
+
+<span class="news-basis">Verband: “Obstructieve longziekte” → voorspelde indicatie “Obstructieve longziekte (obstructive lung disease)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHFzYzFBeXVtMDJkOHlHTnBob0JfeUVlM05temx6RjRHZTFITmlaLVE3OVlJNDMwUDZLOU5vX1dwVEk0bHZ3RWpQOU0xQXk1TVNibS02d0h5WkJ6cTg4Ull5UEdGaHhMQjkzRlVTNWhWalNhdXA2bzlBS25XTkdpSXdhWFU0b013UW9hQ3h3eFJQVHFMTU4wTHFTclJSd1MtczBXd3lvSU92LW9KUjF6LVhSTDlZRnVsVThsZGxoVGhJZEJ5VGlMQ05wUGdSVjE0OHZmWllR?oc=5)
 
 ---
 

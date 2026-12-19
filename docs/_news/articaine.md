@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Articaine. 4 voorspelde indicaties."
 permalink: /news/articaine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Articaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Articaine?">
-<strong>Articaine</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Articaine</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Articaine met het l
 <p><a href="{{ '/drugs/articaine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [Het combineren van traditionele en moderne geneeskunde bij de behandeling van jicht en beroerte.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">jicht</span>
+
+<span class="news-basis">Verband: “jicht” → voorspelde indicatie “Jicht (gout)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
+
+---
+
+### [Patiënten met jicht ontwikkelen gewrichtsmisvormingen en bijnierinsufficiëntie als gevolg van het gebruik van niet-gereguleerde medicijnen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlhKU2lERTFVQ3BBNHZjc211ZDBUV0JTYlVtSTVPUUxKY3B5VkxKQXIySnpmV0ROOGtRSnNxc3pUWUFJYkZNMjFSZGdFd2lHVlowdGt5WTFlUjlkTElHd3EtZzYzM2lPRC1NQkRpRzdWWW03YmtRLWZhMW9GWWZuUmlIUG9VN1hQZmhQN2FaNWpfOGs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">jicht</span>
+
+<span class="news-basis">Verband: “jicht” → voorspelde indicatie “Jicht (gout)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlhKU2lERTFVQ3BBNHZjc211ZDBUV0JTYlVtSTVPUUxKY3B5VkxKQXIySnpmV0ROOGtRSnNxc3pUWUFJYkZNMjFSZGdFd2lHVlowdGt5WTFlUjlkTElHd3EtZzYzM2lPRC1NQkRpRzdWWW03YmtRLWZhMW9GWWZuUmlIUG9VN1hQZmhQN2FaNWpfOGs?oc=5)
+
+---
 
 ### [Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVMySFh3Y053VFpvZ2JRTFJOcWdQeEVfZUJ1dGlYMmR2TjgxLWZzSHFNdm9IVTE5LW9sSUFaTG9semVKMW1KamktUXcxVGFZNWEwT3h2dmRodUFmbkhpS29ONlMwZmFsQnhpeTFWMkJqcFlVUnpfYmZvWld3UWZHVWdKZVFvUTBQcjRKc0FMVGtpcHFFaGJDV3lwcw?oc=5)
 

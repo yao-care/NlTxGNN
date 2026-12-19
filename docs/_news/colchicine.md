@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Colchicine. 2 voorspelde indicaties."
 permalink: /news/colchicine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Colchicine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Colchicine?">
-<strong>Colchicine</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Colchicine</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Colchicine met het 
 <p><a href="{{ '/drugs/colchicine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (4)
+
+### [Het combineren van traditionele en moderne geneeskunde bij de behandeling van jicht en beroerte.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">jicht</span>
+
+<span class="news-basis">Verband: “jicht” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
+
+---
+
+### [Patiënten met jicht ontwikkelen gewrichtsmisvormingen en bijnierinsufficiëntie als gevolg van het gebruik van niet-gereguleerde medicijnen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlhKU2lERTFVQ3BBNHZjc211ZDBUV0JTYlVtSTVPUUxKY3B5VkxKQXIySnpmV0ROOGtRSnNxc3pUWUFJYkZNMjFSZGdFd2lHVlowdGt5WTFlUjlkTElHd3EtZzYzM2lPRC1NQkRpRzdWWW03YmtRLWZhMW9GWWZuUmlIUG9VN1hQZmhQN2FaNWpfOGs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">jicht</span>
+
+<span class="news-basis">Verband: “jicht” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlhKU2lERTFVQ3BBNHZjc211ZDBUV0JTYlVtSTVPUUxKY3B5VkxKQXIySnpmV0ROOGtRSnNxc3pUWUFJYkZNMjFSZGdFd2lHVlowdGt5WTFlUjlkTElHd3EtZzYzM2lPRC1NQkRpRzdWWW03YmtRLWZhMW9GWWZuUmlIUG9VN1hQZmhQN2FaNWpfOGs?oc=5)
+
+---
 
 ### [Onderzoek naar colchicine als artrosemedicijn - De Brug Nijmegen](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFWZmtOdGFXd3l4ZkVPZDNSclNxSDQwczdxcEZ1T2p4NTRuVkp2ZEZ2NW10WElZN05RMnBsaHY2V19Mdk1ZbGZERmFKWTlDTjBBVkNZZ0xxUWlIS1EwWnp0N2RIaWNzelV5b0NRekdEYnlRQTMwQkRlbmpNdDVaNE5ucUk3WFpXNGI1bUlpRlZDVGNOc0xuc3J3ZFg?oc=5)
 

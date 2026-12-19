@@ -44,12 +44,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/amiodarone/": [
@@ -145,12 +145,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Nieuws over Baclofen",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/bendamustine/": [
@@ -220,12 +220,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nieuws over Bupropion",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/cabergoline/": [
@@ -238,6 +238,18 @@
       "url": "/news/glaucoma/",
       "title": "Nieuws over glaucoom (glaucoma)",
       "count": 4
+    }
+  ],
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Nieuws over Calcipotriol",
+      "count": 1
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "Nieuws over vulvakanker (vulvar neoplasm)",
+      "count": 1
     }
   ],
   "/drugs/carboplatin/": [
@@ -389,12 +401,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Nieuws over Clozapine",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -474,12 +486,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Nieuws over Diazepam",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
@@ -537,12 +549,12 @@
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/common-cold/",
@@ -583,12 +595,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/epinephrine/": [
@@ -706,12 +718,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Nieuws over Flavoxate",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -1039,12 +1051,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Nieuws over Midodrine",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/modafinil/": [
@@ -1097,7 +1109,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/olmesartan/": [
@@ -1181,12 +1193,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Nieuws over Pimozide",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
@@ -1284,12 +1296,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nieuws over Ropinirole",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",

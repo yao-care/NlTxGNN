@@ -1,20 +1,8 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-19T12:42:22.315577+00:00",
+  "fetched_at": "2026-12-19T21:38:07.888561+00:00",
   "count": 11,
   "news": [
-    {
-      "id": "920cac94dda4",
-      "title": "Vroege griepgolf en veel corona in Nederland - Westlanders.nu",
-      "published": "2026-12-17T17:31:06+00:00",
-      "summary": "Vroege griepgolf en veel corona in Nederland&nbsp;&nbsp;Westlanders.nu'Met griepverschijnselen op werk verschijnen is onverantwoord'&nbsp;&nbsp;NUBlijf jij thuis als je (griep)klachten hebt?&nbsp;&nbsp;BN DeStemLandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands DagbladRIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;NRC - Nieuws, acht",
-      "sources": [
-        {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92TkotUFdzUVNMa3hXemUxSWhVQ3F5LXgyVDNwdlV1ZzBQY3ZtR3I1c2VZRzJ6N0R5Mk5nMGE0YU5iXzZqMm9WcXNac2Z3ZENIZjRtMHh1UFN6TWJ0QjFNbzdPdEZJOGxxUVlxQXo4Q2tVRkg5Xzc3ZWpNd2l5UQ?oc=5"
-        }
-      ]
-    },
     {
       "id": "c72554a58d00",
       "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
@@ -24,6 +12,18 @@
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnQyMTA5eFU4ckxRU1pJWF92d0E2d1pmaWVoSEowamRyXzM5OVJITHRLNDl4TUR3bG9hYlIzQ0Y2MC00aEVrSTEwc0xfWEl6TnBEMVRFZ2pyd3cwaHlnc25BdXJyRWRuRkUtOXpfekNmd0NSS0d4VS1oN3Z0ZzhvVnBVSzUtOUg1SzhzekNqVktacjJtOWJITXYzelgtM0JxSy1TSA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "45940b0f0053",
+      "title": "Blijf jij thuis als je (griep)klachten hebt? - BN DeStem",
+      "published": "2026-12-18T19:01:00+00:00",
+      "summary": "Blijf jij thuis als je (griep)klachten hebt?&nbsp;&nbsp;BN DeStemMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONEpqUWdONVJ3UWhQOVl1NGwzNk5PdEJhQlhFN3NPdTNPdU5OMHVzelNZVXlqM2NsNlNEaVZSZTlsU2YwQzN0WVNXOEk3dEYtelN5eUlCMFR4ak92Sms4MHdhUTA2azFvS1NVeTgtYTJ3RFZ4ejdLS3JzTUE1ZTdLcjByZjVjWkEyWFNyVDZWU0pDMUtzYXc?oc=5"
         }
       ]
     },
@@ -40,14 +40,26 @@
       ]
     },
     {
-      "id": "13e9384b0477",
-      "title": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers - bnnvara",
-      "published": "2026-12-18T10:15:18+00:00",
-      "summary": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraWaarschuwingsniveau voor luchtweginfecties verhoogd naar code oranje: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;De MorgenViroloog Marc Van Ranst verwacht piek van luchtweginfecties rond Nieuwjaar&nbsp;&nbsp;HLNCode oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen”&nbsp;&nbsp;GVACode oranje voor luchtweginfecties: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;",
+      "id": "f266c7a42643",
+      "title": "Code oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen” - GVA",
+      "published": "2026-12-18T16:20:49+00:00",
+      "summary": "Code oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen”&nbsp;&nbsp;GVAMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "bnnvara",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmZpclRYbTZ1ZEg1dFpURGRKMlh3U2l0bGhoVng5YXA0WGpLS2VoSGNUaWNWSVVuTVZSbUFMN3RGaUNIRjBYVlZodk5IY2VzajJHemhyVHpwWVloTHdXYmlacnlKWTRDdjFXcnVCU2ZTSlY3U0RIeG9JQ2FaWDRId3lFMHdFcUlTRHQ2YWtoQXduTmlycmVQc3VNTkhMdEV5M1VTZDRFRHVkZW9zYk13UFJhQVNibFRPRkVv?oc=5"
+          "name": "GVA",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeTMwSzcwQk1tTmpYc3o1ZFpUM0VsdjJqTFdBczlZZ21NUkFTdm1NWDRWNUJFTFBSdFFBbWY2UWlGVmx0V0M5T3hsSEdBMjhCU3dIWGdyWkhlQnNmTHYtTzNCYWhuRVJha1dzTm9kY3hpV2llVWdGTVVhcUtpRjlObW1hZUtWZGtxM0xUZnZYYTdLZFFsRERaUUhWdEJEU3Q5dkE1MFMtb3RpSU9xT1dTaEI3NnZhSjdPMkJueEtvRk14cEtEdzFHbFF0dzUzQTNXb3N3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ac151827284b",
+      "title": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt - Rijnmond",
+      "published": "2026-12-17T14:23:00+00:00",
+      "summary": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt&nbsp;&nbsp;RijnmondMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "Rijnmond",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTE4ekk3ZkhIdmNFZ0gxV0E3TS1EbkNuVy1OUS1Vb0dpc2hEa2Q2MUhaWFBFc1IteTQzdTJzOUtNOXBtVFRDWG1HWk0zV3VqSzlfU3BwckRvNjhDS2pYb1dmR2pUWWlTandYMFI5VE13NGtPVkhMckRVNFZpSE51V1VLdjZxR0piSENKWjNhTGhFYjladzJpYUIzbERaRzlSZ3ZaQg?oc=5"
         }
       ]
     },
@@ -88,18 +100,6 @@
       ]
     },
     {
-      "id": "ac151827284b",
-      "title": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt - Rijnmond",
-      "published": "2026-12-17T14:23:00+00:00",
-      "summary": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt&nbsp;&nbsp;RijnmondVirusuitbraak in woonzorgcentrum De Waard, streep door kerstdiners: ‘We begrijpen dat dit een teleurstelling is’&nbsp;&nbsp;AD.nlKerstdiners in Alblasserdams verpleeghuis geschrapt vanwege virusbesmettingen; 16 bewoners ziek&nbsp;&nbsp;Alblasserdamsnieuws.nlKerstdiners geschrapt in verpleeghuis in Alblasserdam vanwege virusbesmettingen&nbsp;&nbsp;Het KontaktVerpleeghuis in Alblasserdam schrapt kerstdiners vanweg",
-      "sources": [
-        {
-          "name": "Rijnmond",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTE4ekk3ZkhIdmNFZ0gxV0E3TS1EbkNuVy1OUS1Vb0dpc2hEa2Q2MUhaWFBFc1IteTQzdTJzOUtNOXBtVFRDWG1HWk0zV3VqSzlfU3BwckRvNjhDS2pYb1dmR2pUWWlTandYMFI5VE13NGtPVkhMckRVNFZpSE51V1VLdjZxR0piSENKWjNhTGhFYjladzJpYUIzbERaRzlSZ3ZaQg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "6659857ccb8a",
       "title": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed - Scientias.nl",
       "published": "2026-12-17T07:30:14+00:00",
@@ -112,26 +112,26 @@
       ]
     },
     {
-      "id": "a5142f607767",
-      "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Flair",
-      "published": "2026-12-17T18:04:05+00:00",
-      "summary": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’&nbsp;&nbsp;Flair",
+      "id": "cc71e4603525",
+      "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Libelle",
+      "published": "2026-12-17T05:02:51+00:00",
+      "summary": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’&nbsp;&nbsp;Libelle",
       "sources": [
         {
-          "name": "Flair",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjdYbGFFX1gzQ2FMT0ZGY3Y2WFNNUWpIdGREYmlmS3doempTQm5PQlR3RDRjT1JPSDhFcGo2bUV2dlV2MDc4OHlkaW53WFZzRDBzOXR3WGRZQXlOYWxrVUhNb3hGWnNQT3pOTXVLLTFBd2tZRFFaeVFyeVFFQTZTM0xNcHAweWFyZnFtV3ExbnllV2JwYUE?oc=5"
+          "name": "Libelle",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWczVU9PWXJydUtDQ2J1dkNnVENidjBDaDVTX2laeHdsMjJPSEVwUzN5Q2tiQlFhU21IS1ZKTHVMMVg2S3VERWVZSlRQQ3labE1IX0JRRV9BT0FodWV5VEN0LVJ3TnBOT2NmNVVzMFlNNjdSQWZ3Z2JvRE5yWm5YalkyMjlnMmdBaVlFMw?oc=5"
         }
       ]
     },
     {
-      "id": "288dd4364148",
-      "title": "Drie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte - HLN",
-      "published": "2026-12-16T10:00:00+00:00",
-      "summary": "Drie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLN“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLHet blijft belangrijk om RS-virusinfecties te monitoren&nbsp;&nbsp;ZorgKrant.nlPasgeborene verkeert in kritieke toestand door RSV; artsen waarschuwen voor ernstige ziekte.&nbsp;&nbsp;Vietnam.vnRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;Nie",
+      "id": "69a11913f41b",
+      "title": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen - HBVL",
+      "published": "2026-12-15T19:28:23+00:00",
+      "summary": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLDrie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLNHet blijft belangrijk om RS-virusinfecties te monitoren&nbsp;&nbsp;ZorgKrant.nlPasgeborene verkeert in kritieke toestand door RSV; artsen waarschuwen voor ernstige ziekte.&nbsp;&nbsp;Vietnam.vnRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;Nie",
       "sources": [
         {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSmRhalZENmRDQWlncjVnZWJ3anpMZmp1cEF6TWRYZWEydkYxU0tCQ2V4Y2o0NEJTWjZxcjc4T25ldE1kX0lFV2x6bDJPN0l1SG80LXowMWs1RHVqdW5ncVpGbmJNYkNLRVlZODZnTXFSZlhzblpLTVVGenVlOXRDU0sza1pwMGp2SWZoWWZRUXFhbHYzU01hak5mMURDcEhsZ052M1JCdGl0QzRyWnIxN3ZqeW9wWE5sQ0k0SUlRZVVFWWhDZGlMdlh3TUlUV1NhRDF0Q3FGWW5GejMy?oc=5"
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmtyT1BfU2FQZDI0amhSWkczXzVOVXlaZjRIZnNHdllOOXBZaXZhTmk5V19ocFBEMDY3U1NyVGFoYXVmOGRDZHFoeXFuN1ZLVi1Ib1Z3T2FrX2ZsanJXbTQ1bVcxVm8xMFNzcHV6OUpFVEVhSFlpOGJERUIzR2VmcU1HeV9aVktBblhBaURxYVk2M0xGSHRnOTB3SU5rU3V0UWxybXpvSTQ4MGRVNXJqMi1wSGpOYXRhTlhB?oc=5"
         }
       ]
     }

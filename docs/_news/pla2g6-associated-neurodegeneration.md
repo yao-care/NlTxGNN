@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over PLAN (pla2g6-associated neurodegeneration)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over PLAN (pla2g6-associated neurodegeneration). 12 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over PLAN (pla2g6-associated neurodegeneration). 13 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “PLAN” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (12)
+## Gerelateerd nieuws (13)
+
+### [Plan gratis gordelroosprik 61 t/m 69: 70-plus betaalt zelf - De Dagelijkse Standaard](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVpOQkdrQ1lXVTlSTkRSQUNBVzlBbUZyOFZzdWM0TUc1LWVEQ2drVzlDc3VwNUpQaGJJcHB1dTQ2ckpDRnBvSVRkNGI2NEh3XzFxWTRSeU5aanI3LTk2SnNiYllId3JyMDZiaTRPU1hjcmNGQjRzUGNGcXZMMi02cHZYaTYyWDlnUGpvRVE0MGJQeVVDdWNpRFlqOA?oc=5)
+
+2026-12-19
+
+Bron: [De Dagelijkse Standaard](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVpOQkdrQ1lXVTlSTkRSQUNBVzlBbUZyOFZzdWM0TUc1LWVEQ2drVzlDc3VwNUpQaGJJcHB1dTQ2ckpDRnBvSVRkNGI2NEh3XzFxWTRSeU5aanI3LTk2SnNiYllId3JyMDZiaTRPU1hjcmNGQjRzUGNGcXZMMi02cHZYaTYyWDlnUGpvRVE0MGJQeVVDdWNpRFlqOA?oc=5)
+
+---
 
 ### [Omwonenden plan Regiopark Oostburg met waslijst aan bezwaren naar de rechter](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUgzM3BHVmZSWHF0SDhOREs5QnBLM2pzd0JXNmdyUGI1Z1NxR2V6RXUwLTZtNmF5Vi1WU1dNNEFqTkJMUzNaY0hnY01udmh6RzNOQWIteXZFd2xMNEZEUzgtcWpUam45RHVPRUU5RFhqaHJmUHdfRmhKQWFOcUlCR01YU096bFFSYTVmcWEyQkpVLXI5SUZFUy00LTJ2MndpcTc2UTMxZk9NUVo4ajlaTQ?oc=5)
 

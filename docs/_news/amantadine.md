@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Amantadine. 4 voorspelde indicaties."
 permalink: /news/amantadine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Amantadine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Amantadine?">
-<strong>Amantadine</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Amantadine</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Amantadine met het 
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (12)
+## Gerelateerd nieuws (13)
+
+### [Plan gratis gordelroosprik 61 t/m 69: 70-plus betaalt zelf - De Dagelijkse Standaard](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVpOQkdrQ1lXVTlSTkRSQUNBVzlBbUZyOFZzdWM0TUc1LWVEQ2drVzlDc3VwNUpQaGJJcHB1dTQ2ckpDRnBvSVRkNGI2NEh3XzFxWTRSeU5aanI3LTk2SnNiYllId3JyMDZiaTRPU1hjcmNGQjRzUGNGcXZMMi02cHZYaTYyWDlnUGpvRVE0MGJQeVVDdWNpRFlqOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [De Dagelijkse Standaard](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVpOQkdrQ1lXVTlSTkRSQUNBVzlBbUZyOFZzdWM0TUc1LWVEQ2drVzlDc3VwNUpQaGJJcHB1dTQ2ckpDRnBvSVRkNGI2NEh3XzFxWTRSeU5aanI3LTk2SnNiYllId3JyMDZiaTRPU1hjcmNGQjRzUGNGcXZMMi02cHZYaTYyWDlnUGpvRVE0MGJQeVVDdWNpRFlqOA?oc=5)
+
+---
 
 ### [Omwonenden plan Regiopark Oostburg met waslijst aan bezwaren naar de rechter](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUgzM3BHVmZSWHF0SDhOREs5QnBLM2pzd0JXNmdyUGI1Z1NxR2V6RXUwLTZtNmF5Vi1WU1dNNEFqTkJMUzNaY0hnY01udmh6RzNOQWIteXZFd2xMNEZEUzgtcWpUam45RHVPRUU5RFhqaHJmUHdfRmhKQWFOcUlCR01YU096bFFSYTVmcWEyQkpVLXI5SUZFUy00LTJ2MndpcTc2UTMxZk9NUVo4ajlaTQ?oc=5)
 

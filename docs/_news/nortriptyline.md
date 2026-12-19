@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nortriptyline. 2 voorspelde indicaties."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Nortriptyline
@@ -35,6 +35,36 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nortriptyline met h
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [ADHD en overgang: dubbele uitdaging voor vrouwen - RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
+
+---
+
+### [Over ADHD en Vluchteling zijn](https://news.google.com/rss/articles/CBMihwVBVV95cUxPQVhoRldpUDhwajJOaHNFMjE3Y0xRNG1SZlZpZElYdHNCQ050NHpMbUd1d3R2cWdWM2gzZEpTT3FaWVd6aDRPaXgtalYyVjJuajB4cXZXel9pd2lmWEU4TThzTXljTnpnSkhaN2J6LWpWbnU4WldobFZpWEJiOUl0bEJVaGVUbGxseDN3WmZWZjFJWVFBSFFWMF9kZzYyOEoxcGtUT0hWcTRaQkNmNmM5c3UyeW5ETW4zLTN2NmYzUi00U3Y1TUtPYk05dVZrT2prTHJ2U3RGaW40ekJKbG82eDJFaTh1ZUtoYTVaYTZCMGlhODVPc2QzMm5tR0NUMDE3eUx0WTVsNkFCbTgxWHViRDQ0Wk5HT2dkODd5UXJCemJteHMwWi1XeFVWWUlkN3p3SHREY0JXejlINW14RGZsRGc1N3ZJZXBYX29BRmJNblVVUjQyUG01YlNPQ1dtNkJxU2JvQ1JzQk5IMndlTEl6OVFtNmpKMi0zdVp3M1NQcTFzeEFpVEF0MG9XTzF0ZmZYd3ByYy1tQnZNcVBYa3pKcnVFbWtiVC1lN2JTanF4QlpxZjVtUVhqTURCSWZnaE1JekRIdnpKN216Mk9XNUJ6TTYxbXJ2UnJtMkZjNExDYkRBcnlYVFRrcjlNOXhQZk5PcHJVbTNzRUxuMXhxNU5tdTF6YXZNbEZlcVctMG9rTHAxajR2R1pFZGlMR2FqRk4tNmlUdm5CS0VUWXJFbXU3UTl4Z3VWSHdvSkhxRVlxQm5ySGx6MXR1dEZMQmd4d25OQ3NvXzRyRW44bi1wcWFFTDFOV2ZRd0NJdEFSYTk5VkpfWm0zVE1EUEgtQnQ3NHg1SHEycHBVZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [NPO.nl](https://news.google.com/rss/articles/CBMihwVBVV95cUxPQVhoRldpUDhwajJOaHNFMjE3Y0xRNG1SZlZpZElYdHNCQ050NHpMbUd1d3R2cWdWM2gzZEpTT3FaWVd6aDRPaXgtalYyVjJuajB4cXZXel9pd2lmWEU4TThzTXljTnpnSkhaN2J6LWpWbnU4WldobFZpWEJiOUl0bEJVaGVUbGxseDN3WmZWZjFJWVFBSFFWMF9kZzYyOEoxcGtUT0hWcTRaQkNmNmM5c3UyeW5ETW4zLTN2NmYzUi00U3Y1TUtPYk05dVZrT2prTHJ2U3RGaW40ekJKbG82eDJFaTh1ZUtoYTVaYTZCMGlhODVPc2QzMm5tR0NUMDE3eUx0WTVsNkFCbTgxWHViRDQ0Wk5HT2dkODd5UXJCemJteHMwWi1XeFVWWUlkN3p3SHREY0JXejlINW14RGZsRGc1N3ZJZXBYX29BRmJNblVVUjQyUG01YlNPQ1dtNkJxU2JvQ1JzQk5IMndlTEl6OVFtNmpKMi0zdVp3M1NQcTFzeEFpVEF0MG9XTzF0ZmZYd3ByYy1tQnZNcVBYa3pKcnVFbWtiVC1lN2JTanF4QlpxZjVtUVhqTURCSWZnaE1JekRIdnpKN216Mk9XNUJ6TTYxbXJ2UnJtMkZjNExDYkRBcnlYVFRrcjlNOXhQZk5PcHJVbTNzRUxuMXhxNU5tdTF6YXZNbEZlcVctMG9rTHAxajR2R1pFZGlMR2FqRk4tNmlUdm5CS0VUWXJFbXU3UTl4Z3VWSHdvSkhxRVlxQm5ySGx6MXR1dEZMQmd4d25OQ3NvXzRyRW44bi1wcWFFTDFOV2ZRd0NJdEFSYTk5VkpfWm0zVE1EUEgtQnQ3NHg1SHEycHBVZw?oc=5)
+
+---
+
+### [Actrice Loes Luca: ‘Ik heb vast adhd, maar dat zal me worst wezen’](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5) · [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVdpelMwLW5FeUdJYXFhak1PbDhDXzU3a2VhN0N5YXhSQlI4cXB0c2Z6dmpSdE5KOHBTYlYtR1ZoMndLeGVDVTRKOXhycWR2eDhtVzhBMjl5NHlOaU5kZzhLLUl4dVFOaDBpN29WdGdXOXQ5Nl9ma0xYTVBoSHFWZGRXY08ycVlJemdJM19mQ0hmaDlLbWdHZDFrUFY?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVlzRWx1ZWNCaHp5Q1BzdDczdXpiR3A3c1o0ajBjT2pSS1VPb2NLcWZTeWIyUjBjNzZ1N2RsblpLUi1iLURaUS1SOHVLZzZoM1AwQmdzT05mZ0l6X3VXcEo0OHIzWk9SX1ZzWEdfR1BoX1hmUWtrYkZZZVdmeExKR2VYY0M2NzhvOThRVVNkWEdpeWg0S2FYQ0xJbDRaMHV6dWRxLQ?oc=5)
+
+---
 
 ### [Vrouw Frans Duijts emotioneel over angst na hartinfarct](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1VlaERRbWs5WDQwa1VNZHBELU5KX09VdHpLeTJsUmtjMmNzUkRzNnFWeWstVnRvVW5yU0dENWpfMHh2aXliVlBHM0U0WEJqdGkyZS1VWE9TR1Vxa2ZuUEJGall6V3lMZHEtSWZBY2JacTl5elowVWJEcWdDQUFyWnJBT3BaRWFRYzFHbk01U3BFdTQxVDZXWm9ZVllUZURTUGNGbC0tZnRza1MtaXkxdDV3?oc=5)
 
@@ -517,36 +547,6 @@ Bron: [Voetbalzone](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVFpIcXp
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [Nederlands Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGt0QWxva09jU3ZzZkhkTlBoQmZ3ZGZvam9oRjJ1Wks1YlNRYzFpRE9nV1pTby1PVnByV21jdnlZSUpLT3FMMWdYR3k2YjROc3F1Z2xnaEkxcjl4WnZjWEZLV2M4RGpSMWQ4Mi10M1Jjb2VTUDNQSkZQOExfczc2VE1WT3ZBVEpJNXRCdDQtbnpaQ1g4ZlNHWFNUeHhjWU9kVFdNTkU3UjNFU2ZRZkFMd1NUVVR2MGktbTVQb1RNeFdWcW5EcTllQlVtRGtzdUxCMzIzZmZJUnF1Zw?oc=5)
-
----
-
-### [Daan Schuurmans openhartig over zijn grootste angst - Weekblad Party](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVExMTl6alhIZ2ZNaExmcTlqOFZxMndNMmNZSUhublRuekNpVmx6MnJOSGhVOEJPc1NLVWo1TURvWGJFZWtmN195V2RXTzFKYVVIVkJveUZPT0ZkU3NyRDVuMDNTbEYtNERlZm1SWmxDVEFVVkxMdVhoVHBLdnh0WTdoZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Weekblad Party](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVExMTl6alhIZ2ZNaExmcTlqOFZxMndNMmNZSUhublRuekNpVmx6MnJOSGhVOEJPc1NLVWo1TURvWGJFZWtmN195V2RXTzFKYVVIVkJveUZPT0ZkU3NyRDVuMDNTbEYtNERlZm1SWmxDVEFVVkxMdVhoVHBLdnh0WTdoZw?oc=5) · [Headliner.nl](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUhMRU5qalV6ZHBOaTZ5LWxyT3ZWUDd4UXA4Ym54cnVMVjB6MmVieXUtVUVtUEVJX09TTnZ0d2dNZGgwbjNzQU41czg1Wi1Qemt1VGRGdkJFNm43RG9ZclBtTlJ1d2h4clpRRjZESS1YM29Ec080LWo4UUdKa2NCb013MjZxX1YwZng2RndrcjF1TVE3azB3MEoySXBmMlA4UnVnUkNNVDI?oc=5)
-
----
-
-### [Werknemers Vynova probeerden herstart pvc-fabriek in Geleen te stoppen uit angst voor ongelukken - De Limburger](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdTRIaHRKYmxqcUZXaTlOZnBMY3o4Rm1lWm9uNElJd1ZZaU1nR2p2OWw5cHAxaU5ZbGJnaDVvWTFRVjB1dWRqVG9zaDV1RmNnY2FOaXVPTDlFbUFoTzNES0xtb2V1RzZUZ3c3Ums5Y1RSX296M1RqdHJCRTlNcTJUZ3lla2pyMzNFOFZCYWxIYWJJcmVFT1JYMzNUWTFlWTBBT3RkU2pJSU1WQTlKR2dKVXZjSzNpenFVYmxFYTd5YUlMUENWYnVHZUdoM2lJcXk5VVhnNjh1Tkl1M0tRTHc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [De Limburger](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdTRIaHRKYmxqcUZXaTlOZnBMY3o4Rm1lWm9uNElJd1ZZaU1nR2p2OWw5cHAxaU5ZbGJnaDVvWTFRVjB1dWRqVG9zaDV1RmNnY2FOaXVPTDlFbUFoTzNES0xtb2V1RzZUZ3c3Ums5Y1RSX296M1RqdHJCRTlNcTJUZ3lla2pyMzNFOFZCYWxIYWJJcmVFT1JYMzNUWTFlWTBBT3RkU2pJSU1WQTlKR2dKVXZjSzNpenFVYmxFYTd5YUlMUENWYnVHZUdoM2lJcXk5VVhnNjh1Tkl1M0tRTHc?oc=5)
-
----
-
-### [Psychiatrische afdeling 11A: hoe angst voor dwang een doodvonnis werd - The European Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWRwR0RDVWFucExOamdERGJsSEFQQXpnbTB4Z2tISnI0YThCV2F5X0YtZTN5eHBiQnVIMGNLUGY3UVl4Y0RaMWVuX0JxRTFvV09wbDBTUnlVMXpHVTViRm1PcDF1aGxGZHNwbDVTa2xsYl9JS0gzTWFDU2t5Z2pMNE9XQkxrdEV3VDVGb3NrMGotVmw1T3I4WDJRTVRoS2dyNXRWSk0ybkdFTDA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [The European Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWRwR0RDVWFucExOamdERGJsSEFQQXpnbTB4Z2tISnI0YThCV2F5X0YtZTN5eHBiQnVIMGNLUGY3UVl4Y0RaMWVuX0JxRTFvV09wbDBTUnlVMXpHVTViRm1PcDF1aGxGZHNwbDVTa2xsYl9JS0gzTWFDU2t5Z2pMNE9XQkxrdEV3VDVGb3NrMGotVmw1T3I4WDJRTVRoS2dyNXRWSk0ybkdFTDA?oc=5)
 
 ---
 

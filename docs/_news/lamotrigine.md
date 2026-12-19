@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lamotrigine. 2 voorspelde indicaties."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Lamotrigine
@@ -35,6 +35,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lamotrigine met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Een 52-jarige vrouw heeft kanker in stadium 4; artsen waarschuwen voor haar "verkeerde spaargewoonten".](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
+
+---
 
 ### [zUndagsrijders schenken twee keer 5.500 euro aan goede doelen die strijden tegen kanker](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5)
 
@@ -523,16 +533,6 @@ Bron: [AD.nl](https://news.google.com/rss/articles/CBMiugFBVV95cUxQclJtQ2NqbTNBe
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
 
 Bron: [NOS](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWxadGlLeTNVV19IUGhJUGtFeVlvWWhLRkVlSjVkQkY5TzM5cXVzX2JOUFdmUGVIWXo1UVFxWmdWclFEME44SFBPbmpCZEJnVE5ieEtlNTZSbVZOVDgwTzlKRE4zejA3Y3dDb1dNTEU5Q1VoS1B5TGtoRnk2djhJTjNMd1RqYmxxaV9IOVlsTF9PN3RZbnBlVHp3?oc=5)
-
----
-
-### [Jarenlang de dodelijkste kanker, binnenkort te behandelen met een pilletje? ’Dit is echt een doorbraak’ - De Telegraaf](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQzd0UXh4VEpzTkMxTkxuNXpLaFpEYUxnZFVMZGNGY3lZZG1BQkNDNUtfUUtCa1FteVhMSlQ2cEVYN0dab0ltSUx2dDJ2cnBoOHZKRXJzUjNLeW5Xd2d3bUJyaExtR3ZVZ085cEI5TmpoanJRZjI0U0VCSkNHbHFkQzB3UndQUXlMQWlMSzBPVC02bHBIR1dJWmg5WW9SckpmVm1NZzFkZlE2WERWQWlpd0pYTnFIRE5UcFVRd20weVp1SmtMaEp1MHJzQjFaQ1kycjdWY2Y1UmdDNDZlemtUWXMxM1NnaGcxT2dxVEN3VDEwdw?oc=5)
-
-2026-11-21 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
-
-Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQzd0UXh4VEpzTkMxTkxuNXpLaFpEYUxnZFVMZGNGY3lZZG1BQkNDNUtfUUtCa1FteVhMSlQ2cEVYN0dab0ltSUx2dDJ2cnBoOHZKRXJzUjNLeW5Xd2d3bUJyaExtR3ZVZ085cEI5TmpoanJRZjI0U0VCSkNHbHFkQzB3UndQUXlMQWlMSzBPVC02bHBIR1dJWmg5WW9SckpmVm1NZzFkZlE2WERWQWlpd0pYTnFIRE5UcFVRd20weVp1SmtMaEp1MHJzQjFaQ1kycjdWY2Y1UmdDNDZlemtUWXMxM1NnaGcxT2dxVEN3VDEwdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cytarabine. 9 voorspelde indicaties."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Cytarabine
@@ -42,6 +42,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cytarabine met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Een 52-jarige vrouw heeft kanker in stadium 4; artsen waarschuwen voor haar "verkeerde spaargewoonten".](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
+
+---
 
 ### [zUndagsrijders schenken twee keer 5.500 euro aan goede doelen die strijden tegen kanker](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5)
 
@@ -530,16 +540,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZf
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
-
----
-
-### [Cannabis geeft evenveel risico op kanker als het eten van rood vlees, waarschuwt de WHO](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5)
-
-2026-12-05 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGlJQ1M5YWxuOFNRQV8ycVVOSE1kQVNKNHJrU01YaEZmVTF4NFdZYkFERGpwMzdISHlTSDg5Qm1aNGRYRUUzSFhaNEpteU41cW5nVnFyTk9Kdk91eG9KX0pGeTJDZllHRkw0QXBxRVh4dFNjR2pZYkZZX2pzVW9nVkpkck1CSk92MndPeWhxU1NDU0tfZllWNjJab2g1S3V1bDI3U3Ewazhka2hURHg3eHNEZnpxUVVJTW1XaktTcFNBR1k?oc=5)
 
 ---
 

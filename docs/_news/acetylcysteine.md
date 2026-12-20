@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Acetylcysteine. 10 voorspelde indicaties."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Acetylcysteine?">
-<strong>Acetylcysteine</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Acetylcysteine</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Acetylcysteine met 
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Studie voor de behandeling van droge ogen bij honden - info voor dierenartsen — Vakgroep Kleine Huisdieren - Universiteit Gent](https://news.google.com/rss/articles/CBMihwFBVV95cUxObVZVaFpNTGZoRjRmYndJLTNocFBBOFhmZjkwXzVhVi1XUUI0elZiQ19rUkoyNnZ4SzFKd2FzY3NoX0MxTUtJZTJLZFA0U2dOYWN3RjIwaHVlTmtnLUUzc21Gb3g3c2wzRmZKM0pRMDA2ZS14N09EcGNHOGxDdTd5ZnNMdmVoSHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">droge ogen</span>
+
+<span class="news-basis">Verband: “droge ogen” → voorspelde indicatie “dry eye syndrome” (L5)</span>
+
+Bron: [Universiteit Gent](https://news.google.com/rss/articles/CBMihwFBVV95cUxObVZVaFpNTGZoRjRmYndJLTNocFBBOFhmZjkwXzVhVi1XUUI0elZiQ19rUkoyNnZ4SzFKd2FzY3NoX0MxTUtJZTJLZFA0U2dOYWN3RjIwaHVlTmtnLUUzc21Gb3g3c2wzRmZKM0pRMDA2ZS14N09EcGNHOGxDdTd5ZnNMdmVoSHc?oc=5)
+
+---
 
 ### [Sexy feestgerechten, in de porseleinkamer van Regula Ysewijn en tips tegen droge ogen: Billie breekt je week](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iejB5Y2tkakxyci1NNk9lU3ctS21vdElKWHNyMXpLTXF4ZFAxMU84ekRTbUxqOW9XSGFSQl9XaEFFQ0JmaHRLaUliS1FGR0d6bUp6YVFnZk5fVlBIdXdEZU1GN29QUQ?oc=5)
 

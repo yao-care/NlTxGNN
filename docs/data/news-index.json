@@ -1,7 +1,222 @@
 {
-  "generated": "2026-12-20T12:50:03.414766+00:00",
-  "count": 407,
+  "generated": "2026-12-20T21:54:54.127804+00:00",
+  "count": 408,
   "news": [
+    {
+      "id": "2fa5cd654695",
+      "title": "Studie voor de behandeling van droge ogen bij honden - info voor dierenartsen — Vakgroep Kleine Huisdieren - Universiteit Gent",
+      "published": "2026-12-19T17:42:51+00:00",
+      "sources": [
+        {
+          "name": "Universiteit Gent",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObVZVaFpNTGZoRjRmYndJLTNocFBBOFhmZjkwXzVhVi1XUUI0elZiQ19rUkoyNnZ4SzFKd2FzY3NoX0MxTUtJZTJLZFA0U2dOYWN3RjIwaHVlTmtnLUUzc21Gb3g3c2wzRmZKM0pRMDA2ZS14N09EcGNHOGxDdTd5ZnNMdmVoSHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "droge ogen",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09014e153e2b",
+      "title": "Nghe An: Het verbeteren van de effectiviteit van de behandeling van drugsverslaving en de ondersteuning van re-integratie in de maatschappij.",
+      "published": "2026-12-18T13:58:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drugsverslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b3790d8b553",
+      "title": "Dong Thap: Het versterken van de capaciteit van huisartsen om drugsverslaving te herkennen.",
+      "published": "2026-12-17T12:22:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObWNjSk4ybVRrbklQWS1MLTFxWWdDamNfM0szQ1UyQXU1Nkd2TlAxaHBrcG92U1FXQzJKcDd1eXhJempZZmN2SGYtb05maDBsUG90NWVnMTFjQlRmd1o4TFJVaVRGNjZhLXFMMEpQWUFTVXdna1cyYmxnSzJaREFIaHFyR2FFbk5JVmJmUm1TOG5HLWpUNUxsSVJvSDhGalhjcEFmZGRMUWYwMHRILUxpUXRvcm4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drugsverslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c34a5d286db",
+      "title": "Ho Chi Minh-stad biedt ondersteuning aan mensen die herstellen van een drugsverslaving door middel van beroepsopleidingen en hulp bij het vinden van werk.",
+      "published": "2026-12-17T09:33:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkY1THFaNDQwUU01T19oUENaSWZJVklJQ3VkZ29MVkZ1OWhEODBlRXdlbFFIVk1USnV4RkZUOUZCTHNXQXhhNjRTMkNnU1YwX19TT05YS0NVRnlqdWlpa212c0F1X1NJbGstelBsaVM5aDFndTl6XzdSd25CR3dSdnMyMDJkbFFEX0pJMS1vRDlFeUpl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drugsverslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bbcf00b758a",
+      "title": "Ho Chi Minh-stad: Er worden mogelijkheden gecreëerd voor leningen, beroepsopleidingen en werkbemiddeling voor mensen die herstellen van een drugsverslaving.",
+      "published": "2026-12-17T08:41:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejg0el9wYXU4cHVVa1o1LTFSVGhOY1lKajdpUk5GUkRlbG1KS2lMM0V6dDNZbEtudTJQTHBoSGVhQ0pmcVNOQVdFVHhWNUVQY2dnWmwzZ2xlSVU2RF9wVzRWQm5FMW5ZUU1JOGlvMUQyRVN1S2JPX2VBejBoNXFYYkxyOXhHLTNpVFN2QktYUWhyTm9zQlNiR1NPX214cmlpbHhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drugsverslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ab518648bf7",
+      "title": "Glaucoom: hebben cartéolol en timolol hetzelfde cardiovasculaire profiel?",
+      "published": "2026-12-15T20:03:05+00:00",
+      "sources": [
+        {
+          "name": "Artsenkrant",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoom",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8a053ff99e32",
+      "title": "AI-model voorspelt ziekteprogressie bij glaucoom",
+      "published": "2026-12-15T13:54:26+00:00",
+      "sources": [
+        {
+          "name": "Mednet",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoom",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "508785ee4475",
+      "title": "Bij jongeren met een angststoornis oogt het brein wat ouder -",
+      "published": "2026-12-14T17:57:23+00:00",
+      "sources": [
+        {
+          "name": "ggznieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGZlc2pYeFdzM2FlcTZVZWdqZGdJbHIzdDl2akpJUHhJbHg5YlVqdFlOUnJkaG1YaHN4OWJUTXE5NGZiQWROMk5TX1JibXYxNmxHREFLck5XTUc4V3FGVlg3b19TcFN4MGZpTmpUVXR0aU43cDByZjZVSzBJS1FROWwwZWd6ZjlBNU9rYXFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angststoornis",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e754540fe8cd",
       "title": "Josefien heeft kanker en moest hondje laten inslapen: 'Het is een leeg gevoel' - Omroep West",
@@ -1086,36 +1301,6 @@
       ]
     },
     {
-      "id": "8ab518648bf7",
-      "title": "Glaucoom: hebben cartéolol en timolol hetzelfde cardiovasculaire profiel?",
-      "published": "2026-12-15T20:03:05+00:00",
-      "sources": [
-        {
-          "name": "Artsenkrant",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoom",
-          "related_drugs": [
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b35eb8c9116b",
       "title": "Digitale cognitieve en gedragstherapie om beter te slapen na kanker",
       "published": "2026-12-15T17:09:44+00:00",
@@ -1170,36 +1355,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8a053ff99e32",
-      "title": "AI-model voorspelt ziekteprogressie bij glaucoom",
-      "published": "2026-12-15T13:54:26+00:00",
-      "sources": [
-        {
-          "name": "Mednet",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoom",
-          "related_drugs": [
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
             }
           ]
         }
@@ -2736,81 +2891,6 @@
               "slug": "oxytetracycline",
               "name": "Oxytetracycline",
               "url": "/drugs/oxytetracycline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9b3790d8b553",
-      "title": "Dong Thap: Het versterken van de capaciteit van huisartsen om drugsverslaving te herkennen.",
-      "published": "2026-12-17T12:22:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObWNjSk4ybVRrbklQWS1MLTFxWWdDamNfM0szQ1UyQXU1Nkd2TlAxaHBrcG92U1FXQzJKcDd1eXhJempZZmN2SGYtb05maDBsUG90NWVnMTFjQlRmd1o4TFJVaVRGNjZhLXFMMEpQWUFTVXdna1cyYmxnSzJaREFIaHFyR2FFbk5JVmJmUm1TOG5HLWpUNUxsSVJvSDhGalhjcEFmZGRMUWYwMHRILUxpUXRvcm4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drugsverslaving",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0c34a5d286db",
-      "title": "Ho Chi Minh-stad biedt ondersteuning aan mensen die herstellen van een drugsverslaving door middel van beroepsopleidingen en hulp bij het vinden van werk.",
-      "published": "2026-12-17T09:33:38+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkY1THFaNDQwUU01T19oUENaSWZJVklJQ3VkZ29MVkZ1OWhEODBlRXdlbFFIVk1USnV4RkZUOUZCTHNXQXhhNjRTMkNnU1YwX19TT05YS0NVRnlqdWlpa212c0F1X1NJbGstelBsaVM5aDFndTl6XzdSd25CR3dSdnMyMDJkbFFEX0pJMS1vRDlFeUpl?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drugsverslaving",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9bbcf00b758a",
-      "title": "Ho Chi Minh-stad: Er worden mogelijkheden gecreëerd voor leningen, beroepsopleidingen en werkbemiddeling voor mensen die herstellen van een drugsverslaving.",
-      "published": "2026-12-17T08:41:26+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejg0el9wYXU4cHVVa1o1LTFSVGhOY1lKajdpUk5GUkRlbG1KS2lMM0V6dDNZbEtudTJQTHBoSGVhQ0pmcVNOQVdFVHhWNUVQY2dnWmwzZ2xlSVU2RF9wVzRWQm5FMW5ZUU1JOGlvMUQyRVN1S2JPX2VBejBoNXFYYkxyOXhHLTNpVFN2QktYUWhyTm9zQlNiR1NPX214cmlpbHhR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drugsverslaving",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
             }
           ]
         }
@@ -5097,36 +5177,6 @@
               "slug": "topotecan",
               "name": "Topotecan",
               "url": "/drugs/topotecan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "508785ee4475",
-      "title": "Bij jongeren met een angststoornis oogt het brein wat ouder -",
-      "published": "2026-12-14T17:57:23+00:00",
-      "sources": [
-        {
-          "name": "ggznieuws.nl",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGZlc2pYeFdzM2FlcTZVZWdqZGdJbHIzdDl2akpJUHhJbHg5YlVqdFlOUnJkaG1YaHN4OWJUTXE5NGZiQWROMk5TX1JibXYxNmxHREFLck5XTUc4V3FGVlg3b19TcFN4MGZpTmpUVXR0aU43cDByZjZVSzBJS1FROWwwZWd6ZjlBNU9rYXFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "angststoornis",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
             }
           ]
         }
@@ -14852,66 +14902,6 @@
         {
           "name": "NOS",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWxadGlLeTNVV19IUGhJUGtFeVlvWWhLRkVlSjVkQkY5TzM5cXVzX2JOUFdmUGVIWXo1UVFxWmdWclFEME44SFBPbmpCZEJnVE5ieEtlNTZSbVZOVDgwTzlKRE4zejA3Y3dDb1dNTEU5Q1VoS1B5TGtoRnk2djhJTjNMd1RqYmxxaV9IOVlsTF9PN3RZbnBlVHp3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fc49d45da456",
-      "title": "Nieuw medicijn tegen alvleesklierkanker 'grote doorbraak' voor patiënten",
-      "published": "2026-11-20T16:12:26+00:00",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXQ3b1BIREZGeVNRTVRTYlo0d05oYUgxMGxFcDRfaVRqOWk3UC1DWGlEbkxJNU5aeEN5cV9tbjZJdUVBeTJmUm92YjBZYTVmOGQ4YzVqYjdUNXZ4dlAxeTNiNEVQTk45TTA5M1hkMU4xQmdzanNwQXBReXpqY2p4N0FaeTJnSHZCVzhUTGYtQUxRUnRNazlZTlFtUTA?oc=5"
         }
       ],
       "keywords": [

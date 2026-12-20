@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 141
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Ethinylestradiol: voorspelde nieuwe indicatie Verhoogd zinkgehalte in plasma (bewijsniveau L5). Oorspronkelijke indicatie: Acne, osteoporose na de menopauze, osteoporose…"
 monitor_inn: "ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
@@ -48,8 +48,8 @@ Het TxGNN-model (deep learning) voorspelt dat ethinylestradiol werkzaam zou kunn
 | Voorspelde nieuwe indicatie | Verhoogd zinkgehalte in plasma |
 | TxGNN-voorspellingsscore | 0,9963 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 103 van 111) |
-| Aantal vergunningen | 111 (geldig: 103) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 102 van 111) |
+| Aantal vergunningen | 111 (geldig: 102) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?

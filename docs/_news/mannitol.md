@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Mannitol. 9 voorspelde indicaties."
 permalink: /news/mannitol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over Mannitol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Mannitol?">
-<strong>Mannitol</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Mannitol</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Mannitol met het la
 <p><a href="{{ '/drugs/mannitol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [Na slechts twee dagen koorts en hoest ontwikkelde de vrouw ernstig hartfalen, met een slechte prognose.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkdpTGhTeVB6dXk3bFhJUW9ybHBkYmN0UG04TVZ0NUZJQzlET25DTDlmanJBb3p3Z3E0WlN6X2hwNUlhXy1rM2lsMUJMaHNzV3R5clpnbHhQYWNTY1ZWakZPbk1MQjhhZzZ3SnhsQkVpcGk4bUVrNzlEc1Zkd2E0cFlBckszV0JZNlhzbkE5WktjdEFMQ1FR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hartfalen</span>
+
+<span class="news-basis">Verband: “hartfalen” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkdpTGhTeVB6dXk3bFhJUW9ybHBkYmN0UG04TVZ0NUZJQzlET25DTDlmanJBb3p3Z3E0WlN6X2hwNUlhXy1rM2lsMUJMaHNzV3R5clpnbHhQYWNTY1ZWakZPbk1MQjhhZzZ3SnhsQkVpcGk4bUVrNzlEc1Zkd2E0cFlBckszV0JZNlhzbkE5WktjdEFMQ1FR?oc=5)
+
+---
+
+### [Oura AI hartfalen: ARPA-H-project CONDUIT-HF uitgelegd](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXJUZl9rT3l2ZlF1c2ZaVlF1R25kY1AwZERJMlE0Q1N0OEVDa1J3V19sYnlEcFlzQXdVU3U2amlKbmNxWFY4TzJLSHNXUnlSNlByRWRWM2l6alVEUDl1R2RhN0kxUEY5WVBzVkZOZmF5OFc3dG5nemdDMG5RYmk2djh3NzJTcFZ3TlNQeVFvUDhHNnBsNUtxanlCOHVRUV9LY1pZTTkwRDB2bUJG?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hartfalen</span>
+
+<span class="news-basis">Verband: “hartfalen” → oorspronkelijke indicatie</span>
+
+Bron: [NeoTeo](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXJUZl9rT3l2ZlF1c2ZaVlF1R25kY1AwZERJMlE0Q1N0OEVDa1J3V19sYnlEcFlzQXdVU3U2amlKbmNxWFY4TzJLSHNXUnlSNlByRWRWM2l6alVEUDl1R2RhN0kxUEY5WVBzVkZOZmF5OFc3dG5nemdDMG5RYmk2djh3NzJTcFZ3TlNQeVFvUDhHNnBsNUtxanlCOHVRUV9LY1pZTTkwRDB2bUJG?oc=5)
+
+---
 
 ### [Nieuwe richtlijn betere zorg bij hartfalen - UMC Utrecht](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWZVb3I4VGZFMVdWbkdBXy1OZ19JZjdobGZXTjBFdktsSzJpM0dmdEthVmFfd2lRMVdxcWMxeENtZWpSSURZTi1iZE8xRk9HTHVJNF9kNEdLVWhFVDFLdXVDZFB1U0ZaR0k5Y1ZrWU5DTi1kSEstUmx3TGpLNkZmMHI1ekloMUJuRm9F?oc=5)
 

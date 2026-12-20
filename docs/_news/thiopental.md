@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Thiopental. 8 voorspelde indicaties."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Thiopental?">
-<strong>Thiopental</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Thiopental</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Deze pagina combineert de door AI voorspelde indicaties voor Thiopental met het 
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (7)
+
+### [Dong Thap: Het versterken van de capaciteit van huisartsen om drugsverslaving te herkennen.](https://news.google.com/rss/articles/CBMitAFBVV95cUxObWNjSk4ybVRrbklQWS1MLTFxWWdDamNfM0szQ1UyQXU1Nkd2TlAxaHBrcG92U1FXQzJKcDd1eXhJempZZmN2SGYtb05maDBsUG90NWVnMTFjQlRmd1o4TFJVaVRGNjZhLXFMMEpQWUFTVXdna1cyYmxnSzJaREFIaHFyR2FFbk5JVmJmUm1TOG5HLWpUNUxsSVJvSDhGalhjcEFmZGRMUWYwMHRILUxpUXRvcm4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">drugsverslaving</span>
+
+<span class="news-basis">Verband: “drugsverslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxObWNjSk4ybVRrbklQWS1MLTFxWWdDamNfM0szQ1UyQXU1Nkd2TlAxaHBrcG92U1FXQzJKcDd1eXhJempZZmN2SGYtb05maDBsUG90NWVnMTFjQlRmd1o4TFJVaVRGNjZhLXFMMEpQWUFTVXdna1cyYmxnSzJaREFIaHFyR2FFbk5JVmJmUm1TOG5HLWpUNUxsSVJvSDhGalhjcEFmZGRMUWYwMHRILUxpUXRvcm4?oc=5)
+
+---
+
+### [Ho Chi Minh-stad biedt ondersteuning aan mensen die herstellen van een drugsverslaving door middel van beroepsopleidingen en hulp bij het vinden van werk.](https://news.google.com/rss/articles/CBMilAFBVV95cUxORkY1THFaNDQwUU01T19oUENaSWZJVklJQ3VkZ29MVkZ1OWhEODBlRXdlbFFIVk1USnV4RkZUOUZCTHNXQXhhNjRTMkNnU1YwX19TT05YS0NVRnlqdWlpa212c0F1X1NJbGstelBsaVM5aDFndTl6XzdSd25CR3dSdnMyMDJkbFFEX0pJMS1vRDlFeUpl?oc=5)
+
+2026-12-17 <span class="news-indication-tag">drugsverslaving</span>
+
+<span class="news-basis">Verband: “drugsverslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxORkY1THFaNDQwUU01T19oUENaSWZJVklJQ3VkZ29MVkZ1OWhEODBlRXdlbFFIVk1USnV4RkZUOUZCTHNXQXhhNjRTMkNnU1YwX19TT05YS0NVRnlqdWlpa212c0F1X1NJbGstelBsaVM5aDFndTl6XzdSd25CR3dSdnMyMDJkbFFEX0pJMS1vRDlFeUpl?oc=5)
+
+---
+
+### [Ho Chi Minh-stad: Er worden mogelijkheden gecreëerd voor leningen, beroepsopleidingen en werkbemiddeling voor mensen die herstellen van een drugsverslaving.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQejg0el9wYXU4cHVVa1o1LTFSVGhOY1lKajdpUk5GUkRlbG1KS2lMM0V6dDNZbEtudTJQTHBoSGVhQ0pmcVNOQVdFVHhWNUVQY2dnWmwzZ2xlSVU2RF9wVzRWQm5FMW5ZUU1JOGlvMUQyRVN1S2JPX2VBejBoNXFYYkxyOXhHLTNpVFN2QktYUWhyTm9zQlNiR1NPX214cmlpbHhR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">drugsverslaving</span>
+
+<span class="news-basis">Verband: “drugsverslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQejg0el9wYXU4cHVVa1o1LTFSVGhOY1lKajdpUk5GUkRlbG1KS2lMM0V6dDNZbEtudTJQTHBoSGVhQ0pmcVNOQVdFVHhWNUVQY2dnWmwzZ2xlSVU2RF9wVzRWQm5FMW5ZUU1JOGlvMUQyRVN1S2JPX2VBejBoNXFYYkxyOXhHLTNpVFN2QktYUWhyTm9zQlNiR1NPX214cmlpbHhR?oc=5)
+
+---
+
+### [Het creëren van bestaansmogelijkheden voor mensen die herstellen van een verslaving, zodat ze weer in de samenleving kunnen integreren.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLU4yX3N5bUxYWUdteFBMS3dZN3h1azVuZWhrbm9KVGJHTXZKY0g5T05nWDZuSHdWamJ5azA0djRGUVJvNGJ4WkpMLVBMaFlNT0FmRFU4WC1paDZfSXl0OXQ4WkstR3BQLTJ3Wkg4a241ZHJrMXBwazNVb3Nad3RKeXdvR3R6eFN2NnBvbUpn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOLU4yX3N5bUxYWUdteFBMS3dZN3h1azVuZWhrbm9KVGJHTXZKY0g5T05nWDZuSHdWamJ5azA0djRGUVJvNGJ4WkpMLVBMaFlNT0FmRFU4WC1paDZfSXl0OXQ4WkstR3BQLTJ3Wkg4a241ZHJrMXBwazNVb3Nad3RKeXdvR3R6eFN2NnBvbUpn?oc=5)
+
+---
+
+### [Nghe An biedt mensen die herstellen van een drugsverslaving de mogelijkheid tot herstel door middel van werkgelegenheid.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWZSQ1lldmZ2MThUQjlXVjNfUVlGSGpVUjNXM1dYLWR1dzdCRVpMcGdEQnAyYXhYVVl5OUx5bV9uNWtMOXZkQVVZcnRiR0ZxcWtoeTBSazJQN3dvSHVpemdXZzBJaVZMUkpXS0RCMlF5UEFTR2lwSWstWk9XYjRsVmY2WTNaOTNRb3FTN1B4dzlCNGM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">drugsverslaving</span>
+
+<span class="news-basis">Verband: “drugsverslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWZSQ1lldmZ2MThUQjlXVjNfUVlGSGpVUjNXM1dYLWR1dzdCRVpMcGdEQnAyYXhYVVl5OUx5bV9uNWtMOXZkQVVZcnRiR0ZxcWtoeTBSazJQN3dvSHVpemdXZzBJaVZMUkpXS0RCMlF5UEFTR2lwSWstWk9XYjRsVmY2WTNaOTNRb3FTN1B4dzlCNGM?oc=5)
+
+---
+
+### [Van digitale verslaving kom je moeilijker af dan van drugs en alcohol](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkc5X3EwVmxkamtkRlFWV0l2eG9RR19EcWh4aXU3b0FVX2dCVEtGM1MzQmxqYkNWVTNoS0M3NHRBZUJoQ3N6MGlZTmVxNk1fSm1YRkxqTVBMb0pMQl9sTU5yVEQ4eXo3U0ZsS2tOd2NyeWZ3dTVtS05pQmtFWHc3aUY3SlNtTGhYYnM1T1FtcnBCN2ppNldHSXhEZEh4ek5KTkxGWkJuT0w3bnM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Trouw](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkc5X3EwVmxkamtkRlFWV0l2eG9RR19EcWh4aXU3b0FVX2dCVEtGM1MzQmxqYkNWVTNoS0M3NHRBZUJoQ3N6MGlZTmVxNk1fSm1YRkxqTVBMb0pMQl9sTU5yVEQ4eXo3U0ZsS2tOd2NyeWZ3dTVtS05pQmtFWHc3aUY3SlNtTGhYYnM1T1FtcnBCN2ppNldHSXhEZEh4ek5KTkxGWkJuT0w3bnM?oc=5)
+
+---
 
 ### [Hypnose is geen podiumtruc: dit kan het doen bij pijn, angst en verslaving](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW5oYlVZajFqTGRNdnczMjhVZmRWRG45emx4T1NraUg3Sjg5XzNzaHVHRmpqOG1leS1IR3FneHFSZ2dOTVlsM0xnZ0tVNmhUQm41U3FhWGh4TTJxdnU2MUFwellfdXdPdDVYOWROYXJ2WVNMZi1ValV5UXpVLUNycmV0YjJQb3BNNnYxSlpDM2pKYkVCbGxOMDZ6QnFQSC05T1BNaWVzLWtWUDA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Carboplatin. 9 voorspelde indicaties."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Carboplatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Carboplatin?">
-<strong>Carboplatin</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Carboplatin</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Deze pagina combineert de door AI voorspelde indicaties voor Carboplatin met het
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (9)
+
+### [Chef Piet Huysentruyt beklimt Kilimanjaro voor Stop Darmkanker: “Voor mijn mama, die zelf darm- en leverkanker had”](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JrWGJ6QWR1SzdxeXg1VlZzbFZrWExUX29waHRTOTNnZENqR2dGN3hrZ2JGNmgxVnhxeFhZd19oYVZfOGlqblJteHRJcjNhQ3YzWXZ4aHlNc1ZmR3BNdWotTW9fS1Z3NExFMmJDZ0NpeEI2c1FXek5pbk9QQ3RlMDd4ZV93M3kwbDE2aUhXRXpQcDVBMmY0YlBXNUIyeEYyc3FTSi1Bc0czZ1BnemhYNHRSZ1ZCMXd2dllrSm5XM2dtYzFqeGRFZFFIaFhGeFRXa1I4cXNOMnc1Y1Jx?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leverkanker</span> <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [KW.be](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JrWGJ6QWR1SzdxeXg1VlZzbFZrWExUX29waHRTOTNnZENqR2dGN3hrZ2JGNmgxVnhxeFhZd19oYVZfOGlqblJteHRJcjNhQ3YzWXZ4aHlNc1ZmR3BNdWotTW9fS1Z3NExFMmJDZ0NpeEI2c1FXek5pbk9QQ3RlMDd4ZV93M3kwbDE2aUhXRXpQcDVBMmY0YlBXNUIyeEYyc3FTSi1Bc0czZ1BnemhYNHRSZ1ZCMXd2dllrSm5XM2dtYzFqeGRFZFFIaFhGeFRXa1I4cXNOMnc1Y1Jx?oc=5)
+
+---
+
+### [Raayland-leerlingen gaan tot het uiterste voor Tycho: Ironman voor onderzoek naar darmkanker](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWVrVE9GR2V4X2ZKY0ppU2NSQkw1LUpPM0lOMjlieEE2OUowUUY4Y3JRUW5Gbk5sbnlKM0tYdFFFV2ppVU8wc2NKaVNsY2pfZXE5RFd3X0x6MWVoa0s4MnFoYTFxd0VDS092WXdER3psSW9LYzlPVmR2SjlHVjRJWTZYbWF3M2VlbUxyQy1iVkF2TFBzQTB6b2tDOUVObERwMGd3RUxyWUZHWXlTVjBaekxaMEFWUG5uWVV1eUkwazhIeHhlRVBB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [L1](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWVrVE9GR2V4X2ZKY0ppU2NSQkw1LUpPM0lOMjlieEE2OUowUUY4Y3JRUW5Gbk5sbnlKM0tYdFFFV2ppVU8wc2NKaVNsY2pfZXE5RFd3X0x6MWVoa0s4MnFoYTFxd0VDS092WXdER3psSW9LYzlPVmR2SjlHVjRJWTZYbWF3M2VlbUxyQy1iVkF2TFBzQTB6b2tDOUVObERwMGd3RUxyWUZHWXlTVjBaekxaMEFWUG5uWVV1eUkwazhIeHhlRVBB?oc=5)
+
+---
+
+### [Piet Huy­sen­truyt beklimt hoog­ste berg van Afri­ka in strijd tegen darmkanker - Focus en WTV](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzM2cF9pa0psVzZIOWRETDJEeGk0Sk5OMy1Jd1IxYU9TU3ExeEhZWTMzaHdVVFU1ZFVyNGlscWlnRXRTbFRPcWthSkw3Qkw3RG1hWG9MVmF1eVlQbmxIckE5elNqYlFfOUM1WXJoWG90WlQ0UTBieVZZTy1wSFdtQllpc1ZVQXlRcEpYQWxqMzZPR0JlQnRGeTVNTTRhcW9udFVxMUhB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [Focus en WTV](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzM2cF9pa0psVzZIOWRETDJEeGk0Sk5OMy1Jd1IxYU9TU3ExeEhZWTMzaHdVVFU1ZFVyNGlscWlnRXRTbFRPcWthSkw3Qkw3RG1hWG9MVmF1eVlQbmxIckE5elNqYlFfOUM1WXJoWG90WlQ0UTBieVZZTy1wSFdtQllpc1ZVQXlRcEpYQWxqMzZPR0JlQnRGeTVNTTRhcW9udFVxMUhB?oc=5)
+
+---
+
+### [Korneel De Clercq maakte weer radio, ondanks uitgezaaide darmkanker: “Vader leerde me niet te wachten op mijn pensioen om te leven”](https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5) · [Nieuwsblad](https://news.google.com/rss/articles/CBMiowJBVV95cUxPb2VublpobWlEUjNCT1VKTFhqOHZVcHJJVU14ajBvNWVTMmR6eEYtcEQ4OVhfd0RXMUNmX0ExdjBqazZWNzQ0MDhDNlhKemJGMGNhelRVaWsyRHBFRjIxc244M0txUloxQ1NVbE1aUW1hN0lUTW92OG50U1lVelhuZ0pWVzdPSHdrUWpQVFV2M08yWi1Tald4bm9ZenZfdzN0alUydW9JX0laQTFHc1pzUU1VVV9iYk16a19XeGRnRklKZF9sa0JORi1BTUZBQVpVclNTRURZcUQ5YUEtMVp2VGpBYWZjUjJ3bkFxaHpTRlQtYVI3TUZZTV93M1VPdmpNZnk4ajd2cjM3Q3JTWGtoNmthUTB4V1RpWFdXZFg2cGF3OVk?oc=5)
+
+---
+
+### [Het echtpaar heeft beiden darmkanker.](https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUHFZZk9uZkZ5S0owUmdGVUlsYWlhVkdpcUhQUU1hajdPMDduWFlLZnFnMWZsNEdXcG5WNG9vNTBnNTNURF9TZnFxbk80M2pkbTFJWGQxWVJhWmtLR1hpaHhhQmFtNTFxOFJKcDdlYW9wUFVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUHFZZk9uZkZ5S0owUmdGVUlsYWlhVkdpcUhQUU1hajdPMDduWFlLZnFnMWZsNEdXcG5WNG9vNTBnNTNURF9TZnFxbk80M2pkbTFJWGQxWVJhWmtLR1hpaHhhQmFtNTFxOFJKcDdlYW9wUFVE?oc=5)
+
+---
+
+### [Korneel De Clercq presenteert 'De kracht van het luisteren' ondanks uitgezaaide darmkanker: "Opnieuw ritme vinden"](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWdHREpSUUhFUnQxZjZvUFA2bTJjT0FtU2tURWI5dzU4OHoyVlhPSTJTMjNYbGRoMThVa1h0Sk9iQlR0NVV2RFc0Q241SWRsME5jVDFLY05TNnZOUW5RR2JzYmxCY3RrTl9NS1MtNFAtZjJ2b0F0aFZINUk5bm1BLXZROXI4YU9LdDdLQ24wNWk0eHZrNy02ek5VXzgtcHAwTkZXUUdyNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [VRT](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWdHREpSUUhFUnQxZjZvUFA2bTJjT0FtU2tURWI5dzU4OHoyVlhPSTJTMjNYbGRoMThVa1h0Sk9iQlR0NVV2RFc0Q241SWRsME5jVDFLY05TNnZOUW5RR2JzYmxCY3RrTl9NS1MtNFAtZjJ2b0F0aFZINUk5bm1BLXZROXI4YU9LdDdLQ24wNWk0eHZrNy02ek5VXzgtcHAwTkZXUUdyNA?oc=5)
+
+---
+
+### [Darmkanker: wacht niet tot u symptomen heeft om u te laten onderzoeken.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0xiOXQ2Mnl0U1pOWVkzcjhLSVdjZGctVWdLMXVjZW4xbi15UlQ1NGhFOVVhN2Y2a041NlBmN2pXUHpoSFlCb0dNQ2NrWGpGTEZMS0twLXhSSFdwOWJCTC1hRXdSSi1ZT3RWaDNOZ0d0YzN5WURkMVd3REx1WmRsUllxWHlfaElUckJTTA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0xiOXQ2Mnl0U1pOWVkzcjhLSVdjZGctVWdLMXVjZW4xbi15UlQ1NGhFOVVhN2Y2a041NlBmN2pXUHpoSFlCb0dNQ2NrWGpGTEZMS0twLXhSSFdwOWJCTC1hRXdSSi1ZT3RWaDNOZ0d0YzN5WURkMVd3REx1WmRsUllxWHlfaElUckJTTA?oc=5)
+
+---
+
+### [“Actieplan voor dikkedarmkanker”: Wingens schepen Sandra Ketels reageert positief op vragen van oppositieraadslid Delodder (Krant van West-Vlaanderen)](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVi1TVnBkTXJHNjNPMFpVa3psbHdsWWdGOGlEOV9LQVdockdWY1ZVd253cjdJWkNFaWlPUm9IZC04SEFndXNCRlVQSlF3WkhPc3MwMHJsenBCeUVhdWFXdGY1SkgtNGZ3R2lVZVBlb3A1UldWNF9vZmdfR1RKeXBOaURrcGh6clg0bzdzM1FTSEdVQkRkQVAxbFY1S1R1dndGNFZOZG9XWktCdEhBcERHa0VUZ3hHX3JSSWZoZlhlRk1iQnR6TFk4dk1ibHp5VzNMQ19hUEhrbF9yY0RsR1d3U0JvcDFsMDlFUDJLVTJ3eHo2X0NSYVdz?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dikkedarmkanker</span>
+
+<span class="news-basis">Verband: “dikkedarmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [KW.be](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVi1TVnBkTXJHNjNPMFpVa3psbHdsWWdGOGlEOV9LQVdockdWY1ZVd253cjdJWkNFaWlPUm9IZC04SEFndXNCRlVQSlF3WkhPc3MwMHJsenBCeUVhdWFXdGY1SkgtNGZ3R2lVZVBlb3A1UldWNF9vZmdfR1RKeXBOaURrcGh6clg0bzdzM1FTSEdVQkRkQVAxbFY1S1R1dndGNFZOZG9XWktCdEhBcERHa0VUZ3hHX3JSSWZoZlhlRk1iQnR6TFk4dk1ibHp5VzNMQ19hUEhrbF9yY0RsR1d3U0JvcDFsMDlFUDJLVTJ3eHo2X0NSYVdz?oc=5)
+
+---
 
 ### [Kan hogere dosis bestraling patiënten met teruggekeerde darmkanker langer klachtenvrij houden? - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVA1ajlZNVM4ZTdDajYwZXBUdm5WVG83N0E2d0V3TzFiNVo1dVFUSDdmcC1KZEphaXYySkJGV2RmZ0R3VklZbWpXRDRDSmxvNEJxV3U2NjRKSVZwdnNjSWJ4Rm96bDlOc0Rkb21GTXE2RDRrUTVFelZvYmpzUzJ4SXpYaDd0UC1YbTd6SFdSQmtMTU8yaEp0UG5sOGlhR3hIUERhanFWeWl1cExTN1pWRHFhRUtheTQtSXpIRmR3TGwtQnNGenF4VTBldkt0SHNLbEdQQ1J3?oc=5)
 

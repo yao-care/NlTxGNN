@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Dexketoprofen. 10 voorspelde indicaties."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Dexketoprofen?">
-<strong>Dexketoprofen</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Dexketoprofen</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dexketoprofen met h
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Chase the dream: Anette Visser over grenzen verleggen, reuma en dromen najagen](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRyTVF4bFdRWFQ0cWtjMDRMQndVTDNRVk5peEx1MGc3VXR3Zl9GTXNUbkpIWThOdkxURDV3ck50ZmI0cUEwemtlbVR6U2NrUGo1UUZsbEpCWHRram9ZWHdmamJtOHVMUVJ6OTRubG82RnA0MnRBUGp5eVFjUk9xeWk5SlpRYkxwTXNpNU5VRmV5UEkzVzZtclFxbjhYSGpFcWU3Uk1LSERYOVZV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">reuma</span>
+
+<span class="news-basis">Verband: “reuma” → voorspelde indicatie “Reumatoïde artritis (rheumatoid arthritis)” (L5)</span>
+
+Bron: [trikipedia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRyTVF4bFdRWFQ0cWtjMDRMQndVTDNRVk5peEx1MGc3VXR3Zl9GTXNUbkpIWThOdkxURDV3ck50ZmI0cUEwemtlbVR6U2NrUGo1UUZsbEpCWHRram9ZWHdmamJtOHVMUVJ6OTRubG82RnA0MnRBUGp5eVFjUk9xeWk5SlpRYkxwTXNpNU5VRmV5UEkzVzZtclFxbjhYSGpFcWU3Uk1LSERYOVZV?oc=5)
+
+---
 
 ### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
 

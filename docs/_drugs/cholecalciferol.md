@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Cholecalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Cholecalciferol: voorspelde nieuwe indicatie acromesomele dysplasie, type Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) (bewijsniveau L5). Oorspronkelijke indicatie: Niet …"
 ---
 
@@ -48,8 +48,8 @@ Colecalciferol (vitamine D3) is een vitamine D-preparaat dat in Nederland in de 
 | Voorspelde nieuwe indicatie | acromesomele dysplasie, type Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) |
 | TxGNN-voorspellingsscore | 0,9978 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 166 van 167) |
-| Aantal vergunningen | 167 (geldig: 166) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 162 van 167) |
+| Aantal vergunningen | 167 (geldig: 162) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -96,8 +96,8 @@ Momenteel is er geen gerelateerde literatuur beschikbaar voor deze voorspelde in
 | RVG 119114 | Vitamine D3 STADA 10.000 IE/ml druppels voor oraal gebruik, oplossing | CHOLECALCIFEROL | Druppels voor oraal gebruik, oplossing | Stada Arzneimittel AG | Geldig |
 | RVG 119115 | Vitamine D3 STADA 25.000 IE drank | CHOLECALCIFEROL | Drank | Stada Arzneimittel AG | Geldig |
 | RVG 120373 | Colecalciferol Strides 800 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Strides Pharma (Cyprus) Limited | Geldig |
-| RVG 120818 | Thorens 10.000 IE/ml, druppels voor oraal gebruik, oplossing | CHOLECALCIFEROL | Druppels voor oraal gebruik, oplossing | Abiogen Pharma S.p.A. | Geldig |
-| RVG 120820 | Thorens 25.000 IE/ 2,5 ml drank | CHOLECALCIFEROL | Druppels voor oraal gebruik, oplossing | Abiogen Pharma S.p.A. | Geldig |
+| RVG 122362 | Colecalciferol Strides 3.200 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Strides Pharma (Cyprus) Limited | Geldig |
+| RVG 122363 | Colecalciferol Strides 20.000 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Strides Pharma (Cyprus) Limited | Geldig |
 
 Getoond worden 20 van de 167 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

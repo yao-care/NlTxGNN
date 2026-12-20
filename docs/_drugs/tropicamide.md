@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 333
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Tropicamide: voorspelde nieuwe indicatie Caudaequinasyndroom (bewijsniveau L5). Oorspronkelijke indicatie: Cycloplegie"
 monitor_inn: "Tropicamide"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome"]
@@ -52,8 +52,8 @@ maar er zijn **0 klinische studies** en **0 publicaties** die deze richting onde
 | Voorspelde nieuwe indicatie | Caudaequinasyndroom |
 | TxGNN-voorspellingsscore | 0,9953 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 10 van 10) |
-| Aantal vergunningen | 10 (geldig: 10) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 11 van 11) |
+| Aantal vergunningen | 11 (geldig: 11) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -114,6 +114,7 @@ Er is momenteel geen gerelateerde literatuur beschikbaar.
 | RVG 135130//115295 | Mydrane 0,2 mg/ml + 3,1 mg/ml + 10 mg/ml, oplossing voor injectie | FENYLEFRINEHYDROCHLORIDE, LIDOCAINEHYDROCHLORIDE 1-WATER, TROPICAMIDE | Oplossing voor injectie | Euro Registratie Collectief b.v. | Geldig |
 | RVG 136928//115295 | Mydrane 0,2 mg/ml + 3,1 mg/ml + 10 mg/ml oplossing voor injectie | FENYLEFRINEHYDROCHLORIDE, LIDOCAINEHYDROCHLORIDE 1-WATER, TROPICAMIDE | Oplossing voor injectie | BModesto B.V. | Geldig |
 | RVG 136929//33701 | Mydriasert, ooginsert 0,28 mg en 5,4 mg | FENYLEFRINEHYDROCHLORIDE, TROPICAMIDE | Ooginsert | BModesto B.V. | Geldig |
+| RVG 137062//33701 | Mydriasert, ooginsert 0,28 mg en 5,4 mg | FENYLEFRINEHYDROCHLORIDE, TROPICAMIDE | Ooginsert | Medcor Pharmaceuticals B.V. | Geldig |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over roos (seborrheic dermatitis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 23 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 30 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over roos (seborrheic dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over roos (seborrheic dermatitis)?">
-<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “roos” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (23)
+## Gerelateerd nieuws (30)
+
+### [Verlichte kerstmutsen sieren eerste Warmste Stadstrail in Oudenburg: “Een schot in de roos”](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUw2RnJ5OFcyQWJZNUtsVEVKU3RDVHk3V2tEVFRuN3djUWtZQ0E0VWFRVENZTEJqNm9YTV95NUt2N3ZRYmRZdzY5ektpS1NKOElCd0xzN2pnd05ocE54WWM2T2hkRU9meWpKSUZyaE5ZQUVQQThGX25PSmVEU0k3bDhMeTM5MEYwbTlrNDJhemljOVBYbnpUX2NYSHFFdTV2N21lX3pWWGVKTVRhbllVejd4MzZYZjdObDdyWjlac3hKaFNMRHc?oc=5)
+
+2026-12-20
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUw2RnJ5OFcyQWJZNUtsVEVKU3RDVHk3V2tEVFRuN3djUWtZQ0E0VWFRVENZTEJqNm9YTV95NUt2N3ZRYmRZdzY5ektpS1NKOElCd0xzN2pnd05ocE54WWM2T2hkRU9meWpKSUZyaE5ZQUVQQThGX25PSmVEU0k3bDhMeTM5MEYwbTlrNDJhemljOVBYbnpUX2NYSHFFdTV2N21lX3pWWGVKTVRhbllVejd4MzZYZjdObDdyWjlac3hKaFNMRHc?oc=5)
+
+---
+
+### [International Swimming League - Team VS triomfeert, tweede plaats voor Roos Vanotterdijk en Team Europa](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYk1udTNhbXJPMnVyRXpyb2tXRzFnbFlmVnQ4bmQ2ZW9reUJzc2UwbjhCck02eExEdFZoS1hFUDlNRUhOaFktemtMMGFsVURZbl8tMk9CT0tLaW9BLWhIOG9zR2thUkRjb1hxLUZScFJ4empVRGNYUGk4MzhXYmFUbWNQY3ZIRDJsWlhwU1VUWERCd1dKelh5eDA0b3FUNm5YQkRsQU5jN1hSUmI3LTlLNmUxS1FrTnhSTjFHbVpZY0UxNVE2QkFGbnEzdw?oc=5)
+
+2026-12-19
+
+Bron: [Starsporttv](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYk1udTNhbXJPMnVyRXpyb2tXRzFnbFlmVnQ4bmQ2ZW9reUJzc2UwbjhCck02eExEdFZoS1hFUDlNRUhOaFktemtMMGFsVURZbl8tMk9CT0tLaW9BLWhIOG9zR2thUkRjb1hxLUZScFJ4empVRGNYUGk4MzhXYmFUbWNQY3ZIRDJsWlhwU1VUWERCd1dKelh5eDA0b3FUNm5YQkRsQU5jN1hSUmI3LTlLNmUxS1FrTnhSTjFHbVpZY0UxNVE2QkFGbnEzdw?oc=5)
+
+---
+
+### [Kerstdiner bij Grand Café Roos - Het Kontakt](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEl5UVE1cVh3VW9uQ0VfNEhUNV9NVXFTdEg1T2VwRzB1aDJOeGpiekxDQzZRVE5vVkRnem1yMm0yNjJtSHM5UzhEVXdjdC1jM0ZfRFNjWjFZdXRmaXpiUTZxUGZQTm5YcUdrZVBVUHhjM1NROERwemlNQktZc1ZhbTctNGU0ZnBEdFhUd1NJaG1ZZkxkRG84bWlQNWw?oc=5)
+
+2026-12-19
+
+Bron: [Het Kontakt](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEl5UVE1cVh3VW9uQ0VfNEhUNV9NVXFTdEg1T2VwRzB1aDJOeGpiekxDQzZRVE5vVkRnem1yMm0yNjJtSHM5UzhEVXdjdC1jM0ZfRFNjWjFZdXRmaXpiUTZxUGZQTm5YcUdrZVBVUHhjM1NROERwemlNQktZc1ZhbTctNGU0ZnBEdFhUd1NJaG1ZZkxkRG84bWlQNWw?oc=5)
+
+---
+
+### [Roos Vanotterdijk zwemt morgen in Londen voor de grootste prijzenpot ooit](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajBfYzN0YnFSMFhMT284SEVodTZUbmpRYU94aldvb29vN09DVnZmOENNNlJCemlSZER2Vm5sLXoyYzVoRGtveXgtUFdXb2dnX2NGc1VtRnB3N0pNTS02aU10T204eXF0ZTZqWUtKSXBmWUUyWnNyRkNOajNzMVM4OFQ4cktYdnhaQVJwTmdZc2NXUldEbzJuYjhzZGpkaGMtR1FVc09ldVNDdw?oc=5)
+
+2026-12-18
+
+Bron: [sportinantwerpen.be](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajBfYzN0YnFSMFhMT284SEVodTZUbmpRYU94aldvb29vN09DVnZmOENNNlJCemlSZER2Vm5sLXoyYzVoRGtveXgtUFdXb2dnX2NGc1VtRnB3N0pNTS02aU10T204eXF0ZTZqWUtKSXBmWUUyWnNyRkNOajNzMVM4OFQ4cktYdnhaQVJwTmdZc2NXUldEbzJuYjhzZGpkaGMtR1FVc09ldVNDdw?oc=5)
+
+---
+
+### [Roos: ‘Met dit magische spul kan ik al mijn acne-littekentjes verbloemen’](https://news.google.com/rss/articles/CBMickFVX3lxTE9qQlJxZkZYbXFSekdjYU5vd3l2SjRZSzJQRk1aMlh2RXh4SEZ0bUk0MTNOQW5IUGU2NnBiT2FZMVZNZ2tqQjVmOUlCb1d6d0hNVXE2ODkzT0tyRWtlaEpXUnVGeXpnV05wZEdMZFdMc2RFQQ?oc=5)
+
+2026-12-18
+
+Bron: [NSMBL](https://news.google.com/rss/articles/CBMickFVX3lxTE9qQlJxZkZYbXFSekdjYU5vd3l2SjRZSzJQRk1aMlh2RXh4SEZ0bUk0MTNOQW5IUGU2NnBiT2FZMVZNZ2tqQjVmOUlCb1d6d0hNVXE2ODkzT0tyRWtlaEpXUnVGeXpnV05wZEdMZFdMc2RFQQ?oc=5)
+
+---
+
+### [Houthalen-Helchteren eert Sportvrouw van het Jaar Roos Vanotterdijk met huldeboek](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmxRTkN0NWo1Z1hsMGNxSURnNmdFcC14QmpxUE9aa2l1eGZiSTRfbEk1YmdoeXVOYkQ1bEZiQWJBcm8wdWRUUjJsNEtsMURSRmc2bmhIQVRCMjhObkNnOElwODI0Tk9VbWdrU1VpMmYxRWllS2pQM0piOFpaTnFyRGkxdkZEUFRpWG5QVFJySkk3UjZseGV1TGY1M3NMUkZiRDYtWDVGMmNLb0NoT0thaGZudDFPUllJN1ZIb2MwZmhtaVhoS0ZfUU9IQQ?oc=5)
+
+2026-12-18
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmxRTkN0NWo1Z1hsMGNxSURnNmdFcC14QmpxUE9aa2l1eGZiSTRfbEk1YmdoeXVOYkQ1bEZiQWJBcm8wdWRUUjJsNEtsMURSRmc2bmhIQVRCMjhObkNnOElwODI0Tk9VbWdrU1VpMmYxRWllS2pQM0piOFpaTnFyRGkxdkZEUFRpWG5QVFJySkk3UjZseGV1TGY1M3NMUkZiRDYtWDVGMmNLb0NoT0thaGZudDFPUllJN1ZIb2MwZmhtaVhoS0ZfUU9IQQ?oc=5)
+
+---
+
+### [Sofie koos voor een abortus, Roos wil een abortusvrije samenleving. ‘Ik begrijp zo goed wat je zegt’ - Nederlands Dagblad](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWUE1LTlxQmJoUTVHYm16MlU0S1VmM0JFTHYta0hXLU91Sm5sUXBTaEs4S0haUFBhUWVZSVVLNElnQVctRWhoVlFjUXV4NVZNd0tBSVdDYk1TZ3RqUFRRWFBMRi1XQ0g3MzI0VkdVOUNZdjNyZ3RQVEVGVGhJYlF4MW1QN3J4d0ZUV0lpZTlIdUVwcEVnX1JteUVxbzVIVkxCYVZfWUhNMU9oVTBZTHpIX1Z1dkd2bzhmUmlJY3k3R1Y1dGtYZndTbkZRWVctSWc?oc=5)
+
+2026-12-18
+
+Bron: [Nederlands Dagblad](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWUE1LTlxQmJoUTVHYm16MlU0S1VmM0JFTHYta0hXLU91Sm5sUXBTaEs4S0haUFBhUWVZSVVLNElnQVctRWhoVlFjUXV4NVZNd0tBSVdDYk1TZ3RqUFRRWFBMRi1XQ0g3MzI0VkdVOUNZdjNyZ3RQVEVGVGhJYlF4MW1QN3J4d0ZUV0lpZTlIdUVwcEVnX1JteUVxbzVIVkxCYVZfWUhNMU9oVTBZTHpIX1Z1dkd2bzhmUmlJY3k3R1Y1dGtYZndTbkZRWVctSWc?oc=5)
+
+---
 
 ### [Nieuwe tik voor Groninger Museum: artistiek directeur Roos Gortzak gedwongen met verlof](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0RLa0laSEJ1bHZqY2lvNld3WEZtNGFjVzB3YlgtSktFMHIxR0tIdmE1M0VfYTFxdXhZbzZ6ME40eGE5eWpPWXd3TkI4aDFTVnVHclNPM3d3aTF2TnpyLVRnbXRvWGVvUEt2Q3k0Z05sdFJSVW10YzVUN3hQV0s5RTRRdHJtX1ZiS3lyY0ZNX3JLdWJZVjEwNDdONkF6MjR4Z1VyeUJoN244YVNLZ3VXQlZlV2xhUV9KbkpyT2dYR0l5QzNidXRuTUxoSl91bmlBZTVNWE12REstQQ?oc=5)
 

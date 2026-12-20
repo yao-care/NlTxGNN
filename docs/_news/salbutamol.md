@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Salbutamol. 8 voorspelde indicaties."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Salbutamol?">
-<strong>Salbutamol</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Salbutamol</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Salbutamol met het 
 <li>neusholteaandoening (nasal cavity disease)</li>
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafylactische shock</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 verkoudheid</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
@@ -40,7 +40,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Salbutamol met het 
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (5)
+
+### [Een bijensteek veroorzaakte een anafylactische shock bij een 91-jarige man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcmM5WEF1cFNxNEI3Z245TFFYTXhFQkMwbXpZU2xQMTlpY0ZleU81d1VDUkZkUlA1VW5rMGFnQi1IalBuVUdRTmZoMmJZMW14MGZrRmlQd09BaFBOSGdsMk0xNkMyNXlZN1pOWUhzRzlJUGRzbGEzTnFlZ1JlZ1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anafylactische shock</span>
+
+<span class="news-basis">Verband: “anafylactische shock” → voorspelde indicatie “anaphylaxis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcmM5WEF1cFNxNEI3Z245TFFYTXhFQkMwbXpZU2xQMTlpY0ZleU81d1VDUkZkUlA1VW5rMGFnQi1IalBuVUdRTmZoMmJZMW14MGZrRmlQd09BaFBOSGdsMk0xNkMyNXlZN1pOWUhzRzlJUGRzbGEzTnFlZ1JlZ1E?oc=5)
+
+---
+
+### [Een bejaarde man heeft een ernstige anafylactische shock opgelopen na een bijensteek.](https://news.google.com/rss/articles/CBMid0FVX3lxTFA1d1VTM1ZkWllQanc3bGFUTll5QWNDMEVoM3VFSWRWZEM1Vmh2aUxCUkIyS3BIYjk0dXNRQk5reUgtQTJmQVkyU3lHUWRxOTdfazNlVEx1dWtkeXNqUzRrYUk1aU5ldllPdVZoX3R1cHBQYUJsZVFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anafylactische shock</span>
+
+<span class="news-basis">Verband: “anafylactische shock” → voorspelde indicatie “anaphylaxis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFA1d1VTM1ZkWllQanc3bGFUTll5QWNDMEVoM3VFSWRWZEM1Vmh2aUxCUkIyS3BIYjk0dXNRQk5reUgtQTJmQVkyU3lHUWRxOTdfazNlVEx1dWtkeXNqUzRrYUk1aU5ldllPdVZoX3R1cHBQYUJsZVFR?oc=5)
+
+---
 
 ### [Razendsnelle Spreekbeurt: Verkoudheid](https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRHBSSzc2MXRxb2Y5RUVnN2h4Y09PZS1WNThGR3RSdFduNlVnTUFDX1hjc1JYYkxJR2Y4SS1GX1ZuZU1xTUZqZndHS2xjeDdQaEVYM2J1b1RPWTZVdGw2d0RPcFZOOG9DYWtIYnF4S0x3a0NlNUJQb2RB?oc=5)
 

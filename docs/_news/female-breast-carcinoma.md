@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over borstkanker (female breast carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 23 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over borstkanker (female breast carcinoma). 22 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over borstkanker (female breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over borstkanker (female breast carcinoma)?">
-<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>borstkanker (female breast carcinoma)</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “borstkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (23)
+## Gerelateerd nieuws (22)
+
+### [Gerdien Voorwinden was 37 toen ze borstkanker kreeg](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHQ1NVo1ZWhQRjBxOG5ORTdvZ1R1NWtpdEZJSE5PSlB6ZmZJQU5pR1U0QkNTNzRrVm5DcnBpRjNyUDI2T1E0RXNxWjBSa0dDT3FCOVlnOG02aHlSQzBHdG5oYmNUUjVEczVOYk11MXprWkJKZUJYWUxaNTYwQkVaRkZoQ2luR3BMQ3A4eg?oc=5)
+
+2026-12-15
+
+Bron: [Terdege](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHQ1NVo1ZWhQRjBxOG5ORTdvZ1R1NWtpdEZJSE5PSlB6ZmZJQU5pR1U0QkNTNzRrVm5DcnBpRjNyUDI2T1E0RXNxWjBSa0dDT3FCOVlnOG02aHlSQzBHdG5oYmNUUjVEczVOYk11MXprWkJKZUJYWUxaNTYwQkVaRkZoQ2luR3BMQ3A4eg?oc=5)
+
+---
+
+### ['3-in-1'-operatie redt vrouw van wanhoop door borstkanker.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
+
+2026-12-15
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE9URDVzS25ldW9nT1lVLVVhX0RMdDA0WFUxVGt0cWQycDUxV1kzWGs3akRMeDY5Y1pBMmd6bUMyV0lBdXJ6Vm9HdlFBdmR2ZnM5Z1JOSGdwTW9oRHJfX09JbFZCMmJOWFo5eG9uV1M3clF6NDV6VU5sVUlNc3FLYVpqaWMtcWxTRGxlV2V3?oc=5)
+
+---
+
+### [Borstkanker bij jonge vrouwen neemt lichtjes toe, maar blijft zeldzaam](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ25MUlVkbEtQVG43WDdXY2ZsaFY0aGp2QzhydXZNQlNBY1p3d2JkRnlBMTBlLUdFazAyQnJ1Q09TNTh4U3BXaDBLS2NSNlRVTm1KNTJaNlQ0SGRzNGNkTGZ1OE9IM1d1NUpnRmdpSzRnRjJCcEFhWE8tajJTRkYyVnFXa2lubW9kQzN3alppa1djbzR3d3htNGxrMWhnYk9MbTllQ2dGSUNWMDEzSDNDSzVDeENDSVVKRFI1MzRtYkMwUC00aVcteTN3?oc=5)
+
+2026-12-14
+
+Bron: [gezondheidenwetenschap.be](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ25MUlVkbEtQVG43WDdXY2ZsaFY0aGp2QzhydXZNQlNBY1p3d2JkRnlBMTBlLUdFazAyQnJ1Q09TNTh4U3BXaDBLS2NSNlRVTm1KNTJaNlQ0SGRzNGNkTGZ1OE9IM1d1NUpnRmdpSzRnRjJCcEFhWE8tajJTRkYyVnFXa2lubW9kQzN3alppa1djbzR3d3htNGxrMWhnYk9MbTllQ2dGSUNWMDEzSDNDSzVDeENDSVVKRFI1MzRtYkMwUC00aVcteTN3?oc=5)
+
+---
 
 ### [Nieuwe borst met eigen vet bij borstkanker: Tergooi MC Hilversum en Antoni van Leeuwenhoek samenwerken - De Gooi- en Eemlander](https://news.google.com/rss/articles/CBMimwJBVV95cUxNUF81RjQzWk1rejg1YldObVBDckZkMDBLbWhGQmgydWxqcWVxVlNTRnF2S2VqS3RRLUtObkl4X0l2V05ibFVseXd3VDRRQi1WTTkwVnUtRW43WERwMHMtOEJCX3JsM3JMWE5aWGRtZ0lleGJwVnh3eXVKMG4tZ2t3LV9XdlhzcVM3Qm8yRUI4NWdscUttanJoTlJNV3Noang0REhNa3FFWF9ic3FMQU1vbG55SlRuRFhOLVZZQlFSRE52aEFNbGlxcHk3NTVlNTJkTkNDWHRkLUxpZHU5WWxSQUFRb2U1UDNXczRpYXJ3VFk0WDhjOUNTeTZneEN1QTR2bTJfTk5MSDhhVXZsbkZFbmN0NDlwTFFFN2dV?oc=5)
 
@@ -182,38 +206,6 @@ Bron: [AD.nl](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41Q
 2026-11-27
 
 Bron: [RTL.nl](https://news.google.com/rss/articles/CBMingFBVV95cUxNbmt3cm00SkxqSDhzSi1SYTVfTGhIblpzbnR3M2dyVTZOV3RwQnMxMFhmU0IxazZrY0dBd2lNM0VSdnVGMTFjOVdhaFZTVFRRUVAyYlFIZTVuRnBJMjJJM0l5TUtSVWF5NUZjUUJ3OW1nSFl0UFR3bTJfb0lGSWk5ZTNNYlNSczRxNTA5bE9tZU5zRnBXSzZIRmYzR2pMdw?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: ‘Borstkanker is meer dan woekerende cellen in je lichaam’ - Het Parool](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzZZV1c1NXV3X09IMjVPc2ZxQzNVZXBJUFhzN0Q5ZWlPSWRNT0FQX2Zabmd3LU5kUXRiNjN1UVN4S0UwSDlnZ2kyUUwyMldxQUIwOWJKYXZqUlJhNkhpU3BYMlF4R0FjV0FsMmNOMklnU2hWUU9kYjBCeXdEd1pBMTJoMzJKZjhzd3RYTkhkOW54S19CNjRKeE16Sl81R2pxdE90Yjd1dEFQVkMtV3diU3prNlNxMUVmZVlIdFV4dFFEejhDZ1UxLURET1JpY1JqaXJTUHE4WmQzemYtc3FXTS1JUQ?oc=5)
-
-2026-11-16
-
-Bron: [Het Parool](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzZZV1c1NXV3X09IMjVPc2ZxQzNVZXBJUFhzN0Q5ZWlPSWRNT0FQX2Zabmd3LU5kUXRiNjN1UVN4S0UwSDlnZ2kyUUwyMldxQUIwOWJKYXZqUlJhNkhpU3BYMlF4R0FjV0FsMmNOMklnU2hWUU9kYjBCeXdEd1pBMTJoMzJKZjhzd3RYTkhkOW54S19CNjRKeE16Sl81R2pxdE90Yjd1dEFQVkMtV3diU3prNlNxMUVmZVlIdFV4dFFEejhDZ1UxLURET1JpY1JqaXJTUHE4WmQzemYtc3FXTS1JUQ?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkxPMnN1alpmZGVFNEdEcVRJSmdVM094YjJrTHJEOUptbUp1R1BmbFZKSDVsbFY4YURtSnBFcXNzWTVQekI4T2hod1BSdjNuak5jZm1mbjMzMDh5NkJDTy0xYXkxWjRFYmdPTDJEM3dYUjBHV25KWEloeWtGMW1pNzZSMV9tMElUNTBmUGFjdlBPNHZ2cE1DaW42eXZmbHNoa21SQ183UWVKbGlTdDlwbEQ4dF9zS0wzcUpKTkJHbi11VHNhRE1Oc1VFQTlhTnM4XzF5dzJPQmgwUQ?oc=5)
-
-2026-11-16
-
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkxPMnN1alpmZGVFNEdEcVRJSmdVM094YjJrTHJEOUptbUp1R1BmbFZKSDVsbFY4YURtSnBFcXNzWTVQekI4T2hod1BSdjNuak5jZm1mbjMzMDh5NkJDTy0xYXkxWjRFYmdPTDJEM3dYUjBHV25KWEloeWtGMW1pNzZSMV9tMElUNTBmUGFjdlBPNHZ2cE1DaW42eXZmbHNoa21SQ183UWVKbGlTdDlwbEQ4dF9zS0wzcUpKTkJHbi11VHNhRE1Oc1VFQTlhTnM4XzF5dzJPQmgwUQ?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam - BN DeStem](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnFQRkxvQk5TUHBQbHRVY2plbkl3QUdMNFZWbm5XZ0pid0RSdGlxSUVBbGQybGRrWEJCaGJvdjAzdlZCTHRZaDRRdUVXb0hEZ1FBeXNKSDNwcTJNOGl0Y0NDdXBPZ21xTHhaNUhJVjB3cUdMRlU1ekRnRW16ZGVSZEJjdlNLMjJqdW1zVndmUUgzdm9VN1cxemVCMGhPa1BtTm5RNjRLeUFhaVAzVzBkM2xqbDdKUzdWREoyT2VyT1FLbER5djFVMzBVVjBibHFOeHZCYWFUZk5FMXlwaTItZ2ZB?oc=5)
-
-2026-11-16
-
-Bron: [BN DeStem](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnFQRkxvQk5TUHBQbHRVY2plbkl3QUdMNFZWbm5XZ0pid0RSdGlxSUVBbGQybGRrWEJCaGJvdjAzdlZCTHRZaDRRdUVXb0hEZ1FBeXNKSDNwcTJNOGl0Y0NDdXBPZ21xTHhaNUhJVjB3cUdMRlU1ekRnRW16ZGVSZEJjdlNLMjJqdW1zVndmUUgzdm9VN1cxemVCMGhPa1BtTm5RNjRLeUFhaVAzVzBkM2xqbDdKUzdWREoyT2VyT1FLbER5djFVMzBVVjBibHFOeHZCYWFUZk5FMXlwaTItZ2ZB?oc=5)
-
----
-
-### [Na behandeling is kanker vaak nog lang niet voorbij: borstkanker is meer dan woekerende cellen in je lichaam - Brabants Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHNOTmhUbU1OSnNWTkpnZGV0VW9rdy1pX2NwWW13RlRjQUx2NXFsZ05NbHd6dm1EbXA2MWl6X1VMQ0hUdmt1ODZDa1lJQ3ZjdC0wNl9DUVdaMGhOOG9FTlZxbnZXTXo2RVFYVjE3SVZweU9IdTBVdjlNVlQtbWs1dTRGSEIwR3VjZ0dvb3dlTGtWQ29rMDJ2VlBSOUFLOVJTTEpHMWhvZ2dZVUdSVEFyMGttdXNycWVNNHRWTV80ZUYyaGpYN0IyWHA3SUxrYktGc09CbjhVakVTUQ?oc=5)
-
-2026-11-15
-
-Bron: [Brabants Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHNOTmhUbU1OSnNWTkpnZGV0VW9rdy1pX2NwWW13RlRjQUx2NXFsZ05NbHd6dm1EbXA2MWl6X1VMQ0hUdmt1ODZDa1lJQ3ZjdC0wNl9DUVdaMGhOOG9FTlZxbnZXTXo2RVFYVjE3SVZweU9IdTBVdjlNVlQtbWs1dTRGSEIwR3VjZ0dvb3dlTGtWQ29rMDJ2VlBSOUFLOVJTTEpHMWhvZ2dZVUdSVEFyMGttdXNycWVNNHRWTV80ZUYyaGpYN0IyWHA3SUxrYktGc09CbjhVakVTUQ?oc=5)
 
 ---
 

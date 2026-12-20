@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over hersenaneurysma (brain aneurysm)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over hersenaneurysma (brain aneurysm). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over hersenaneurysma (brain aneurysm). 2 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Nieuws over hersenaneurysma (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over hersenaneurysma (brain aneurysm)?">
-<strong>hersenaneurysma (brain aneurysm)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>hersenaneurysma (brain aneurysm)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “hersenaneurysma” en 
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Ernstige hoofdpijn, flauwvallen: Wees alert op complicaties als gevolg van een gescheurd hersenaneurysma.](https://news.google.com/rss/articles/CBMingFBVV95cUxOTzRRZ1ROSjVnUUk3S1lOUUJ6bHVjbWdkSjQ2NEptbnZlVzZwZXA1bUt2Q25TcXdpOVBoTkNnMFozcUl1a3RRYnRvdTJhcWJabGNvbk04b3c5SWZvb3Vabl92UFJBR2tzMUxqUmZqX2tETHFUWE1ER2VRWTIycy1HT2x0YWliT1k2aFlQVVVScFRLal9ySkxNS2RGVkIyQQ?oc=5)
+
+2026-12-14
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOTzRRZ1ROSjVnUUk3S1lOUUJ6bHVjbWdkSjQ2NEptbnZlVzZwZXA1bUt2Q25TcXdpOVBoTkNnMFozcUl1a3RRYnRvdTJhcWJabGNvbk04b3c5SWZvb3Vabl92UFJBR2tzMUxqUmZqX2tETHFUWE1ER2VRWTIycy1HT2x0YWliT1k2aFlQVVVScFRLal9ySkxNS2RGVkIyQQ?oc=5)
+
+---
 
 ### [Onderzoek naar hersenaneurysma’s bij vrouwen - UMC Utrecht](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3o3SWd6YnNmM3dxbzN4cVFIeVZqNW0wMG5mT1UzV0hWcjl5RUVQVDRjQ2dxRmxVaTRpYjExcl8yQWR5R05FOV9pQ1VyWU9UT1pndGlxMUFmT1Z4VXVLcC1xVDFyYjBzWU9ZV0lLYm1oQ0xTcS1YN0lBdFVZT1ZOSkUtbmlncGtp?oc=5)
 

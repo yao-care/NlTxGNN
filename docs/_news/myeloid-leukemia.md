@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over leukemie (myeloid leukemia)"
+title: "Nieuws over bloedkanker (myeloid leukemia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over leukemie (myeloid leukemia). 16 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over bloedkanker (myeloid leukemia). 31 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
-# Nieuws over leukemie (myeloid leukemia)
+# Nieuws over bloedkanker (myeloid leukemia)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over leukemie (myeloid leukemia)?">
-<strong>leukemie (myeloid leukemia)</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over bloedkanker (myeloid leukemia)?">
+<strong>bloedkanker (myeloid leukemia)</strong> heeft momenteel <strong>31 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “leukemie” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “bloedkanker” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,127 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “leukemie” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (16)
+## Gerelateerd nieuws (31)
+
+### [Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5)
+
+2026-12-19
+
+Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5)
+
+---
+
+### [Deskundigen wijzen op waarschuwingssignalen van leukemie die veel mensen gemakkelijk over het hoofd zien.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzJaMEp0dS10dnRZVFBsVTVXMjUwTk1MeTBZVHpBS3pFVVpBWkdMYzhDNnFGMkY0S2F5Q0dFZDhDMXpYOU9rWkEtdEpJZklMR1ROYjVzLXUtbTZib0MzY2piNl9MRkdDUUdsMVU3MTVYMDJ3a3h6X3hMVWg4MU9XRTk5UElXSjhIa0lvX0cxa09jTDVmNjB0dWJmM2phelZ2X2NR?oc=5)
+
+2026-12-18
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzJaMEp0dS10dnRZVFBsVTVXMjUwTk1MeTBZVHpBS3pFVVpBWkdMYzhDNnFGMkY0S2F5Q0dFZDhDMXpYOU9rWkEtdEpJZklMR1ROYjVzLXUtbTZib0MzY2piNl9MRkdDUUdsMVU3MTVYMDJ3a3h6X3hMVWg4MU9XRTk5UElXSjhIa0lvX0cxa09jTDVmNjB0dWJmM2phelZ2X2NR?oc=5)
+
+---
+
+### [Zes groepen mensen lopen een verhoogd risico op het ontwikkelen van leukemie.](https://news.google.com/rss/articles/CBMifkFVX3lxTFBZMUtUR1ZUXzVxT2RfTGZadEtDSzZibDBvUGlSMFdPQnRXR2FxSXNoMFJvbjgwaUo1ZHY2OEt4a3BkR0g4LWM0Q2F6SHZ5Y0lpRTlabFBNZ2xNR2VLY1Zicm51M0Q4cVBFZ0w1cWVkQkZyWDVrNVVobmJNdEpRUQ?oc=5)
+
+2026-12-18
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFBZMUtUR1ZUXzVxT2RfTGZadEtDSzZibDBvUGlSMFdPQnRXR2FxSXNoMFJvbjgwaUo1ZHY2OEt4a3BkR0g4LWM0Q2F6SHZ5Y0lpRTlabFBNZ2xNR2VLY1Zicm51M0Q4cVBFZ0w1cWVkQkZyWDVrNVVobmJNdEpRUQ?oc=5)
+
+---
+
+### [Verhoogt laat opblijven en veel bubble tea drinken het risico op leukemie?](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHhpdm1NSUhRb2dFd1NxWDEwWWdTMTdFcmtZeTBMQjloOVVxdGZtYnB5LWpYd3N0bWpIZ1Njb2YwZDFzQVdRSkNKQ3N4dktFUmxDWk90SDVjZHJ0WG9FYmhPc3QzNzVwdm9LLWF1UFhsU01Vblk0ZGIxNGExUk1sV1NhVnROT1h1SXAySGNneHI?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHhpdm1NSUhRb2dFd1NxWDEwWWdTMTdFcmtZeTBMQjloOVVxdGZtYnB5LWpYd3N0bWpIZ1Njb2YwZDFzQVdRSkNKQ3N4dktFUmxDWk90SDVjZHJ0WG9FYmhPc3QzNzVwdm9LLWF1UFhsU01Vblk0ZGIxNGExUk1sV1NhVnROT1h1SXAySGNneHI?oc=5)
+
+---
+
+### [Voor deel patiënten met leukemie betere behandeling in zicht](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEg1U1N0NDRheHlXdmZqd2h2X1UydWlTQjl3U0laZ29sWUhMUkxCYzlBRDM4dXZhSURmTVVpbzliWWgxODJwcDdWTWlrWG1hV0cySWVrZ0Q0dk5qRmFJb215YlR6RkZhXy1uUXJBdDY3T21uV0cwNkFQbkpMdVJJTUVOZmNNZ1JTT0ZEUmFFUUJsYTBUWHRzNVV1SUZabkpQWURpRg?oc=5)
+
+2026-12-17
+
+Bron: [ZorgKrant.nl](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEg1U1N0NDRheHlXdmZqd2h2X1UydWlTQjl3U0laZ29sWUhMUkxCYzlBRDM4dXZhSURmTVVpbzliWWgxODJwcDdWTWlrWG1hV0cySWVrZ0Q0dk5qRmFJb215YlR6RkZhXy1uUXJBdDY3T21uV0cwNkFQbkpMdVJJTUVOZmNNZ1JTT0ZEUmFFUUJsYTBUWHRzNVV1SUZabkpQWURpRg?oc=5)
+
+---
+
+### [Aanhoudende gewrichtspijn: let op waarschuwingssignalen van acute leukemie.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkZMamRNU2pJOGRDNzNQbFlOQ3Y2bE5tNXo4QkJDc1RleG9wNUN6ZG9aUUFkcDdFUU1aNXVaVGlmZUVUU1VZcmFfcW5YenlLNXNQTXdxMUNvQjlpd2pXR3RkSTY4ejNyWW45WnZPVHY2WXh6ckdSbUNtclgzOXdCNVFUZDRORXJYVm5MTDhSUklFT1lCUGYtNUJR?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkZMamRNU2pJOGRDNzNQbFlOQ3Y2bE5tNXo4QkJDc1RleG9wNUN6ZG9aUUFkcDdFUU1aNXVaVGlmZUVUU1VZcmFfcW5YenlLNXNQTXdxMUNvQjlpd2pXR3RkSTY4ejNyWW45WnZPVHY2WXh6ckdSbUNtclgzOXdCNVFUZDRORXJYVm5MTDhSUklFT1lCUGYtNUJR?oc=5)
+
+---
+
+### [Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’ - Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ25kdU1MekZyLWwzRTkya0hVY2Y1bEFWSHNlZDY0OFR0MVNyQXpQa21WakU4dzlMYTdnREhyemdRc3RQekNTSGE3SjdfSGdLOTVoX29uNFZuNGd1RkNSd0MxNWNLdlVtTWN2Mm1MTTVrSzM5cHhmVEpfQXB4dXRvYnFfQzROakxZWmNDSWVjR010dlpPcXlTa2s4a0Jfemc2RDV2VUtnTndfSVNld0U2X0oxTUpDUW5Kb2ZnY2hGSXI5MDVZUmxPaWNCRQ?oc=5)
+
+2026-12-16
+
+Bron: [Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ25kdU1MekZyLWwzRTkya0hVY2Y1bEFWSHNlZDY0OFR0MVNyQXpQa21WakU4dzlMYTdnREhyemdRc3RQekNTSGE3SjdfSGdLOTVoX29uNFZuNGd1RkNSd0MxNWNLdlVtTWN2Mm1MTTVrSzM5cHhmVEpfQXB4dXRvYnFfQzROakxZWmNDSWVjR010dlpPcXlTa2s4a0Jfemc2RDV2VUtnTndfSVNld0U2X0oxTUpDUW5Kb2ZnY2hGSXI5MDVZUmxPaWNCRQ?oc=5)
+
+---
+
+### [Wees alert op acute leukemie op basis van botpijnsymptomen bij kinderen.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
+
+2026-12-16
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
+
+---
+
+### [Als kinderen langdurig last hebben van bot- en gewrichtspijn, moeten ouders alert zijn op tekenen van acute leukemie.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmpTVXAxOTc1MFZxdUp1c3dtTHdDNDdXYWdJczRmMTJmTi1HUk1EaEZmaHpQYmRxVG5DdzkxajFaQUJDR0JjV2pwVlNXZGNMQWNrV3Q3ckRSandJOGVLSjVqRTZjaVd3ejdLc0Z1TXRPWDE1ZHp3SmdSSTl2elNHaHlzN1ZvZDN4NlBhYTc2SXlEcENFVExVWURHQUR6WmRieTZPU3dzSQ?oc=5)
+
+2026-12-15
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmpTVXAxOTc1MFZxdUp1c3dtTHdDNDdXYWdJczRmMTJmTi1HUk1EaEZmaHpQYmRxVG5DdzkxajFaQUJDR0JjV2pwVlNXZGNMQWNrV3Q3ckRSandJOGVLSjVqRTZjaVd3ejdLc0Z1TXRPWDE1ZHp3SmdSSTl2elNHaHlzN1ZvZDN4NlBhYTc2SXlEcENFVExVWURHQUR6WmRieTZPU3dzSQ?oc=5)
+
+---
+
+### [Langdurige bot- en gewrichtspijn bij kinderen: let op tekenen van leukemie.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW5oR2Q2WXpsODZmMlJuQjRvV0J6dWNpajZGeWlfR3A3cjhDcEdJS3I2XzctTVhGbFM1OVdmbmNOOVhrODFpcnUwRUxvMFdFM2NZQkJMVE16ekpBSFFWTnliRVk3VWF5YmJGOGxhSkhzcHdSUnFwOTFUX09zUmx4eF9taXRVSUNWUTAw?oc=5)
+
+2026-12-15
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW5oR2Q2WXpsODZmMlJuQjRvV0J6dWNpajZGeWlfR3A3cjhDcEdJS3I2XzctTVhGbFM1OVdmbmNOOVhrODFpcnUwRUxvMFdFM2NZQkJMVE16ekpBSFFWTnliRVk3VWF5YmJGOGxhSkhzcHdSUnFwOTFUX09zUmx4eF9taXRVSUNWUTAw?oc=5)
+
+---
+
+### [Bente (8) uit Weesp overwon leukemie en doet nu met haar school mee aan de KiKa Korte Broek Actie - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeVcySjdnM252V2hObUZtTDBkWUliUVdhOFpWaTZJUHhLSG9OX0l2OWFKbzZ5aXEyS1VsOGJzMDZvRkUtaTc0MklFNHFtNWxTYThydmtMaEdLM2dOSVJXanlnczJ4TVFqOVdsMHlPWTg4Vmc2bWJ3NmpMZ3dtcWhrMHRBZl9BYjhQMmRWSU1lSXNtYVozZWs2UkNkQkRWdVJPMG1MRVRNNlpaM2x0Ql9FOWVBSFVaLVdRVXBIRDE2NkRjMjcwamhFVnNzVWdjdXNxb1dYSURRanl0VjlBUk5lS3ZYVHdVQlJFNVEzSDJR?oc=5)
+
+2026-12-14
+
+Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeVcySjdnM252V2hObUZtTDBkWUliUVdhOFpWaTZJUHhLSG9OX0l2OWFKbzZ5aXEyS1VsOGJzMDZvRkUtaTc0MklFNHFtNWxTYThydmtMaEdLM2dOSVJXanlnczJ4TVFqOVdsMHlPWTg4Vmc2bWJ3NmpMZ3dtcWhrMHRBZl9BYjhQMmRWSU1lSXNtYVozZWs2UkNkQkRWdVJPMG1MRVRNNlpaM2x0Ql9FOWVBSFVaLVdRVXBIRDE2NkRjMjcwamhFVnNzVWdjdXNxb1dYSURRanl0VjlBUk5lS3ZYVHdVQlJFNVEzSDJR?oc=5)
+
+---
+
+### [Betere behandeling in zicht voor deel patiënten met leukemie - Amazing Erasmus MC](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ29Ka00tdExPTzRDZnd4NGNWZ0pPUk5nSWhFWmVBdUJfQWEzWjhkRVFzdWVXU056MHhFcEowV1RWaV9GajRaMmk1WTZIZTUtRGZDNFRqd2tqV1ljeVdDakFPWFQ4YXhSR2lETnpNcG1rcUd0SnJOZVJ4SENvdVpSeEowRUdXSlZ4YWszVFFleFdFVTBIQS1uWExDNU45dDVE?oc=5)
+
+2026-12-14
+
+Bron: [Amazing Erasmus MC](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ29Ka00tdExPTzRDZnd4NGNWZ0pPUk5nSWhFWmVBdUJfQWEzWjhkRVFzdWVXU056MHhFcEowV1RWaV9GajRaMmk1WTZIZTUtRGZDNFRqd2tqV1ljeVdDakFPWFQ4YXhSR2lETnpNcG1rcUd0SnJOZVJ4SENvdVpSeEowRUdXSlZ4YWszVFFleFdFVTBIQS1uWExDNU45dDVE?oc=5)
+
+---
+
+### [Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1I5WXVKYzlJc0otc3RrSkZtQndHbFNBQ0Z3OW54UEREMGp2V1hOYTdHZ19FZ3FpQWVveHdSbjM2aXQxR3pfbmJGRVNfc2tTaTRaT0JmRWsySENDczdBYVRVa2c1ZEdQeV9TR20zZHJsbVF0a1RoUFhUUTFLb0JVS0lablA2ZXBiOVBfOUxNNHdnTGQyU21lZUhKQldJYUFaaXJiNWR6aWc2b29xYXFXOV82bDJYZWxweHhFT2w4eVVIby1RRU91Qw?oc=5)
+
+2026-12-14
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1I5WXVKYzlJc0otc3RrSkZtQndHbFNBQ0Z3OW54UEREMGp2V1hOYTdHZ19FZ3FpQWVveHdSbjM2aXQxR3pfbmJGRVNfc2tTaTRaT0JmRWsySENDczdBYVRVa2c1ZEdQeV9TR20zZHJsbVF0a1RoUFhUUTFLb0JVS0lablA2ZXBiOVBfOUxNNHdnTGQyU21lZUhKQldJYUFaaXJiNWR6aWc2b29xYXFXOV82bDJYZWxweHhFT2w4eVVIby1RRU91Qw?oc=5)
+
+---
+
+### [Laat opblijven, bubble tea drinken, 's nachts douchen... veroorzaken deze dingen echt leukemie?](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVvYmNzSjd0Q3V3aVYwR3VVVFdfd3RDaDFCVFp4a3RBejk1a1B3d0ZrZjlZMURGVzQyeXBtdUNJcUllZk84UFFrTEpNd3BzajY5ck9WZEZEaEkyVlAySlFTcFNVdUI0M0wzWG5DbndFd1dRNmNrVjhodGN2WGV3eGdORzFycUd0Tw?oc=5)
+
+2026-12-13
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVvYmNzSjd0Q3V3aVYwR3VVVFdfd3RDaDFCVFp4a3RBejk1a1B3d0ZrZjlZMURGVzQyeXBtdUNJcUllZk84UFFrTEpNd3BzajY5ck9WZEZEaEkyVlAySlFTcFNVdUI0M0wzWG5DbndFd1dRNmNrVjhodGN2WGV3eGdORzFycUd0Tw?oc=5)
+
+---
+
+### [De behandeling van Hau Hoang tegen leukemie: 'Een remedie' van Khanh Van en 1000 beroemde fans.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTms5OVFYMU8wQU8tNEhtSGVRMWp4TzhJZU41N3lZOFRjVllydkJrZFlCV2pNVUxxQjJMcFRzYXN5TDNUaTlRSy13UnVncXpkTzhBS2ljNGxvOWM1YXkxa2FrSWZNQnNBSHRtV21QUkxHRmxtNzJMeWNzUVBScVlOaEVlNlUyaVF0UGZSUVVEXzNPZUItMEhyazBSaHQ4RFpuYWpR?oc=5)
+
+2026-12-13
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTms5OVFYMU8wQU8tNEhtSGVRMWp4TzhJZU41N3lZOFRjVllydkJrZFlCV2pNVUxxQjJMcFRzYXN5TDNUaTlRSy13UnVncXpkTzhBS2ljNGxvOWM1YXkxa2FrSWZNQnNBSHRtV21QUkxHRmxtNzJMeWNzUVBScVlOaEVlNlUyaVF0UGZSUVVEXzNPZUItMEhyazBSaHQ4RFpuYWpR?oc=5)
+
+---
 
 ### [Belgen leiden investering van 84 miljoen euro in medicijn tegen leukemie - De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
 

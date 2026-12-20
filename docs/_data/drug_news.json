@@ -3,6 +3,11 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Nieuws over Acetylcysteine",
+      "count": 2
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Nieuws over droge ogen (dry eye syndrome)",
       "count": 1
     },
     {
@@ -11,51 +16,92 @@
       "count": 1
     }
   ],
+  "/drugs/acitretin/": [
+    {
+      "url": "/news/acitretin/",
+      "title": "Nieuws over Acitretin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
+    }
+  ],
   "/drugs/acyclovir/": [
     {
       "url": "/news/acyclovir/",
       "title": "Nieuws over Acyclovir",
-      "count": 10
+      "count": 18
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 10
+      "title": "Nieuws over postcovid (sequela of covid-19)",
+      "count": 18
+    }
+  ],
+  "/drugs/alitretinoin/": [
+    {
+      "url": "/news/alitretinoin/",
+      "title": "Nieuws over Alitretinoin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
     }
   ],
   "/drugs/alprazolam/": [
     {
       "url": "/news/alprazolam/",
       "title": "Nieuws over Alprazolam",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/amantadine/": [
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
     }
   ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
       "title": "Nieuws over Amiodarone",
-      "count": 1
+      "count": 5
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 2
+    }
+  ],
+  "/drugs/amylmetacresol/": [
+    {
+      "url": "/news/amylmetacresol/",
+      "title": "Nieuws over Amylmetacresol",
+      "count": 1
+    },
+    {
+      "url": "/news/uveitis/",
+      "title": "Nieuws over uveïtis (uveitis)",
       "count": 1
     }
   ],
@@ -63,17 +109,29 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 17
+      "count": 32
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "Nieuws over neuroblastoom (neuroblastoma)",
       "count": 1
+    }
+  ],
+  "/drugs/articaine/": [
+    {
+      "url": "/news/articaine/",
+      "title": "Nieuws over Articaine",
+      "count": 3
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
     }
   ],
   "/drugs/atomoxetine/": [
@@ -111,24 +169,29 @@
     {
       "url": "/news/baclofen/",
       "title": "Nieuws over Baclofen",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/bendamustine/": [
     {
       "url": "/news/bendamustine/",
       "title": "Nieuws over Bendamustine",
-      "count": 28
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Nieuws over Mantelcellymfoom (mantle cell lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/bicalutamide/": [
@@ -140,12 +203,12 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 23
+      "count": 22
     },
     {
       "url": "/news/leprosy/",
       "title": "Nieuws over lepra (leprosy)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -181,23 +244,35 @@
     {
       "url": "/news/bupropion/",
       "title": "Nieuws over Bupropion",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/cabergoline/": [
     {
       "url": "/news/cabergoline/",
       "title": "Nieuws over Cabergoline",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nieuws over glaucoom (glaucoma)",
+      "count": 4
+    }
+  ],
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Nieuws over Calcipotriol",
+      "count": 1
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "Nieuws over vulvakanker (vulvar neoplasm)",
       "count": 1
     }
   ],
@@ -205,12 +280,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 1
+      "count": 9
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 1
+      "count": 9
     }
   ],
   "/drugs/cefazolin/": [
@@ -229,30 +304,45 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 8
+      "count": 14
+    },
+    {
+      "url": "/news/non-small-cell-lung-carcinoma/",
+      "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
+      "count": 2
     }
   ],
   "/drugs/chlordiazepoxide/": [
     {
       "url": "/news/chlordiazepoxide/",
       "title": "Nieuws over Chlordiazepoxide",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/ciclesonide/": [
     {
       "url": "/news/ciclesonide/",
       "title": "Nieuws over Ciclesonide",
+      "count": 3
+    },
+    {
+      "url": "/news/contact-dermatitis/",
+      "title": "Nieuws over contacteczeem (contact dermatitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nieuws over astma (asthma)",
       "count": 1
     },
     {
@@ -265,24 +355,58 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nieuws over Cilastatin",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nieuws over salmonella (salmonellosis)",
+      "count": 2
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Nieuws over chronische rhinosinusitis (chronic rhinosinusitis)",
       "count": 1
+    },
+    {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Nieuws over MRSA (staphylococcus aureus infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/cimetidine/": [
+    {
+      "url": "/news/cimetidine/",
+      "title": "Nieuws over Cimetidine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
+    }
+  ],
+  "/drugs/clobazam/": [
+    {
+      "url": "/news/clobazam/",
+      "title": "Nieuws over Clobazam",
+      "count": 4
+    },
+    {
+      "url": "/news/febrile-infection-related-epilepsy-syndrome/",
+      "title": "Nieuws over FIRES (febrile infection-related epilepsy syndrome)",
+      "count": 4
     }
   ],
   "/drugs/clonazepam/": [
     {
       "url": "/news/clonazepam/",
       "title": "Nieuws over Clonazepam",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/clonidine/": [
@@ -296,7 +420,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nieuws over Clopidogrel",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/osteoarthritis/",
@@ -306,6 +430,18 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 2
+    }
+  ],
+  "/drugs/clotrimazole/": [
+    {
+      "url": "/news/clotrimazole/",
+      "title": "Nieuws over Clotrimazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
       "count": 1
     }
   ],
@@ -313,12 +449,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Nieuws over Clozapine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -331,33 +467,50 @@
       "count": 1
     }
   ],
+  "/drugs/colchicine/": [
+    {
+      "url": "/news/colchicine/",
+      "title": "Nieuws over Colchicine",
+      "count": 4
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
+    }
+  ],
   "/drugs/cyclosporine/": [
     {
       "url": "/news/cyclosporine/",
       "title": "Nieuws over Cyclosporine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "Nieuws over hersenaneurysma (brain aneurysm)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Nieuws over Cytarabine",
-      "count": 37
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 8
+      "count": 14
+    },
+    {
+      "url": "/news/non-small-cell-lung-carcinoma/",
+      "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
+      "count": 2
     },
     {
       "url": "/news/neuroblastoma/",
@@ -365,33 +518,45 @@
       "count": 1
     }
   ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "Nieuws over Desogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
+    }
+  ],
   "/drugs/dexketoprofen/": [
     {
       "url": "/news/dexketoprofen/",
       "title": "Nieuws over Dexketoprofen",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/diazepam/": [
     {
       "url": "/news/diazepam/",
       "title": "Nieuws over Diazepam",
-      "count": 5
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/dobutamine/": [
@@ -410,12 +575,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/alopecia/",
@@ -427,29 +592,29 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nieuws over Doxorubicin",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     }
   ],
   "/drugs/droperidol/": [
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/common-cold/",
@@ -490,53 +655,75 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 13
     }
   ],
   "/drugs/epinephrine/": [
     {
       "url": "/news/epinephrine/",
       "title": "Nieuws over Epinephrine",
-      "count": 1
+      "count": 6
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nieuws over Obstructieve longziekte (obstructive lung disease)",
-      "count": 1
+      "count": 6
     }
   ],
   "/drugs/epirubicin/": [
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 24
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 8
+      "count": 14
+    },
+    {
+      "url": "/news/non-small-cell-lung-carcinoma/",
+      "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
+      "count": 2
     }
   ],
   "/drugs/ethambutol/": [
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
-      "count": 5
+      "count": 13
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "Nieuws over buikvliesontsteking (peritonitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ethinylestradiol/": [
+    {
+      "url": "/news/ethinylestradiol/",
+      "title": "Nieuws over Ethinylestradiol",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
     }
   ],
   "/drugs/etoricoxib/": [
@@ -555,24 +742,24 @@
     {
       "url": "/news/everolimus/",
       "title": "Nieuws over Everolimus",
-      "count": 28
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
     }
   ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 16
+      "count": 24
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 10
+      "title": "Nieuws over postcovid (sequela of covid-19)",
+      "count": 18
     },
     {
       "url": "/news/chickenpox/",
@@ -603,12 +790,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Nieuws over Flavoxate",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -620,52 +807,57 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nieuws over Fludarabine",
-      "count": 29
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Nieuws over multipel myeloom (plasma cell myeloma)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/flunitrazepam/": [
     {
       "url": "/news/flunitrazepam/",
       "title": "Nieuws over Flunitrazepam",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/fluorouracil/": [
     {
       "url": "/news/fluorouracil/",
       "title": "Nieuws over Fluorouracil",
-      "count": 4
+      "count": 13
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 4
+      "count": 13
     }
   ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
       "title": "Nieuws over Fulvestrant",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
       "count": 1
     }
   ],
@@ -673,24 +865,24 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 1
+      "count": 9
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 1
+      "count": 9
     }
   ],
   "/drugs/glimepiride/": [
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 3
+      "count": 7
     }
   ],
   "/drugs/granisetron/": [
@@ -721,7 +913,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nieuws over Ibuprofen",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/osteoarthritis/",
@@ -731,18 +923,30 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Nieuws over Iohexol",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 5
+    }
+  ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Nieuws over Ketoconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
       "count": 1
     }
   ],
@@ -750,24 +954,24 @@
     {
       "url": "/news/lactulose/",
       "title": "Nieuws over Lactulose",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Nieuws over nierstenen (nephrolithiasis)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/lamotrigine/": [
     {
       "url": "/news/lamotrigine/",
       "title": "Nieuws over Lamotrigine",
-      "count": 30
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -779,24 +983,29 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Nieuws over Levocarnitine",
-      "count": 1
+      "count": 5
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nieuws over jicht (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/levocetirizine/": [
     {
       "url": "/news/levocetirizine/",
       "title": "Nieuws over Levocetirizine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/levodopa/": [
@@ -811,16 +1020,28 @@
       "count": 1
     }
   ],
+  "/drugs/levonorgestrel/": [
+    {
+      "url": "/news/levonorgestrel/",
+      "title": "Nieuws over Levonorgestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
+    }
+  ],
   "/drugs/lormetazepam/": [
     {
       "url": "/news/lormetazepam/",
       "title": "Nieuws over Lormetazepam",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/lubiprostone/": [
@@ -844,28 +1065,40 @@
     {
       "url": "/news/lynestrenol/",
       "title": "Nieuws over Lynestrenol",
-      "count": 3
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nieuws over lepra (leprosy)",
-      "count": 2
+      "count": 8
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nieuws over lepra (leprosy)",
+      "count": 3
     }
   ],
   "/drugs/mannitol/": [
     {
       "url": "/news/mannitol/",
       "title": "Nieuws over Mannitol",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/heart-failure/",
       "title": "Nieuws over hartfalen (heart failure)",
+      "count": 3
+    }
+  ],
+  "/drugs/mebendazole/": [
+    {
+      "url": "/news/mebendazole/",
+      "title": "Nieuws over Mebendazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
       "count": 1
     }
   ],
@@ -885,7 +1118,7 @@
     {
       "url": "/news/mesalazine/",
       "title": "Nieuws over Mesalazine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/osteoarthritis/",
@@ -895,7 +1128,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/methadone/": [
@@ -915,52 +1148,76 @@
       "count": 2
     }
   ],
+  "/drugs/methionine/": [
+    {
+      "url": "/news/methionine/",
+      "title": "Nieuws over Methionine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Nieuws over Miconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
+    }
+  ],
   "/drugs/midazolam/": [
     {
       "url": "/news/midazolam/",
       "title": "Nieuws over Midazolam",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/midodrine/": [
     {
       "url": "/news/midodrine/",
       "title": "Nieuws over Midodrine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/modafinil/": [
     {
       "url": "/news/modafinil/",
       "title": "Nieuws over Modafinil",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/nitrazepam/": [
     {
       "url": "/news/nitrazepam/",
       "title": "Nieuws over Nitrazepam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/wernicke-korsakoff-syndrome/",
       "title": "Nieuws over korsakov (wernicke-korsakoff syndrome)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/nitroglycerin/": [
@@ -975,6 +1232,18 @@
       "count": 1
     }
   ],
+  "/drugs/norgestimate/": [
+    {
+      "url": "/news/norgestimate/",
+      "title": "Nieuws over Norgestimate",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
+      "count": 1
+    }
+  ],
   "/drugs/nortriptyline/": [
     {
       "url": "/news/nortriptyline/",
@@ -984,12 +1253,12 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/olmesartan/": [
@@ -1013,24 +1282,24 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nieuws over Oxaliplatin",
-      "count": 28
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
     }
   ],
   "/drugs/oxazepam/": [
     {
       "url": "/news/oxazepam/",
       "title": "Nieuws over Oxazepam",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1045,45 +1314,69 @@
       "count": 1
     }
   ],
+  "/drugs/oxytetracycline/": [
+    {
+      "url": "/news/oxytetracycline/",
+      "title": "Nieuws over Oxytetracycline",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Nieuws over chronische rhinosinusitis (chronic rhinosinusitis)",
+      "count": 1
+    }
+  ],
   "/drugs/pimecrolimus/": [
     {
       "url": "/news/pimecrolimus/",
       "title": "Nieuws over Pimecrolimus",
-      "count": 23
+      "count": 30
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "Nieuws over roos (seborrheic dermatitis)",
-      "count": 23
+      "count": 30
     }
   ],
   "/drugs/pimozide/": [
     {
       "url": "/news/pimozide/",
       "title": "Nieuws over Pimozide",
-      "count": 5
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/pregabalin/": [
     {
       "url": "/news/pregabalin/",
       "title": "Nieuws over Pregabalin",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nieuws over angst (anxiety disorder)",
-      "count": 47
+      "count": 50
+    }
+  ],
+  "/drugs/prilocaine/": [
+    {
+      "url": "/news/prilocaine/",
+      "title": "Nieuws over Prilocaine",
+      "count": 1
+    },
+    {
+      "url": "/news/neuralgia/",
+      "title": "Nieuws over neuralgie (neuralgia)",
+      "count": 1
     }
   ],
   "/drugs/primidone/": [
@@ -1128,11 +1421,16 @@
     {
       "url": "/news/rifampicin/",
       "title": "Nieuws over Rifampicin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nieuws over acne",
       "count": 1
     }
   ],
@@ -1140,24 +1438,24 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nieuws over Rivastigmine",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nieuws over glaucoom (glaucoma)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
       "title": "Nieuws over Ropinirole",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
@@ -1169,29 +1467,34 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nieuws over Salbutamol",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
       "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nieuws over anafylactische shock (anaphylaxis)",
+      "count": 2
     }
   ],
   "/drugs/spironolactone/": [
     {
       "url": "/news/spironolactone/",
       "title": "Nieuws over Spironolactone",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
       "title": "Nieuws over hoge bloeddruk (hypertension)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/heart-failure/",
       "title": "Nieuws over hartfalen (heart failure)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/sulfasalazine/": [
@@ -1220,19 +1523,19 @@
   ],
   "/drugs/thiopental/": [
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
-    },
-    {
       "url": "/news/thiopental/",
       "title": "Nieuws over Thiopental",
-      "count": 1
+      "count": 7
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nieuws over verslaving (substance abuse/dependence)",
-      "count": 1
+      "title": "Nieuws over drugsverslaving (substance abuse/dependence)",
+      "count": 7
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 2
     }
   ],
   "/drugs/tizanidine/": [
@@ -1258,12 +1561,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 23
+      "count": 22
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 23
+      "count": 22
     }
   ],
   "/drugs/tramadol/": [
@@ -1276,6 +1579,18 @@
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
       "count": 4
+    }
+  ],
+  "/drugs/travoprost/": [
+    {
+      "url": "/news/travoprost/",
+      "title": "Nieuws over Travoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "Nieuws over SCAD (idiopathic spontaneous coronary artery dissection)",
+      "count": 1
     }
   ],
   "/drugs/tretinoin/": [
@@ -1294,11 +1609,35 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nieuws over Tryptophan",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
+      "count": 5
+    }
+  ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Nieuws over Tyrosine",
+      "count": 1
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nieuws over POTS (postural orthostatic tachycardia syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/urofollitropin/": [
+    {
+      "url": "/news/urofollitropin/",
+      "title": "Nieuws over Urofollitropin",
+      "count": 1
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nieuws over POTS (postural orthostatic tachycardia syndrome)",
       "count": 1
     }
   ],
@@ -1306,46 +1645,46 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nieuws over Vancomycin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nieuws over salmonella (salmonellosis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/vecuronium/": [
     {
       "url": "/news/vecuronium/",
       "title": "Nieuws over Vecuronium",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Nieuws over Vinblastine",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over tumor",
-      "count": 28
+      "title": "Nieuws over kanker",
+      "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 16
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 31
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 4
+      "count": 13
     },
     {
       "url": "/news/neuroblastoma/",

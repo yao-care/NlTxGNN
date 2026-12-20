@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 241
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Naproxen"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome"]
-description: "Naproxen: voorspelde nieuwe indicatie Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 48 (geldig: 48)"
+description: "Naproxen: voorspelde nieuwe indicatie Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 49 (geldig: 49)"
 ---
 
 # Naproxen
@@ -50,8 +50,8 @@ Naproxen is een niet-steroïde ontstekingsremmer (NSAID) die oorspronkelijk word
 | Voorspelde nieuwe indicatie | Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome) |
 | TxGNN-voorspellingsscore | 0.9935 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 48 van 48) |
-| Aantal vergunningen | 48 (geldig: 48) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 49 van 49) |
+| Aantal vergunningen | 49 (geldig: 49) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -119,7 +119,7 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 28323=27371 | Etos Naproxennatrium 220 mg, omhulde tabletten | NAPROXENNATRIUM | Filmomhulde tablet | Healthypharm B.V. | Geldig |
 | RVG 30325 | Naproxen MSR 250 mg Teva, maagsapresistente tabletten | NAPROXEN | Maagsapresistente tablet | Teva Nederland B.V. | Geldig |
 
-Getoond worden 20 van de 48 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 49 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

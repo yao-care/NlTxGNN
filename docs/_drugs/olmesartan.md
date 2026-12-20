@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 253
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-15
 description: "Olmesartan: voorspelde nieuwe indicatie Prinzmetal-angina (vasospastische angina) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de beschikbare vergunningsgegevens"
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
@@ -50,8 +50,8 @@ Olmesartan is een angiotensine II-receptorblokker (AT1-blokker). In de voor dit 
 | Voorspelde nieuwe indicatie | Prinzmetal-angina (vasospastische angina) |
 | TxGNN-voorspellingsscore | 0.9984 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 123 van 126) |
-| Aantal vergunningen | 126 (geldig: 123) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 119 van 126) |
+| Aantal vergunningen | 126 (geldig: 119) |
 | Aanbevolen besluit | Hold |
 
 ---

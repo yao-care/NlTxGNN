@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ciclesonide. 5 voorspelde indicaties."
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over Ciclesonide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ciclesonide?">
-<strong>Ciclesonide</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Ciclesonide</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,13 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ciclesonide met het
 <li>2-hydroxyethyl methacrylate sensitization</li>
 <li class="indication-matched">dermatitis, atopic<span class="indication-tag">📰 atopische dermatitis</span></li>
 <li>bronchitis</li>
-<li>contact dermatitis</li>
+<li class="indication-matched">contact dermatitis<span class="indication-tag">📰 contacteczeem</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
 
 ### [Toegang tot oplossingen ter ondersteuning van de behandeling van atopische dermatitis bij kinderen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxObklTVy11V1pwNElhdUwwdUctaDE2eVh0YUJkVnlSUzVlbWJjd0U2STNMT2JhV0dkMlYxbXB3WFJfdkQxckd4MTBNWnFkZ1piN0k4TnRSajFPVms2X2FnVF8wSm1sZXVOMEJIdkVsQlM1RXVibmNSYmExeVpPLXJjbkQ3WXBqZk91RWdPbWZ3SUZBVHM?oc=5)
 
@@ -46,6 +46,26 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ciclesonide met het
 <span class="news-basis">Verband: “atopische dermatitis” → voorspelde indicatie “dermatitis, atopic” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObklTVy11V1pwNElhdUwwdUctaDE2eVh0YUJkVnlSUzVlbWJjd0U2STNMT2JhV0dkMlYxbXB3WFJfdkQxckd4MTBNWnFkZ1piN0k4TnRSajFPVms2X2FnVF8wSm1sZXVOMEJIdkVsQlM1RXVibmNSYmExeVpPLXJjbkQ3WXBqZk91RWdPbWZ3SUZBVHM?oc=5)
+
+---
+
+### [Het implementeren van preventie en behandeling op "contactpunten in de gemeenschap" helpt de sterftecijfers door astma te verlagen.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVZXUFRSMFNabzdLV056UVNvdnlCMzBFZ1E4WVV4bUwxd195MW5LN180TTJkU1k1QTAzNnNSS19qMUVBZUdBWnFmcG9YM3lEOHo2Ti1ZNC13aDlWREp1NXFlczZoOWlUOXRfSl9jcllZOF9WdFlKb3lFdkhjdDh5c1hMQlMwSkJ3ODNRRkhIZjRFeDVPazlzbnF0VEZoQXlvVDBvaXJseUpsSXZWVm1IUUNSWTNDeFpKY1cxZXZ2cXNLY2s?oc=5)
+
+2026-12-09 <span class="news-indication-tag">astma</span>
+
+<span class="news-basis">Verband: “astma” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVZXUFRSMFNabzdLV056UVNvdnlCMzBFZ1E4WVV4bUwxd195MW5LN180TTJkU1k1QTAzNnNSS19qMUVBZUdBWnFmcG9YM3lEOHo2Ti1ZNC13aDlWREp1NXFlczZoOWlUOXRfSl9jcllZOF9WdFlKb3lFdkhjdDh5c1hMQlMwSkJ3ODNRRkhIZjRFeDVPazlzbnF0VEZoQXlvVDBvaXJseUpsSXZWVm1IUUNSWTNDeFpKY1cxZXZ2cXNLY2s?oc=5)
+
+---
+
+### [Deelnemers gezocht: studie naar werkgerelateerd contacteczeem](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVYzZWJDVG9neWRVVWNHOGFmX2x5WjhvX0VWVTl3WlJ6YkpoaDVxckpfbDdyVXlnVmFtNnNKcFhpUFJZYndRSEFtYmExeGxQLTFKUkc5clJzQzZfbmYwcFljeGpXWHRZbzdONVFiZVJlRjBvWjh4T0RCVW43c2xsbFMzRzZWa3QzenFqa0JR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">contacteczeem</span>
+
+<span class="news-basis">Verband: “contacteczeem” → voorspelde indicatie “contact dermatitis” (L5)</span>
+
+Bron: [Evmi](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVYzZWJDVG9neWRVVWNHOGFmX2x5WjhvX0VWVTl3WlJ6YkpoaDVxckpfbDdyVXlnVmFtNnNKcFhpUFJZYndRSEFtYmExeGxQLTFKUkc5clJzQzZfbmYwcFljeGpXWHRZbzdONVFiZVJlRjBvWjh4T0RCVW43c2xsbFMzRzZWa3QzenFqa0JR?oc=5)
 
 ---
 

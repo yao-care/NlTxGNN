@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Acetylcysteine. 10 voorspelde indicaties."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-16
 ---
 
 # Nieuws over Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Acetylcysteine?">
-<strong>Acetylcysteine</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Acetylcysteine</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Acetylcysteine met 
 <li>Trombotische ziekte (thrombotic disease)</li>
 <li>closed-angle glaucoma</li>
 <li>neusholteaandoening (nasal cavity disease)</li>
-<li>dry eye syndrome</li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 droge ogen</span></li>
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
 <li>tracheal disease</li>
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Acetylcysteine met 
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Sexy feestgerechten, in de porseleinkamer van Regula Ysewijn en tips tegen droge ogen: Billie breekt je week](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iejB5Y2tkakxyci1NNk9lU3ctS21vdElKWHNyMXpLTXF4ZFAxMU84ekRTbUxqOW9XSGFSQl9XaEFFQ0JmaHRLaUliS1FGR0d6bUp6YVFnZk5fVlBIdXdEZU1GN29QUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">droge ogen</span>
+
+<span class="news-basis">Verband: “droge ogen” → voorspelde indicatie “dry eye syndrome” (L5)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iejB5Y2tkakxyci1NNk9lU3ctS21vdElKWHNyMXpLTXF4ZFAxMU84ekRTbUxqOW9XSGFSQl9XaEFFQ0JmaHRLaUliS1FGR0d6bUp6YVFnZk5fVlBIdXdEZU1GN29QUQ?oc=5)
+
+---
 
 ### [De weekendbijlage: geweld tegen vrouwen, pseudokroep bij kinderen en meer](https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2UzQ0NZMUo3VEVBTUR3UGFMTXVCaGlBdkRrQmRyNFZtZEk4VlNTbVprM1lCQ2ZYM1ZOMmp6c3RnQjB5eS1HYVVhLVBlNklXRDZrUkoyX3BfNzJhdW92T0xuYUtvNzg2cUVrTmY3WXpZeFc5RFhmbEhOcWp3SzJYdkYwbV9QcmNuS0hWRW45cnk1X2M4VDFIczJJejVUN0R4OG84MDRYc3VBVnNlenN6VFpMV3FOdw?oc=5)
 

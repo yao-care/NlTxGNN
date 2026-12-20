@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 103
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Dalteparin: voorspelde nieuwe indicatie Trombofilie door proteïne C-deficiëntie, autosomaal recessief (bewijsniveau L5). Oorspronkelijke indicatie: Pulmonaire embolie, gedissemineerde intravasale sto…"
 monitor_inn: "dalteparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets", "pseudo-von Willebrand disease", "atypical hemolytic-uremic syndrome with thrombomodulin anomaly", "neuropathy, painful"]
@@ -50,8 +50,8 @@ Dalteparine is een laagmoleculairgewicht-heparine, oorspronkelijk gebruikt bij p
 | Voorspelde nieuwe indicatie | Trombofilie door proteïne C-deficiëntie, autosomaal recessief |
 | TxGNN-voorspellingsscore | 0,9988 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 13 van 14) |
-| Aantal vergunningen | 14 (geldig: 13) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 16 van 17) |
+| Aantal vergunningen | 17 (geldig: 16) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -112,6 +112,9 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 128031//21896 | Fragmin 10.000 IE/0,4 ml, oplossing voor injectie | DALTEPARINE NATRIUM | Oplossing voor injectie | Euro Registratie Collectief B.V. | Geldig |
 | RVG 128033//21897 | Fragmin 12.500 IE/0,5 ml, oplossing voor injectie | DALTEPARINE NATRIUM | Oplossing voor injectie | Euro Registratie Collectief B.V. | Geldig |
 | RVG 129472 | Fragmin 2.500 IE/ml, oplossing voor injectie | DALTEPARINE NATRIUM | Oplossing voor injectie | Pfizer B.V. | Geldig |
+| RVG 137016//21897 | Dalteparinenatrium Medcor 12.500 IE/0,5 ml, oplossing voor injectie | DALTEPARINE NATRIUM | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 137019//21899 | Dalteparinenatrium Medcor 18.000 IE/0,72 ml, oplossing voor injectie | DALTEPARINE NATRIUM | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 137021//21898 | Dalteparinenatrium Medcor 15.000 IE/0,6 ml, oplossing voor injectie | DALTEPARINE NATRIUM | Oplossing voor injectie | Medcor Pharmaceuticals B.V. | Geldig |
 | RVG 120289//21898 | Fragmin 15.000 IE/0,6 ml, oplossing voor injectie | DALTEPARINE NATRIUM | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

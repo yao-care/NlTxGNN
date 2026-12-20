@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 124
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Duloxetine: voorspelde nieuwe indicatie Benigne paroxismale torticollis van de kindertijd (bewijsniveau L5). Oorspronkelijke indicatie: Unipolaire depressie (verder o.a. majeure depressieve stoornis…"
 monitor_inn: "duloxetine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "schizoid personality disorder", "paranoid personality disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type"]
@@ -52,8 +52,8 @@ Hiervoor zijn **geen klinische studies** en **geen publicaties** gevonden: de vo
 | Voorspelde nieuwe indicatie | Benigne paroxismale torticollis van de kindertijd |
 | TxGNN-voorspellingsscore | 0,9985 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 48 van 48) |
-| Aantal vergunningen | 48 (geldig: 48) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 44 van 48) |
+| Aantal vergunningen | 48 (geldig: 44) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -100,12 +100,12 @@ Momenteel geen gerelateerde literatuur beschikbaar.
 | RVG 116074 | Dulodet 60 mg harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Egis Pharmaceuticals Private Limited Company | Geldig |
 | RVG 116075 | Dulasolan 30 mg harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | G.L. Pharma GmbH | Geldig |
 | RVG 116076 | Dulasolan 60 mg harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | G.L. Pharma GmbH | Geldig |
-| RVG 116083 | Duloxetine Sandoz 20 mg, maagsapresistente harde capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Sandoz B.V. | Geldig |
-| RVG 116084 | Duloxetine Sandoz 40 mg, maagsapresistente harde capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Sandoz B.V. | Geldig |
-| RVG 116085 | Duloxetine Sandoz 20 mg, maagsapresistente harde capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Sandoz B.V. | Geldig |
-| RVG 116086 | Duloxetine Sandoz 40 mg, maagsapresistente harde capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Sandoz B.V. | Geldig |
 | RVG 116089 | Duloxetine Aurobindo 30 mg, harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Aurobindo Pharma B.V. | Geldig |
 | RVG 116091 | Duloxetine Aurobindo 60 mg, harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Aurobindo Pharma B.V. | Geldig |
+| RVG 116117 | Duloxetine Towa 30 mg harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Towa Pharmaceutical S.A. | Geldig |
+| RVG 116123 | Duloxetine Towa 60 mg harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Towa Pharmaceutical S.A. | Geldig |
+| RVG 116128 | Duloxetine Accord 30 mg harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Accord Healthcare B.V. | Geldig |
+| RVG 116129 | Duloxetine Accord 60 mg harde maagsapresistente capsules | DULOXETINEHYDROCHLORIDE | Maagsapresistente capsule, hard | Accord Healthcare B.V. | Geldig |
 
 Getoond worden 20 van de 48 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

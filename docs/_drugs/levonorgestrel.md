@@ -5,10 +5,10 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 208
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Levonorgestrel"
 predicted_indications: ["acne (disease)", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "apocrine adenosis of breast", "blunt duct adenosis of breast"]
-description: "Levonorgestrel: voorspelde nieuwe indicatie Acne (acne (disease)) (bewijsniveau L2). In Nederland, CBG-vergunningen: 47 (geldig: 46)"
+description: "Levonorgestrel: voorspelde nieuwe indicatie Acne (acne (disease)) (bewijsniveau L2). In Nederland, CBG-vergunningen: 47 (geldig: 45)"
 ---
 
 # Levonorgestrel
@@ -50,8 +50,8 @@ Levonorgestrel is een synthetisch progestageen dat wordt gebruikt in hormoonafge
 | Voorspelde nieuwe indicatie | Acne (acne (disease)) |
 | TxGNN-voorspellingsscore | 0.9988 |
 | Evidentieniveau | L2 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 46 van 47) |
-| Aantal vergunningen | 47 (geldig: 46) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 45 van 47) |
+| Aantal vergunningen | 47 (geldig: 45) |
 | Aanbevolen besluit | Hold |
 
 ---
@@ -107,9 +107,9 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd.
 | RVG 123879//118462 | Kyleena 19,5 mg, afleveringsysteem voor intra-uterien gebruik | LEVONORGESTREL | Afleveringsysteem voor intra-uterien gebruik | Euro Registratie Collectief B.V. | Geldig |
 | RVG 125012//16681 | Mirena, IUD 20 microgram/24 uur | LEVONORGESTREL | Afleveringsysteem voor intra-uterien gebruik | BModesto B.V. | Geldig |
 | RVG 126673 | Levosert afleveringsysteem voor intra-uterien gebruik 20 microgram/24 uur | LEVONORGESTREL | Afleveringsysteem voor intra-uterien gebruik | Gedeon Richter Plc | Geldig |
-| RVG 129637//16681 | Mirena, IUD 20 microgram/24 uur | LEVONORGESTREL | Afleveringsysteem voor intra-uterien gebruik | Originalis B.V. | Geldig |
 | RVG 129872//118462 | Kyleena 19,5 mg, afleveringsysteem voor intra-uterien gebruik | LEVONORGESTREL | Afleveringsysteem voor intra-uterien gebruik | Euro Registratie Collectief B.V. | Geldig |
 | RVG 130191//16681 | Mirena, IUD 20 microgram/24 uur | LEVONORGESTREL | Afleveringsysteem voor intra-uterien gebruik | Euro Registratie Collectief B.V. | Geldig |
+| RVG 130378 | Levonorgestrel Aristo 1.5 mg tabletten | LEVONORGESTREL | Tablet | Aristo Pharma GmbH | Geldig |
 
 Getoond worden 20 van de 47 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

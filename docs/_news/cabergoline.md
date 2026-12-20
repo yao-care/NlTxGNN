@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cabergoline. 4 voorspelde indicaties."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Nieuws over Cabergoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cabergoline?">
-<strong>Cabergoline</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Cabergoline</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cabergoline met het
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (4)
+
+### [Glaucoom: een minder belastende behandeling om beter te behandelen op lange termijn](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoom</span>
+
+<span class="news-basis">Verband: “glaucoom” → voorspelde indicatie “Glaucoom (glaucoma)” (L5)</span>
+
+Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5)
+
+---
+
+### [AI-model voorspelt ziekteprogressie bij glaucoom](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">glaucoom</span>
+
+<span class="news-basis">Verband: “glaucoom” → voorspelde indicatie “Glaucoom (glaucoma)” (L5)</span>
+
+Bron: [Mednet](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5)
+
+---
+
+### [Glaucoom: hebben cartéolol en timolol hetzelfde cardiovasculaire profiel?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoom</span>
+
+<span class="news-basis">Verband: “glaucoom” → voorspelde indicatie “Glaucoom (glaucoma)” (L5)</span>
+
+Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
+
+---
 
 ### [ViaLase maakt positieve resultaten over vijf jaar bekend uit een eerste klinische studie bij mensen van de nieuwe FLIGHT-procedure bij glaucoom - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xYUlOZHNzazJ2MGpYa1BtMlVnc3dFcms0Zl82c2JnQWtyck1mWUt6WG1jS3g2Z0tYM3hMYjRoSEJLOHNEUTJfRWh2WmEzYjRxZEg0QkZaUE9NWHAxZnpfazZtWTJ6Xzg?oc=5)
 

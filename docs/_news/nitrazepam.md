@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nitrazepam. 1 voorspelde indicaties."
 permalink: /news/nitrazepam/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Nieuws over Nitrazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Nitrazepam?">
-<strong>Nitrazepam</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 voorspelde indicaties.
+<strong>Nitrazepam</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nitrazepam met het 
 <p><a href="{{ '/drugs/nitrazepam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3RzeWNmR1lJOVdpZlo5M0tMc3JES0x5aTU0RjNGQl9YSElzQXgxUHdJR2x0UkhrUjFYUTBiYmwwbjJpR3NMR245cUZiUzh1YXRfV3d4bHhQY3NJS05uWkNnLTB1dzFlbDdBX3hMdWJ3ZExHQlJPbFEyWnhmVlhkUFBMS043cmpLbDlHLWZrUnVHbVRTY3FOalJzTVc2ZWVjSTd5RFRuUDlMazZfcnZtZkdULW92MEliZ0hSYjdBMng?oc=5)
+
+2026-12-10 <span class="news-indication-tag">korsakov</span>
+
+<span class="news-basis">Verband: “korsakov” → voorspelde indicatie “Wernicke-Korsakoff syndrome” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3RzeWNmR1lJOVdpZlo5M0tMc3JES0x5aTU0RjNGQl9YSElzQXgxUHdJR2x0UkhrUjFYUTBiYmwwbjJpR3NMR245cUZiUzh1YXRfV3d4bHhQY3NJS05uWkNnLTB1dzFlbDdBX3hMdWJ3ZExHQlJPbFEyWnhmVlhkUFBMS043cmpLbDlHLWZrUnVHbVRTY3FOalJzTVc2ZWVjSTd5RFRuUDlMazZfcnZtZkdULW92MEliZ0hSYjdBMng?oc=5)
+
+---
 
 ### [Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RnVWlnd2JLTndIRGRUMDh5LWg1TWQ3MzM5VW5YMkc2LXk1NEFqZjRFYU1DWUc1RG1pRVJqcEtHc2hOOGl5QlY0UkdXcDhvQ2duSzh4MjRtZ2xlZ0IwN3VuSFAyckVuMjVMOENpbUxBTEdkV2ltWUpDMmJGeHhja0xjbjZubXFDUFl4TmJqNlQyR3JiWFFLMXhhYTlka1dkazh6azdmNWtMbEdIaFRORm43QWNtUk9qQTdtQkhEbEZ6UQ?oc=5)
 

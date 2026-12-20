@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>24 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (16)
+## Gerelateerd nieuws (24)
+
+### [Narita Saija te gast bij Met Mandy! op NPO Radio 1: aandacht voor post-covid - PostCovid NL](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5)
+
+2026-12-17 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Verband: “postcovid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5)
+
+---
+
+### [Kamer wil zekerheid voor PAIS-patiënten, debat is nog niet afgerond - PostCovid NL](https://news.google.com/rss/articles/CBMingFBVV95cUxQTnBqbHB3SzAtazc4S01RRlNzUFZHWi05WnRsU1dZMVBzdjhFZlk0bUFoZGFLNVJVY21mTm45d0ZqUFY2am55QUEyVlIzc0k3ck9GU3J1eW1PU05jT1BWSDE4TlJfT2FCU2RVY3JMdVNxUEJBakNoamtuLWNMTlYySWFtOTAzeGlER0hRSEpXdHVpZDliOWlDTjEwYzFtZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Verband: “postcovid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMingFBVV95cUxQTnBqbHB3SzAtazc4S01RRlNzUFZHWi05WnRsU1dZMVBzdjhFZlk0bUFoZGFLNVJVY21mTm45d0ZqUFY2am55QUEyVlIzc0k3ck9GU3J1eW1PU05jT1BWSDE4TlJfT2FCU2RVY3JMdVNxUEJBakNoamtuLWNMTlYySWFtOTAzeGlER0hRSEpXdHVpZDliOWlDTjEwYzFtZw?oc=5)
+
+---
+
+### [Platform voor patiënten met long covid stopt: 'Ik ben bang dat dit een tweede toe­sla­gen­af­fai­re wordt' - Evangelische Omroep](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZl9tOTRLY3JzWjFIZUo0THhKaVpBS0ZVQzlLTlFETUJZTkNGMU90N2xCTnhPWjVHbGNlbHdPckFYVFFaWHF3MlJ0NWJ1UU9QY0p5dWJla0VFa1N5aUVBa0Q5T3B5VWdSM3VnQWFDamV3MlpSTXFLeW1pRnlhVWdWTjg2QzE5QlNPa1M5RzRfam9TdEYxa1NnSHJMMEhtQ3BhcjhDcnNnUnYwRGJLVlV3Tkx6QUVVYWswNW5jMWx6LXFpTDNVSEM4YkRjLTFzaTg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [Evangelische Omroep](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZl9tOTRLY3JzWjFIZUo0THhKaVpBS0ZVQzlLTlFETUJZTkNGMU90N2xCTnhPWjVHbGNlbHdPckFYVFFaWHF3MlJ0NWJ1UU9QY0p5dWJla0VFa1N5aUVBa0Q5T3B5VWdSM3VnQWFDamV3MlpSTXFLeW1pRnlhVWdWTjg2QzE5QlNPa1M5RzRfam9TdEYxa1NnSHJMMEhtQ3BhcjhDcnNnUnYwRGJLVlV3Tkx6QUVVYWswNW5jMWx6LXFpTDNVSEM4YkRjLTFzaTg?oc=5)
+
+---
+
+### [Kamerleden luisteren naar zorgen over PAIS - PostCovid NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZnc01UUEM1Ui1mcV94ZWlwdldfNGIyTnkzeGhFVVZsRHA3UEdWc3ZxcmlXamozemxHNTFHZEl5YjAwd2ZmcmtDaFluSW9lUXN1d1hPczBQbGFrSDBzU1A1R3RQYkFJSHhaSE5heFFCMzBPZndLbk5GcS05c2dwdXBB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Verband: “postcovid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [PostCovid NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVDZnc01UUEM1Ui1mcV94ZWlwdldfNGIyTnkzeGhFVVZsRHA3UEdWc3ZxcmlXamozemxHNTFHZEl5YjAwd2ZmcmtDaFluSW9lUXN1d1hPczBQbGFrSDBzU1A1R3RQYkFJSHhaSE5heFFCMzBPZndLbk5GcS05c2dwdXBB?oc=5)
+
+---
+
+### [Familie maakt van jaarlijkse kerstloop een sponsorloop, voor Stichting Long COVID - De Drontenaar](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSW1sMC1VSTdjaVRIWnBBUEZnS3RUTlZFQWV6dGUzQWZ2eVZsQWdMSWdMdDBBQm1Xbm43VTJTSHpGemx1TEJZMGo0UGVNbDNtM0ZjcTJNVHhzOGd0Z1ZJTzRHLUxiMi1OeW16ZU5YRlkwVjlOV2pJQkNEdUVneUstUUxTS1Rma0lwazdEeXNOMkRHYjA4OVlTN29oQml3Vk5uVkJSMjRsN2dzRGdodzlDajlqZUJfTzVlOVJPaEkzalhhSnNrbWNR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [De Drontenaar](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSW1sMC1VSTdjaVRIWnBBUEZnS3RUTlZFQWV6dGUzQWZ2eVZsQWdMSWdMdDBBQm1Xbm43VTJTSHpGemx1TEJZMGo0UGVNbDNtM0ZjcTJNVHhzOGd0Z1ZJTzRHLUxiMi1OeW16ZU5YRlkwVjlOV2pJQkNEdUVneUstUUxTS1Rma0lwazdEeXNOMkRHYjA4OVlTN29oQml3Vk5uVkJSMjRsN2dzRGdodzlDajlqZUJfTzVlOVJPaEkzalhhSnNrbWNR?oc=5)
+
+---
+
+### [De kosten van long covid zijn enorm. Neem de langetermijngevolgen eindelijk eens serieus - Nederlands Dagblad](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWw5ODBPUXhSeFM3aVhkN1RGZmIwODBIQ0h3RXNiTTIwUzJqYVRZYldWcWRjSURsWUhMbmRLMmhMem9aNnZPeGM5ZFpEWG41RGo2U3lOaFY1RnFxcHNKODBHSWNpaThYUFd3a3ZzcURHem5mWGFIZVBwdmNJLTJhVFJDSmVxY0NGcjRuWmFfZlFTcEswTEtCT0Flb2pDQnRwSkFVV05SMll2cU5Lb1NvTFdSZmxLRGk3NnctQUw5WGVqcHhYbXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [Nederlands Dagblad](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWw5ODBPUXhSeFM3aVhkN1RGZmIwODBIQ0h3RXNiTTIwUzJqYVRZYldWcWRjSURsWUhMbmRLMmhMem9aNnZPeGM5ZFpEWG41RGo2U3lOaFY1RnFxcHNKODBHSWNpaThYUFd3a3ZzcURHem5mWGFIZVBwdmNJLTJhVFJDSmVxY0NGcjRuWmFfZlFTcEswTEtCT0Flb2pDQnRwSkFVV05SMll2cU5Lb1NvTFdSZmxLRGk3NnctQUw5WGVqcHhYbXc?oc=5)
+
+---
+
+### [Sandra heeft long covid en ligt hele dag in bed: 'Van dit gesprek moet ik bijkomen'](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHVCMzlkcXBLbDl3LVRPanpHaGJzTEVtUEFmeXlmdlNGd3VINTZiRXczTnJleGlSLVFVZ09kUmdiaGl0U2F3c3J1WHl2Q1hLZHRrU1drWTJnOUdWa0RkVy1NOHl2aE5ab0xaYkt0YmpZcHNPa2tpMHVuVm1iYVFOaTZVTzE1LU1XT0V5OVMxV0JENGlVR2M3NGU0LTFPRmhnMnBlRHRIVEMyUWJFYm40ZVhleV8yOG03ZERF?oc=5)
+
+2026-12-13 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [Rijnmond](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHVCMzlkcXBLbDl3LVRPanpHaGJzTEVtUEFmeXlmdlNGd3VINTZiRXczTnJleGlSLVFVZ09kUmdiaGl0U2F3c3J1WHl2Q1hLZHRrU1drWTJnOUdWa0RkVy1NOHl2aE5ab0xaYkt0YmpZcHNPa2tpMHVuVm1iYVFOaTZVTzE1LU1XT0V5OVMxV0JENGlVR2M3NGU0LTFPRmhnMnBlRHRIVEMyUWJFYm40ZVhleV8yOG03ZERF?oc=5)
+
+---
+
+### [Sandra van der Willigen-Schouten overweegt euthanasie door uitzichtloze long covid - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTdsVmFiRzhhSDJkMWxRUGxSajV2VFgzclVCWkpsMy13RDE1M3FtMl83QWQzX2VIdk4tV3oxV3ZLNXgxdEN1ZWlMU2dRWTFHUmdMUC1NZEl0LXJNMlk2OG5aaFFpWURxOWtCYXlXbFBob0hsbXBjN0NtdGhqdE9iWVdpSWxUQXVzWmFuTGZsVFg4RHR6TlZWOQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTdsVmFiRzhhSDJkMWxRUGxSajV2VFgzclVCWkpsMy13RDE1M3FtMl83QWQzX2VIdk4tV3oxV3ZLNXgxdEN1ZWlMU2dRWTFHUmdMUC1NZEl0LXJNMlk2OG5aaFFpWURxOWtCYXlXbFBob0hsbXBjN0NtdGhqdE9iWVdpSWxUQXVzWmFuTGZsVFg4RHR6TlZWOQ?oc=5)
+
+---
 
 ### [Novo Nordisk gaat semaglutide testen voor de behandeling van long covid - MarketScreener Nederland](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2ZiWnNWM1pvMUpNeENIUjNZM0ZzbE9mRUZyVXpDd3d2VHN2QTRaYkpnNWxWU1c5elhKOVl3YjJvUHFGYTlMSVE4a3pnUXlKanVSeHh1NDBkaXVKWjIxRkFTeG5NYzdXRk9QSU04VmRnNmxLYV9yS0pXR1FMMGVOemFJZEczUVoyZFBSMjhjSU05eU5sdU1CMTJxWk8ydUhOVmlFU1dzOV8tOVFiSElCNXBaNzRFODhXd3JWczdKdEdTdVozdktabHVn?oc=5)
 

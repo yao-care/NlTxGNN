@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Oxazepam?">
-<strong>Oxazepam</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 voorspelde indicaties.
+<strong>Oxazepam</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -33,17 +33,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Oxazepam met het la
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (5)
-
-### [Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">slapeloosheid</span>
-
-<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L3)</span>
-
-Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5)
-
----
+## Gerelateerd nieuws (4)
 
 ### [Een tienerjongen had last van jeuk en slapeloosheid en ging naar de dokter. Daar bleek hij besmet te zijn met spoelwormen van honden en katten, en leverbotten.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktwSkdrc09ORk0tcmdWeDJ2NkR5VktYSnJRRVFJcF9RZkt5SXNPZ1hzWnhpeGd4TXdPU3FoUHc0UWRHZU83RWV4MTVicFd5QnhibUtJMFpCWU9maFV4WVBSalNxQTJNMlF6WTRxcWV0U1NtaHBwVjNIcy1YV1hUdnE4VnNnb2dvWno3cDEzSmN1MEZualV6QTVleTR4ZHJCTU1VbUp6b2VWS3B5?oc=5)
 

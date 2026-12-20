@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vinblastine. 10 voorspelde indicaties."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Vinblastine
@@ -43,6 +43,96 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Josefien heeft kanker en moest hondje laten inslapen: 'Het is een leeg gevoel' - Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
+
+2026-12-20 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
+
+---
+
+### [Claudia heeft kanker en gaat naar Mexico voor behandeling: 'Je bent daar geen protocol'](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [L1](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5)
+
+---
+
+### [Kanker door stress en een verbrande huid door zonnebrandcrème? Ook Limburgers verkopen onwaarheden online: ‘Veel mensen hebben een slechte bullshitdetector’ - De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
+
+---
+
+### [Amerika keurt nieuwe bloedtest goed die meerdere vormen van kanker kan opsporen](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Bright](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
+
+---
+
+### [Dr. Fenna Floortje Feenstra (31) uit Middenbeemster is DJ Fennergy én doet onderzoek naar kanker - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPNnRyUFRjNm9wc3hPVDBaajJrVmFyelNINWVqaVJvTFBoZGdiekxhakdOaG9XNnBYSFdBbFh3VzdkNkNLdXE5cHBVLVJhc3BsekxNOE5yOEJYOUJETXNOYWc1WHNRWXFRNlVxYy1ma0UweEc1MGFPYlNwMTVkQm5GRlkwdW1kdzMtSlg1Y2NxU0lUdzNKa1Y0SnlxNXJtQ0k5UXV6TnBaTTdtZXU4N2ZtMkV4Q3dTc1owNGNCbml4VklWOHE2bWtWUEFwMXhSLUN2UF9wcUdPRTdJa0ZwQ0VieVhGNDB4Ym8xU2QwSk5wbzMzbVpRZ2NvRkpDWkEyMUNONUF5bFpRNXh0SEhTYUVF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPNnRyUFRjNm9wc3hPVDBaajJrVmFyelNINWVqaVJvTFBoZGdiekxhakdOaG9XNnBYSFdBbFh3VzdkNkNLdXE5cHBVLVJhc3BsekxNOE5yOEJYOUJETXNOYWc1WHNRWXFRNlVxYy1ma0UweEc1MGFPYlNwMTVkQm5GRlkwdW1kdzMtSlg1Y2NxU0lUdzNKa1Y0SnlxNXJtQ0k5UXV6TnBaTTdtZXU4N2ZtMkV4Q3dTc1owNGNCbml4VklWOHE2bWtWUEFwMXhSLUN2UF9wcUdPRTdJa0ZwQ0VieVhGNDB4Ym8xU2QwSk5wbzMzbVpRZ2NvRkpDWkEyMUNONUF5bFpRNXh0SEhTYUVF?oc=5)
+
+---
+
+### [Tom veilt truitjes van bekende wielrenners voor Kom op tegen Kanker](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkMzRTB1UFdqLTh5R2dzelNDMnhwb3BkZW9TdUdUYi1oTEhnb2VBOEJPaUxqQmVnZC1zdGZ2MWNlUlVfRDVGbWJ6cVQ1ZWdmS2xLelQzVVcxcDU4UGhWZkUwX0JIMGU1QVpNVjIwOUE1TnBKdnpMRjV2T0ZIRXY1U3d5a2xQVk45dS1lWE9yZ1RSRi1zWE02elg0YkF2NExZd0o4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [pzc.nl](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkMzRTB1UFdqLTh5R2dzelNDMnhwb3BkZW9TdUdUYi1oTEhnb2VBOEJPaUxqQmVnZC1zdGZ2MWNlUlVfRDVGbWJ6cVQ1ZWdmS2xLelQzVVcxcDU4UGhWZkUwX0JIMGU1QVpNVjIwOUE1TnBKdnpMRjV2T0ZIRXY1U3d5a2xQVk45dS1lWE9yZ1RSRi1zWE02elg0YkF2NExZd0o4?oc=5)
+
+---
+
+### [VIDEO. Hoe gaat het intussen met Inge sinds ze kanker kreeg - Joris Herregods](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWtkQlRpWVI4WHBsMThvWVpESGMzTkYxZzlDdmczOVRpWGpYSHBfS2VyZTBZQU05cGw3NUpLRl8wYW5TNnpJSnBIQTlUSnQ4eWZzdHpXY3laaWhoSW9sMnU4QTFOTHFQNVc2ay1uT01XRWJjWEx1d20zdzdpSndQLUx6cy1rWnFMQm1oa040c0ZfZm5nZzl1MXRVN3pqOFFIc0d1bXRFREZkZktuMkp4eVVNVThSbklJOXV6RGhic3ZNeVVLSnJV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWtkQlRpWVI4WHBsMThvWVpESGMzTkYxZzlDdmczOVRpWGpYSHBfS2VyZTBZQU05cGw3NUpLRl8wYW5TNnpJSnBIQTlUSnQ4eWZzdHpXY3laaWhoSW9sMnU4QTFOTHFQNVc2ay1uT01XRWJjWEx1d20zdzdpSndQLUx6cy1rWnFMQm1oa040c0ZfZm5nZzl1MXRVN3pqOFFIc0d1bXRFREZkZktuMkp4eVVNVThSbklJOXV6RGhic3ZNeVVLSnJV?oc=5)
+
+---
+
+### [Jasper Molenaar werd als kind seksueel misbruikt, zag als militair oorlogsleed en kreeg terminale kanker. Hij zet zich in voor lotgenoten. ’Erover praten is belangrijk, dat helpt’ - Haarlems Dagblad](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNNU5TeVBES09RNXFMUGx2bFAwWS1weXlSTm9GenZ3aER5eU1PZHBaSld3c29JMi1DMkFPWTlRaktRSFl4ZGh3T3JnYml4aTVBXzN3VU54VGhuVC14bWpWVWs4VHVGODZ2RGlEX0tGUFJtMnJlZjQxbUJTajlDeVkzWVNZR1B2YTZiekFDZmNqZlA1T0xqS0Q4RDBtS0p2bmxWd0xWU2t4V3lrYUlEeHNodWZNbE8wX25qSUtZMDRzRWNSXzdoMkVkMFR2X2tDTl9aZWR3X2s5VVJsVV9td1AxTFRGRUhubmZncGppdEpTek83cFlxT1F0eno2RUZlbnFYZ3ZfVE42YVlEWTU5cmp0SWdOeWJ3Xy1MOUNKRkdZWk44Z3A2YUtaSTkzM0paYnhZSDhBaTh2UzhoSUtoYmRTSlNpaE9CTHFFTUlVekJ2eUhTRHZlemc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Haarlems Dagblad](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNNU5TeVBES09RNXFMUGx2bFAwWS1weXlSTm9GenZ3aER5eU1PZHBaSld3c29JMi1DMkFPWTlRaktRSFl4ZGh3T3JnYml4aTVBXzN3VU54VGhuVC14bWpWVWs4VHVGODZ2RGlEX0tGUFJtMnJlZjQxbUJTajlDeVkzWVNZR1B2YTZiekFDZmNqZlA1T0xqS0Q4RDBtS0p2bmxWd0xWU2t4V3lrYUlEeHNodWZNbE8wX25qSUtZMDRzRWNSXzdoMkVkMFR2X2tDTl9aZWR3X2s5VVJsVV9td1AxTFRGRUhubmZncGppdEpTek83cFlxT1F0eno2RUZlbnFYZ3ZfVE42YVlEWTU5cmp0SWdOeWJ3Xy1MOUNKRkdZWk44Z3A2YUtaSTkzM0paYnhZSDhBaTh2UzhoSUtoYmRTSlNpaE9CTHFFTUlVekJ2eUhTRHZlemc?oc=5)
+
+---
+
+### [Burgemeester van Dilbeek zet even stap terug omdat hij kanker heeft](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk9TU3RFc0hsWThuODZHTF9yYmExZC1SdHhMbENFMkJNQmxXTDZTOTJkemt2Wm1GS3luNS1NSlRXX2VvT2pQeVA5aWloZDFkR0tuQm9HVnhNbWR1VGdxN3JIZElid0lpdVh2R1hDZ3B0RzNGR3M1NUROOVFaSGlzV1NXMFZjSmlHRUdWMUZfS0FwaUhO?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [VRT](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk9TU3RFc0hsWThuODZHTF9yYmExZC1SdHhMbENFMkJNQmxXTDZTOTJkemt2Wm1GS3luNS1NSlRXX2VvT2pQeVA5aWloZDFkR0tuQm9HVnhNbWR1VGdxN3JIZElid0lpdVh2R1hDZ3B0RzNGR3M1NUROOVFaSGlzV1NXMFZjSmlHRUdWMUZfS0FwaUhO?oc=5)
+
+---
 
 ### [Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5)
 
@@ -121,6 +211,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBv
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHhpdm1NSUhRb2dFd1NxWDEwWWdTMTdFcmtZeTBMQjloOVVxdGZtYnB5LWpYd3N0bWpIZ1Njb2YwZDFzQVdRSkNKQ3N4dktFUmxDWk90SDVjZHJ0WG9FYmhPc3QzNzVwdm9LLWF1UFhsU01Vblk0ZGIxNGExUk1sV1NhVnROT1h1SXAySGNneHI?oc=5)
+
+---
+
+### [Bedrijf Khloé Kardashian moet 9 miljoen dollar betalen aan voormalig werkneemster met kanker - De Telegraaf](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3lLeC1kNUVzdGpmUDdtaC1SUXBWM0xjWGcwSlUzdk96cFZMeU1tcGJ3ekR2YlB3SXdkSk1GRGJpMlFtQXNZQ2JJZGJhSGVyWndnekJya3ZBcDROZTBHZ3pjV3hLaW0wOVpPeGpfQzNBOWNwVHlsX3pJSUhxTUMxNDhudWRTWVVsb2NSZmQyWmRiUHZoaDBPNnA0Z3h5Uk1JYklNLThRNVRSN2xuazJweTVELWNLSmtpZm9aZXViWHVBQjRacHk0cnRUOWU3X2FNRVVwVDl1bDdfRklyNG5IbTU0SjFvamVmNVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3lLeC1kNUVzdGpmUDdtaC1SUXBWM0xjWGcwSlUzdk96cFZMeU1tcGJ3ekR2YlB3SXdkSk1GRGJpMlFtQXNZQ2JJZGJhSGVyWndnekJya3ZBcDROZTBHZ3pjV3hLaW0wOVpPeGpfQzNBOWNwVHlsX3pJSUhxTUMxNDhudWRTWVVsb2NSZmQyWmRiUHZoaDBPNnA0Z3h5Uk1JYklNLThRNVRSN2xuazJweTVELWNLSmtpZm9aZXViWHVBQjRacHk0cnRUOWU3X2FNRVVwVDl1bDdfRklyNG5IbTU0SjFvamVmNVE?oc=5)
 
 ---
 
@@ -214,6 +314,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3FGdndh
 
 ---
 
+### [Kanker ontdekt in een moedervlek op een gevoelige plek; 9 maanden behandeling kostte 700 miljoen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNHMW1ZelZfTGt4Zmlicjc1Sm5TZFpWbjgwVXV2UDRoYlJjckVpRjgtLXptR09hdkEyVUJrRGhlOG9OREgya1NOMGxqdnpTZW5HQ2dfaUxHY1dkUHhEN3hHRVVrN1RlOTZFbTFBY3lidW9TWnloeklhMUFnQktmZTVIRXdNS214d3k0aENhRWdMOEJtZnppRHFBMGYza29kbGp4ZFVMaTU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNHMW1ZelZfTGt4Zmlicjc1Sm5TZFpWbjgwVXV2UDRoYlJjckVpRjgtLXptR09hdkEyVUJrRGhlOG9OREgya1NOMGxqdnpTZW5HQ2dfaUxHY1dkUHhEN3hHRVVrN1RlOTZFbTFBY3lidW9TWnloeklhMUFnQktmZTVIRXdNS214d3k0aENhRWdMOEJtZnppRHFBMGYza29kbGp4ZFVMaTU?oc=5)
+
+---
+
 ### [Vader Guus Hermkens maakt videoportret voor zijn zoons bij ongeneeslijke leverkanker - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGEtakhsN2lldDNxVnN6Y2J3d0swc0licWFKd3hWU09lZ2ZTcTBOdlpiallxazg0YUY0cHhZeDhiREtIQ3kxM05kQVZNeWFxTjdCa002MmFHdmNmTERWUnNUaUdsZk9fc0xyRVRzcEQwNDRpSEk2UldydUp1c3JmSDlhUl93S2VPVS04VUdlZTV3WXV1VUlEdXByRjZkRkU?oc=5)
 
 2026-12-16 <span class="news-indication-tag">leverkanker</span>
@@ -274,6 +384,16 @@ Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxP
 
 ---
 
+### [Mannelijke onvruchtbaarheid kan wijzen op verhoogd risico op kanker en hartziekten - Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">hartziekten</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5)
+
+---
+
 ### [WHO zet AI in om alcohol en kanker bespreekbaar te maken bij de arts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
 
 2026-12-16 <span class="news-indication-tag">kanker</span>
@@ -321,6 +441,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURu
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWdZZVdhV1NLeTRDVmRtOWFBRTFWWGl3aXJia0FfTVZpYWdoWGQtN2ctMXc4WGlxbUFPVjhobjVvQTRHdzlIU290Z3BNeHdkX0Q2S05JVmxMUllUeVUwRWZqM09DbGpwUlhDQ05lamNhZ2RybGNFQjJiQkZsVUY2OHZ0MnNsYUUxcXo3cmVOOGhYbldDV1d5Ymh3?oc=5)
+
+---
+
+### [Digitale cognitieve en gedragstherapie om beter te slapen na kanker](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DUF9aWFg5ZUVXVHdYdWt0bUhaaUl1endzX2ZiYldHb2tZQjVEaThlYUFoNWJ5Y1BKakhKVzJyQUNlRDlucFBVWDZ0R2cxanlOWjJKdzQyVmdoay14MEtTY3lwbw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DUF9aWFg5ZUVXVHdYdWt0bUhaaUl1endzX2ZiYldHb2tZQjVEaThlYUFoNWJ5Y1BKakhKVzJyQUNlRDlucFBVWDZ0R2cxanlOWjJKdzQyVmdoay14MEtTY3lwbw?oc=5)
 
 ---
 
@@ -411,136 +541,6 @@ Bron: [Drimble](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2FOREtBbjk
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeVcySjdnM252V2hObUZtTDBkWUliUVdhOFpWaTZJUHhLSG9OX0l2OWFKbzZ5aXEyS1VsOGJzMDZvRkUtaTc0MklFNHFtNWxTYThydmtMaEdLM2dOSVJXanlnczJ4TVFqOVdsMHlPWTg4Vmc2bWJ3NmpMZ3dtcWhrMHRBZl9BYjhQMmRWSU1lSXNtYVozZWs2UkNkQkRWdVJPMG1MRVRNNlpaM2x0Ql9FOWVBSFVaLVdRVXBIRDE2NkRjMjcwamhFVnNzVWdjdXNxb1dYSURRanl0VjlBUk5lS3ZYVHdVQlJFNVEzSDJR?oc=5)
-
----
-
-### [Betere behandeling in zicht voor deel patiënten met leukemie - Amazing Erasmus MC](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ29Ka00tdExPTzRDZnd4NGNWZ0pPUk5nSWhFWmVBdUJfQWEzWjhkRVFzdWVXU056MHhFcEowV1RWaV9GajRaMmk1WTZIZTUtRGZDNFRqd2tqV1ljeVdDakFPWFQ4YXhSR2lETnpNcG1rcUd0SnJOZVJ4SENvdVpSeEowRUdXSlZ4YWszVFFleFdFVTBIQS1uWExDNU45dDVE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Amazing Erasmus MC](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ29Ka00tdExPTzRDZnd4NGNWZ0pPUk5nSWhFWmVBdUJfQWEzWjhkRVFzdWVXU056MHhFcEowV1RWaV9GajRaMmk1WTZIZTUtRGZDNFRqd2tqV1ljeVdDakFPWFQ4YXhSR2lETnpNcG1rcUd0SnJOZVJ4SENvdVpSeEowRUdXSlZ4YWszVFFleFdFVTBIQS1uWExDNU45dDVE?oc=5)
-
----
-
-### [Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1I5WXVKYzlJc0otc3RrSkZtQndHbFNBQ0Z3OW54UEREMGp2V1hOYTdHZ19FZ3FpQWVveHdSbjM2aXQxR3pfbmJGRVNfc2tTaTRaT0JmRWsySENDczdBYVRVa2c1ZEdQeV9TR20zZHJsbVF0a1RoUFhUUTFLb0JVS0lablA2ZXBiOVBfOUxNNHdnTGQyU21lZUhKQldJYUFaaXJiNWR6aWc2b29xYXFXOV82bDJYZWxweHhFT2w4eVVIby1RRU91Qw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1I5WXVKYzlJc0otc3RrSkZtQndHbFNBQ0Z3OW54UEREMGp2V1hOYTdHZ19FZ3FpQWVveHdSbjM2aXQxR3pfbmJGRVNfc2tTaTRaT0JmRWsySENDczdBYVRVa2c1ZEdQeV9TR20zZHJsbVF0a1RoUFhUUTFLb0JVS0lablA2ZXBiOVBfOUxNNHdnTGQyU21lZUhKQldJYUFaaXJiNWR6aWc2b29xYXFXOV82bDJYZWxweHhFT2w4eVVIby1RRU91Qw?oc=5)
-
----
-
-### [FDA geeft groen licht voor Foundayo-tablet van Eli Lilly bij diabetes en vooruitgang in de oncologie - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
-
-2026-12-14 <span class="news-indication-tag">oncologie</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
-
----
-
-### [Updates over de vooruitgang in de diagnose en behandeling van virale hepatitis en leverkanker.](https://news.google.com/rss/articles/CBMingFBVV95cUxPSzJFQkZCaHB1aWZnZGZCU3JlYlVRbzRKMGtQa29teEI2ak1PTTB3S0hkbm1PRFVoY3JicVJhRFBRT29nM1JhZlRsWlF3ZU1nZFdoMURZTWJFcWhmd2FTVDdKaDg4NWRZWFJtNERVdV9Oc0hoVjBONU84eXRfSVhhOW12eEpOMVVDb1phWk5JZzhEMFN2bzc1dm9GMmthZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leverkanker</span>
-
-<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPSzJFQkZCaHB1aWZnZGZCU3JlYlVRbzRKMGtQa29teEI2ak1PTTB3S0hkbm1PRFVoY3JicVJhRFBRT29nM1JhZlRsWlF3ZU1nZFdoMURZTWJFcWhmd2FTVDdKaDg4NWRZWFJtNERVdV9Oc0hoVjBONU84eXRfSVhhOW12eEpOMVVDb1phWk5JZzhEMFN2bzc1dm9GMmthZw?oc=5)
-
----
-
-### [Een meisje uit groep 7, bij wie kanker is vastgesteld, heeft haar ouders geschokt door de gewoonte om twee van 'iedereens favoriete' gerechten te eten in plaats van rijst.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1JKZjQ5b3FCdGZKRWg1aTJDQ3BLSVQxZGtEZE1YRVJ1QmtvNWRkaXJDSkdMVUtwcVlXVjZXQlducjV2ZmVyQlVfbk5qckFldHJzbDFrTEpQSTJWRmI4ZVRIUzBMajB0WmU5bXdRNnZUQWNFTEZPWEZzRUpoTVVwZU96bDN4LWkwYnhuekhvZ3FYbEZub0duXzJicmdWU2xYbHZoSUtZRGItdE1INEE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1JKZjQ5b3FCdGZKRWg1aTJDQ3BLSVQxZGtEZE1YRVJ1QmtvNWRkaXJDSkdMVUtwcVlXVjZXQlducjV2ZmVyQlVfbk5qckFldHJzbDFrTEpQSTJWRmI4ZVRIUzBMajB0WmU5bXdRNnZUQWNFTEZPWEZzRUpoTVVwZU96bDN4LWkwYnhuekhvZ3FYbEZub0duXzJicmdWU2xYbHZoSUtZRGItdE1INEE?oc=5)
-
----
-
-### [Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
-
----
-
-### [Leverkanker is de belangrijkste oorzaak; artsen wijzen op de waarschuwingssignalen.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmN0T21iOWJlenc1dEUxUDFORGlIMEtRc0REVHludS14bVI3VnJOWDRDSXRSZm9EcWJoOEV5SklJaGI2ZUhFZkVlN1VyeUxkUC1rVHFZZ3JtVUFCaFlhY05zLXdHdjZ2d3pqdENZQTZJMHdxX18yZEFjYm1FQ0JOUmNiYkFIUzFPdXMzbUtNNGhsdGdUNW9z?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leverkanker</span>
-
-<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmN0T21iOWJlenc1dEUxUDFORGlIMEtRc0REVHludS14bVI3VnJOWDRDSXRSZm9EcWJoOEV5SklJaGI2ZUhFZkVlN1VyeUxkUC1rVHFZZ3JtVUFCaFlhY05zLXdHdjZ2d3pqdENZQTZJMHdxX18yZEFjYm1FQ0JOUmNiYkFIUzFPdXMzbUtNNGhsdGdUNW9z?oc=5)
-
----
-
-### [Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker'](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5)
-
-2026-12-13 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [L1](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5)
-
----
-
-### [Laat opblijven, bubble tea drinken, 's nachts douchen... veroorzaken deze dingen echt leukemie?](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVvYmNzSjd0Q3V3aVYwR3VVVFdfd3RDaDFCVFp4a3RBejk1a1B3d0ZrZjlZMURGVzQyeXBtdUNJcUllZk84UFFrTEpNd3BzajY5ck9WZEZEaEkyVlAySlFTcFNVdUI0M0wzWG5DbndFd1dRNmNrVjhodGN2WGV3eGdORzFycUd0Tw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVvYmNzSjd0Q3V3aVYwR3VVVFdfd3RDaDFCVFp4a3RBejk1a1B3d0ZrZjlZMURGVzQyeXBtdUNJcUllZk84UFFrTEpNd3BzajY5ck9WZEZEaEkyVlAySlFTcFNVdUI0M0wzWG5DbndFd1dRNmNrVjhodGN2WGV3eGdORzFycUd0Tw?oc=5)
-
----
-
-### [De behandeling van Hau Hoang tegen leukemie: 'Een remedie' van Khanh Van en 1000 beroemde fans.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTms5OVFYMU8wQU8tNEhtSGVRMWp4TzhJZU41N3lZOFRjVllydkJrZFlCV2pNVUxxQjJMcFRzYXN5TDNUaTlRSy13UnVncXpkTzhBS2ljNGxvOWM1YXkxa2FrSWZNQnNBSHRtV21QUkxHRmxtNzJMeWNzUVBScVlOaEVlNlUyaVF0UGZSUVVEXzNPZUItMEhyazBSaHQ4RFpuYWpR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTms5OVFYMU8wQU8tNEhtSGVRMWp4TzhJZU41N3lZOFRjVllydkJrZFlCV2pNVUxxQjJMcFRzYXN5TDNUaTlRSy13UnVncXpkTzhBS2ljNGxvOWM1YXkxa2FrSWZNQnNBSHRtV21QUkxHRmxtNzJMeWNzUVBScVlOaEVlNlUyaVF0UGZSUVVEXzNPZUItMEhyazBSaHQ4RFpuYWpR?oc=5)
-
----
-
-### [Belgen leiden investering van 84 miljoen euro in medicijn tegen leukemie - De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
-
----
-
-### [Voor naasten van kankerpatiënten: Eenmalig gratis zorgmassage (herbalanceringsmassage) - Huis 9 - Hasselt - Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQW5saFl1RWxFeGU3R0VJclJjUl9qcHlUWjR5ajRIeDY4S212VWptMU1vOVlIcWZuNFFzU0ItOVpESl82NGQ3MFM2TEE0eUx1UUl5WE5ZQXV4SkpmcnFNdExpMUFJQ3g1RXVKZm5YX04zZzdleHM5YmpkUmVIbEhUSU1GYWFXcDZJTi0tWFdDRjhnQWF6NTBySlIxZHQ0cW9KVDhTcms1QlJWRWNka1R0VnVZbS1SeEJJOC1yNVI2dGJlV2I5NHM0Z0tGeGZuNFoyQWNtTmdMckFnNTdwQ05pUlIwaUVZb2tZVm1wSQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQW5saFl1RWxFeGU3R0VJclJjUl9qcHlUWjR5ajRIeDY4S212VWptMU1vOVlIcWZuNFFzU0ItOVpESl82NGQ3MFM2TEE0eUx1UUl5WE5ZQXV4SkpmcnFNdExpMUFJQ3g1RXVKZm5YX04zZzdleHM5YmpkUmVIbEhUSU1GYWFXcDZJTi0tWFdDRjhnQWF6NTBySlIxZHQ0cW9KVDhTcms1QlJWRWNka1R0VnVZbS1SeEJJOC1yNVI2dGJlV2I5NHM0Z0tGeGZuNFoyQWNtTmdMckFnNTdwQ05pUlIwaUVZb2tZVm1wSQ?oc=5)
-
----
-
-### [Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [Drimble](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnowWl93WUNmTVBCb2d0V2pnX2hYX09xREdBV1pYNTRGQVhEUm00akkyY0dJTWRsNG9PcUVFcGNVZDlzNVYzOXZEbmEtVmtJMzVIdVVERWVSWEkycy15ZE05SFA0amFGcjlscEo2dk55RE9TMnZqWHhodmJNcnZ1THFYeTRlUDN3d0hBT3NDaGJ4bldQbmh5WFAtb2t6NDBMbk14clJfTi1WSjVfdGVyVDB4STFrTUJTdFlORE9ENWI2UEp0anZDODN5ZTRkekJ3RC0wRGtBM1A?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOF9LcUFnRzRuSEs2ZzE3dXZzdG1MejR5VnZwdHVKRWpTQzhRMldPRTVYZGlVb2ZHb2JJbnU3OXVkMVF5NEJOcml5blpwVFZScjZBbk5JbXBGT1VlYmV5dzNfSGpfY3llS25fR3B5RFloRXpQSldEaHJLNnVPcVpkaW10cDhyX0FIMmhyeFlMMXNuSDFRaDU1UWRIN0FUNUNCWkx5OWZtOC1vNnZaS19TZUpobTJnNWRfZk9vTGIzWUEwem1HLURWWkJOSGVmdTdFLUgxaGJFUmI?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUpRaGdhM2t3T3BDWGNLcUZTT0FwMFZHa3NSeU9tS3lHRE5xaExDSFlWR3ZuMkV1LURmVENwbHZwektKTFVjbHRaMVljV1pqajdkbmM0MW9ERExEV0RweTBrU01ZLUlOMnM4X1l5RU5QLWRzWmtWRjdxX0tNaktLV0tROGE0WmNUTlN1X3U3UkVhc3UzRDl1cDV0Rmh3aDhBUlBQWHBocEcyeU5LZGJuTTl3R01paHk4R3hnLVBpOFQ4cWFlRl95YnBDQjR0a1U?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0ZmeXAxRU9YUWtvYkxKTk1WRllEU0xqeXFpQWRGWXdySGhjSDVzcFFtM3BxWEM4YU5BaEZBejdKSTlwbFRNOUJjVXdTWE44YjFwdVpXLUhkblI1eFdaSFAxVEVqc29yWUJnMERqRkp3bEJ5ODViVzJJbnZUUFE4MDRaSlA3SUVYX1ZnSndVMjZXdG1lVWZ3UDVLdnNYTHFjbU9aeXJHSnU0TDVKd1NmTUJ1REJpS1Z0amhGdDlmZ1cxU2FiaU00b00tRW4zWTVobXVSbTR6QQ?oc=5)
 
 ---
 

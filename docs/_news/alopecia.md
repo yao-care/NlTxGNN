@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over haaruitval (alopecia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over haaruitval (alopecia). 1 berichten, 7 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over haaruitval (alopecia). 2 berichten, 7 gerelateerde geneesmiddelen."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over haaruitval (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over haaruitval (alopecia)?">
-<strong>haaruitval (alopecia)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 7 gerelateerde geneesmiddelen.
+<strong>haaruitval (alopecia)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 7 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “haaruitval” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Haaruitval op 24-jarige leeftijd](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kdk0wcFJJMjdrcE0xdHp4NkdCdVpSLUpDLS1KYjEyLXhiQjgtT2N6V0xuUjE2ZC1KaVU1MktObi1CN2pxTlRyNW1HRm56SDR1NlJoU21B?oc=5)
+
+2026-12-17
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kdk0wcFJJMjdrcE0xdHp4NkdCdVpSLUpDLS1KYjEyLXhiQjgtT2N6V0xuUjE2ZC1KaVU1MktObi1CN2pxTlRyNW1HRm56SDR1NlJoU21B?oc=5)
+
+---
 
 ### [Haargroeimiddelen zijn big business, maar wat werkt nu écht tegen haaruitval? - Welingelichte Kringen](https://news.google.com/rss/articles/CBMixAFBVV95cUxORXpqblpIeUVUV1NlaXZ2MkkxbUs0b1YtZm84ZVJIWTQ4TXFPeTNiWVNzcmY4LTlBVlJGSXk0SXY3SnhDNXhRaGJPVXVhV1g1TFZLMWZoVE9vVlBlY3lkUjZiMVVZbHJmaGFER2Z2RFl3blVwOVZCRDJwdnFWTU1GZjVDRy13NGkybl90NTRyUWllNTlNN1ZRTm5IWkxqR09hbHFsQlBUWFdpWVFEY2tyNWQ2Snc1MDBuM1p6ZTJRSUx5Uk9U?oc=5)
 

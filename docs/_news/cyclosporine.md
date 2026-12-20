@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cyclosporine. 7 voorspelde indicaties."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cyclosporine?">
-<strong>Cyclosporine</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Cyclosporine</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cyclosporine met he
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (4)
 
 ### [Ernstige hoofdpijn, flauwvallen: Wees alert op complicaties als gevolg van een gescheurd hersenaneurysma.](https://news.google.com/rss/articles/CBMingFBVV95cUxOTzRRZ1ROSjVnUUk3S1lOUUJ6bHVjbWdkSjQ2NEptbnZlVzZwZXA1bUt2Q25TcXdpOVBoTkNnMFozcUl1a3RRYnRvdTJhcWJabGNvbk04b3c5SWZvb3Vabl92UFJBR2tzMUxqUmZqX2tETHFUWE1ER2VRWTIycy1HT2x0YWliT1k2aFlQVVVScFRLal9ySkxNS2RGVkIyQQ?oc=5)
 
@@ -48,6 +48,26 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cyclosporine met he
 <span class="news-basis">Verband: “hersenaneurysma” → voorspelde indicatie “brain aneurysm” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOTzRRZ1ROSjVnUUk3S1lOUUJ6bHVjbWdkSjQ2NEptbnZlVzZwZXA1bUt2Q25TcXdpOVBoTkNnMFozcUl1a3RRYnRvdTJhcWJabGNvbk04b3c5SWZvb3Vabl92UFJBR2tzMUxqUmZqX2tETHFUWE1ER2VRWTIycy1HT2x0YWliT1k2aFlQVVVScFRLal9ySkxNS2RGVkIyQQ?oc=5)
+
+---
+
+### [Onderzoek waarom vrouwen vaker een hersenaneurysma krijgen dan mannen](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEdycUJfREpWV01icmdvMjNPczdzbW02bm5qN3RjVl9VWXhhUjNKeXVSaU9Ca2Fyc180cjR1OVhST0hCMFE2akg0S00zRzJ0QUZnaFl3Ujh2WTBsZzAySEg1ckxMaTg4MU1ROXVISEItX3JvcVFKbzJIUHF4cnE0R3plVGh6dGFXNW42ZzBEaWtuWHotNFBDSkEydF9UdTdhcUludE11Si00dkFLUVFwNWQ2eDZzbU0tWWJpVg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hersenaneurysma</span>
+
+<span class="news-basis">Verband: “hersenaneurysma” → voorspelde indicatie “brain aneurysm” (L5)</span>
+
+Bron: [ZorgKrant.nl](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEdycUJfREpWV01icmdvMjNPczdzbW02bm5qN3RjVl9VWXhhUjNKeXVSaU9Ca2Fyc180cjR1OVhST0hCMFE2akg0S00zRzJ0QUZnaFl3Ujh2WTBsZzAySEg1ckxMaTg4MU1ROXVISEItX3JvcVFKbzJIUHF4cnE0R3plVGh6dGFXNW42ZzBEaWtuWHotNFBDSkEydF9UdTdhcUludE11Si00dkFLUVFwNWQ2eDZzbU0tWWJpVg?oc=5)
+
+---
+
+### [Waarom krijgen vrouwen vaker een hersenaneurysma?](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUlub1JMT2FPSzREWVFTdFRjRnRYdDVNOWtPY2VZSjRuSGE5YjNfNjhsV05tbEFZZHlNbHVTYU9lTEswTktTd2xncHZwT2luRmdwN0tmUk1tMk9iR1d5TXlmRVY3MjlnZjB0VjU5eHpjMWdRVkNpT09URmljS0l4c2JzaGY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hersenaneurysma</span>
+
+<span class="news-basis">Verband: “hersenaneurysma” → voorspelde indicatie “brain aneurysm” (L5)</span>
+
+Bron: [Mednet](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUlub1JMT2FPSzREWVFTdFRjRnRYdDVNOWtPY2VZSjRuSGE5YjNfNjhsV05tbEFZZHlNbHVTYU9lTEswTktTd2xncHZwT2luRmdwN0tmUk1tMk9iR1d5TXlmRVY3MjlnZjB0VjU5eHpjMWdRVkNpT09URmljS0l4c2JzaGY?oc=5)
 
 ---
 

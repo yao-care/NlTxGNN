@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Rivastigmine. 1 voorspelde indicaties."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Rivastigmine
@@ -45,6 +45,16 @@ Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udll
 
 ---
 
+### [Glaucoom: hebben cartéolol en timolol hetzelfde cardiovasculaire profiel?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">glaucoom</span>
+
+<span class="news-basis">Verband: “glaucoom” → voorspelde indicatie “Glaucoom (glaucoma)” (L5)</span>
+
+Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
+
+---
+
 ### [AI-model voorspelt ziekteprogressie bij glaucoom](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5)
 
 2026-12-15 <span class="news-indication-tag">glaucoom</span>
@@ -52,16 +62,6 @@ Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udll
 <span class="news-basis">Verband: “glaucoom” → voorspelde indicatie “Glaucoom (glaucoma)” (L5)</span>
 
 Bron: [Mednet](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEF4WjdzTTVXVGRpSFNyeXpfX2tURlVEYUNLWE9rQkhuXy1JSVMtZjBIRHdPeGRaMTJCX2doNEtIZ01DdTBoYmxpVGlHV1RjdW4xdFZHdDRVQmE4MlVxSFNBZlVwLUM2TW1uTkhqWGZ5ZmQ2ZElya0JfX0tqTlY0N2oxNzM?oc=5)
-
----
-
-### [Glaucoom: hebben cartéolol en timolol hetzelfde cardiovasculaire profiel?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">glaucoom</span>
-
-<span class="news-basis">Verband: “glaucoom” → voorspelde indicatie “Glaucoom (glaucoma)” (L5)</span>
-
-Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdllFZ0duY2pCNjVzMzZ5ZEdmV0M5dzlRYXYxR2gySnJEUWxGbENhaUxyVFFPdGVaQnJmOGFkUmNwZXlzYnozeEdwcUxYczR0VWpGX3p6OTVSWGZHTFhGdlNtdw?oc=5)
 
 ---
 

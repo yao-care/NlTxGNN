@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Diazepam. 10 voorspelde indicaties."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Diazepam?">
-<strong>Diazepam</strong> heeft momenteel <strong>10 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Diazepam</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Diazepam met het la
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (10)
+## Gerelateerd nieuws (13)
 
 ### [ADHD en overgang: dubbele uitdaging voor vrouwen - RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
 
@@ -84,6 +84,16 @@ Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md0
 
 ---
 
+### [Een tienerjongen had last van jeuk en slapeloosheid en ging naar de dokter. Daar bleek hij besmet te zijn met spoelwormen van honden en katten, en leverbotten.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktwSkdrc09ORk0tcmdWeDJ2NkR5VktYSnJRRVFJcF9RZkt5SXNPZ1hzWnhpeGd4TXdPU3FoUHc0UWRHZU83RWV4MTVicFd5QnhibUtJMFpCWU9maFV4WVBSalNxQTJNMlF6WTRxcWV0U1NtaHBwVjNIcy1YV1hUdnE4VnNnb2dvWno3cDEzSmN1MEZualV6QTVleTR4ZHJCTU1VbUp6b2VWS3B5?oc=5)
+
+2026-12-17 <span class="news-indication-tag">slapeloosheid</span>
+
+<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktwSkdrc09ORk0tcmdWeDJ2NkR5VktYSnJRRVFJcF9RZkt5SXNPZ1hzWnhpeGd4TXdPU3FoUHc0UWRHZU83RWV4MTVicFd5QnhibUtJMFpCWU9maFV4WVBSalNxQTJNMlF6WTRxcWV0U1NtaHBwVjNIcy1YV1hUdnE4VnNnb2dvWno3cDEzSmN1MEZualV6QTVleTR4ZHJCTU1VbUp6b2VWS3B5?oc=5)
+
+---
+
 ### [Aanhoudende postherpetische neuralgie: Wees alert op complicaties die slapeloosheid kunnen veroorzaken.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11Z1Z0RFlVVG1YM0MzdDFvRU5yOG5rUUp3VUVxY3hjLVlyeVlZak10SzBndmRMb0RsWHpDbHl5bnRXOVBqNDdXOW1ZRmZVOXBfbGhXMngwOTZQQ25POGJLZ3IzX0Qycy1Zelg3N1Q1Vk9JckpQMTFvWExydTl5QnBsNnlNaXU1U1d4Y1ZNX2FrRXpidS04c1NuTVhDUzh6Ng?oc=5)
 
 2026-12-16 <span class="news-indication-tag">slapeloosheid</span> <span class="news-indication-tag">neuralgie</span>
@@ -91,6 +101,26 @@ Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md0
 <span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11Z1Z0RFlVVG1YM0MzdDFvRU5yOG5rUUp3VUVxY3hjLVlyeVlZak10SzBndmRMb0RsWHpDbHl5bnRXOVBqNDdXOW1ZRmZVOXBfbGhXMngwOTZQQ25POGJLZ3IzX0Qycy1Zelg3N1Q1Vk9JckpQMTFvWExydTl5QnBsNnlNaXU1U1d4Y1ZNX2FrRXpidS04c1NuTVhDUzh6Ng?oc=5)
+
+---
+
+### [Slapeloosheid, stress en depressieve gedachten: VUB-prof waarschuwt voor risico’s van e-sports](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGZoRzIxNDBhaDI5N3BVS2oyX0RyTlhjTlVCbXc5Ylg4UzYtYUFJU2haaU5OaDNQN1BqelpudWFneEc4ODJ6elRmMThUblNyTmlDeEUtNkdLaklFaUI4eUIxcTVlZTJBMmptRS01Y0lBRlhFd1JVc0VfYklnUGJ2aV9GNXRydFVGVFJXX0ZMamhHcGJWaVhQQWk1ZXF4akR3WmZSa19jajBHUGtDcVp6X09mRXBRaHkxS3lLYUs5SHAyd1JjTWVlTkJjQUJoODBha1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">slapeloosheid</span>
+
+<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L2)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGZoRzIxNDBhaDI5N3BVS2oyX0RyTlhjTlVCbXc5Ylg4UzYtYUFJU2haaU5OaDNQN1BqelpudWFneEc4ODJ6elRmMThUblNyTmlDeEUtNkdLaklFaUI4eUIxcTVlZTJBMmptRS01Y0lBRlhFd1JVc0VfYklnUGJ2aV9GNXRydFVGVFJXX0ZMamhHcGJWaVhQQWk1ZXF4akR3WmZSa19jajBHUGtDcVp6X09mRXBRaHkxS3lLYUs5SHAyd1JjTWVlTkJjQUJoODBha1E?oc=5)
+
+---
+
+### [Mensen met ADHD hebben vaker last van maag- en darmproblemen, blijkt uit onderzoek - Newsmonkey -](https://news.google.com/rss/articles/CBMib0FVX3lxTE45MEthVE55R0oxUzhrb0czMGV6TnZJVXVBQmtUN1lEQ3U2WkR4WmR5ZkFLMURnazZtd3RPMDdFeURONnlSOXZIRUx6YWcwNnBBemxWM0JURFBfUXlJc0dmNWlEZHZvbzI0VW9pSkVzMA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMib0FVX3lxTE45MEthVE55R0oxUzhrb0czMGV6TnZJVXVBQmtUN1lEQ3U2WkR4WmR5ZkFLMURnazZtd3RPMDdFeURONnlSOXZIRUx6YWcwNnBBemxWM0JURFBfUXlJc0dmNWlEZHZvbzI0VW9pSkVzMA?oc=5)
 
 ---
 

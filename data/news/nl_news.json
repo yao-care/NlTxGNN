@@ -1,7 +1,7 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-19T21:38:07.888561+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-20T05:34:20.807240+00:00",
+  "count": 9,
   "news": [
     {
       "id": "c72554a58d00",
@@ -40,14 +40,14 @@
       ]
     },
     {
-      "id": "f266c7a42643",
-      "title": "Code oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen” - GVA",
-      "published": "2026-12-18T16:20:49+00:00",
-      "summary": "Code oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen”&nbsp;&nbsp;GVAMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "13e9384b0477",
+      "title": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers - bnnvara",
+      "published": "2026-12-18T10:15:18+00:00",
+      "summary": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraCode oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen”&nbsp;&nbsp;NieuwsbladWaarschuwingsniveau voor luchtweginfecties verhoogd naar code oranje: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;De MorgenCode oranje voor luchtweginfecties: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;VRTCode oranje voor luchtweginfecties afgekondigd&nbsp;&nbsp;De Standaard",
       "sources": [
         {
-          "name": "GVA",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeTMwSzcwQk1tTmpYc3o1ZFpUM0VsdjJqTFdBczlZZ21NUkFTdm1NWDRWNUJFTFBSdFFBbWY2UWlGVmx0V0M5T3hsSEdBMjhCU3dIWGdyWkhlQnNmTHYtTzNCYWhuRVJha1dzTm9kY3hpV2llVWdGTVVhcUtpRjlObW1hZUtWZGtxM0xUZnZYYTdLZFFsRERaUUhWdEJEU3Q5dkE1MFMtb3RpSU9xT1dTaEI3NnZhSjdPMkJueEtvRk14cEtEdzFHbFF0dzUzQTNXb3N3?oc=5"
+          "name": "bnnvara",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmZpclRYbTZ1ZEg1dFpURGRKMlh3U2l0bGhoVng5YXA0WGpLS2VoSGNUaWNWSVVuTVZSbUFMN3RGaUNIRjBYVlZodk5IY2VzajJHemhyVHpwWVloTHdXYmlacnlKWTRDdjFXcnVCU2ZTSlY3U0RIeG9JQ2FaWDRId3lFMHdFcUlTRHQ2YWtoQXduTmlycmVQc3VNTkhMdEV5M1VTZDRFRHVkZW9zYk13UFJhQVNibFRPRkVv?oc=5"
         }
       ]
     },
@@ -64,18 +64,6 @@
       ]
     },
     {
-      "id": "cba83ce36748",
-      "title": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken - Scientias.nl",
-      "published": "2026-12-18T10:00:17+00:00",
-      "summary": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken&nbsp;&nbsp;Scientias.nlDeze veelvoorkomende slaapgewoonte kan na je 40ste nadelig zijn voor je hart&nbsp;&nbsp;Men's Health‘Superslapen’: slaap verdient meer aandacht&nbsp;&nbsp;ZwembadBrancheMet deze 6 tips slaap je écht beter&nbsp;&nbsp;De TijdSlaaptekort, wat doet dat met je gezondheid? 'We moeten slapeloosheid heel serieus nemen', zeggen deskundigen&nbsp;&nbsp;Flow Magazine",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "55d579ada742",
       "title": "De stof die de wereldwijde aardappeloogst redde, líjkt onschadelijk voor jonge hersenen – door gerommel met onderzoeksdata - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
       "published": "2026-12-17T21:00:00+00:00",
@@ -88,26 +76,14 @@
       ]
     },
     {
-      "id": "ad7e1a8ba3d6",
-      "title": "Griep en corona gaan rond: zo verklein je de kans dat je vlak voor de feestdagen ziek wordt - de Stentor",
-      "published": "2026-12-18T07:30:56+00:00",
-      "summary": "Griep en corona gaan rond: zo verklein je de kans dat je vlak voor de feestdagen ziek wordt&nbsp;&nbsp;de StentorNieuwe coronagolf: waar moeten we met de feestdagen op letten? En andere vragen beantwoord&nbsp;&nbsp;EenVandaagGriepseizoen: vaccinatie is de beste bescherming, meldt de WHO&nbsp;&nbsp;upday NewsLaat u preventief vaccineren om het verhoogde risico op luchtwegaandoeningen aan het einde van het jaar te vermijden.&nbsp;&nbsp;Vietnam.vnGriepseizoen: waarom jaarlijks vaccineren en thuisbl",
-      "sources": [
-        {
-          "name": "de Stentor",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHA3WG1wQk8yaTd3cl9Nb3VQWmtJdFo3Q084YmdqM3BTclhUMERodHljNDNNQnNvREZYVVp2X0k4aXZpdHFZWkNCOFFxaExaNXpYTWdZMjItT0otWWFJaUxPS0ctNlBWbFBFUXZKR0MtbmRFbGhfMno4QjBMLWpIaDJncEhkeWZvaVp5SmwzN0tLMmdyYkh3VWQxQUlrREpaM2JDb2FJOFpjV2swOHJPZ2pFV0FHOFFTMmRES2plOVN4dU5XTVRfNjNtejQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6659857ccb8a",
-      "title": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed - Scientias.nl",
-      "published": "2026-12-17T07:30:14+00:00",
-      "summary": "Mensen met de ziekte van Crohn hebben bijna drie keer zo veel microplastics in hun bloed&nbsp;&nbsp;Scientias.nl",
+      "id": "cba83ce36748",
+      "title": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken - Scientias.nl",
+      "published": "2026-12-18T10:00:17+00:00",
+      "summary": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken&nbsp;&nbsp;Scientias.nlDeze veelvoorkomende slaapgewoonte kan na je 40ste nadelig zijn voor je hart&nbsp;&nbsp;Men's Health‘Superslapen’: slaap verdient meer aandacht&nbsp;&nbsp;ZwembadBranche",
       "sources": [
         {
           "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2hiNUlmUkFleV9HM0hheDBLLW5RUWMyMHdzMk9mb2pUd2REanJ2SGpyVnJIWjN0LUppTXBQd0MwY1pyVVN5cHlZTndlbGNzZkN3WmNhX0lfVnZ2cUN5TjFNY2NGc3JHZEpIUHU4WXJBWldHY29qQ1NSTG5Bdk9kcnJHeUZGUDVHaFktRzd1bTd6VTFOb25rVzNRQ0JLSU1kcVNSd1NDbERqV1l5RGtz?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5"
         }
       ]
     },

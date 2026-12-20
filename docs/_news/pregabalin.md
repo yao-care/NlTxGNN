@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Pregabalin. 6 voorspelde indicaties."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Pregabalin
@@ -57,6 +57,16 @@ Bron: [Shownieuws](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1VlaERR
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [RTL.nl](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1J3LW5PNHlkbXU4U2d3dzdLSjJmWi1iS003b0hMTi00RGtDaVBPUV9iRTJ6NGRzczZkZmNqWmcyVVkzNnJvSzJpZUh1WXh1M1hoaU1mRGlaeFRGOFRBUHRGN3dhZ0o5cWZOU3otOUdYNHd3c25rQ1JjeFNOcDFZb2hwSDIxdUhBMFVraXdkckk5QUdfbnV4SGdoOXhzRzNGRUh3VkxCVmxpaXlQQmlzWVNZc1dRZ2M?oc=5)
+
+---
+
+### [Geen verwarming uit angst voor de rekening: ‘Voor bezoek doe ik de verwarming wel aan’ - de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMmFCdHAxSXRtOFZvQnFSVmV6Z0tMV3d4R0VtTkk3ajdlZG1OdDhBSU9Vbzl3c0doMF95REVxX0R5VEJoWFpEX0VWRFYwNWJaZEprMDg2SkJEaFhwNExrQlV5aEFLYlRhN1ZLeHlKRGlUbk9BbzNZZzF6MWhhMjBYNThUSnQxaUlFQ3c0cXdFaWpiaFpjWWlwSWowOHJYWVRPdUQ3RFRfdHV2bkc5amp5NzFHeGFQT0JEVVpCNDAxblZyRm5nOWR5MzZ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMmFCdHAxSXRtOFZvQnFSVmV6Z0tMV3d4R0VtTkk3ajdlZG1OdDhBSU9Vbzl3c0doMF95REVxX0R5VEJoWFpEX0VWRFYwNWJaZEprMDg2SkJEaFhwNExrQlV5aEFLYlRhN1ZLeHlKRGlUbk9BbzNZZzF6MWhhMjBYNThUSnQxaUlFQ3c0cXdFaWpiaFpjWWlwSWowOHJYWVRPdUQ3RFRfdHV2bkc5amp5NzFHeGFQT0JEVVpCNDAxblZyRm5nOWR5MzZ3?oc=5)
 
 ---
 
@@ -541,16 +551,6 @@ Bron: [Weekblad Party](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVEx
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [De Limburger](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdTRIaHRKYmxqcUZXaTlOZnBMY3o4Rm1lWm9uNElJd1ZZaU1nR2p2OWw5cHAxaU5ZbGJnaDVvWTFRVjB1dWRqVG9zaDV1RmNnY2FOaXVPTDlFbUFoTzNES0xtb2V1RzZUZ3c3Ums5Y1RSX296M1RqdHJCRTlNcTJUZ3lla2pyMzNFOFZCYWxIYWJJcmVFT1JYMzNUWTFlWTBBT3RkU2pJSU1WQTlKR2dKVXZjSzNpenFVYmxFYTd5YUlMUENWYnVHZUdoM2lJcXk5VVhnNjh1Tkl1M0tRTHc?oc=5)
-
----
-
-### [Psychiatrische afdeling 11A: hoe angst voor dwang een doodvonnis werd - The European Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWRwR0RDVWFucExOamdERGJsSEFQQXpnbTB4Z2tISnI0YThCV2F5X0YtZTN5eHBiQnVIMGNLUGY3UVl4Y0RaMWVuX0JxRTFvV09wbDBTUnlVMXpHVTViRm1PcDF1aGxGZHNwbDVTa2xsYl9JS0gzTWFDU2t5Z2pMNE9XQkxrdEV3VDVGb3NrMGotVmw1T3I4WDJRTVRoS2dyNXRWSk0ybkdFTDA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [The European Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWRwR0RDVWFucExOamdERGJsSEFQQXpnbTB4Z2tISnI0YThCV2F5X0YtZTN5eHBiQnVIMGNLUGY3UVl4Y0RaMWVuX0JxRTFvV09wbDBTUnlVMXpHVTViRm1PcDF1aGxGZHNwbDVTa2xsYl9JS0gzTWFDU2t5Z2pMNE9XQkxrdEV3VDVGb3NrMGotVmw1T3I4WDJRTVRoS2dyNXRWSk0ybkdFTDA?oc=5)
 
 ---
 

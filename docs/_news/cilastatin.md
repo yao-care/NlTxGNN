@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cilastatin. 9 voorspelde indicaties."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cilastatin?">
-<strong>Cilastatin</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Cilastatin</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cilastatin met het 
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
 
 ### [Upstream Bio Inc. maakt positieve resultaten bekend van fase 2 van de VIBRANT-studie naar verekitug bij chronische rhinosinusitis met neuspoliepen - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUJweGU1WnpVTm4zX0hFc1lUWnN3T3hQZEVQaEMtdWxvZnVJNHE2YkpWUlJENjR0YlJIV2RKcEpFTzN2RkZYUWY2NkdnNWxwdXcxV2NxYXJhdHBia2U0MlFCM3lZVWJWVzdqR0JFeGJTNlRwY01yMGF6ZUhjQm1hbEs1SGF0ZEswVkR1VllPS1JGamtlVzJBeFhsdEZKTDVUZTh3anRzOENuZFJtaVY4VHV3ejQ3Ymd0RS1UTWwzcmxSeWQxR2N4SXlXcGZpZ0k0YS02OG1GbzVTX1NBOTExMFZiTVNGaVp4bnZUYi1n?oc=5)
 
@@ -50,6 +50,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cilastatin met het 
 <span class="news-basis">Verband: “chronische rhinosinusitis” → voorspelde indicatie “chronic rhinosinusitis” (L5)</span>
 
 Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUJweGU1WnpVTm4zX0hFc1lUWnN3T3hQZEVQaEMtdWxvZnVJNHE2YkpWUlJENjR0YlJIV2RKcEpFTzN2RkZYUWY2NkdnNWxwdXcxV2NxYXJhdHBia2U0MlFCM3lZVWJWVzdqR0JFeGJTNlRwY01yMGF6ZUhjQm1hbEs1SGF0ZEswVkR1VllPS1JGamtlVzJBeFhsdEZKTDVUZTh3anRzOENuZFJtaVY4VHV3ejQ3Ymd0RS1UTWwzcmxSeWQxR2N4SXlXcGZpZ0k0YS02OG1GbzVTX1NBOTExMFZiTVNGaVp4bnZUYi1n?oc=5)
+
+---
+
+### [VMT's Kerstmenu Amuse - Crostini hummus met salmonella als ongenode gast](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGlKdE9TRzgwWFA5R0c3dGJXUFRPazUwZ01hbnhEZTN0VzZJLXRDYTlFSXctZEFpakE5U1AyVURlQlBPdmZlOVlIcGVUTExsemVnTjJSbHkxdVZRb2dWZEdFNGxNSFFscGU1ZjJnNzE4RkpsdTNBWXB5VUNCVGdqUjJ5OVprNVZSaFJwY1RFUzEwMThWU3NhWUln?oc=5)
+
+2026-12-15 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Verband: “salmonella” → voorspelde indicatie “salmonellosis” (L5)</span>
+
+Bron: [www.vmt.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGlKdE9TRzgwWFA5R0c3dGJXUFRPazUwZ01hbnhEZTN0VzZJLXRDYTlFSXctZEFpakE5U1AyVURlQlBPdmZlOVlIcGVUTExsemVnTjJSbHkxdVZRb2dWZEdFNGxNSFFscGU1ZjJnNzE4RkpsdTNBWXB5VUNCVGdqUjJ5OVprNVZSaFJwY1RFUzEwMThWU3NhWUln?oc=5)
 
 ---
 

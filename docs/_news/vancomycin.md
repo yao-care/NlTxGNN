@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vancomycin. 10 voorspelde indicaties."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Vancomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Vancomycin?">
-<strong>Vancomycin</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Vancomycin</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vancomycin met het 
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [VMT's Kerstmenu Amuse - Crostini hummus met salmonella als ongenode gast](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGlKdE9TRzgwWFA5R0c3dGJXUFRPazUwZ01hbnhEZTN0VzZJLXRDYTlFSXctZEFpakE5U1AyVURlQlBPdmZlOVlIcGVUTExsemVnTjJSbHkxdVZRb2dWZEdFNGxNSFFscGU1ZjJnNzE4RkpsdTNBWXB5VUNCVGdqUjJ5OVprNVZSaFJwY1RFUzEwMThWU3NhWUln?oc=5)
+
+2026-12-15 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Verband: “salmonella” → voorspelde indicatie “salmonellosis” (L5)</span>
+
+Bron: [www.vmt.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGlKdE9TRzgwWFA5R0c3dGJXUFRPazUwZ01hbnhEZTN0VzZJLXRDYTlFSXctZEFpakE5U1AyVURlQlBPdmZlOVlIcGVUTExsemVnTjJSbHkxdVZRb2dWZEdFNGxNSFFscGU1ZjJnNzE4RkpsdTNBWXB5VUNCVGdqUjJ5OVprNVZSaFJwY1RFUzEwMThWU3NhWUln?oc=5)
+
+---
 
 ### [Drie salmonella-serotypen betrokken bij uitbraken rond tomaten](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU9wanNoZUkwajd5SElBcVpwWUY2b055OGZFcVlmSkdzZUMwNUsxR3hjQktJNEZzcUdIZzg4NGdnVHZkcUFpQWE3emZBMHpJaWo1dUlicEw4OGJyVG4zMTRYQmFDY1gwMVFZbnQtTnN4SWM0YmJrd19zOFNwbDJDMDVWY1JlSjFwaV9HZ0pVTQ?oc=5)
 

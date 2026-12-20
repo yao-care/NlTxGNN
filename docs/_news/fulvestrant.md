@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fulvestrant. 10 voorspelde indicaties."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Fulvestrant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fulvestrant?">
-<strong>Fulvestrant</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fulvestrant</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fulvestrant met het
 <p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (3)
+
+### [Roos: ‘Met dit magische spul kan ik al mijn acne-littekentjes verbloemen’](https://news.google.com/rss/articles/CBMickFVX3lxTE9qQlJxZkZYbXFSekdjYU5vd3l2SjRZSzJQRk1aMlh2RXh4SEZ0bUk0MTNOQW5IUGU2NnBiT2FZMVZNZ2tqQjVmOUlCb1d6d0hNVXE2ODkzT0tyRWtlaEpXUnVGeXpnV05wZEdMZFdMc2RFQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">acne</span> <span class="news-indication-tag">roos</span>
+
+<span class="news-basis">Verband: “acne” → voorspelde indicatie “acne (acne (disease))” (L5)</span>
+
+Bron: [NSMBL](https://news.google.com/rss/articles/CBMickFVX3lxTE9qQlJxZkZYbXFSekdjYU5vd3l2SjRZSzJQRk1aMlh2RXh4SEZ0bUk0MTNOQW5IUGU2NnBiT2FZMVZNZ2tqQjVmOUlCb1d6d0hNVXE2ODkzT0tyRWtlaEpXUnVGeXpnV05wZEdMZFdMc2RFQQ?oc=5)
+
+---
+
+### [Chase the dream: Anette Visser over grenzen verleggen, reuma en dromen najagen](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRyTVF4bFdRWFQ0cWtjMDRMQndVTDNRVk5peEx1MGc3VXR3Zl9GTXNUbkpIWThOdkxURDV3ck50ZmI0cUEwemtlbVR6U2NrUGo1UUZsbEpCWHRram9ZWHdmamJtOHVMUVJ6OTRubG82RnA0MnRBUGp5eVFjUk9xeWk5SlpRYkxwTXNpNU5VRmV5UEkzVzZtclFxbjhYSGpFcWU3Uk1LSERYOVZV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">reuma</span>
+
+<span class="news-basis">Verband: “reuma” → voorspelde indicatie “Reumatoïde artritis (rheumatoid arthritis)” (L5)</span>
+
+Bron: [trikipedia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRyTVF4bFdRWFQ0cWtjMDRMQndVTDNRVk5peEx1MGc3VXR3Zl9GTXNUbkpIWThOdkxURDV3ck50ZmI0cUEwemtlbVR6U2NrUGo1UUZsbEpCWHRram9ZWHdmamJtOHVMUVJ6OTRubG82RnA0MnRBUGp5eVFjUk9xeWk5SlpRYkxwTXNpNU5VRmV5UEkzVzZtclFxbjhYSGpFcWU3Uk1LSERYOVZV?oc=5)
+
+---
 
 ### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
 

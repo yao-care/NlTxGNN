@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Amiodarone. 9 voorspelde indicaties."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Amiodarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Amiodarone?">
-<strong>Amiodarone</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Amiodarone</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Amiodarone met het 
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
 
 ### [Het combineren van traditionele en moderne geneeskunde bij de behandeling van jicht en beroerte.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
 
@@ -60,6 +60,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6
 <span class="news-basis">Verband: “jicht” → voorspelde indicatie “Jicht (gout)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlhKU2lERTFVQ3BBNHZjc211ZDBUV0JTYlVtSTVPUUxKY3B5VkxKQXIySnpmV0ROOGtRSnNxc3pUWUFJYkZNMjFSZGdFd2lHVlowdGt5WTFlUjlkTElHd3EtZzYzM2lPRC1NQkRpRzdWWW03YmtRLWZhMW9GWWZuUmlIUG9VN1hQZmhQN2FaNWpfOGs?oc=5)
+
+---
+
+### [Chase the dream: Anette Visser over grenzen verleggen, reuma en dromen najagen](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRyTVF4bFdRWFQ0cWtjMDRMQndVTDNRVk5peEx1MGc3VXR3Zl9GTXNUbkpIWThOdkxURDV3ck50ZmI0cUEwemtlbVR6U2NrUGo1UUZsbEpCWHRram9ZWHdmamJtOHVMUVJ6OTRubG82RnA0MnRBUGp5eVFjUk9xeWk5SlpRYkxwTXNpNU5VRmV5UEkzVzZtclFxbjhYSGpFcWU3Uk1LSERYOVZV?oc=5)
+
+2026-12-13 <span class="news-indication-tag">reuma</span>
+
+<span class="news-basis">Verband: “reuma” → voorspelde indicatie “Reumatoïde artritis (rheumatoid arthritis)” (L5)</span>
+
+Bron: [trikipedia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRyTVF4bFdRWFQ0cWtjMDRMQndVTDNRVk5peEx1MGc3VXR3Zl9GTXNUbkpIWThOdkxURDV3ck50ZmI0cUEwemtlbVR6U2NrUGo1UUZsbEpCWHRram9ZWHdmamJtOHVMUVJ6OTRubG82RnA0MnRBUGp5eVFjUk9xeWk5SlpRYkxwTXNpNU5VRmV5UEkzVzZtclFxbjhYSGpFcWU3Uk1LSERYOVZV?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lynestrenol. 4 voorspelde indicaties."
 permalink: /news/lynestrenol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Lynestrenol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lynestrenol?">
-<strong>Lynestrenol</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Lynestrenol</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lynestrenol met het
 <p><a href="{{ '/drugs/lynestrenol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (8)
 
 ### [Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5)
 
@@ -45,6 +45,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lynestrenol met het
 <span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
 
 Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5)
+
+---
+
+### [Een tienerjongen had last van jeuk en slapeloosheid en ging naar de dokter. Daar bleek hij besmet te zijn met spoelwormen van honden en katten, en leverbotten.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktwSkdrc09ORk0tcmdWeDJ2NkR5VktYSnJRRVFJcF9RZkt5SXNPZ1hzWnhpeGd4TXdPU3FoUHc0UWRHZU83RWV4MTVicFd5QnhibUtJMFpCWU9maFV4WVBSalNxQTJNMlF6WTRxcWV0U1NtaHBwVjNIcy1YV1hUdnE4VnNnb2dvWno3cDEzSmN1MEZualV6QTVleTR4ZHJCTU1VbUp6b2VWS3B5?oc=5)
+
+2026-12-17 <span class="news-indication-tag">slapeloosheid</span>
+
+<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktwSkdrc09ORk0tcmdWeDJ2NkR5VktYSnJRRVFJcF9RZkt5SXNPZ1hzWnhpeGd4TXdPU3FoUHc0UWRHZU83RWV4MTVicFd5QnhibUtJMFpCWU9maFV4WVBSalNxQTJNMlF6WTRxcWV0U1NtaHBwVjNIcy1YV1hUdnE4VnNnb2dvWno3cDEzSmN1MEZualV6QTVleTR4ZHJCTU1VbUp6b2VWS3B5?oc=5)
 
 ---
 
@@ -65,6 +75,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11
 <span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
 
 Bron: [Drimble](https://news.google.com/rss/articles/CBMinwFBVV95cUxORU5wS05nczN2M3ZxVjRKMU5yS2Vfc2lLYWVjektOWjl1cEFVZ0JpcHlvNUxNZndGdWFiV1l2ZUd6ZkFBeE54c1dpOGdhemtQWkZqejMyLXdMNWM1YzRtTHYxd0JQc2VVWm1LTUh2WmgxbG41T3VvWmNwejlMMFNBNk5yY201WFUtamZhOWM4S21tMWdwSkRqNDFBLUJGNFk?oc=5)
+
+---
+
+### [Slapeloosheid, stress en depressieve gedachten: VUB-prof waarschuwt voor risico’s van e-sports](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGZoRzIxNDBhaDI5N3BVS2oyX0RyTlhjTlVCbXc5Ylg4UzYtYUFJU2haaU5OaDNQN1BqelpudWFneEc4ODJ6elRmMThUblNyTmlDeEUtNkdLaklFaUI4eUIxcTVlZTJBMmptRS01Y0lBRlhFd1JVc0VfYklnUGJ2aV9GNXRydFVGVFJXX0ZMamhHcGJWaVhQQWk1ZXF4akR3WmZSa19jajBHUGtDcVp6X09mRXBRaHkxS3lLYUs5SHAyd1JjTWVlTkJjQUJoODBha1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">slapeloosheid</span>
+
+<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGZoRzIxNDBhaDI5N3BVS2oyX0RyTlhjTlVCbXc5Ylg4UzYtYUFJU2haaU5OaDNQN1BqelpudWFneEc4ODJ6elRmMThUblNyTmlDeEUtNkdLaklFaUI4eUIxcTVlZTJBMmptRS01Y0lBRlhFd1JVc0VfYklnUGJ2aV9GNXRydFVGVFJXX0ZMamhHcGJWaVhQQWk1ZXF4akR3WmZSa19jajBHUGtDcVp6X09mRXBRaHkxS3lLYUs5SHAyd1JjTWVlTkJjQUJoODBha1E?oc=5)
 
 ---
 

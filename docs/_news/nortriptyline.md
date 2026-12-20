@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nortriptyline. 2 voorspelde indicaties."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Nortriptyline
@@ -83,6 +83,16 @@ Bron: [Shownieuws](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1VlaERR
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [RTL.nl](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1J3LW5PNHlkbXU4U2d3dzdLSjJmWi1iS003b0hMTi00RGtDaVBPUV9iRTJ6NGRzczZkZmNqWmcyVVkzNnJvSzJpZUh1WXh1M1hoaU1mRGlaeFRGOFRBUHRGN3dhZ0o5cWZOU3otOUdYNHd3c25rQ1JjeFNOcDFZb2hwSDIxdUhBMFVraXdkckk5QUdfbnV4SGdoOXhzRzNGRUh3VkxCVmxpaXlQQmlzWVNZc1dRZ2M?oc=5)
+
+---
+
+### [Geen verwarming uit angst voor de rekening: ‘Voor bezoek doe ik de verwarming wel aan’ - de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMmFCdHAxSXRtOFZvQnFSVmV6Z0tMV3d4R0VtTkk3ajdlZG1OdDhBSU9Vbzl3c0doMF95REVxX0R5VEJoWFpEX0VWRFYwNWJaZEprMDg2SkJEaFhwNExrQlV5aEFLYlRhN1ZLeHlKRGlUbk9BbzNZZzF6MWhhMjBYNThUSnQxaUlFQ3c0cXdFaWpiaFpjWWlwSWowOHJYWVRPdUQ3RFRfdHV2bkc5amp5NzFHeGFQT0JEVVpCNDAxblZyRm5nOWR5MzZ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMmFCdHAxSXRtOFZvQnFSVmV6Z0tMV3d4R0VtTkk3ajdlZG1OdDhBSU9Vbzl3c0doMF95REVxX0R5VEJoWFpEX0VWRFYwNWJaZEprMDg2SkJEaFhwNExrQlV5aEFLYlRhN1ZLeHlKRGlUbk9BbzNZZzF6MWhhMjBYNThUSnQxaUlFQ3c0cXdFaWpiaFpjWWlwSWowOHJYWVRPdUQ3RFRfdHV2bkc5amp5NzFHeGFQT0JEVVpCNDAxblZyRm5nOWR5MzZ3?oc=5)
 
 ---
 
@@ -263,6 +273,16 @@ Bron: [ggznieuws.nl](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGZlc2
 <span class="news-basis">Verband: “angststoornis” → oorspronkelijke indicatie</span>
 
 Bron: [NPO Kennis](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVbzBtOUZ0c3JoYjlCeFI1Zk5wQnBUZVA3N0NNdE5saHFPZENGSGxNNHRQdWozRFhvWS1zSHNyaVNzRTNoLWNnSnMtbUwzZE1STnRsaFF6bzlmbkNhX2hsVmdTdjVnUQ?oc=5)
+
+---
+
+### [Mensen met ADHD hebben vaker last van maag- en darmproblemen, blijkt uit onderzoek - Newsmonkey -](https://news.google.com/rss/articles/CBMib0FVX3lxTE45MEthVE55R0oxUzhrb0czMGV6TnZJVXVBQmtUN1lEQ3U2WkR4WmR5ZkFLMURnazZtd3RPMDdFeURONnlSOXZIRUx6YWcwNnBBemxWM0JURFBfUXlJc0dmNWlEZHZvbzI0VW9pSkVzMA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMib0FVX3lxTE45MEthVE55R0oxUzhrb0czMGV6TnZJVXVBQmtUN1lEQ3U2WkR4WmR5ZkFLMURnazZtd3RPMDdFeURONnlSOXZIRUx6YWcwNnBBemxWM0JURFBfUXlJc0dmNWlEZHZvbzI0VW9pSkVzMA?oc=5)
 
 ---
 
@@ -527,26 +547,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1ZQbDl3
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [RTL.nl](https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3UzdmR4X2g1NW0zNVZ4Q2p6ZkpxVTJqdkJycm84ejlubUVlVy0tcE5zSlo4TGlnVkNSMzJfMHZOUWZkdGZMVHVmaDJKNTFyejVSX1h0alVuclhmdkVvN2dLNXlRaVBnU0NFTXVtQnNtM3ljVnRNRzBzbnQ1akNEeVBIeDFkcEExZHNldDFxMGl5WldNVTA5aHNrc2Jydld0U2Zpbl93QnloR3ZfcTNKVkpHTQ?oc=5)
-
----
-
-### [Khalid Boulahrouz ziet iets pijnlijks: 'De Feyenoord-spelers slaan hem over, uit angst voor balverlies'](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVFpIcXpvaTY4cU1FS2xLM1phTExzM3Z1ek9mSnUwdVlEbzQwVHVaVFhNRXBmR0lXRzROVnBFdk1CNjczZnFjQ0doZUoxTUpmaXRhOW80WjNBVUZCRURYRllTNU40LTM5OG9WRnhOeTVtNVBBNC1HaDBwUHVkM21vdUpmMlhVZVg3UmxPLWdzd3NLaXFVbDg4cUFwWElpeHJXVHg2MEFUN2lGcVBqVmxmODl5ZWFZRHJCMWNSSjhWdEp1MnhqWDhDWHllMXdVS0pCZjZMazV1NmN6MFFtTmJJUmVVNllXRXRS?oc=5)
-
-2026-12-07 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Voetbalzone](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVFpIcXpvaTY4cU1FS2xLM1phTExzM3Z1ek9mSnUwdVlEbzQwVHVaVFhNRXBmR0lXRzROVnBFdk1CNjczZnFjQ0doZUoxTUpmaXRhOW80WjNBVUZCRURYRllTNU40LTM5OG9WRnhOeTVtNVBBNC1HaDBwUHVkM21vdUpmMlhVZVg3UmxPLWdzd3NLaXFVbDg4cUFwWElpeHJXVHg2MEFUN2lGcVBqVmxmODl5ZWFZRHJCMWNSSjhWdEp1MnhqWDhDWHllMXdVS0pCZjZMazV1NmN6MFFtTmJJUmVVNllXRXRS?oc=5)
-
----
-
-### [Vrijwilligers uitsluiten om AfD-sympathie? Begrijpelijke angst van de kerk om wéér meeloper te zijn - Nederlands Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGt0QWxva09jU3ZzZkhkTlBoQmZ3ZGZvam9oRjJ1Wks1YlNRYzFpRE9nV1pTby1PVnByV21jdnlZSUpLT3FMMWdYR3k2YjROc3F1Z2xnaEkxcjl4WnZjWEZLV2M4RGpSMWQ4Mi10M1Jjb2VTUDNQSkZQOExfczc2VE1WT3ZBVEpJNXRCdDQtbnpaQ1g4ZlNHWFNUeHhjWU9kVFdNTkU3UjNFU2ZRZkFMd1NUVVR2MGktbTVQb1RNeFdWcW5EcTllQlVtRGtzdUxCMzIzZmZJUnF1Zw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Nederlands Dagblad](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGt0QWxva09jU3ZzZkhkTlBoQmZ3ZGZvam9oRjJ1Wks1YlNRYzFpRE9nV1pTby1PVnByV21jdnlZSUpLT3FMMWdYR3k2YjROc3F1Z2xnaEkxcjl4WnZjWEZLV2M4RGpSMWQ4Mi10M1Jjb2VTUDNQSkZQOExfczc2VE1WT3ZBVEpJNXRCdDQtbnpaQ1g4ZlNHWFNUeHhjWU9kVFdNTkU3UjNFU2ZRZkFMd1NUVVR2MGktbTVQb1RNeFdWcW5EcTllQlVtRGtzdUxCMzIzZmZJUnF1Zw?oc=5)
 
 ---
 

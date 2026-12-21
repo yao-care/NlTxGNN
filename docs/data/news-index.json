@@ -1,7 +1,224 @@
 {
-  "generated": "2026-12-21T06:13:12.614950+00:00",
-  "count": 415,
+  "generated": "2026-12-21T16:06:27.580916+00:00",
+  "count": 417,
   "news": [
+    {
+      "id": "2baf71f6cdb5",
+      "title": "Nieuwe immuuntherapie geeft sommige patiënten met uitgezaaide darmkanker nu jaren extra leven",
+      "published": "2026-12-21T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0tSVDVmSTFqU2hvc0ltVy1qdHM5am5qQ0VNeHN6SlczLVpwRDFFS1lzUmpkWFZ3engtdnVtUDR6MjN2bmY1WG5IUDE3U2YyOWloSDlNXy1rdW9ZcnlpMXdndDNDYkZuNkVRQ0p3S0cxU09Ma3QwekhkQThsUzRIMXBFZ1VqaEkxd3hHODZzNkFrZXlFbVgwdEFLcThWbTdFWC1MSjFUZDJ4UUpablA4N21hYWpSV0F2VGt5TnBJS3NHXzU5WFFESXNZaw?oc=5"
+        },
+        {
+          "name": "Brabants Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeEVxcmt1cXJuaVZSSFBkelR3NTNFSnNYQk1oUDBwV1c4VUJXNXRJSnF1SGlCUENPeG5lQjlzdGdtcnVIZDZKYkl4M09WeUYzSnQ0cUVBR05nY3AyVlZVQlZnV25DYk1rWTc4b1dyWFh4VlVIMW1KSzBMa0JRSG1MTlM2Qy1RUmtieGNzYS1SODJFM05aOGdzQ2xtT2g3dTJ1N3U3UjZRcUVGWlpMMTN2V2t3c3RxZHRpQVdDbmdhdE1TZmo5V25LWkNKdw?oc=5"
+        },
+        {
+          "name": "BN DeStem",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0xDYXhyTExNWXpPN2UxSDROTDJES083a3VwYnJRYi1YOGNJSjBwMi12RklBV0Z3TmRWemVBWUV5M0ZlSFFvMGl5VmxfMW9YbWUtbldJTVBuenNQMnlYdmhBOTlESGJ4VTVONWowaE9ZTlgtQkh5bldKTFlCdHI4c0MzU0hrc0hoVnVNNm1kSzFtUmdNOW42NG82TXo3ZFkyeHhXSEktLTk0STI2ZDVyU0RGSzl4OGpPVF94Y1pOd3dmVkQwbk5hY1RGaWpEUlVT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7288556fff10",
+      "title": "Nieuwe immuuntherapie bij MMC en Catharina Ziekenhuis geeft sommige patiënten met uitgezaaide darmkanker nu jaren extra leven - Eindhovens Dagblad",
+      "published": "2026-12-21T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Eindhovens Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPandmMTFJSHhmaDRzeVJMY3R5YUwwRnpmTEVUT2VrV2RwWFROM1hLRmpVcGpYclU1Nl9wajdTRU1TazRCX25qRzhuS1Z6UGFyUWEyUWlEcXBZQTVrX05LRjdYZ2lpeHp5QVYwUjE2ZlVkSzVQUFdoUGtTUldZR0s1cjFiUlpkd2dNQjZmTDhUZVhWS19hTUM3Ykd3UjF0dXJldk0zNlVsQ1pLaHJuOG01bDhkRVBXTDFjbDRxOW05b0hVSklPa2RtUTNfTkU0QVNUZ2VFQUdNZDlobjZWT252Ml9YNklocm56Sm1rSTlCSlEtcEw2a3c?oc=5"
+        },
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGZ5enQ3WWZSOFNEc1RGUVctUnFmOXFMTWhiZUZYUFRLWG5ERkwwUmtqZDUwdng0VUJySXdoeHNqRWpURExpalJ5SktXcUxOTFJSX29WcUlxV3hFcWw5a2pfUUZESWhoVnk1YVZYMFU5cG1CekY1SVZZdzlFYlBGZHh4VG1ITEVEYUwwcVM2bDVIcDRDWGs5R1Nrd1VXaGdWa0FuWUNobDEzdXRscDhOMFVjem1LdnhLT2ZNV21SVXNqMzkxOVRuNm1ZRnFGZF9DX1RreWFvRTE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09014e153e2b",
+      "title": "Nghe An: Het verbeteren van de effectiviteit van de behandeling van drugsverslaving en de ondersteuning van re-integratie in de maatschappij.",
+      "published": "2026-12-18T13:58:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drugsverslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b83f0a8d281",
+      "title": "Het hoofd van de oncologieafdeling van het Bach Mai-ziekenhuis schetst de groepen mensen die in aanmerking komen voor screening op leverkanker.",
+      "published": "2026-12-18T02:21:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2V5RlY1Z3NQeEhpYXk0UlM5N0UtWnY0VWxUSnc5ejlDYjVScVZpSkpiLWprUGd0M0k0WmhEZnhaUFFfeXdSZXZKbk54ZUpqWUYtdE9vdkttMGFsOWVHVl9kUGd1UF9Ua2dsZTRCdXJENTgyc1JEQ01OT25BcVA3bVRTeHVTQUVYREYxTFpaRVVUeUpETkdHam5RUUdIbkwzTUxLUFJXZklSekE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3585a8793e53",
+      "title": "Upstream Bio Inc. maakt positieve resultaten bekend van fase 2 van de VIBRANT-studie naar verekitug bij chronische rhinosinusitis met neuspoliepen - MarketScreener Nederland",
+      "published": "2026-12-17T12:50:32+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUJweGU1WnpVTm4zX0hFc1lUWnN3T3hQZEVQaEMtdWxvZnVJNHE2YkpWUlJENjR0YlJIV2RKcEpFTzN2RkZYUWY2NkdnNWxwdXcxV2NxYXJhdHBia2U0MlFCM3lZVWJWVzdqR0JFeGJTNlRwY01yMGF6ZUhjQm1hbEs1SGF0ZEswVkR1VllPS1JGamtlVzJBeFhsdEZKTDVUZTh3anRzOENuZFJtaVY4VHV3ejQ3Ymd0RS1UTWwzcmxSeWQxR2N4SXlXcGZpZ0k0YS02OG1GbzVTX1NBOTExMFZiTVNGaVp4bnZUYi1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "chronische rhinosinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79e75238d10b",
+      "title": "Dagelijkse gewoontes kunnen het risico op kanker verlagen.",
+      "published": "2026-12-16T03:09:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f38cd905225a",
       "title": "Actrice Imke Mol kreeg op haar 35ste borstkanker: “Je raakt het vertrouwen in je lichaam kwijt” - De Standaard",
@@ -303,36 +520,6 @@
       ]
     },
     {
-      "id": "3b83f0a8d281",
-      "title": "Het hoofd van de oncologieafdeling van het Bach Mai-ziekenhuis schetst de groepen mensen die in aanmerking komen voor screening op leverkanker.",
-      "published": "2026-12-18T02:21:02+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2V5RlY1Z3NQeEhpYXk0UlM5N0UtWnY0VWxUSnc5ejlDYjVScVZpSkpiLWprUGd0M0k0WmhEZnhaUFFfeXdSZXZKbk54ZUpqWUYtdE9vdkttMGFsOWVHVl9kUGd1UF9Ua2dsZTRCdXJENTgyc1JEQ01OT25BcVA3bVRTeHVTQUVYREYxTFpaRVVUeUpETkdHam5RUUdIbkwzTUxLUFJXZklSekE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "leverkanker",
-          "related_drugs": [
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a49e0259636d",
       "title": "Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.",
       "published": "2026-12-18T00:45:50+00:00",
@@ -357,36 +544,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3585a8793e53",
-      "title": "Upstream Bio Inc. maakt positieve resultaten bekend van fase 2 van de VIBRANT-studie naar verekitug bij chronische rhinosinusitis met neuspoliepen - MarketScreener Nederland",
-      "published": "2026-12-17T12:50:32+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUJweGU1WnpVTm4zX0hFc1lUWnN3T3hQZEVQaEMtdWxvZnVJNHE2YkpWUlJENjR0YlJIV2RKcEpFTzN2RkZYUWY2NkdnNWxwdXcxV2NxYXJhdHBia2U0MlFCM3lZVWJWVzdqR0JFeGJTNlRwY01yMGF6ZUhjQm1hbEs1SGF0ZEswVkR1VllPS1JGamtlVzJBeFhsdEZKTDVUZTh3anRzOENuZFJtaVY4VHV3ejQ3Ymd0RS1UTWwzcmxSeWQxR2N4SXlXcGZpZ0k0YS02OG1GbzVTX1NBOTExMFZiTVNGaVp4bnZUYi1n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic rhinosinusitis",
-          "keyword": "chronische rhinosinusitis",
-          "related_drugs": [
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "oxytetracycline",
-              "name": "Oxytetracycline",
-              "url": "/drugs/oxytetracycline/"
             }
           ]
         }
@@ -434,66 +591,6 @@
               "slug": "gemcitabine",
               "name": "Gemcitabine",
               "url": "/drugs/gemcitabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "79e75238d10b",
-      "title": "Dagelijkse gewoontes kunnen het risico op kanker verlagen.",
-      "published": "2026-12-16T03:09:29+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -549,31 +646,6 @@
               "slug": "acetylcysteine",
               "name": "Acetylcysteine",
               "url": "/drugs/acetylcysteine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "09014e153e2b",
-      "title": "Nghe An: Het verbeteren van de effectiviteit van de behandeling van drugsverslaving en de ondersteuning van re-integratie in de maatschappij.",
-      "published": "2026-12-18T13:58:16+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drugsverslaving",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
             }
           ]
         }

@@ -1,13 +1,25 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-21T06:11:55.150423+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-21T16:04:48.567240+00:00",
+  "count": 5,
   "news": [
+    {
+      "id": "3281573222be",
+      "title": "MERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet - NU",
+      "published": "2026-12-21T10:31:58+00:00",
+      "summary": "MERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet&nbsp;&nbsp;NUDodelijk MERS-virus duikt plotseling op in China: viroloog legt uit hoe gevaarlijk het is&nbsp;&nbsp;De TelegraafWHO meldt nieuwe mers-besmettingen in China: één patiënt overleden&nbsp;&nbsp;AD.nlUitbraak kamelencorona in China baart virologen zorgen: ‘Alarmbellen gaan af’&nbsp;&nbsp;De MorgenMERS-virus duikt op in China: opvallend, maar nog geen reden tot paniek&nbsp;&nbsp;RTL.nl",
+      "sources": [
+        {
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmgwLUR4SUtSRE95SGw0RjJEZWVWNUFBRElZV0o2b1pid1pKc04zZG52UWN5NXA4Wll4NUdoMjJkWU1uVnFXaTZzbG9aQWNER1BsMEQ0eUp2cUdkMnFHMDdfYjZkdUVqZ1ZtWGdqdWNJTzlrb1ZXWWZQYk1PUDNYNmVYaVcxZ1pCYmpXT0pEVTJwNzJGMmcwOWhwOGlZdW16dG9FRExFS0RQMWNYYUtySw?oc=5"
+        }
+      ]
+    },
     {
       "id": "c72554a58d00",
       "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
       "published": "2026-12-16T15:25:00+00:00",
-      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlGriepgolf komt deze winter vroeg: relatief veel mensen met klachten&nbsp;&nbsp;NURIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekLandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands DagbladDe griep grijpt om",
       "sources": [
         {
           "name": "AD.nl",

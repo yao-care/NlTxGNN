@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over darmkanker (colonic neoplasm)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 11 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 13 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-21
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over darmkanker (colonic neoplasm)?">
-<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “darmkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (13)
+
+### [Nieuwe immuuntherapie geeft sommige patiënten met uitgezaaide darmkanker nu jaren extra leven](https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0tSVDVmSTFqU2hvc0ltVy1qdHM5am5qQ0VNeHN6SlczLVpwRDFFS1lzUmpkWFZ3engtdnVtUDR6MjN2bmY1WG5IUDE3U2YyOWloSDlNXy1rdW9ZcnlpMXdndDNDYkZuNkVRQ0p3S0cxU09Ma3QwekhkQThsUzRIMXBFZ1VqaEkxd3hHODZzNkFrZXlFbVgwdEFLcThWbTdFWC1MSjFUZDJ4UUpablA4N21hYWpSV0F2VGt5TnBJS3NHXzU5WFFESXNZaw?oc=5)
+
+2026-12-21
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0tSVDVmSTFqU2hvc0ltVy1qdHM5am5qQ0VNeHN6SlczLVpwRDFFS1lzUmpkWFZ3engtdnVtUDR6MjN2bmY1WG5IUDE3U2YyOWloSDlNXy1rdW9ZcnlpMXdndDNDYkZuNkVRQ0p3S0cxU09Ma3QwekhkQThsUzRIMXBFZ1VqaEkxd3hHODZzNkFrZXlFbVgwdEFLcThWbTdFWC1MSjFUZDJ4UUpablA4N21hYWpSV0F2VGt5TnBJS3NHXzU5WFFESXNZaw?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxOeEVxcmt1cXJuaVZSSFBkelR3NTNFSnNYQk1oUDBwV1c4VUJXNXRJSnF1SGlCUENPeG5lQjlzdGdtcnVIZDZKYkl4M09WeUYzSnQ0cUVBR05nY3AyVlZVQlZnV25DYk1rWTc4b1dyWFh4VlVIMW1KSzBMa0JRSG1MTlM2Qy1RUmtieGNzYS1SODJFM05aOGdzQ2xtT2g3dTJ1N3U3UjZRcUVGWlpMMTN2V2t3c3RxZHRpQVdDbmdhdE1TZmo5V25LWkNKdw?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0xDYXhyTExNWXpPN2UxSDROTDJES083a3VwYnJRYi1YOGNJSjBwMi12RklBV0Z3TmRWemVBWUV5M0ZlSFFvMGl5VmxfMW9YbWUtbldJTVBuenNQMnlYdmhBOTlESGJ4VTVONWowaE9ZTlgtQkh5bldKTFlCdHI4c0MzU0hrc0hoVnVNNm1kSzFtUmdNOW42NG82TXo3ZFkyeHhXSEktLTk0STI2ZDVyU0RGSzl4OGpPVF94Y1pOd3dmVkQwbk5hY1RGaWpEUlVT?oc=5)
+
+---
+
+### [Nieuwe immuuntherapie bij MMC en Catharina Ziekenhuis geeft sommige patiënten met uitgezaaide darmkanker nu jaren extra leven - Eindhovens Dagblad](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPandmMTFJSHhmaDRzeVJMY3R5YUwwRnpmTEVUT2VrV2RwWFROM1hLRmpVcGpYclU1Nl9wajdTRU1TazRCX25qRzhuS1Z6UGFyUWEyUWlEcXBZQTVrX05LRjdYZ2lpeHp5QVYwUjE2ZlVkSzVQUFdoUGtTUldZR0s1cjFiUlpkd2dNQjZmTDhUZVhWS19hTUM3Ykd3UjF0dXJldk0zNlVsQ1pLaHJuOG01bDhkRVBXTDFjbDRxOW05b0hVSklPa2RtUTNfTkU0QVNUZ2VFQUdNZDlobjZWT252Ml9YNklocm56Sm1rSTlCSlEtcEw2a3c?oc=5)
+
+2026-12-21
+
+Bron: [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPandmMTFJSHhmaDRzeVJMY3R5YUwwRnpmTEVUT2VrV2RwWFROM1hLRmpVcGpYclU1Nl9wajdTRU1TazRCX25qRzhuS1Z6UGFyUWEyUWlEcXBZQTVrX05LRjdYZ2lpeHp5QVYwUjE2ZlVkSzVQUFdoUGtTUldZR0s1cjFiUlpkd2dNQjZmTDhUZVhWS19hTUM3Ykd3UjF0dXJldk0zNlVsQ1pLaHJuOG01bDhkRVBXTDFjbDRxOW05b0hVSklPa2RtUTNfTkU0QVNUZ2VFQUdNZDlobjZWT252Ml9YNklocm56Sm1rSTlCSlEtcEw2a3c?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGZ5enQ3WWZSOFNEc1RGUVctUnFmOXFMTWhiZUZYUFRLWG5ERkwwUmtqZDUwdng0VUJySXdoeHNqRWpURExpalJ5SktXcUxOTFJSX29WcUlxV3hFcWw5a2pfUUZESWhoVnk1YVZYMFU5cG1CekY1SVZZdzlFYlBGZHh4VG1ITEVEYUwwcVM2bDVIcDRDWGs5R1Nrd1VXaGdWa0FuWUNobDEzdXRscDhOMFVjem1LdnhLT2ZNV21SVXNqMzkxOVRuNm1ZRnFGZF9DX1RreWFvRTE?oc=5)
+
+---
 
 ### [Vervolgonderzoek bevolkingsonderzoek darmkanker - Deventer Ziekenhuis](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTFNRVZYSVNHdGExWGVxNTJIZjFfZFAyQWk3bVdCbFBvNnNfVGY4S0h1VEowYVl6b2Vsa3V4N0N0WG5qc1F1Qk1kcGlkZ3hQVlVYekctX3ZaUzVzZVBJUS1jRDVMbjlKb2ZVc3pmMDV0cG5XZDV4alJYd0JaRGRNMXlQVkIyZw?oc=5)
 

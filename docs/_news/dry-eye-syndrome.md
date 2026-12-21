@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over droge ogen (dry eye syndrome)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over droge ogen (dry eye syndrome). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over droge ogen (dry eye syndrome). 2 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over droge ogen (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over droge ogen (dry eye syndrome)?">
-<strong>droge ogen (dry eye syndrome)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>droge ogen (dry eye syndrome)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “droge ogen” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Studie voor de behandeling van droge ogen bij honden - info voor dierenartsen — Vakgroep Kleine Huisdieren - Universiteit Gent](https://news.google.com/rss/articles/CBMihwFBVV95cUxObVZVaFpNTGZoRjRmYndJLTNocFBBOFhmZjkwXzVhVi1XUUI0elZiQ19rUkoyNnZ4SzFKd2FzY3NoX0MxTUtJZTJLZFA0U2dOYWN3RjIwaHVlTmtnLUUzc21Gb3g3c2wzRmZKM0pRMDA2ZS14N09EcGNHOGxDdTd5ZnNMdmVoSHc?oc=5)
+
+2026-12-19
+
+Bron: [Universiteit Gent](https://news.google.com/rss/articles/CBMihwFBVV95cUxObVZVaFpNTGZoRjRmYndJLTNocFBBOFhmZjkwXzVhVi1XUUI0elZiQ19rUkoyNnZ4SzFKd2FzY3NoX0MxTUtJZTJLZFA0U2dOYWN3RjIwaHVlTmtnLUUzc21Gb3g3c2wzRmZKM0pRMDA2ZS14N09EcGNHOGxDdTd5ZnNMdmVoSHc?oc=5)
+
+---
 
 ### [Sexy feestgerechten, in de porseleinkamer van Regula Ysewijn en tips tegen droge ogen: Billie breekt je week](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iejB5Y2tkakxyci1NNk9lU3ctS21vdElKWHNyMXpLTXF4ZFAxMU84ekRTbUxqOW9XSGFSQl9XaEFFQ0JmaHRLaUliS1FGR0d6bUp6YVFnZk5fVlBIdXdEZU1GN29QUQ?oc=5)
 

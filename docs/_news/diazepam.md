@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Diazepam?">
-<strong>Diazepam</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Diazepam</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Diazepam met het la
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (12)
 
 ### [ADHD en overgang: dubbele uitdaging voor vrouwen - RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
 
@@ -71,16 +71,6 @@ Bron: [NPO.nl](https://news.google.com/rss/articles/CBMihwVBVV95cUxPQVhoRldpUDhw
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5) · [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVdpelMwLW5FeUdJYXFhak1PbDhDXzU3a2VhN0N5YXhSQlI4cXB0c2Z6dmpSdE5KOHBTYlYtR1ZoMndLeGVDVTRKOXhycWR2eDhtVzhBMjl5NHlOaU5kZzhLLUl4dVFOaDBpN29WdGdXOXQ5Nl9ma0xYTVBoSHFWZGRXY08ycVlJemdJM19mQ0hmaDlLbWdHZDFrUFY?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVlzRWx1ZWNCaHp5Q1BzdDczdXpiR3A3c1o0ajBjT2pSS1VPb2NLcWZTeWIyUjBjNzZ1N2RsblpLUi1iLURaUS1SOHVLZzZoM1AwQmdzT05mZ0l6X3VXcEo0OHIzWk9SX1ZzWEdfR1BoX1hmUWtrYkZZZVdmeExKR2VYY0M2NzhvOThRVVNkWEdpeWg0S2FYQ0xJbDRaMHV6dWRxLQ?oc=5)
-
----
-
-### [Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">slapeloosheid</span>
-
-<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L2)</span>
-
-Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5)
 
 ---
 

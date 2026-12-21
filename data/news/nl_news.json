@@ -1,65 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-20T05:34:20.807240+00:00",
-  "count": 9,
+  "fetched_at": "2026-12-21T16:04:48.567240+00:00",
+  "count": 5,
   "news": [
+    {
+      "id": "3281573222be",
+      "title": "MERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet - NU",
+      "published": "2026-12-21T10:31:58+00:00",
+      "summary": "MERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet&nbsp;&nbsp;NUDodelijk MERS-virus duikt plotseling op in China: viroloog legt uit hoe gevaarlijk het is&nbsp;&nbsp;De TelegraafWHO meldt nieuwe mers-besmettingen in China: één patiënt overleden&nbsp;&nbsp;AD.nlUitbraak kamelencorona in China baart virologen zorgen: ‘Alarmbellen gaan af’&nbsp;&nbsp;De MorgenMERS-virus duikt op in China: opvallend, maar nog geen reden tot paniek&nbsp;&nbsp;RTL.nl",
+      "sources": [
+        {
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmgwLUR4SUtSRE95SGw0RjJEZWVWNUFBRElZV0o2b1pid1pKc04zZG52UWN5NXA4Wll4NUdoMjJkWU1uVnFXaTZzbG9aQWNER1BsMEQ0eUp2cUdkMnFHMDdfYjZkdUVqZ1ZtWGdqdWNJTzlrb1ZXWWZQYk1PUDNYNmVYaVcxZ1pCYmpXT0pEVTJwNzJGMmcwOWhwOGlZdW16dG9FRExFS0RQMWNYYUtySw?oc=5"
+        }
+      ]
+    },
     {
       "id": "c72554a58d00",
       "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
       "published": "2026-12-16T15:25:00+00:00",
-      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlGriepgolf komt deze winter vroeg: relatief veel mensen met klachten&nbsp;&nbsp;NURIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekLandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands DagbladDe griep grijpt om",
       "sources": [
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnQyMTA5eFU4ckxRU1pJWF92d0E2d1pmaWVoSEowamRyXzM5OVJITHRLNDl4TUR3bG9hYlIzQ0Y2MC00aEVrSTEwc0xfWEl6TnBEMVRFZ2pyd3cwaHlnc25BdXJyRWRuRkUtOXpfekNmd0NSS0d4VS1oN3Z0ZzhvVnBVSzUtOUg1SzhzekNqVktacjJtOWJITXYzelgtM0JxSy1TSA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "45940b0f0053",
-      "title": "Blijf jij thuis als je (griep)klachten hebt? - BN DeStem",
-      "published": "2026-12-18T19:01:00+00:00",
-      "summary": "Blijf jij thuis als je (griep)klachten hebt?&nbsp;&nbsp;BN DeStemMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "BN DeStem",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONEpqUWdONVJ3UWhQOVl1NGwzNk5PdEJhQlhFN3NPdTNPdU5OMHVzelNZVXlqM2NsNlNEaVZSZTlsU2YwQzN0WVNXOEk3dEYtelN5eUlCMFR4ak92Sms4MHdhUTA2azFvS1NVeTgtYTJ3RFZ4ejdLS3JzTUE1ZTdLcjByZjVjWkEyWFNyVDZWU0pDMUtzYXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "655e573e477f",
-      "title": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel - De Gelderlander",
-      "published": "2026-12-18T07:05:00+00:00",
-      "summary": "Griep, corona of norovirus: deze huisarts legt uit wat echt helpt bij herstel&nbsp;&nbsp;De Gelderlander",
-      "sources": [
-        {
-          "name": "De Gelderlander",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmV0SXFMWWxhT29qQ0dOSF9ZdnBybjlReWtPNExLUm4tWF9MMFU5MF9lWHhlb05CR05zY2dTOURLdnd0T2doMVJUZ0s4R3J3VVFNVWE0WXg4VkVOSkVUZGdVYnM4WDdtTzg3dVFDbzRwUTdLZHZvN2JLWXFWaEp2bnNBckN4LWJYekxDS1cwOVlycGJ3eHJXNjl6VDVzUC1ZVHNERktvR3ZrYWNkZGZOWm9CbldtcjNsTl92Tw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "13e9384b0477",
-      "title": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers - bnnvara",
-      "published": "2026-12-18T10:15:18+00:00",
-      "summary": "België kondigt code oranje af vanwege griepgolf, zoekt bescherming met mondmaskers&nbsp;&nbsp;bnnvaraCode oranje en dus mondmaskers opnieuw aanbevolen: “Heb je symptomen, dan zou ik niet twijfelen”&nbsp;&nbsp;NieuwsbladWaarschuwingsniveau voor luchtweginfecties verhoogd naar code oranje: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;De MorgenCode oranje voor luchtweginfecties: mondmaskers opnieuw aanbevolen&nbsp;&nbsp;VRTCode oranje voor luchtweginfecties afgekondigd&nbsp;&nbsp;De Standaard",
-      "sources": [
-        {
-          "name": "bnnvara",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmZpclRYbTZ1ZEg1dFpURGRKMlh3U2l0bGhoVng5YXA0WGpLS2VoSGNUaWNWSVVuTVZSbUFMN3RGaUNIRjBYVlZodk5IY2VzajJHemhyVHpwWVloTHdXYmlacnlKWTRDdjFXcnVCU2ZTSlY3U0RIeG9JQ2FaWDRId3lFMHdFcUlTRHQ2YWtoQXduTmlycmVQc3VNTkhMdEV5M1VTZDRFRHVkZW9zYk13UFJhQVNibFRPRkVv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ac151827284b",
-      "title": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt - Rijnmond",
-      "published": "2026-12-17T14:23:00+00:00",
-      "summary": "Griep, corona en norovirus in verpleeghuis: kerstdiners geschrapt&nbsp;&nbsp;RijnmondMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "Rijnmond",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTE4ekk3ZkhIdmNFZ0gxV0E3TS1EbkNuVy1OUS1Vb0dpc2hEa2Q2MUhaWFBFc1IteTQzdTJzOUtNOXBtVFRDWG1HWk0zV3VqSzlfU3BwckRvNjhDS2pYb1dmR2pUWWlTandYMFI5VE13NGtPVkhMckRVNFZpSE51V1VLdjZxR0piSENKWjNhTGhFYjladzJpYUIzbERaRzlSZ3ZaQg?oc=5"
         }
       ]
     },
@@ -76,26 +40,14 @@
       ]
     },
     {
-      "id": "cba83ce36748",
-      "title": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken - Scientias.nl",
-      "published": "2026-12-18T10:00:17+00:00",
-      "summary": "Regelmatig slapen is mogelijk belangrijker dan genoeg uren pakken&nbsp;&nbsp;Scientias.nlDeze veelvoorkomende slaapgewoonte kan na je 40ste nadelig zijn voor je hart&nbsp;&nbsp;Men's Health‘Superslapen’: slaap verdient meer aandacht&nbsp;&nbsp;ZwembadBranche",
+      "id": "a5142f607767",
+      "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Flair",
+      "published": "2026-12-17T18:04:05+00:00",
+      "summary": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’&nbsp;&nbsp;Flair",
       "sources": [
         {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1Md05ybGJuZHJJXzlnTXY1WTQtTEhkN3cyWkRmdExTNmptdlY4dzg1cmVBZG1xT0FUQ044cThXU0tTNDdZc25TdlFhMTBMWFVTdzlIRkZJOWFvNVlLZGl3eHdRSmREaXQ0cmZPbTFhYUVieWdmVVl2cEtTQTBud3ZJY1BSR0tRNUFTSXYxUDQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cc71e4603525",
-      "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Libelle",
-      "published": "2026-12-17T05:02:51+00:00",
-      "summary": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’&nbsp;&nbsp;Libelle",
-      "sources": [
-        {
-          "name": "Libelle",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWczVU9PWXJydUtDQ2J1dkNnVENidjBDaDVTX2laeHdsMjJPSEVwUzN5Q2tiQlFhU21IS1ZKTHVMMVg2S3VERWVZSlRQQ3labE1IX0JRRV9BT0FodWV5VEN0LVJ3TnBOT2NmNVVzMFlNNjdSQWZ3Z2JvRE5yWm5YalkyMjlnMmdBaVlFMw?oc=5"
+          "name": "Flair",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjdYbGFFX1gzQ2FMT0ZGY3Y2WFNNUWpIdGREYmlmS3doempTQm5PQlR3RDRjT1JPSDhFcGo2bUV2dlV2MDc4OHlkaW53WFZzRDBzOXR3WGRZQXlOYWxrVUhNb3hGWnNQT3pOTXVLLTFBd2tZRFFaeVFyeVFFQTZTM0xNcHAweWFyZnFtV3ExbnllV2JwYUE?oc=5"
         }
       ]
     },
@@ -103,7 +55,7 @@
       "id": "69a11913f41b",
       "title": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen - HBVL",
       "published": "2026-12-15T19:28:23+00:00",
-      "summary": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLDrie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLNHet blijft belangrijk om RS-virusinfecties te monitoren&nbsp;&nbsp;ZorgKrant.nlPasgeborene verkeert in kritieke toestand door RSV; artsen waarschuwen voor ernstige ziekte.&nbsp;&nbsp;Vietnam.vnRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem gehad”&nbsp;&nbsp;Nie",
+      "summary": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLDrie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLNTijdens het RSV-piekseizoen kunnen zelfs gezonde kinderen in het ziekenhuis worden opgenomen.&nbsp;&nbsp;Vietnam.vnBaby stopt met ademen als gevolg van RSV, wat wijst op ernstige complicaties.&nbsp;&nbsp;Vietnam.vnRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem ",
       "sources": [
         {
           "name": "HBVL",

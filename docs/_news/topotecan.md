@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Topotecan. 2 voorspelde indicaties."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nieuws over Topotecan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Topotecan?">
-<strong>Topotecan</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Topotecan</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ Deze pagina combineert de door AI voorspelde indicaties voor Topotecan met het l
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (22)
+## Gerelateerd nieuws (26)
+
+### [Actrice Imke Mol kreeg op haar 35ste borstkanker: “Je raakt het vertrouwen in je lichaam kwijt” - De Standaard](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVR3eVBUMHpweUJLYjZOWHBENWtDUVJfYzBWZ1FYbmxOY1JTSW5xRmpOeGxTbVJUMXhseTdXalRTd0lfSDZkdmMzRVBsYkttbEc3Y19BRThuczFDenBFNFdLaVJVTXAtX21Nc3poZ24zQ0I0VmNQVjVRN1dpQnF6NDBlNWdVdERwTHNOdjMtd0I3ZTQ1VFdhcEFKcVpZdzdJVGFkb1ViaFhBY3czSkVJTzY5MGxIWVJnbnRQZVNzT01pT2w0UnVYekdETS1qaFkzVDZKUlEwZHJVNmtIaF81LXBCaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [De Standaard](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVR3eVBUMHpweUJLYjZOWHBENWtDUVJfYzBWZ1FYbmxOY1JTSW5xRmpOeGxTbVJUMXhseTdXalRTd0lfSDZkdmMzRVBsYkttbEc3Y19BRThuczFDenBFNFdLaVJVTXAtX21Nc3poZ24zQ0I0VmNQVjVRN1dpQnF6NDBlNWdVdERwTHNOdjMtd0I3ZTQ1VFdhcEFKcVpZdzdJVGFkb1ViaFhBY3czSkVJTzY5MGxIWVJnbnRQZVNzT01pT2w0UnVYekdETS1qaFkzVDZKUlEwZHJVNmtIaF81LXBCaw?oc=5)
+
+---
+
+### [Floor Jansen stelde operatie na diagnose borstkanker uit vanwege tournee](https://news.google.com/rss/articles/CBMixwFBVV95cUxPVFFxaTkyQ2xRWFBqOFNESTkydTYzNFlnc2RXRlVuRHA4eXBLSkhJM2xIMEVncFNnTFBDR0tzaTZnVnBBaWstQmk2UWVNT2RhdlZ4M2N2cHBtemZ2SUplcGhHX25tZTJDTHdyMk9IN2tEWVZWTThRNFJmeFp2ZTd6NmZudlZjZlFiY1plZWNBbHh0WGRTWVFWNDBBMTI2X3Z3cUI4R052aXU5bVVocnRjVk1RbVBsemdxQUp2SWxyZ1YyWHBteW9r?oc=5)
+
+2026-12-20 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Shownieuws](https://news.google.com/rss/articles/CBMixwFBVV95cUxPVFFxaTkyQ2xRWFBqOFNESTkydTYzNFlnc2RXRlVuRHA4eXBLSkhJM2xIMEVncFNnTFBDR0tzaTZnVnBBaWstQmk2UWVNT2RhdlZ4M2N2cHBtemZ2SUplcGhHX25tZTJDTHdyMk9IN2tEWVZWTThRNFJmeFp2ZTd6NmZudlZjZlFiY1plZWNBbHh0WGRTWVFWNDBBMTI2X3Z3cUI4R052aXU5bVVocnRjVk1RbVBsemdxQUp2SWxyZ1YyWHBteW9r?oc=5)
+
+---
+
+### [Utrechtse startup Spctr test apparaat dat heroperatie na borstkanker moet voorkomen - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZSamFDT3FpeVpORE9TZVBQaE9mV085Zy13aGRxTnJaOWh5NUc1ZThxdHVWTGloWlhWUGJlTmxXSW1lNXFSaXNpc215QllJX2JCTDQ3MlNfQ3dJWFFvaElHZmRWTVlhU01CY0xwMXFLSHloaDdxZjY2a0hLT0V5Wk1tNy1JWlFVM1ppRUNjYlN0M1V4dFE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZSamFDT3FpeVpORE9TZVBQaE9mV085Zy13aGRxTnJaOWh5NUc1ZThxdHVWTGloWlhWUGJlTmxXSW1lNXFSaXNpc215QllJX2JCTDQ3MlNfQ3dJWFFvaElHZmRWTVlhU01CY0xwMXFLSHloaDdxZjY2a0hLT0V5Wk1tNy1JWlFVM1ppRUNjYlN0M1V4dFE?oc=5)
+
+---
+
+### [Utrechtse startup wil tweede operatie na borstkanker voorkomen: 'Dat scheelt een hoop stress en gedoe' - Head Topics](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkw2THh2V0s0VjV1QVJ2UklGZ1FRMVFBLUd0T0JoNFNoMHFyVzc3eWZnR3lZeGxxQnI5WVRYYV9LRF9Bd1FHTThnUHpONUlIa1BGdVpyLXQtTGRnVHMxUEp4WUtZQlY5TGMzblF6LUtJS09qeEpEVm1mZVhUNzFScGQ5WTZXa1U3RTVyQVJpYTNsTFNzd0pn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkw2THh2V0s0VjV1QVJ2UklGZ1FRMVFBLUd0T0JoNFNoMHFyVzc3eWZnR3lZeGxxQnI5WVRYYV9LRF9Bd1FHTThnUHpONUlIa1BGdVpyLXQtTGRnVHMxUEp4WUtZQlY5TGMzblF6LUtJS09qeEpEVm1mZVhUNzFScGQ5WTZXa1U3RTVyQVJpYTNsTFNzd0pn?oc=5)
+
+---
 
 ### [Gerdien Voorwinden was 37 toen ze borstkanker kreeg](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHQ1NVo1ZWhQRjBxOG5ORTdvZ1R1NWtpdEZJSE5PSlB6ZmZJQU5pR1U0QkNTNzRrVm5DcnBpRjNyUDI2T1E0RXNxWjBSa0dDT3FCOVlnOG02aHlSQzBHdG5oYmNUUjVEczVOYk11MXprWkJKZUJYWUxaNTYwQkVaRkZoQ2luR3BMQ3A4eg?oc=5)
 

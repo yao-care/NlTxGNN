@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Thiopental. 8 voorspelde indicaties."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Thiopental?">
-<strong>Thiopental</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Thiopental</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Thiopental met het 
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
+
+### [Nghe An: Het verbeteren van de effectiviteit van de behandeling van drugsverslaving en de ondersteuning van re-integratie in de maatschappij.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">drugsverslaving</span>
+
+<span class="news-basis">Verband: “drugsverslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5)
+
+---
 
 ### [Dong Thap: Het versterken van de capaciteit van huisartsen om drugsverslaving te herkennen.](https://news.google.com/rss/articles/CBMitAFBVV95cUxObWNjSk4ybVRrbklQWS1MLTFxWWdDamNfM0szQ1UyQXU1Nkd2TlAxaHBrcG92U1FXQzJKcDd1eXhJempZZmN2SGYtb05maDBsUG90NWVnMTFjQlRmd1o4TFJVaVRGNjZhLXFMMEpQWUFTVXdna1cyYmxnSzJaREFIaHFyR2FFbk5JVmJmUm1TOG5HLWpUNUxsSVJvSDhGalhjcEFmZGRMUWYwMHRILUxpUXRvcm4?oc=5)
 

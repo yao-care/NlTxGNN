@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over drugsverslaving (substance abuse/dependence)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over drugsverslaving (substance abuse/dependence). 7 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over drugsverslaving (substance abuse/dependence). 8 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nieuws over drugsverslaving (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over drugsverslaving (substance abuse/dependence)?">
-<strong>drugsverslaving (substance abuse/dependence)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>drugsverslaving (substance abuse/dependence)</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “drugsverslaving” en 
 </ul>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
+
+### [Nghe An: Het verbeteren van de effectiviteit van de behandeling van drugsverslaving en de ondersteuning van re-integratie in de maatschappij.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5)
+
+2026-12-18
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5)
+
+---
 
 ### [Dong Thap: Het versterken van de capaciteit van huisartsen om drugsverslaving te herkennen.](https://news.google.com/rss/articles/CBMitAFBVV95cUxObWNjSk4ybVRrbklQWS1MLTFxWWdDamNfM0szQ1UyQXU1Nkd2TlAxaHBrcG92U1FXQzJKcDd1eXhJempZZmN2SGYtb05maDBsUG90NWVnMTFjQlRmd1o4TFJVaVRGNjZhLXFMMEpQWUFTVXdna1cyYmxnSzJaREFIaHFyR2FFbk5JVmJmUm1TOG5HLWpUNUxsSVJvSDhGalhjcEFmZGRMUWYwMHRILUxpUXRvcm4?oc=5)
 

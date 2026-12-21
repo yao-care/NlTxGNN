@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Doxorubicin. 8 voorspelde indicaties."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nieuws over Doxorubicin
@@ -41,6 +41,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Doxorubicin met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Tình Văn van 'Droom van de Rode Kamer' is overleden aan kanker.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
+
+---
 
 ### [Josefien heeft kanker en moest hondje laten inslapen: 'Het is een leeg gevoel' - Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
 
@@ -529,16 +539,6 @@ Bron: [L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQY
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [L1](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeExGZ1I1Q1BQaHJqdG5FblJuWFFnYUFBS0Z4ZWJYT1J6MkdzcV9hRlhYV0d0anJGd1ZqT0NfUFJITGotcW9Qd05vU1ZKcmlGemc0QU1MblpyY3BrVlpPckppb3ZkMmd4MUk3S0txaVpqQ1FfV3NOanpIUkZ2WnhHWWZRbHNrR1lZWGdwUlFibnRhOHJ5aEFtUzk5QTZBblJOWnVtNWJkY2RKRnJnencwamdBLXFUR2FfN3pSNDBzeG4?oc=5)
-
----
-
-### [Laat opblijven, bubble tea drinken, 's nachts douchen... veroorzaken deze dingen echt leukemie?](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVvYmNzSjd0Q3V3aVYwR3VVVFdfd3RDaDFCVFp4a3RBejk1a1B3d0ZrZjlZMURGVzQyeXBtdUNJcUllZk84UFFrTEpNd3BzajY5ck9WZEZEaEkyVlAySlFTcFNVdUI0M0wzWG5DbndFd1dRNmNrVjhodGN2WGV3eGdORzFycUd0Tw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVvYmNzSjd0Q3V3aVYwR3VVVFdfd3RDaDFCVFp4a3RBejk1a1B3d0ZrZjlZMURGVzQyeXBtdUNJcUllZk84UFFrTEpNd3BzajY5ck9WZEZEaEkyVlAySlFTcFNVdUI0M0wzWG5DbndFd1dRNmNrVjhodGN2WGV3eGdORzFycUd0Tw?oc=5)
 
 ---
 

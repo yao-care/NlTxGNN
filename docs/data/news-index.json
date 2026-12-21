@@ -1,7 +1,534 @@
 {
-  "generated": "2026-12-20T21:54:54.127804+00:00",
-  "count": 408,
+  "generated": "2026-12-21T06:13:12.614950+00:00",
+  "count": 415,
   "news": [
+    {
+      "id": "f38cd905225a",
+      "title": "Actrice Imke Mol kreeg op haar 35ste borstkanker: “Je raakt het vertrouwen in je lichaam kwijt” - De Standaard",
+      "published": "2026-12-21T05:35:21+00:00",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVR3eVBUMHpweUJLYjZOWHBENWtDUVJfYzBWZ1FYbmxOY1JTSW5xRmpOeGxTbVJUMXhseTdXalRTd0lfSDZkdmMzRVBsYkttbEc3Y19BRThuczFDenBFNFdLaVJVTXAtX21Nc3poZ24zQ0I0VmNQVjVRN1dpQnF6NDBlNWdVdERwTHNOdjMtd0I3ZTQ1VFdhcEFKcVpZdzdJVGFkb1ViaFhBY3czSkVJTzY5MGxIWVJnbnRQZVNzT01pT2w0UnVYekdETS1qaFkzVDZKUlEwZHJVNmtIaF81LXBCaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92235ced5c77",
+      "title": "Tình Văn van 'Droom van de Rode Kamer' is overleden aan kanker.",
+      "published": "2026-12-21T04:08:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8475c5154d13",
+      "title": "Floor Jansen stelde operatie na diagnose borstkanker uit vanwege tournee",
+      "published": "2026-12-20T19:20:08+00:00",
+      "sources": [
+        {
+          "name": "Shownieuws",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVFFxaTkyQ2xRWFBqOFNESTkydTYzNFlnc2RXRlVuRHA4eXBLSkhJM2xIMEVncFNnTFBDR0tzaTZnVnBBaWstQmk2UWVNT2RhdlZ4M2N2cHBtemZ2SUplcGhHX25tZTJDTHdyMk9IN2tEWVZWTThRNFJmeFp2ZTd6NmZudlZjZlFiY1plZWNBbHh0WGRTWVFWNDBBMTI2X3Z3cUI4R052aXU5bVVocnRjVk1RbVBsemdxQUp2SWxyZ1YyWHBteW9r?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5505f493b564",
+      "title": "Vervolgonderzoek bevolkingsonderzoek darmkanker - Deventer Ziekenhuis",
+      "published": "2026-12-19T22:46:36+00:00",
+      "sources": [
+        {
+          "name": "Deventer Ziekenhuis",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTFNRVZYSVNHdGExWGVxNTJIZjFfZFAyQWk3bVdCbFBvNnNfVGY4S0h1VEowYVl6b2Vsa3V4N0N0WG5qc1F1Qk1kcGlkZ3hQVlVYekctX3ZaUzVzZVBJUS1jRDVMbjlKb2ZVc3pmMDV0cG5XZDV4alJYd0JaRGRNMXlQVkIyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b5bfc4f2213",
+      "title": "Claudia heeft kanker en gaat naar Mexico voor behandeling: 'Je bent daar geen protocol'",
+      "published": "2026-12-19T22:11:01+00:00",
+      "sources": [
+        {
+          "name": "L1",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb296a4de21b",
+      "title": "Utrechtse startup Spctr test apparaat dat heroperatie na borstkanker moet voorkomen - Head Topics",
+      "published": "2026-12-19T17:06:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZSamFDT3FpeVpORE9TZVBQaE9mV085Zy13aGRxTnJaOWh5NUc1ZThxdHVWTGloWlhWUGJlTmxXSW1lNXFSaXNpc215QllJX2JCTDQ3MlNfQ3dJWFFvaElHZmRWTVlhU01CY0xwMXFLSHloaDdxZjY2a0hLT0V5Wk1tNy1JWlFVM1ppRUNjYlN0M1V4dFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "677ca3afb801",
+      "title": "Utrechtse startup wil tweede operatie na borstkanker voorkomen: 'Dat scheelt een hoop stress en gedoe' - Head Topics",
+      "published": "2026-12-19T16:45:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkw2THh2V0s0VjV1QVJ2UklGZ1FRMVFBLUd0T0JoNFNoMHFyVzc3eWZnR3lZeGxxQnI5WVRYYV9LRF9Bd1FHTThnUHpONUlIa1BGdVpyLXQtTGRnVHMxUEp4WUtZQlY5TGMzblF6LUtJS09qeEpEVm1mZVhUNzFScGQ5WTZXa1U3RTVyQVJpYTNsTFNzd0pn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7302dfc0fa1c",
+      "title": "Bij drie kinderen is darmkanker vastgesteld; artsen wijzen op een veelvoorkomende gewoonte.",
+      "published": "2026-12-19T06:41:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjl6SEhVSnJGY2FvSDJ2N2RYMk1mSU92dHluTXFWajdzYU9iN0N0VnV3eVpBdE9mM2VodHpuY0pnRmhaV2hiVGFMMmxyZ2ZGTno5eUxsQWJEVnJqRmxwd0N4LVZVNkNsTXhBaXB3em5CZ1pVOE9sVFQ2RFVHSkJfZTZmRnZyRUt5eEd1U3FmRFdnTHBfZktqcVZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b83f0a8d281",
+      "title": "Het hoofd van de oncologieafdeling van het Bach Mai-ziekenhuis schetst de groepen mensen die in aanmerking komen voor screening op leverkanker.",
+      "published": "2026-12-18T02:21:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2V5RlY1Z3NQeEhpYXk0UlM5N0UtWnY0VWxUSnc5ejlDYjVScVZpSkpiLWprUGd0M0k0WmhEZnhaUFFfeXdSZXZKbk54ZUpqWUYtdE9vdkttMGFsOWVHVl9kUGd1UF9Ua2dsZTRCdXJENTgyc1JEQ01OT25BcVA3bVRTeHVTQUVYREYxTFpaRVVUeUpETkdHam5RUUdIbkwzTUxLUFJXZklSekE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a49e0259636d",
+      "title": "Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.",
+      "published": "2026-12-18T00:45:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3585a8793e53",
+      "title": "Upstream Bio Inc. maakt positieve resultaten bekend van fase 2 van de VIBRANT-studie naar verekitug bij chronische rhinosinusitis met neuspoliepen - MarketScreener Nederland",
+      "published": "2026-12-17T12:50:32+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUJweGU1WnpVTm4zX0hFc1lUWnN3T3hQZEVQaEMtdWxvZnVJNHE2YkpWUlJENjR0YlJIV2RKcEpFTzN2RkZYUWY2NkdnNWxwdXcxV2NxYXJhdHBia2U0MlFCM3lZVWJWVzdqR0JFeGJTNlRwY01yMGF6ZUhjQm1hbEs1SGF0ZEswVkR1VllPS1JGamtlVzJBeFhsdEZKTDVUZTh3anRzOENuZFJtaVY4VHV3ejQ3Ymd0RS1UTWwzcmxSeWQxR2N4SXlXcGZpZ0k0YS02OG1GbzVTX1NBOTExMFZiTVNGaVp4bnZUYi1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "chronische rhinosinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de508773dadb",
+      "title": "Chef Piet Huysentruyt beklimt Kilimanjaro voor Stop Darmkanker: “Voor mijn mama, die zelf darm- en leverkanker had”",
+      "published": "2026-12-16T12:18:40+00:00",
+      "sources": [
+        {
+          "name": "KW.be",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JrWGJ6QWR1SzdxeXg1VlZzbFZrWExUX29waHRTOTNnZENqR2dGN3hrZ2JGNmgxVnhxeFhZd19oYVZfOGlqblJteHRJcjNhQ3YzWXZ4aHlNc1ZmR3BNdWotTW9fS1Z3NExFMmJDZ0NpeEI2c1FXek5pbk9QQ3RlMDd4ZV93M3kwbDE2aUhXRXpQcDVBMmY0YlBXNUIyeEYyc3FTSi1Bc0czZ1BnemhYNHRSZ1ZCMXd2dllrSm5XM2dtYzFqeGRFZFFIaFhGeFRXa1I4cXNOMnc1Y1Jx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79e75238d10b",
+      "title": "Dagelijkse gewoontes kunnen het risico op kanker verlagen.",
+      "published": "2026-12-16T03:09:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "471985b791bc",
+      "title": "Korneel De Clercq maakte weer radio, ondanks uitgezaaide darmkanker: “Vader leerde me niet te wachten op mijn pensioen om te leven”",
+      "published": "2026-12-14T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "GVA",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2fa5cd654695",
       "title": "Studie voor de behandeling van droge ogen bij honden - info voor dierenartsen — Vakgroep Kleine Huisdieren - Universiteit Gent",
@@ -225,66 +752,6 @@
         {
           "name": "Omroep West",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3b5bfc4f2213",
-      "title": "Claudia heeft kanker en gaat naar Mexico voor behandeling: 'Je bent daar geen protocol'",
-      "published": "2026-12-19T22:11:01+00:00",
-      "sources": [
-        {
-          "name": "L1",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5"
         }
       ],
       "keywords": [
@@ -2807,143 +3274,6 @@
       ]
     },
     {
-      "id": "3b83f0a8d281",
-      "title": "Het hoofd van de oncologieafdeling van het Bach Mai-ziekenhuis schetst de groepen mensen die in aanmerking komen voor screening op leverkanker.",
-      "published": "2026-12-18T02:21:02+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2V5RlY1Z3NQeEhpYXk0UlM5N0UtWnY0VWxUSnc5ejlDYjVScVZpSkpiLWprUGd0M0k0WmhEZnhaUFFfeXdSZXZKbk54ZUpqWUYtdE9vdkttMGFsOWVHVl9kUGd1UF9Ua2dsZTRCdXJENTgyc1JEQ01OT25BcVA3bVRTeHVTQUVYREYxTFpaRVVUeUpETkdHam5RUUdIbkwzTUxLUFJXZklSekE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "leverkanker",
-          "related_drugs": [
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a49e0259636d",
-      "title": "Leverkanker kan zich ontwikkelen, zelfs zonder cirrose; wees niet zelfgenoegzaam als u drager bent van het hepatitis B-virus.",
-      "published": "2026-12-18T00:45:50+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR18xczBvOFNhSTRJREFRYi1QMkFkYVBBYTU2cy1WN1JzTjY0TUpZUXc3TlZXc3ROM0ZvSFcweFV1TFB1QnA0UlJEUzBHc0t0UEhSdURWbEZHR2laYmlXcXdhU1hzdEpzM21yUHo5ejNKMkktSFRSZWdrNlRfdndzY0NMZkJPRVpRNHNQc1J1Y1JDSC1uMncydWFJM3psQ0U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "leverkanker",
-          "related_drugs": [
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3585a8793e53",
-      "title": "Upstream Bio Inc. maakt positieve resultaten bekend van fase 2 van de VIBRANT-studie naar verekitug bij chronische rhinosinusitis met neuspoliepen - MarketScreener Nederland",
-      "published": "2026-12-17T12:50:32+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUJweGU1WnpVTm4zX0hFc1lUWnN3T3hQZEVQaEMtdWxvZnVJNHE2YkpWUlJENjR0YlJIV2RKcEpFTzN2RkZYUWY2NkdnNWxwdXcxV2NxYXJhdHBia2U0MlFCM3lZVWJWVzdqR0JFeGJTNlRwY01yMGF6ZUhjQm1hbEs1SGF0ZEswVkR1VllPS1JGamtlVzJBeFhsdEZKTDVUZTh3anRzOENuZFJtaVY4VHV3ejQ3Ymd0RS1UTWwzcmxSeWQxR2N4SXlXcGZpZ0k0YS02OG1GbzVTX1NBOTExMFZiTVNGaVp4bnZUYi1n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic rhinosinusitis",
-          "keyword": "chronische rhinosinusitis",
-          "related_drugs": [
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "oxytetracycline",
-              "name": "Oxytetracycline",
-              "url": "/drugs/oxytetracycline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de508773dadb",
-      "title": "Chef Piet Huysentruyt beklimt Kilimanjaro voor Stop Darmkanker: “Voor mijn mama, die zelf darm- en leverkanker had”",
-      "published": "2026-12-16T12:18:40+00:00",
-      "sources": [
-        {
-          "name": "KW.be",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JrWGJ6QWR1SzdxeXg1VlZzbFZrWExUX29waHRTOTNnZENqR2dGN3hrZ2JGNmgxVnhxeFhZd19oYVZfOGlqblJteHRJcjNhQ3YzWXZ4aHlNc1ZmR3BNdWotTW9fS1Z3NExFMmJDZ0NpeEI2c1FXek5pbk9QQ3RlMDd4ZV93M3kwbDE2aUhXRXpQcDVBMmY0YlBXNUIyeEYyc3FTSi1Bc0czZ1BnemhYNHRSZ1ZCMXd2dllrSm5XM2dtYzFqeGRFZFFIaFhGeFRXa1I4cXNOMnc1Y1Jx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "leverkanker",
-          "related_drugs": [
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b2182fc5dd09",
       "title": "Patiënten met hoge bloeddruk en diabetes in Can Tho zullen worden behandeld in lokale gezondheidscentra.",
       "published": "2026-12-16T07:20:30+00:00",
@@ -2969,66 +3299,6 @@
       ]
     },
     {
-      "id": "79e75238d10b",
-      "title": "Dagelijkse gewoontes kunnen het risico op kanker verlagen.",
-      "published": "2026-12-16T03:09:29+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURuZEloamcyVVNYbkRuekpzUzktZXQzLWhVZmttajRHVG9CcUVndUhXWEtaRDNvOXpIUFhfNWhwLWlHOG5nY2l5UVhwVnNVdlNUb2ZkVGM3YXN3THpJUGdaMlJIUjliVDZRLVhRYXlEcXIwUWQyZ2pfTFRFMWFjR2F3a1l2MlN1RTdndw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6b3f660b03af",
       "title": "Raayland-leerlingen gaan tot het uiterste voor Tycho: Ironman voor onderzoek naar darmkanker",
       "published": "2026-12-15T19:05:27+00:00",
@@ -3036,40 +3306,6 @@
         {
           "name": "L1",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWVrVE9GR2V4X2ZKY0ppU2NSQkw1LUpPM0lOMjlieEE2OUowUUY4Y3JRUW5Gbk5sbnlKM0tYdFFFV2ppVU8wc2NKaVNsY2pfZXE5RFd3X0x6MWVoa0s4MnFoYTFxd0VDS092WXdER3psSW9LYzlPVmR2SjlHVjRJWTZYbWF3M2VlbUxyQy1iVkF2TFBzQTB6b2tDOUVObERwMGd3RUxyWUZHWXlTVjBaekxaMEFWUG5uWVV1eUkwazhIeHhlRVBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "471985b791bc",
-      "title": "Korneel De Clercq maakte weer radio, ondanks uitgezaaide darmkanker: “Vader leerde me niet te wachten op mijn pensioen om te leven”",
-      "published": "2026-12-14T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "GVA",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5"
-        },
-        {
-          "name": "Nieuwsblad",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPb2VublpobWlEUjNCT1VKTFhqOHZVcHJJVU14ajBvNWVTMmR6eEYtcEQ4OVhfd0RXMUNmX0ExdjBqazZWNzQ0MDhDNlhKemJGMGNhelRVaWsyRHBFRjIxc244M0txUloxQ1NVbE1aUW1hN0lUTW92OG50U1lVelhuZ0pWVzdPSHdrUWpQVFV2M08yWi1Tald4bm9ZenZfdzN0alUydW9JX0laQTFHc1pzUU1VVV9iYk16a19XeGRnRklKZF9sa0JORi1BTUZBQVpVclNTRURZcUQ5YUEtMVp2VGpBYWZjUjJ3bkFxaHpTRlQtYVI3TUZZTV93M1VPdmpNZnk4ajd2cjM3Q3JTWGtoNmthUTB4V1RpWFdXZFg2cGF3OVk?oc=5"
         }
       ],
       "keywords": [

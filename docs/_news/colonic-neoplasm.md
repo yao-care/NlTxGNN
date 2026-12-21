@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over darmkanker (colonic neoplasm)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 9 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 11 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nieuws over darmkanker (colonic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over darmkanker (colonic neoplasm)?">
-<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “darmkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (9)
+## Gerelateerd nieuws (11)
+
+### [Vervolgonderzoek bevolkingsonderzoek darmkanker - Deventer Ziekenhuis](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTFNRVZYSVNHdGExWGVxNTJIZjFfZFAyQWk3bVdCbFBvNnNfVGY4S0h1VEowYVl6b2Vsa3V4N0N0WG5qc1F1Qk1kcGlkZ3hQVlVYekctX3ZaUzVzZVBJUS1jRDVMbjlKb2ZVc3pmMDV0cG5XZDV4alJYd0JaRGRNMXlQVkIyZw?oc=5)
+
+2026-12-19
+
+Bron: [Deventer Ziekenhuis](https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTFNRVZYSVNHdGExWGVxNTJIZjFfZFAyQWk3bVdCbFBvNnNfVGY4S0h1VEowYVl6b2Vsa3V4N0N0WG5qc1F1Qk1kcGlkZ3hQVlVYekctX3ZaUzVzZVBJUS1jRDVMbjlKb2ZVc3pmMDV0cG5XZDV4alJYd0JaRGRNMXlQVkIyZw?oc=5)
+
+---
+
+### [Bij drie kinderen is darmkanker vastgesteld; artsen wijzen op een veelvoorkomende gewoonte.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjl6SEhVSnJGY2FvSDJ2N2RYMk1mSU92dHluTXFWajdzYU9iN0N0VnV3eVpBdE9mM2VodHpuY0pnRmhaV2hiVGFMMmxyZ2ZGTno5eUxsQWJEVnJqRmxwd0N4LVZVNkNsTXhBaXB3em5CZ1pVOE9sVFQ2RFVHSkJfZTZmRnZyRUt5eEd1U3FmRFdnTHBfZktqcVZR?oc=5)
+
+2026-12-19
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjl6SEhVSnJGY2FvSDJ2N2RYMk1mSU92dHluTXFWajdzYU9iN0N0VnV3eVpBdE9mM2VodHpuY0pnRmhaV2hiVGFMMmxyZ2ZGTno5eUxsQWJEVnJqRmxwd0N4LVZVNkNsTXhBaXB3em5CZ1pVOE9sVFQ2RFVHSkJfZTZmRnZyRUt5eEd1U3FmRFdnTHBfZktqcVZR?oc=5)
+
+---
 
 ### [Chef Piet Huysentruyt beklimt Kilimanjaro voor Stop Darmkanker: “Voor mijn mama, die zelf darm- en leverkanker had”](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JrWGJ6QWR1SzdxeXg1VlZzbFZrWExUX29waHRTOTNnZENqR2dGN3hrZ2JGNmgxVnhxeFhZd19oYVZfOGlqblJteHRJcjNhQ3YzWXZ4aHlNc1ZmR3BNdWotTW9fS1Z3NExFMmJDZ0NpeEI2c1FXek5pbk9QQ3RlMDd4ZV93M3kwbDE2aUhXRXpQcDVBMmY0YlBXNUIyeEYyc3FTSi1Bc0czZ1BnemhYNHRSZ1ZCMXd2dllrSm5XM2dtYzFqeGRFZFFIaFhGeFRXa1I4cXNOMnc1Y1Jx?oc=5)
 
@@ -49,19 +65,19 @@ Bron: [L1](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWVrVE9GR2V4X2ZK
 
 ---
 
+### [Korneel De Clercq maakte weer radio, ondanks uitgezaaide darmkanker: “Vader leerde me niet te wachten op mijn pensioen om te leven”](https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5)
+
+2026-12-14
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5)
+
+---
+
 ### [Piet Huy­sen­truyt beklimt hoog­ste berg van Afri­ka in strijd tegen darmkanker - Focus en WTV](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzM2cF9pa0psVzZIOWRETDJEeGk0Sk5OMy1Jd1IxYU9TU3ExeEhZWTMzaHdVVFU1ZFVyNGlscWlnRXRTbFRPcWthSkw3Qkw3RG1hWG9MVmF1eVlQbmxIckE5elNqYlFfOUM1WXJoWG90WlQ0UTBieVZZTy1wSFdtQllpc1ZVQXlRcEpYQWxqMzZPR0JlQnRGeTVNTTRhcW9udFVxMUhB?oc=5)
 
 2026-12-14
 
 Bron: [Focus en WTV](https://news.google.com/rss/articles/CBMipgFBVV95cUxONzM2cF9pa0psVzZIOWRETDJEeGk0Sk5OMy1Jd1IxYU9TU3ExeEhZWTMzaHdVVFU1ZFVyNGlscWlnRXRTbFRPcWthSkw3Qkw3RG1hWG9MVmF1eVlQbmxIckE5elNqYlFfOUM1WXJoWG90WlQ0UTBieVZZTy1wSFdtQllpc1ZVQXlRcEpYQWxqMzZPR0JlQnRGeTVNTTRhcW9udFVxMUhB?oc=5)
-
----
-
-### [Korneel De Clercq maakte weer radio, ondanks uitgezaaide darmkanker: “Vader leerde me niet te wachten op mijn pensioen om te leven”](https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5)
-
-2026-12-14
-
-Bron: [GVA](https://news.google.com/rss/articles/CBMimAJBVV95cUxQN05FRTRZb05wV3hKbkZpT0t1dVJvZEoxME42ODVpWGJzU2llLTM4d3FqUHd3NEEwT2x4LU5nZjdvY1hkbDJDdHBGZWxJbnExeDFLNEdxNEtBR0RJcTY4OG1lU1NiLU12MG91ZlYwaURnSk8xd2RjaXl4X3FVYndvZkZ4ZkhlVkNJaGFRLUxWU2JOck1aRS1UMTkteC05RmpGeF9QaHlhb1FoUi1aNk5oUmFPU3RZcVhpU0pZV0hhYm9yNUlhM0xrdVFNNkNOZXZRbW80bURqUEwzUlMxVExnVkFWMFBZbkVqb3QwTkt1LVpmTEozc200ZDNDWXRmcWVlTzF3TlQzMmVjSE5kWEF0UFc3MDJKTnNR?oc=5) · [Nieuwsblad](https://news.google.com/rss/articles/CBMiowJBVV95cUxPb2VublpobWlEUjNCT1VKTFhqOHZVcHJJVU14ajBvNWVTMmR6eEYtcEQ4OVhfd0RXMUNmX0ExdjBqazZWNzQ0MDhDNlhKemJGMGNhelRVaWsyRHBFRjIxc244M0txUloxQ1NVbE1aUW1hN0lUTW92OG50U1lVelhuZ0pWVzdPSHdrUWpQVFV2M08yWi1Tald4bm9ZenZfdzN0alUydW9JX0laQTFHc1pzUU1VVV9iYk16a19XeGRnRklKZF9sa0JORi1BTUZBQVpVclNTRURZcUQ5YUEtMVp2VGpBYWZjUjJ3bkFxaHpTRlQtYVI3TUZZTV93M1VPdmpNZnk4ajd2cjM3Q3JTWGtoNmthUTB4V1RpWFdXZFg2cGF3OVk?oc=5)
 
 ---
 

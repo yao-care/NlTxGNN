@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fludarabine. 10 voorspelde indicaties."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nieuws over Fludarabine
@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Tình Văn van 'Droom van de Rode Kamer' is overleden aan kanker.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
+
+---
 
 ### [Josefien heeft kanker en moest hondje laten inslapen: 'Het is een leeg gevoel' - Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
 
@@ -531,16 +541,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZT
 <span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRZRWpDM0h4aEMyeEVGZ0x3NU5pWWNLZVNIMFQ4c0w1ZGJRSzVqa1Uzc0NHWG1FQXV2UUMwLXRmQzZjVEJXUUtfUV9SdkYwWHhKN3J6VmJFTTdWcmVqOWhZLVZBaVpXa2JSWWkxZ0pHSXVHaHJmUlYzbjExdnFGRnVyb2JxV2x4eThEcXpZMFZTYnhvQk9TZzNpNmtxSE9lNzloaG5n?oc=5)
-
----
-
-### [Een vreemde tumor teisterde het jonge meisje jarenlang.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdkdTJWdDlFTHNwekhxRGlsV0pxN0I3Mk9vTDROblk4UzdCak1UMXdIbXVyQll3V0RMSDFfMnZwOEdOQUVFNHMwZXJtcW1wNEpOTWlISzVKZ1pZYTJtbXdKemQtNllROHlTZVB0bkxzZkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdkdTJWdDlFTHNwekhxRGlsV0pxN0I3Mk9vTDROblk4UzdCak1UMXdIbXVyQll3V0RMSDFfMnZwOEdOQUVFNHMwZXJtcW1wNEpOTWlISzVKZ1pZYTJtbXdKemQtNllROHlTZVB0bkxzZkE?oc=5)
 
 ---
 

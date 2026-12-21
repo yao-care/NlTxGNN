@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Everolimus. 8 voorspelde indicaties."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nieuws over Everolimus
@@ -41,6 +41,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Everolimus met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Tình Văn van 'Droom van de Rode Kamer' is overleden aan kanker.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
+
+---
 
 ### [Josefien heeft kanker en moest hondje laten inslapen: 'Het is een leeg gevoel' - Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
 
@@ -529,16 +539,6 @@ Bron: [Medi-Sfeer](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0ow
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5)
-
----
-
-### [Pijnstillend middel bij kanker blijkt zelf kankerverwekkend, aldus WHO](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
-
-2026-12-05 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
-
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDN2TU9VYm1vNTY5WEFtYXhqZllWbVBpUEZHZmZWREhzblE2akhZZ0F6NHNyT1ctbTBoNDJFNkw4R2RLek9CZzRBeHQxMHpxczdpRUVINUNabXJIMG1YaWs1UHdQQ3F2S2l1X2hwckdNN2tuTTNpUHVSTWlKSDVqUmJpeEFaeDRFOWtfa2FFeFU4Q0E3eTJta3RSamMyNWtVWUFqVGJmdjdFWFFD?oc=5)
 
 ---
 

@@ -198,12 +198,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/leprosy/",
@@ -280,12 +280,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/cefazolin/": [
@@ -865,12 +865,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/glimepiride/": [
@@ -1561,12 +1561,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 22
+      "count": 26
     }
   ],
   "/drugs/tramadol/": [

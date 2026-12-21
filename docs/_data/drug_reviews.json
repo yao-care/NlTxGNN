@@ -27024,6 +27024,33 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "nl-moa-20261221-propranolol_hydrochloride-1",
+   "drug": "propranolol_hydrochloride",
+   "file": "propranolol_hydrochloride.md",
+   "action": "mechanism",
+   "claim": "Gegevens over het precieze werkingsmechanisme zijn in de voor dit rapport samengestelde data niet beschikbaar, dus een gedetailleerde mechanistische analyse is niet mogelijk.",
+   "replacement": "Volgens de rubriek ‘Mechanism of Action’ van de door de Amerikaanse FDA goedgekeurde productinformatie (Prescribing Information) voor Propranolol Hydrochloride (niet-officiële vertaling): ‘Het mechanisme van het antihypertensieve effect van propranolol is niet vastgesteld. Tot de factoren die mogelijk betrokken zijn bij het bijdragen aan de antihypertensieve werking behoren: verminderd hartminuutvolume, remming van de renineafgifte door de nieren en vermindering van de tonische sympathische zenuwuitstroom vanuit vasomotorische centra in de hersenen.’ Oorspronkelijke Engelse tekst: \"The mechanism of the antihypertensive effect of propranolol has not been established. Among the factors that may be involved in contributing to the antihypertensive action include: decreased cardiac output, inhibition of renin release by the kidneys, and diminution of tonic sympathetic nerve outflow from vasomotor centers in the brain.\" ([DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c), versie van 2026-08-27; geraadpleegd op 2026-12-21).",
+   "summary": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of the antihypertensive effect of propranolol has not been established. Among the factors that may be involved in contributing to the antihypertensive action include: decreased cardiac output, inhibition of renin release by the kidneys, and diminution of tonic sympathetic nerve outflow from vasomotor centers in the brain.",
+     "label_version": "2026-08-27",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5415904b-90da-48e8-9f9e-f86749aa129c",
+     "translation": "Het mechanisme van het antihypertensieve effect van propranolol is niet vastgesteld. Tot de factoren die mogelijk betrokken zijn bij het bijdragen aan de antihypertensieve werking behoren: verminderd hartminuutvolume, remming van de renineafgifte door de nieren en vermindering van de tonische sympathische zenuwuitstroom vanuit vasomotorische centra in de hersenen.",
+     "translation_lang": "nl",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-21); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

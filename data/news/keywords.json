@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-26",
-  "drug_count": 334,
+  "drug_count": 335,
   "drugs": [
     {
       "slug": "abacavir",
@@ -2960,6 +2960,17 @@
         "nl": []
       },
       "url": "/drugs/propranolol/"
+    },
+    {
+      "slug": "propranolol-hydrochloride",
+      "name": "Propranolol Hydrochloride",
+      "keywords": {
+        "en": [
+          "propranolol hydrochloride"
+        ],
+        "nl": []
+      },
+      "url": "/drugs/propranolol-hydrochloride/"
     },
     {
       "slug": "pyridostigmine",
@@ -26616,10 +26627,17 @@
         "nl": []
       },
       "related_drugs": [
-        "propranolol"
+        "propranolol",
+        "propranolol-hydrochloride"
       ],
       "related_basis": {
         "propranolol": [
+          {
+            "name": "Distale myopathie, type Tateyama (distal myopathy, Tateyama type)",
+            "level": "L5"
+          }
+        ],
+        "propranolol-hydrochloride": [
           {
             "name": "Distale myopathie, type Tateyama (distal myopathy, Tateyama type)",
             "level": "L5"
@@ -26637,10 +26655,17 @@
         "nl": []
       },
       "related_drugs": [
-        "propranolol"
+        "propranolol",
+        "propranolol-hydrochloride"
       ],
       "related_basis": {
         "propranolol": [
+          {
+            "name": "congenital myopathy with excess of thin filaments",
+            "level": "L5"
+          }
+        ],
+        "propranolol-hydrochloride": [
           {
             "name": "congenital myopathy with excess of thin filaments",
             "level": "L5"
@@ -26665,10 +26690,17 @@
         "enchondroom"
       ],
       "related_drugs": [
-        "propranolol"
+        "propranolol",
+        "propranolol-hydrochloride"
       ],
       "related_basis": {
         "propranolol": [
+          {
+            "name": "chondroma",
+            "level": "L5"
+          }
+        ],
+        "propranolol-hydrochloride": [
           {
             "name": "chondroma",
             "level": "L5"
@@ -26691,10 +26723,17 @@
         "cirrotische cardiomyopathie"
       ],
       "related_drugs": [
-        "propranolol"
+        "propranolol",
+        "propranolol-hydrochloride"
       ],
       "related_basis": {
         "propranolol": [
+          {
+            "name": "cirrhotic cardiomyopathy",
+            "level": "L5"
+          }
+        ],
+        "propranolol-hydrochloride": [
           {
             "name": "cirrhotic cardiomyopathy",
             "level": "L5"

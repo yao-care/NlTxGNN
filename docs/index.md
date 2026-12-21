@@ -2,7 +2,7 @@
 layout: default
 title: "Voorspellingen voor Geneesmiddelherpositionering \u2014 Nederland"
 nav_order: 1
-description: "AI-gestuurde voorspellingen voor herbestemming van geneesmiddelen voor 334 door het CBG-MEB goedgekeurde geneesmiddelen. Het TxGNN-model vindt mogelijke nieuwe therapeutische toepassingen met evidence-based validatie."
+description: "AI-gestuurde voorspellingen voor herbestemming van geneesmiddelen voor 335 door het CBG-MEB goedgekeurde geneesmiddelen. Het TxGNN-model vindt mogelijke nieuwe therapeutische toepassingen met evidence-based validatie."
 last_modified_at: 2026-11-04
 permalink: /
 ---

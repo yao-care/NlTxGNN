@@ -7,7 +7,7 @@
   "title": "NlTxGNN FHIR Server",
   "status": "active",
   "experimental": true,
-  "date": "2026-11-15",
+  "date": "2026-12-22",
   "publisher": "NlTxGNN",
   "contact": [
     {
@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "description": "NlTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 334 drugs and 1842 predicted indications.",
+  "description": "NlTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 335 drugs and 1846 predicted indications.",
   "jurisdiction": [
     {
       "coding": [
@@ -76,15 +76,15 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 334
+          "valueInteger": 335
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 1842
+          "valueInteger": 1846
         },
         {
           "url": "countedAt",
-          "valueDate": "2026-11-15"
+          "valueDate": "2026-12-22"
         }
       ]
     }

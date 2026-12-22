@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ethambutol. 5 voorspelde indicaties."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ethambutol?">
-<strong>Ethambutol</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Ethambutol</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ethambutol met het 
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (17)
+
+### [Het voorkomen dat meningokokkenziekte een bedreiging voor de volksgezondheid wordt.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkxUQ3ZOMHlkMHBxTE5KWEh5akhGTlBqUm9welNMb0trVzJWc1VtZzhoOG5jWi1qUXE1cnI2WVg5TlhNWndPcUhlNmlFazBLOTQ2MUUtX0FwZC11MGluZzE0LWZfRmtoU3JCblQwbnFNU0dqVHBTb3h0UGo1S0J1SXVPOVNQNWRGU1phcTVn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">meningokokkenziekte</span>
+
+<span class="news-basis">Verband: “meningokokkenziekte” → voorspelde indicatie “meningococcal infection” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkxUQ3ZOMHlkMHBxTE5KWEh5akhGTlBqUm9welNMb0trVzJWc1VtZzhoOG5jWi1qUXE1cnI2WVg5TlhNWndPcUhlNmlFazBLOTQ2MUUtX0FwZC11MGluZzE0LWZfRmtoU3JCblQwbnFNU0dqVHBTb3h0UGo1S0J1SXVPOVNQNWRGU1phcTVn?oc=5)
+
+---
+
+### [Meningokokkenziekte is gevaarlijk omdat de symptomen, zoals koorts en hoofdpijn, gemakkelijk over het hoofd worden gezien.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmlNYndKS3VQNjEzRjJka0gzSnh5VzVyUWZzTlJZcUxXTkdjb0p1VG1TamVwOVN4RlFCR04zRERxMlhJbzhGVGNhR05xN0x5YXh3T3hOTXhiMzlub3RSMkdYZWpLSFNEakt2ZjV1R09pcVhHQkNla0NKNGpHd3hySTd2RU5heGRuLWhRdWctRGc0R19MVk1fWQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">meningokokkenziekte</span>
+
+<span class="news-basis">Verband: “meningokokkenziekte” → voorspelde indicatie “meningococcal infection” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmlNYndKS3VQNjEzRjJka0gzSnh5VzVyUWZzTlJZcUxXTkdjb0p1VG1TamVwOVN4RlFCR04zRERxMlhJbzhGVGNhR05xN0x5YXh3T3hOTXhiMzlub3RSMkdYZWpLSFNEakt2ZjV1R09pcVhHQkNla0NKNGpHd3hySTd2RU5heGRuLWhRdWctRGc0R19MVk1fWQ?oc=5)
+
+---
 
 ### [Proactieve preventie en beheersing van het risico op verspreiding van meningokokkenziekte.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFEwR0RYTUpXUVR5dVpvYVRKUXVlaFg1R01aa2VjTkxHdnVXR3BLZWh2V1p3a0R2M2ZhRXV6WXNzMUxRc1o3ODhsVEZWb0RlZ0xtWkRRbEZzSDFSV1UwZ2MzT0tNbEZlRFlkaGxWNS1VOHdxOVNUOWgxR1drckxhS0NSRFdERHo2S3I1Sk5ZZzg?oc=5)
 
@@ -56,6 +76,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFEwR0RY
 <span class="news-basis">Verband: “meningokokkeninfectie” → voorspelde indicatie “meningococcal infection” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTRJTTVMcW9JNzZtcUx1UW9udmhlYVVJbHQxNWZ3eHJESGFERkswbXpVM2VOZFhVeEw2ZVhEcnRWOG9WemNGSnZxamw5emhJRzdxTXlWSVZZeU5qT2ZqY1JPcDhDc3g2a0NaTzRKdlZuRGtObUlQSDZ6T0ZWUjNnb1RQalJucXpWUTBpaGMtckFHRHNST054MXVDQ2hMT0VaUmZ5OGxTbEZBVkpWNWp6WlAxdw?oc=5)
+
+---
+
+### [MENINGOKOKKENINFECTIE: EXPERTS WAARSCHUWEN VOOR RISICO OP VERSPREIDING EN ADVISEREN PROACTIEVE PREVENTIEMAATREGELEN](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSml3OEN6em0tWlpJZUdkRk9Wd0FtYVlQMUVtaVFUYllCbEdNRHYyemxuMVRHZEw5MEtoekZWQ2ZyalloMWJHZTBqUkd6dHk1RUdpYTlqVEgtV0ZIRzFiNVJKLTNwMjlCVkZOOUxlNUFObW9EODJocDEyeGlvQTNKVDJwQVUyQmhPUVNUNjdUSEJObjIzSnJPR2RSd1g4MlpRcUxrTFhB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningokokkeninfectie</span>
+
+<span class="news-basis">Verband: “meningokokkeninfectie” → voorspelde indicatie “meningococcal infection” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSml3OEN6em0tWlpJZUdkRk9Wd0FtYVlQMUVtaVFUYllCbEdNRHYyemxuMVRHZEw5MEtoekZWQ2ZyalloMWJHZTBqUkd6dHk1RUdpYTlqVEgtV0ZIRzFiNVJKLTNwMjlCVkZOOUxlNUFObW9EODJocDEyeGlvQTNKVDJwQVUyQmhPUVNUNjdUSEJObjIzSnJPR2RSd1g4MlpRcUxrTFhB?oc=5)
 
 ---
 

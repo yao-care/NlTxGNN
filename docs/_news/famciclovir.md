@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>24 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>28 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (24)
+## Gerelateerd nieuws (28)
+
+### [Van long covid naar een eigen horlogemerk › GROC - Groninger Ondernemers Courant](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWo2UWtMbGxQZzBNaEJSQ2tKV29FSER3ZEc4VEozMGRiWGJ2RGVkMVZJVmo1VG5ER0ttNXRUTEZ6Ml9ZdVFEcFVabUhXNUdjUGhBXzFrdHVDU2s0R1ZqVWU2NGJvbHdLWlh4MnRZUXh5bHIwYTZhU1JQRWNIakdKZkE1d3BkNHY2NVNBNWlNRUwzWTlBYmc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [Groninger Ondernemers Courant](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWo2UWtMbGxQZzBNaEJSQ2tKV29FSER3ZEc4VEozMGRiWGJ2RGVkMVZJVmo1VG5ER0ttNXRUTEZ6Ml9ZdVFEcFVabUhXNUdjUGhBXzFrdHVDU2s0R1ZqVWU2NGJvbHdLWlh4MnRZUXh5bHIwYTZhU1JQRWNIakdKZkE1d3BkNHY2NVNBNWlNRUwzWTlBYmc?oc=5)
+
+---
+
+### [Sandra (32) heeft al vier jaar long covid: ’Sinds ik vrijwel niks meer kan, is mijn man Misha mijn grootste steunpilaar’ - De Telegraaf](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVC1iZzYyY0Z5bG9zR1dSRnA2b1hJLUxyLWR5RmlycnluMWpGYmw5SFRxUGJ4TU5TalBid25nNjRMcHhWXzktU3FscDZFdHJINXQ3bmpMVlU0QVNTQ1ZaMURHVVhTY2RjMF9hZjNZV0lmdUZudlRmcWpXc3lwMG8xbTdrV2tLOFZkSkFPeFVPOTRpX1F3REVwYmM3aTEzUGpvVlJEVjJYMk9OX1czdHJFOGdsVm5oXzFYdlIzMzFMeUU4RWd4bzZXMzJKYWhPZl9QYTJ3MDFXYldvelJoRU1HYWRkVGVZTjVxaVdBNUxIRVhqdGt4RXUxQ05qaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVC1iZzYyY0Z5bG9zR1dSRnA2b1hJLUxyLWR5RmlycnluMWpGYmw5SFRxUGJ4TU5TalBid25nNjRMcHhWXzktU3FscDZFdHJINXQ3bmpMVlU0QVNTQ1ZaMURHVVhTY2RjMF9hZjNZV0lmdUZudlRmcWpXc3lwMG8xbTdrV2tLOFZkSkFPeFVPOTRpX1F3REVwYmM3aTEzUGpvVlJEVjJYMk9OX1czdHJFOGdsVm5oXzFYdlIzMzFMeUU4RWd4bzZXMzJKYWhPZl9QYTJ3MDFXYldvelJoRU1HYWRkVGVZTjVxaVdBNUxIRVhqdGt4RXUxQ05qaw?oc=5)
+
+---
+
+### [Iris en Tony hebben long covid, maar moeten straks 1,5 kilometer naar auto lopen: ‘Dan zijn we echt bekaf’](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVROblktVHU3dGhWZlE2U2lFR1VrS21xcmFILUlncDBwdWZGblhzNzlMaFVYalZGTlFJUUhpbU5leWpuSXB2WUZMb1NTcThIbkFoendBN2llYVNINDBIT2tFZno4MHBrbEV5U09NTHJ4dlVqNVgtLUExbWVGcW1fMFBEQTBhVkZfMjBrRkNHaXUtRlFqSUtYNGkxTmdrd0otZEVJQTAtQUg2QW1oRnhkMXA1YkVTZ3A0bGRPTkJabDFhbnJZVDd5UVVwVkptMTRDZ3ZtNFJrOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVROblktVHU3dGhWZlE2U2lFR1VrS21xcmFILUlncDBwdWZGblhzNzlMaFVYalZGTlFJUUhpbU5leWpuSXB2WUZMb1NTcThIbkFoendBN2llYVNINDBIT2tFZno4MHBrbEV5U09NTHJ4dlVqNVgtLUExbWVGcW1fMFBEQTBhVkZfMjBrRkNHaXUtRlFqSUtYNGkxTmdrd0otZEVJQTAtQUg2QW1oRnhkMXA1YkVTZ3A0bGRPTkJabDFhbnJZVDd5UVVwVkptMTRDZ3ZtNFJrOA?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMmgzWjlLY0Q3WlJ1SW5QVkE3NENLZWRrMFpNTXJ2d2VhMHV2M2p2bHR6dHV0bHVnbFl6eFpqeUFvR2Q2X05keFRVRTZZTjduWlc4M0QyQUZYTEJYUENhUDRzdk9JbllWUm9CNlJvaEVHdGRSaHYwUmh3d2wyalFGT0kyeVcwNW5DSTJTNnNTWmxQeWg1a1o1OGVIZDFTdUQ0SmVmbnA4cjBiTFVCcnRyWFJtWDdMS09wQWxYRG9HN2EtT2lWNkdSeXFpak9udFE5Wm1ValUweVpFQUlXQlNv?oc=5)
+
+---
+
+### [Zeeland telt 400 mensen die door long covid niet meer kunnen werken en een uitkering krijgen - Omroep Zeeland](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnRfUjNaV2NxckhmbGtqNzN4NzRwbmR6dzQyYVNJdW1mSWQwLTR6QWF3dF9FX3FmUjI1UEhtSDlYd1ZVV0Y2cVFTUS1nVmVyZXBTWUNKTVdkZ1Znc1MwVFFGdkthTWJFdDRWQXBpR25kSGQyRE84dXdDdEFUMTh4R0VSN1JBdS1jQUVNY21POEJKNV9PMTZaTnk1Qk5FeVRueUM1WDMtdk1LZUlWQ1Z4cjhiNHlqb0poOXpRcU5oRVlOdXRPSno3WkdNQzQwM2FkNDJV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [Omroep Zeeland](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnRfUjNaV2NxckhmbGtqNzN4NzRwbmR6dzQyYVNJdW1mSWQwLTR6QWF3dF9FX3FmUjI1UEhtSDlYd1ZVV0Y2cVFTUS1nVmVyZXBTWUNKTVdkZ1Znc1MwVFFGdkthTWJFdDRWQXBpR25kSGQyRE84dXdDdEFUMTh4R0VSN1JBdS1jQUVNY21POEJKNV9PMTZaTnk1Qk5FeVRueUM1WDMtdk1LZUlWQ1Z4cjhiNHlqb0poOXpRcU5oRVlOdXRPSno3WkdNQzQwM2FkNDJV?oc=5)
+
+---
 
 ### [Narita Saija te gast bij Met Mandy! op NPO Radio 1: aandacht voor post-covid - PostCovid NL](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMklpaEVISkhWZDQtak0tb0VFRVJaZUdLeG90M3pRSlh1TXJCOVZCU1kxMUtqSVloS0FkT1NJS3pzd0tOQjRqSldaWmIxTlBFR2ctVHdzZjVIejZTLWhQX3dfUVJPa1ZTUUVsUWZrX284M0FjMnQ0YlgzOUM3OEdzaWJ4WDl6WHdQd3VIekNqelNGclEtMWh5ZzB2WFVmaDhaMzlYWkxnM3BISXFT?oc=5)
 

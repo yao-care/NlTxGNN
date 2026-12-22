@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Carboplatin. 9 voorspelde indicaties."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Carboplatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Carboplatin?">
-<strong>Carboplatin</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Carboplatin</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Carboplatin met het
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (14)
+
+### [Nieuwe combinatie van immuuntherapie biedt deel patiënten met uitgezaaide darmkanker hoop op jarenlang leven - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX21zN2syLWo1OTFuM3hZaUdxZzQ2emNxZ2tHZTJHOVRlT3ljTWNPOHlWN2VXVXBGcENycnItV1RVV2hhMGsydnI5TlhVNzk0OUFUV2d0bmRkNTRVMjlTcDlGZUtTSXdrMzlnMnY2eE1RWmU5X2dDUExhYkIyekE5VEczSDdpQUVBR2RPVE9QU0gwSTV1TlZ0Q1ZCUUhEdzZzMzhNanZHeTFzS0tXZ0RlNFZ0NVl0QnlTNjV1ZkdrX1JNWGpvcTBQSzZOMUpNNWFGWXhZeFNGRmhhOXFs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX21zN2syLWo1OTFuM3hZaUdxZzQ2emNxZ2tHZTJHOVRlT3ljTWNPOHlWN2VXVXBGcENycnItV1RVV2hhMGsydnI5TlhVNzk0OUFUV2d0bmRkNTRVMjlTcDlGZUtTSXdrMzlnMnY2eE1RWmU5X2dDUExhYkIyekE5VEczSDdpQUVBR2RPVE9QU0gwSTV1TlZ0Q1ZCUUhEdzZzMzhNanZHeTFzS0tXZ0RlNFZ0NVl0QnlTNjV1ZkdrX1JNWGpvcTBQSzZOMUpNNWFGWXhZeFNGRmhhOXFs?oc=5)
+
+---
 
 ### [Nieuwe immuuntherapie geeft sommige patiënten met uitgezaaide darmkanker nu jaren extra leven](https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0tSVDVmSTFqU2hvc0ltVy1qdHM5am5qQ0VNeHN6SlczLVpwRDFFS1lzUmpkWFZ3engtdnVtUDR6MjN2bmY1WG5IUDE3U2YyOWloSDlNXy1rdW9ZcnlpMXdndDNDYkZuNkVRQ0p3S0cxU09Ma3QwekhkQThsUzRIMXBFZ1VqaEkxd3hHODZzNkFrZXlFbVgwdEFLcThWbTdFWC1MSjFUZDJ4UUpablA4N21hYWpSV0F2VGt5TnBJS3NHXzU5WFFESXNZaw?oc=5)
 

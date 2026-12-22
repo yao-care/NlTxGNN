@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Oxaliplatin. 4 voorspelde indicaties."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Oxaliplatin
@@ -38,6 +38,76 @@ Deze pagina combineert de door AI voorspelde indicaties voor Oxaliplatin met het
 
 ## Gerelateerd nieuws (50)
 
+### [Patiënten bij wie plotseling kanker in een vergevorderd stadium wordt vastgesteld.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1hQXQyaWJvTFhQSTdwY2RfZ0t2dTZBdFIzdzU4aDduRTJOOXo5SGZVV2czcjNGUmNkNEpsQjMyVzJLSFAxWDdHbjNUcm5yd0U0cHJoSEJ5Z0JhQWw5STRkMUZDeXd3T2Y4Z2FTb0pKV19id3R3d0Qya2NVX0d1dUxVSXhHcHFv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1hQXQyaWJvTFhQSTdwY2RfZ0t2dTZBdFIzdzU4aDduRTJOOXo5SGZVV2czcjNGUmNkNEpsQjMyVzJLSFAxWDdHbjNUcm5yd0U0cHJoSEJ5Z0JhQWw5STRkMUZDeXd3T2Y4Z2FTb0pKV19id3R3d0Qya2NVX0d1dUxVSXhHcHFv?oc=5)
+
+---
+
+### [Sentire, centrum voor leven met en na kanker - Goudse Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxObVZwY2ZtS0xyd1VDaWdNNkY5NUpPTWt0ako2VUxPb3EwMXVHdlQ1eDNNSGlDVkxNX1g4YjMxckY5VlVzUG5Jcnl2TU81UExHdTVGMlhpb3pLQlBkM2dmM01JRTFDRENFcUk1MFhkZHIxZ2o0UnRUeHUtSjZ3VEdmWUpCVThTdjBfWW9feXhOLUhkSEZkUW5yRFlB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Goudse Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxObVZwY2ZtS0xyd1VDaWdNNkY5NUpPTWt0ako2VUxPb3EwMXVHdlQ1eDNNSGlDVkxNX1g4YjMxckY5VlVzUG5Jcnl2TU81UExHdTVGMlhpb3pLQlBkM2dmM01JRTFDRENFcUk1MFhkZHIxZ2o0UnRUeHUtSjZ3VEdmWUpCVThTdjBfWW9feXhOLUhkSEZkUW5yRFlB?oc=5)
+
+---
+
+### [Ze kreeg kanker en toch explodeerde haar bedrijf: wie is Mathilde Riga, die haar gezonde frisdrank aan Duvel Moortgat verkocht?](https://news.google.com/rss/articles/CBMihwJBVV95cUxNME56RXo1YUxuQmxlNW1ib0lnRnBHTTdtdXlnSDRFZG9DV0FmWmpUWHlNRG5EdnJRSE5YQ2EzQzlnOGdjT1Vkd25RTFdPNDhZS3ExQU0tRHVFUlBKOFpUTWF5am11akNpS21nMGVGRUY5XzVFZHpGT3pRTmRTY3pObDVOUHZCY1BZVG5TQnk4ZmNHazhPZmY4bGhLY2VGYTd5c1RkX0Z3Zk5iQjhfWnRQbHQzR1FiNkdvR3JKcFRtTldTQ1A5WS1hbmhLa3RxNTR2VHBtMTBDR0RxOXR5OHRId2hrYjdmS2lpSVV1ME4zODFiblNpMDlRa0hkemtpeFo1UFhLRnZNWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMihwJBVV95cUxNME56RXo1YUxuQmxlNW1ib0lnRnBHTTdtdXlnSDRFZG9DV0FmWmpUWHlNRG5EdnJRSE5YQ2EzQzlnOGdjT1Vkd25RTFdPNDhZS3ExQU0tRHVFUlBKOFpUTWF5am11akNpS21nMGVGRUY5XzVFZHpGT3pRTmRTY3pObDVOUHZCY1BZVG5TQnk4ZmNHazhPZmY4bGhLY2VGYTd5c1RkX0Z3Zk5iQjhfWnRQbHQzR1FiNkdvR3JKcFRtTldTQ1A5WS1hbmhLa3RxNTR2VHBtMTBDR0RxOXR5OHRId2hrYjdmS2lpSVV1ME4zODFiblNpMDlRa0hkemtpeFo1UFhLRnZNWQ?oc=5)
+
+---
+
+### [Groot Verzet Tegen Kanker viert 20-jarig jubileum met reünie- en feestavond](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXNDbU1iQU1HYmNJRHAwTjJPMWJJTFdwUDBHNTU0TnBVTW5haEw2QmpYMkRGdm8tRGUyWEVNWGdoMGJlalVSdExmVk1LZzFGQWlqVHVNd3ZGczBmb05XTmxQLWZQeVFzUWluSXFmS0VlU2tNYnNFMVl1VDFDNVRabG83V0FIRnl3OEdmd0N0MjQ5S1B3UVVhUUlaR1F1WktXTmVIX21OUlZSanJJM1E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Nieuws.nl](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXNDbU1iQU1HYmNJRHAwTjJPMWJJTFdwUDBHNTU0TnBVTW5haEw2QmpYMkRGdm8tRGUyWEVNWGdoMGJlalVSdExmVk1LZzFGQWlqVHVNd3ZGczBmb05XTmxQLWZQeVFzUWluSXFmS0VlU2tNYnNFMVl1VDFDNVRabG83V0FIRnl3OEdmd0N0MjQ5S1B3UVVhUUlaR1F1WktXTmVIX21OUlZSanJJM1E?oc=5)
+
+---
+
+### [Kan Viagra voorkomen dat kanker uitzaait? Wetenschappers zien kansen - Men's Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFF0VTRSX1N3OVJEM1V4VXRoZ3FfQ0MtYlFvVzR2WnlRRVNtRHg1c0FvalhzaTZDcVdtVjBqbXc3VVhTaHJ4YVBvRVdsVWJhVEpNa05IaTV0RHA0ck9PMlBUbTlSMzk3Vkw1Q1BpbG1zWnNNMUpCcmRwdGJESVVhMGZadHZsQkVEbUZmZFMxeExWOS15WXJseWtnNEV6NENKSnNRS2VOaGkzNjdjbmRv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Men's Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFF0VTRSX1N3OVJEM1V4VXRoZ3FfQ0MtYlFvVzR2WnlRRVNtRHg1c0FvalhzaTZDcVdtVjBqbXc3VVhTaHJ4YVBvRVdsVWJhVEpNa05IaTV0RHA0ck9PMlBUbTlSMzk3Vkw1Q1BpbG1zWnNNMUpCcmRwdGJESVVhMGZadHZsQkVEbUZmZFMxeExWOS15WXJseWtnNEV6NENKSnNRS2VOaGkzNjdjbmRv?oc=5)
+
+---
+
+### [Marie Moreale, vrouw van Anderlecht-speler Bertaccini, vecht terug na haatberichten: “Iemand kanker toewensen, vinden we dat normaal?”](https://news.google.com/rss/articles/CBMijwJBVV95cUxPVlEzVmRncmZIbHVWOGxCNHlIZElfbldnOGNkV2JPaWYzbTNxYkI0Z0c2UlRONFZIaV93MVNGNnA5OFBaS005bHBlaEdoc3dLRkdPaWJGR2dVRFloSFpoWjhZQ2t0N09TdzVmLVA1cHhRQllCeWNIRDd2cXhnX01wQy02SDZLOG5TR2NFNE50RThpcUUyaG1JYVJSb21EX1dVUjZ5a2Z6UkRUMmk3Sk5KVXhzcnBTSThyVmdfc2Q4bmhjazlOR1dDQ1VIVFQtTFRwLWhDQ1ZhUVozX01tbXZLQUJHOHBySGJ5VDNrNGUwY2stV3d1cE92c3R4aVcxVkpoU09rRXdKMTZuMVdUbUg4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPVlEzVmRncmZIbHVWOGxCNHlIZElfbldnOGNkV2JPaWYzbTNxYkI0Z0c2UlRONFZIaV93MVNGNnA5OFBaS005bHBlaEdoc3dLRkdPaWJGR2dVRFloSFpoWjhZQ2t0N09TdzVmLVA1cHhRQllCeWNIRDd2cXhnX01wQy02SDZLOG5TR2NFNE50RThpcUUyaG1JYVJSb21EX1dVUjZ5a2Z6UkRUMmk3Sk5KVXhzcnBTSThyVmdfc2Q4bmhjazlOR1dDQ1VIVFQtTFRwLWhDQ1ZhUVozX01tbXZLQUJHOHBySGJ5VDNrNGUwY2stV3d1cE92c3R4aVcxVkpoU09rRXdKMTZuMVdUbUg4?oc=5)
+
+---
+
+### [Benefietwandeling levert mooie cheque op voor Kom op tegen Kanker](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeHl3aVNoS05KZFFnRklCY3AtcTAxQXNQN1ZtRi1qcVI0QnNpSkNoOHRaLVBjVElQdWc4M1VpZlNIZmNaWUJhMFVsQ1hNRHBvM1pka1dDdzBNdmhjSTVvMEFrVlFXLUc0LVdQRWlwTDVGZ1Y3YW1IT1Y3TXNwMTd5SEQ3MHdFejZ3T3ZNMXRfeFBqajdxb1c3OGF3WUZyV0ZUQXRXVWJSS3pfX0NNYUNCdjR3dFVCQlhfTGRhbG5wam5zNFFWRGhLUldpeThHcjVnSmVUR0V1UG9iem1wRzBVMkkwSjE0TEk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeHl3aVNoS05KZFFnRklCY3AtcTAxQXNQN1ZtRi1qcVI0QnNpSkNoOHRaLVBjVElQdWc4M1VpZlNIZmNaWUJhMFVsQ1hNRHBvM1pka1dDdzBNdmhjSTVvMEFrVlFXLUc0LVdQRWlwTDVGZ1Y3YW1IT1Y3TXNwMTd5SEQ3MHdFejZ3T3ZNMXRfeFBqajdxb1c3OGF3WUZyV0ZUQXRXVWJSS3pfX0NNYUNCdjR3dFVCQlhfTGRhbG5wam5zNFFWRGhLUldpeThHcjVnSmVUR0V1UG9iem1wRzBVMkkwSjE0TEk?oc=5)
+
+---
+
 ### [Tình Văn van 'Droom van de Rode Kamer' is overleden aan kanker.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">kanker</span>
@@ -45,6 +115,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Oxaliplatin met het
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdqNmtwZ0o1MXQ3SVpNRzlvUkZYa1dVZkZ5YUhMNjRSeF9uQndDM1BOajVPOUkzZ3daRXJvNURXNXZvUnM5S1oxaE83SHBoMzB1UkJkMVV2VUo5UWVjdjkzU0RGWU5DQkRnWFBwQzZaa1N0M1llTQ?oc=5)
+
+---
+
+### [Na agressieve longkanker bakt Guido (76) brood voor Kom op tegen Kanker: “Ik dacht niet het eindejaar te halen”](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elpfYW5zRmV0a0FoRWd5a1ZxdjMtU2E5MzUwM0VMam05MVkxcHMyTlBPRzZHc2g0Qm82VVdQbWNYUkxJMWhiME1PSUdpeHdZZWpKMVpiVlg4dEFiMDlPWHQ2Q0lUMGNxbUl0N3IzZ0lJREhGLXZYOVFLWS1BLVhySll1T3QxazBUUFJsV0x1YmtCTFdLZ0pDZkxyVWJyeTdKUzlZR1c0UTJVbGVzajdPNGpBb1RjTkI2a3Z5dUY4QzIyYTFWZnFvZ1Uxa1JzUkxCRmV0RVA4YmY5SzlSTTdrNDdGbks4ZUV2dlJvaGJnVlkzeXQ0MjJNQk8tS1RtTzZhcTFuaDZN?oc=5)
+
+2026-12-20 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elpfYW5zRmV0a0FoRWd5a1ZxdjMtU2E5MzUwM0VMam05MVkxcHMyTlBPRzZHc2g0Qm82VVdQbWNYUkxJMWhiME1PSUdpeHdZZWpKMVpiVlg4dEFiMDlPWHQ2Q0lUMGNxbUl0N3IzZ0lJREhGLXZYOVFLWS1BLVhySll1T3QxazBUUFJsV0x1YmtCTFdLZ0pDZkxyVWJyeTdKUzlZR1c0UTJVbGVzajdPNGpBb1RjTkI2a3Z5dUY4QzIyYTFWZnFvZ1Uxa1JzUkxCRmV0RVA4YmY5SzlSTTdrNDdGbks4ZUV2dlJvaGJnVlkzeXQ0MjJNQk8tS1RtTzZhcTFuaDZN?oc=5)
 
 ---
 
@@ -455,86 +535,6 @@ Bron: [BN DeStem](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZE50ZW10R
 <span class="news-basis">Verband: “tumor” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ1ZOU09EUHRnQmNFSFBjcDB1ZmNHZkJCeHRXWThnSDZHc0NhRnBVZHhqajJxV0ZYUWRXMDBtRVBqanRGMjhPLVR3OTl2QTVSbF82MXlQaGZfdEJyM3NuSThDT0ZGSHlQZlo3ZENIdnBqalNlQ2lCNktsZG1IQjRZSkpsMGtrLWM0N2FqczVaMGpDTXg1QWtoZFRMSld4TC1VaU42SzN5NWphZ1hIYXJ1M3VWR0NlMnNDUmNQck5qejY2cWVvRkRrMS16Vmo5WDk2cjVlRWNfbWk?oc=5) · [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRUTUlyTDlRTm1oblg3WlNJT0UxY2E2emtheDFVdWhxZkJDUGxlSnJRakhWZFRtUWl2SVBFaWNYM2hXckROSkVUOFEwVlRmcEJwWjgwankyMkRadDdqMDVnVENxSDlHR3VmbVBlbTlFcVZ3cE9fNW5WakRaZkdVUWpuSmdsOExOTjNrSXdOa0NULUVxTlN3akJ3ckxPSjNCeFB4aXZsa2Z2d1hYVjU0dm9ieEtLdGJSMDZrMy1lYlMxWUgtMXZFUl80SnhsaDAtRGNFRFlxMHQ?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZkxvaENFNktHTGhZS2ZZNnhFN1dRWEZhb3JxWWR4R0VDcC1ta2htdEFCMkg4T3Y1T0tSWGYwU2d0NHJJNV9wNGpLRHFGU0paUTdQMF9DUk1YXzFIeENjVlFnQVpqal9qYjRTRWhPRVVLY0xSMTlrdWdhQ25CYXVIQUlwU2k3WkdzZFEwWGk2Mml0SW82bjJUSEtsWW5rVDhMRUprTnl4TVhscnpFOGRoZW5odWJueEJ2YWVVc3VmMHhGMVlSbW0zUDVzbGt0VTRWZVhLY2htRXZRV1ozeWVJeTNITlA?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1ladDRnaDB6dlFPWDlPRnExbDBKUS13UExlVGF6cmV4RFZCOEw2MzhtNFV2QWEwVVN6bWZkNGxQVDlZSXpyNE9IMHVVOUlPT1U3R2lMYzJiVUVTZ05vME5wQ1BpWEo0OVhYbnlqSGl1dTgxUWhOd2RqQVlQOXBTOXFUQkFDLVZqSjQ2cnh6V0ZYM1ZpLXN3QjEzdUw2RTltSktXNVU0SGVzVWJIV0lnQ3ROSEU0eUxKeDluNUNPb2ItZWNNdWthdHVuaUtqMzNnSExwVWJjNjk?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVEFRRGNGWlR2S1JDZGRyb0R6N3V0aWJUdGF5eDV4OGRKa3VMOTREekN3SHlkbV9JdWI3NHN1M0EtN05NRmtTSk5xTERvNW5ZT0diaGRTRUN6LVM3N1pXTnNHMXRSVkp6cHpOZG1HNTV0a3d2d05MZzFGbUJ5LWxQVTdyejNkMGwweUNyUndRWGV3N3FoTnA1T0NYTkNRUzNpMTVqbjNEU1RIX2E4QkNPZFhjdHZ3aEdTb0ExdThHTWpKVU96SGRpVFcyZ2ZMdkdGVzFXUWQyVTRrZkxwcmlWUA?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRE1ZbGdEZW1KZnV1RXFQRUVNSzlVdjMwbjY5VW9vWVNRcThWS0dVMDUwRHRmVG8zZUtBU2VwQ0VCWml1eGQ2RXRBVU1oV0tScEFpeDF3ZVVHbVRMWVRpVkszSVkzVlp0OWpaV09fc3BsOUhTdjYyeGJPX1JVc0djS1k0TGdLRlZhVnZabXJHM2VnUEtlZjh5WHBRZ042dUFYWEJkVnZTaE4tekN4OHZhVmIxNmlTM0RfcklsT2FreDZQMVVMblNXTVRoMTZUQU5TYVJ6RnRLOUIzQ3lYYVRYRXhwN0hxcy00WkdRTkppcy0?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeWt5OG5NRGN6b2d3eno4c0YzbEN1T1VnTzJEN1dDQXBHai1qSlFvUEVObHRXQk4zc1l1ZVJWUXJwQ1Z5bkhMSUV5cmQ3LWZ3NVVVM0N0MHZZeTNUcDlmYjhnejZVRVgxcmtCVlJfLURMS3RVdEIxQnZTN0c3UVJkdV9VYzBwYUNmcnJSN0pHTVdoY0taZGdtb19FQjJvRS14WnJoaUNJZzYxZGIxcC1iOVU5Nm41QTl6WFQ1U21IcnRYRHRWS0dRTmw2NlFnb2lRN1VfZVNGWnBzb0RLTFRiZUpBaUJkTDNLTHZ3N2MyRDJMWXQ4QllUaA?oc=5)
-
----
-
-### [Daley (12) heeft zeldzame kanker aan zijn oog en staat een lange chemo te wachten - De Gelderlander](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYmVmRE94X1l2anQxVlIxZ1JZel96RkpXR3JYa2VBZzM5SGJTeTZEdWdBU0lyRDIwd29UU0hSN1VzaDFXWFlfYlJZS09ITFczaXozX2tCRWhCQkdhbDBYMnlUeXg4VlNwLWFNZEZQTE1XWmNtYXFVQkFvQTJncTRJZDR5TUhlUUJReEUza3c3M21KUVh2TUE5QlVNZXVtVks4ZHh4azl4VDFYcDdpTVJ6QkNKWlFUb0tIQ094U2M1TG1IQ2s?oc=5)
-
-2026-12-10 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYmVmRE94X1l2anQxVlIxZ1JZel96RkpXR3JYa2VBZzM5SGJTeTZEdWdBU0lyRDIwd29UU0hSN1VzaDFXWFlfYlJZS09ITFczaXozX2tCRWhCQkdhbDBYMnlUeXg4VlNwLWFNZEZQTE1XWmNtYXFVQkFvQTJncTRJZDR5TUhlUUJReEUza3c3M21KUVh2TUE5QlVNZXVtVks4ZHh4azl4VDFYcDdpTVJ6QkNKWlFUb0tIQ094U2M1TG1IQ2s?oc=5)
-
----
-
-### [Hoe rode wijn een medicijn werd en je er na 2023 kanker van krijgt](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
-
-2026-12-08 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [Foodlog](https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFJrVms3aE1WdzJHZUpiU2g1WmQ3RUotdlhLc1VKTFZwWGhXaFhiTExvcG0zSzk1bGhUUzNxWFRlZmRBOWgzcWFyTi1NMmR6QndPdVd5NmtEdDRKcTM0eW1sV0Q0ei1jV0JZZmo0cEZuTHM3ejFIQTZhaEp5b1Vpek9DM2hVMms?oc=5)
-
----
-
-### [Twee ziekenhuizen werkten samen om een ​​tumor in de buurt van het ooglid van een 18-jarig meisje te verwijderen.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmVPS2ZTMFNDNElnMnBORDhpcFQ5UTZDb2lad1dVbFpJTUp1ZGhsanRVbWo5QjNSU2cwVHZ6eW5HS1JWWjNneUFOOU5PbVlMVnFMdzFUQUt0MDlGRl9xLTEyazRnY1p3aDQ3WjNwUDU5MmItc29uYktGYW9mSG43dWxUd2N0LTREU3N1V0xfeFNKZw?oc=5)
-
----
-
-### [Twee grote ziekenhuizen in Ho Chi Minh-stad hebben een operatie uitgevoerd om de tumor te verwijderen, waarbij het gezichtsvermogen en het uiterlijk van het meisje behouden zijn gebleven.](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRZRWpDM0h4aEMyeEVGZ0x3NU5pWWNLZVNIMFQ4c0w1ZGJRSzVqa1Uzc0NHWG1FQXV2UUMwLXRmQzZjVEJXUUtfUV9SdkYwWHhKN3J6VmJFTTdWcmVqOWhZLVZBaVpXa2JSWWkxZ0pHSXVHaHJmUlYzbjExdnFGRnVyb2JxV2x4eThEcXpZMFZTYnhvQk9TZzNpNmtxSE9lNzloaG5n?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRZRWpDM0h4aEMyeEVGZ0x3NU5pWWNLZVNIMFQ4c0w1ZGJRSzVqa1Uzc0NHWG1FQXV2UUMwLXRmQzZjVEJXUUtfUV9SdkYwWHhKN3J6VmJFTTdWcmVqOWhZLVZBaVpXa2JSWWkxZ0pHSXVHaHJmUlYzbjExdnFGRnVyb2JxV2x4eThEcXpZMFZTYnhvQk9TZzNpNmtxSE9lNzloaG5n?oc=5)
-
----
-
-### [Een vreemde tumor teisterde het jonge meisje jarenlang.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdkdTJWdDlFTHNwekhxRGlsV0pxN0I3Mk9vTDROblk4UzdCak1UMXdIbXVyQll3V0RMSDFfMnZwOEdOQUVFNHMwZXJtcW1wNEpOTWlISzVKZ1pZYTJtbXdKemQtNllROHlTZVB0bkxzZkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXakYtZUdkdTJWdDlFTHNwekhxRGlsV0pxN0I3Mk9vTDROblk4UzdCak1UMXdIbXVyQll3V0RMSDFfMnZwOEdOQUVFNHMwZXJtcW1wNEpOTWlISzVKZ1pZYTJtbXdKemQtNllROHlTZVB0bkxzZkE?oc=5)
-
----
-
-### [Je krijgt kanker, en dan? Drie verhalen, één boodschap](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnlRaFA4RUNLMWE0VmI0MlRQU29EVm56aHBteW9XNkJhV0U5aUo2MUpNSlRiX3ZTejdtaEtVSjZQTDFfb3V6X1hNVzBGMTduemt4NWZHclFhNGgxa0tiSTJiY3VKc3RSMWxzZUVGS3ZUZ0pWb0c0YlVEWEl5c2c3NHFsejlLTmpVM3owcHFtYzNaSXFlemhZbDdHNFJ6bmphSk9zOU1Qejc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [DeMooiSonenBreugelKrant](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnlRaFA4RUNLMWE0VmI0MlRQU29EVm56aHBteW9XNkJhV0U5aUo2MUpNSlRiX3ZTejdtaEtVSjZQTDFfb3V6X1hNVzBGMTduemt4NWZHclFhNGgxa0tiSTJiY3VKc3RSMWxzZUVGS3ZUZ0pWb0c0YlVEWEl5c2c3NHFsejlLTmpVM3owcHFtYzNaSXFlemhZbDdHNFJ6bmphSk9zOU1Qejc?oc=5)
-
----
-
-### [Geriaters willen vroeger mee beslissen, ook op oncologie, cardiologie en nefrologie](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0owYUxsZTIycXB6TlhsTmhwSmxXSkhtX1hLamRCSkxNY19SUnlZUmZPYUFBcUJ1dmJfY1pYTV9ITFY2VXpnN0E3bV9FelhvdkxaU2U3c0hDblIxYkJDUVBMaGdNYnNoZ0k1TmxyamNNOU5HaDVLellUNnRwYUNodjNkOEk4RExFNDNmQWZUVl9Tb3BtSGc3aHZWMGFxbTc0a3hQR3BTYzh2UG9IWGpiVEZlQ1l5Z2c4Q2JXNGc3eTdEYzF3Y2d0WWJLY19QNVE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">oncologie</span>
-
-<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [Medi-Sfeer](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWRmc0owYUxsZTIycXB6TlhsTmhwSmxXSkhtX1hLamRCSkxNY19SUnlZUmZPYUFBcUJ1dmJfY1pYTV9ITFY2VXpnN0E3bV9FelhvdkxaU2U3c0hDblIxYkJDUVBMaGdNYnNoZ0k1TmxyamNNOU5HaDVLellUNnRwYUNodjNkOEk4RExFNDNmQWZUVl9Tb3BtSGc3aHZWMGFxbTc0a3hQR3BTYzh2UG9IWGpiVEZlQ1l5Z2c4Q2JXNGc3eTdEYzF3Y2d0WWJLY19QNVE?oc=5)
-
----
-
-### [Verwoest door kanker.](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaXzQ5WUZfbWZKWmVpekJxeU9hLU9IcXN5TTEtLXBTc19xcTdvb2NuTzZ0YWt6cXh0R2YyUGpPQ21qckpuZ2t0bDZYUklpWWNnTHFKSmFTb3dBbU1MNDFib2JR?oc=5)
 
 ---
 

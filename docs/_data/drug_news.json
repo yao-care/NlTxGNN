@@ -32,12 +32,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Nieuws over Acyclovir",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over postcovid (sequela of covid-19)",
-      "count": 18
+      "title": "Nieuws over long covid (sequela of covid-19)",
+      "count": 22
     }
   ],
   "/drugs/alitretinoin/": [
@@ -109,12 +109,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 32
+      "count": 36
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 31
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 35
     },
     {
       "url": "/news/neuroblastoma/",
@@ -280,12 +280,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/cefazolin/": [
@@ -304,12 +304,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -505,7 +505,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -601,8 +601,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 31
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 35
     }
   ],
   "/drugs/droperidol/": [
@@ -679,17 +679,17 @@
     {
       "url": "/news/epirubicin/",
       "title": "Nieuws over Epirubicin",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 31
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 35
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -701,12 +701,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/peritonitis/",
@@ -754,12 +754,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 24
+      "count": 28
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over postcovid (sequela of covid-19)",
-      "count": 18
+      "title": "Nieuws over long covid (sequela of covid-19)",
+      "count": 22
     },
     {
       "url": "/news/chickenpox/",
@@ -817,7 +817,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Nieuws over multipel myeloom (plasma cell myeloma)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/flunitrazepam/": [
@@ -865,12 +865,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/glimepiride/": [
@@ -1678,8 +1678,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 31
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 35
     },
     {
       "url": "/news/liver-sarcoma/",

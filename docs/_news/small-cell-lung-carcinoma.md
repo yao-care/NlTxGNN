@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over longkanker (small cell lung carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 14 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 18 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over longkanker (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over longkanker (small cell lung carcinoma)?">
-<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>18 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “longkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (18)
+
+### [Terugblik: bijeenkomst voor mensen met longkanker met een mutatie in het UMCG - Longkanker Nederland](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkdaOVdJODVybzJneld5OGdTV1NQbDU5NHZWcXllbFRNcjJ3UXFlcXVSNzFxSy1NWnZqbkUwdVFmZlpqOVZKOXhlYlluVTVFbVI5Y0ZWdXROcERkRE9tNDFJTTJ2RkJXVWoyeVV5STlORFZYbTYtRDVoQ3FNMko4cGw3V01GeklBM042VDlHek4wcUxvRktNNkNfdXhpcWZTOTJnandIUHhmUU84R19MWFJteVpXbE1wWWc?oc=5)
+
+2026-12-21
+
+Bron: [Longkanker Nederland](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkdaOVdJODVybzJneld5OGdTV1NQbDU5NHZWcXllbFRNcjJ3UXFlcXVSNzFxSy1NWnZqbkUwdVFmZlpqOVZKOXhlYlluVTVFbVI5Y0ZWdXROcERkRE9tNDFJTTJ2RkJXVWoyeVV5STlORFZYbTYtRDVoQ3FNMko4cGw3V01GeklBM042VDlHek4wcUxvRktNNkNfdXhpcWZTOTJnandIUHhmUU84R19MWFJteVpXbE1wWWc?oc=5)
+
+---
+
+### [Na agressieve longkanker bakt Guido (76) brood voor Kom op tegen Kanker: “Ik dacht niet het eindejaar te halen”](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elpfYW5zRmV0a0FoRWd5a1ZxdjMtU2E5MzUwM0VMam05MVkxcHMyTlBPRzZHc2g0Qm82VVdQbWNYUkxJMWhiME1PSUdpeHdZZWpKMVpiVlg4dEFiMDlPWHQ2Q0lUMGNxbUl0N3IzZ0lJREhGLXZYOVFLWS1BLVhySll1T3QxazBUUFJsV0x1YmtCTFdLZ0pDZkxyVWJyeTdKUzlZR1c0UTJVbGVzajdPNGpBb1RjTkI2a3Z5dUY4QzIyYTFWZnFvZ1Uxa1JzUkxCRmV0RVA4YmY5SzlSTTdrNDdGbks4ZUV2dlJvaGJnVlkzeXQ0MjJNQk8tS1RtTzZhcTFuaDZN?oc=5)
+
+2026-12-20
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elpfYW5zRmV0a0FoRWd5a1ZxdjMtU2E5MzUwM0VMam05MVkxcHMyTlBPRzZHc2g0Qm82VVdQbWNYUkxJMWhiME1PSUdpeHdZZWpKMVpiVlg4dEFiMDlPWHQ2Q0lUMGNxbUl0N3IzZ0lJREhGLXZYOVFLWS1BLVhySll1T3QxazBUUFJsV0x1YmtCTFdLZ0pDZkxyVWJyeTdKUzlZR1c0UTJVbGVzajdPNGpBb1RjTkI2a3Z5dUY4QzIyYTFWZnFvZ1Uxa1JzUkxCRmV0RVA4YmY5SzlSTTdrNDdGbks4ZUV2dlJvaGJnVlkzeXQ0MjJNQk8tS1RtTzZhcTFuaDZN?oc=5)
+
+---
+
+### [Manon blijft positief ondanks haar strijd tegen ongeneeslijke longkanker](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3pMT1Y4UTV1b2JIbkNwNDZDU2xiQ0ZKQnlLN01LTUM0N1FHRERRRnpjYkR2TVpKV1dGVGsya2lEb2hJOE0zNHBxdUZranVyczRpWUloRkxTMGk4RHZhelotcGpBTjdzMDY4WHduNkYwYnluQm9LVktsZk1qU2Q2cEdOeFVmbUZlN0oyRHpOWEtOVVhEU3E4bDMxdHBvdG04RnZSZmRyRQ?oc=5)
+
+2026-12-18
+
+Bron: [L1](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3pMT1Y4UTV1b2JIbkNwNDZDU2xiQ0ZKQnlLN01LTUM0N1FHRERRRnpjYkR2TVpKV1dGVGsya2lEb2hJOE0zNHBxdUZranVyczRpWUloRkxTMGk4RHZhelotcGpBTjdzMDY4WHduNkYwYnluQm9LVktsZk1qU2Q2cEdOeFVmbUZlN0oyRHpOWEtOVVhEU3E4bDMxdHBvdG04RnZSZmRyRQ?oc=5)
+
+---
+
+### [‘Doorbraak bij behandeling van kleincellig longkanker’ - Pharmaceutisch Weekblad](https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0REekwya2pCdVh1eC1zZTVCeGo1ZkJHM3UtN3J6dkJvMVdnd2tIUnpOZUhtNDBrdU5EUjBRWmU3Y1RXR1pDa1lWUExzNklWYjdaZG9ZQzdPdDBLRk5MZ0dSV1YtRThKT3Q4NWhlQ2xWcEs0elF0NXJPMGtieEI0SlU5SU9BWHJ0MjlDWWlNWWZLR0xDXzR3ckFMT2ptdzB5VDU4ZmRIbw?oc=5)
+
+2026-12-18
+
+Bron: [Pharmaceutisch Weekblad](https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0REekwya2pCdVh1eC1zZTVCeGo1ZkJHM3UtN3J6dkJvMVdnd2tIUnpOZUhtNDBrdU5EUjBRWmU3Y1RXR1pDa1lWUExzNklWYjdaZG9ZQzdPdDBLRk5MZ0dSV1YtRThKT3Q4NWhlQ2xWcEs0elF0NXJPMGtieEI0SlU5SU9BWHJ0MjlDWWlNWWZLR0xDXzR3ckFMT2ptdzB5VDU4ZmRIbw?oc=5)
+
+---
 
 ### [Leven vrouwen met longkanker langer dan mannen? Longarts Guus van den Heuvel zocht het uit - Longkanker Nederland](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFJrcEk1TGdoRkpob2lGd29LdnBObHdTN2lGMzFMYzBhck9xQkpGeFluX2lZNUpBR0xPQkI3QXBzYTVuajRmWGE2SEdtdFNBWG1SWHdLMU9xMEtXTlJzT0ZheDJ2SVVMckxTczZ6cGNkNENjQUpKdVducWgwS1NOeC1IVU4yRXZHSWt3ODVBRVE0UVZ0bG1OWjVDREFfZ1F1U0VWNXhucFc0OFF0QWNZZTdVVFBLUkJQbE1MWTNLMUI2VU5sRmh3TWZ0Yw?oc=5)
 

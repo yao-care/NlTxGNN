@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Dorzolamide?">
-<strong>Dorzolamide</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Dorzolamide</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dorzolamide met het
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (8)
+
+### [Aanhoudende koorts, ademhalingsfalen als gevolg van Strongyloides-sepsis en meervoudig orgaanfalen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ademhalingsfalen</span>
+
+<span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5)
+
+---
 
 ### [Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
 
@@ -48,6 +58,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dorzolamide met het
 <span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+---
+
+### [Alopecia en trots op kale kop: Noor deelt haar verhaal - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNSMkthQ2sydGl3Q05iZWl4cnhxTXlnVUlPcWxtTGs4NlUxT20wTWRkTEhJalluZ3Rha2F4dHZqd1o3VlM0RkJJd0JJMzZ4ekFYbUVkeFRWaWE5c1FPcWFlbC11NEZYLUxjMFV3Q3lrYktXdkVxRkQ1WUFKQVk1dW1wY2Nsbng2eEJIbER0SHpnSURPRVhZWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Verband: “alopecia” → voorspelde indicatie “alopecia” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNSMkthQ2sydGl3Q05iZWl4cnhxTXlnVUlPcWxtTGs4NlUxT20wTWRkTEhJalluZ3Rha2F4dHZqd1o3VlM0RkJJd0JJMzZ4ekFYbUVkeFRWaWE5c1FPcWFlbC11NEZYLUxjMFV3Q3lrYktXdkVxRkQ1WUFKQVk1dW1wY2Nsbng2eEJIbER0SHpnSURPRVhZWQ?oc=5)
 
 ---
 

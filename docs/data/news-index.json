@@ -1,7 +1,131 @@
 {
-  "generated": "2026-12-22T14:33:23.094586+00:00",
-  "count": 457,
+  "generated": "2026-12-22T23:31:21.700342+00:00",
+  "count": 463,
   "news": [
+    {
+      "id": "75cc1de8e369",
+      "title": "Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker",
+      "published": "2026-12-22T17:01:23+00:00",
+      "sources": [
+        {
+          "name": "1Almere",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5010e8f2732",
+      "title": "Silvie uit Opgrimbie (Maasmechelen) maakt wenskaarten ten voordele van Kom op tegen Kanker",
+      "published": "2026-12-22T13:34:00+00:00",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8xQk9ySVR2QVotdU1nVlVIcWlrbFh3YnFnRjA5VlhuRG9IeHM1MGdkRFRQVXFqTGFyMElTREwwZHZYT2k1eUFvSmJmT0JyUDVpdUdMdzdfQjVEdHpvZ3YtTFJlTFFQY3h1NFhXbENBN0ZBckJfWlUwOTRHaVFab3ZzZUVfQkVELUUzX1dYcktLMUZ5X3JWMTl0dWgxMFpOOS00WlRQRktrWkVXdHpZWEVNR3hWczd0WHZzMWtOVlN3dllTZA?oc=5"
+        },
+        {
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1c5MS1wS25NT3ZRcGRxX2FjOXZMM0NNWWR3ZUc3cmxpaThvMFVTb2dkaHBSZkxSajNWNzdxYnZxT2kyeWZLaXBmX0ZWWHp2eUdzMkhzMmZVY1k4Um96b3g4Rlh4R01obmxkN05TNV80ckFLclFVRDFrT3dHbkRhTUw5VjZyazFfSE14TXJpbjI0VklIZUpSQnlvZDJkUWNuYURBX0FrbGF6YWh2a0ZVUHk2VVBzSnljZFZPOVRDeFg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "7265148b38f9",
       "title": "Patiënten bij wie plotseling kanker in een vergevorderd stadium wordt vastgesteld.",
@@ -63,31 +187,6 @@
       ]
     },
     {
-      "id": "daba03414ece",
-      "title": "Gilead Sciences krijgt versnelde FDA-goedkeuring voor celtherapie Zenddmya bij multipel myeloom",
-      "published": "2026-12-22T12:16:25+00:00",
-      "sources": [
-        {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multipel myeloom",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "36aea1491451",
       "title": "Sentire, centrum voor leven met en na kanker - Goudse Post",
       "published": "2026-12-22T12:09:27+00:00",
@@ -142,36 +241,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7385a4362fb6",
-      "title": "Van long covid naar een eigen horlogemerk › GROC - Groninger Ondernemers Courant",
-      "published": "2026-12-22T12:00:01+00:00",
-      "sources": [
-        {
-          "name": "Groninger Ondernemers Courant",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWo2UWtMbGxQZzBNaEJSQ2tKV29FSER3ZEc4VEozMGRiWGJ2RGVkMVZJVmo1VG5ER0ttNXRUTEZ6Ml9ZdVFEcFVabUhXNUdjUGhBXzFrdHVDU2s0R1ZqVWU2NGJvbHdLWlh4MnRZUXh5bHIwYTZhU1JQRWNIakdKZkE1d3BkNHY2NVNBNWlNRUwzWTlBYmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long covid",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -292,6 +361,530 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e5e06ad3371",
+      "title": "Darmkanker bij jonge mensen: let op deze signalen",
+      "published": "2026-12-22T07:30:52+00:00",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f27845865365",
+      "title": "Aanhoudende koorts, ademhalingsfalen als gevolg van Strongyloides-sepsis en meervoudig orgaanfalen.",
+      "published": "2026-12-21T07:36:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2be14612e63",
+      "title": "De nachtmerrie van \"verkrampte benen en slapeloze nachten\" als gevolg van jicht en de strijd om op 54-jarige leeftijd weer soepele benen te krijgen.",
+      "published": "2026-12-21T05:21:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2ZWb1p1bm1DWmFSeVN2X2NhVFF3RmFiRUNPYUkyMldDc0JfdGhtQ2hKRGVSWU85Ui1KdHd1YkVCTGh3bHhkSWtnQ0phQlZfMUVreXJqWS00MHRGZEoyZmpfbmxrQlNER0pQaHNDTW1LYlFVbnVERmZMSWJHcm9FWmt0b2dBYUU0bHluSEF1b2FmQmRPTnN6ODN4ZU1qaGllUnlNQzJhSUVkUzFGclhBbHdqOElpZkVjb1J4MC10QmNZMF9f?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "jicht",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e02cecd0f13",
+      "title": "De geneeskundestudent met de hoogste cijfers koos voor kindergeneeskunde nadat hij een kind met leukemie had ontmoet.",
+      "published": "2026-12-21T01:43:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzlEX0dyRzBMV3pGNVBqWjdtMnh3SEZqZkNsQ3ctaFFuNEdYazR2T01ZUnJxckkzMnBjUjI5MXJ4OWQzVlRSSjN2UWIxOHdNd2RoNHNTMVNxU1A0YV9yaWl5ZU03VVNoRE5JdXZycGtQbVRJWUl4THBoZlVUWkxjSW5xNzRLZUthT0hRSW9hRWxzeVMzV2pORA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77c370a19272",
+      "title": "Alopecia en trots op kale kop: Noor deelt haar verhaal - Head Topics",
+      "published": "2026-12-20T19:28:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNSMkthQ2sydGl3Q05iZWl4cnhxTXlnVUlPcWxtTGs4NlUxT20wTWRkTEhJalluZ3Rha2F4dHZqd1o3VlM0RkJJd0JJMzZ4ekFYbUVkeFRWaWE5c1FPcWFlbC11NEZYLUxjMFV3Q3lrYktXdkVxRkQ1WUFKQVk1dW1wY2Nsbng2eEJIbER0SHpnSURPRVhZWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "lubiprostone",
+              "name": "Lubiprostone",
+              "url": "/drugs/lubiprostone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b83f0a8d281",
+      "title": "Het hoofd van de oncologieafdeling van het Bach Mai-ziekenhuis schetst de groepen mensen die in aanmerking komen voor screening op leverkanker.",
+      "published": "2026-12-18T02:21:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2V5RlY1Z3NQeEhpYXk0UlM5N0UtWnY0VWxUSnc5ejlDYjVScVZpSkpiLWprUGd0M0k0WmhEZnhaUFFfeXdSZXZKbk54ZUpqWUYtdE9vdkttMGFsOWVHVl9kUGd1UF9Ua2dsZTRCdXJENTgyc1JEQ01OT25BcVA3bVRTeHVTQUVYREYxTFpaRVVUeUpETkdHam5RUUdIbkwzTUxLUFJXZklSekE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "leverkanker",
+          "related_drugs": [
+            {
+              "slug": "fluorouracil",
+              "name": "Fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a82a63324c4f",
+      "title": "Glaucoom: een minder belastende behandeling om beter te behandelen op lange termijn",
+      "published": "2026-12-18T00:32:13+00:00",
+      "sources": [
+        {
+          "name": "Artsenkrant",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoom",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11600c6e4860",
+      "title": "Bedrijf Khloé Kardashian moet 9 miljoen dollar betalen aan voormalig werkneemster met kanker - De Telegraaf",
+      "published": "2026-12-17T21:56:18+00:00",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3lLeC1kNUVzdGpmUDdtaC1SUXBWM0xjWGcwSlUzdk96cFZMeU1tcGJ3ekR2YlB3SXdkSk1GRGJpMlFtQXNZQ2JJZGJhSGVyWndnekJya3ZBcDROZTBHZ3pjV3hLaW0wOVpPeGpfQzNBOWNwVHlsX3pJSUhxTUMxNDhudWRTWVVsb2NSZmQyWmRiUHZoaDBPNnA0Z3h5Uk1JYklNLThRNVRSN2xuazJweTVELWNLSmtpZm9aZXViWHVBQjRacHk0cnRUOWU3X2FNRVVwVDl1bDdfRklyNG5IbTU0SjFvamVmNVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c93353789369",
+      "title": "Leven vrouwen met longkanker langer dan mannen? Longarts Guus van den Heuvel zocht het uit - Longkanker Nederland",
+      "published": "2026-12-17T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Longkanker Nederland",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFJrcEk1TGdoRkpob2lGd29LdnBObHdTN2lGMzFMYzBhck9xQkpGeFluX2lZNUpBR0xPQkI3QXBzYTVuajRmWGE2SEdtdFNBWG1SWHdLMU9xMEtXTlJzT0ZheDJ2SVVMckxTczZ6cGNkNENjQUpKdVducWgwS1NOeC1IVU4yRXZHSWt3ODVBRVE0UVZ0bG1OWjVDREFfZ1F1U0VWNXhucFc0OFF0QWNZZTdVVFBLUkJQbE1MWTNLMUI2VU5sRmh3TWZ0Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e041074fa49c",
+      "title": "Advies - niet vergoeden amivantamab (Rybrevant®) in combinatie met chemotherapie voor de behandeling van gevorderde niet-kleincellige longkanker - Zorginstituut Nederland",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Zorginstituut Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGJPNlFkbW1fNTdzaGotLTdRWEhMUm5Cb2EzRGRFNWNwNGJ2MlgwTnRVY3JKVGE4REo2SDcwY0lfaTRoUVJ4RVFFWm9RZkFnTkdHNTNpd1ZTcjZHZVQ2QTRzZXlkV0gwQjJWV3c5Z2pvOHUxRmFfbkd3WDlkOHNXaXh1ak1GM0JENldRU3N3Z2NOcGNjSllOdFp3dTE3bF9KVV9fRXhqbkEtREN0UlJxV3h2RHQ0bTlNd1FfLUdpVkFxNUxFdkE2NTVzSTJNSUp3UWNxbm1BVDlaS0hJWEVhZUo5U3RHNE1Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "kleincellige longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "non-small cell lung carcinoma",
+          "keyword": "niet-kleincellige longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97ab988eb60d",
+      "title": "Mannelijke onvruchtbaarheid kan wijzen op verhoogd risico op kanker en hartziekten - Newsmonkey -",
+      "published": "2026-12-16T06:42:19+00:00",
+      "sources": [
+        {
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hartziekten",
+          "related_drugs": [
+            {
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daba03414ece",
+      "title": "Gilead Sciences krijgt versnelde FDA-goedkeuring voor celtherapie Zenddmya bij multipel myeloom",
+      "published": "2026-12-22T12:16:25+00:00",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multipel myeloom",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7385a4362fb6",
+      "title": "Van long covid naar een eigen horlogemerk › GROC - Groninger Ondernemers Courant",
+      "published": "2026-12-22T12:00:01+00:00",
+      "sources": [
+        {
+          "name": "Groninger Ondernemers Courant",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWo2UWtMbGxQZzBNaEJSQ2tKV29FSER3ZEc4VEozMGRiWGJ2RGVkMVZJVmo1VG5ER0ttNXRUTEZ6Ml9ZdVFEcFVabUhXNUdjUGhBXzFrdHVDU2s0R1ZqVWU2NGJvbHdLWlh4MnRZUXh5bHIwYTZhU1JQRWNIakdKZkE1d3BkNHY2NVNBNWlNRUwzWTlBYmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -632,46 +1225,6 @@
               "slug": "fludarabine",
               "name": "Fludarabine",
               "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5e02cecd0f13",
-      "title": "De geneeskundestudent met de hoogste cijfers koos voor kindergeneeskunde nadat hij een kind met leukemie had ontmoet.",
-      "published": "2026-12-21T01:43:28+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzlEX0dyRzBMV3pGNVBqWjdtMnh3SEZqZkNsQ3ctaFFuNEdYazR2T01ZUnJxckkzMnBjUjI5MXJ4OWQzVlRSSjN2UWIxOHdNd2RoNHNTMVNxU1A0YV9yaWl5ZU03VVNoRE5JdXZycGtQbVRJWUl4THBoZlVUWkxjSW5xNzRLZUthT0hRSW9hRWxzeVMzV2pORA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leukemie",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -1059,36 +1612,6 @@
       ]
     },
     {
-      "id": "3b83f0a8d281",
-      "title": "Het hoofd van de oncologieafdeling van het Bach Mai-ziekenhuis schetst de groepen mensen die in aanmerking komen voor screening op leverkanker.",
-      "published": "2026-12-18T02:21:02+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2V5RlY1Z3NQeEhpYXk0UlM5N0UtWnY0VWxUSnc5ejlDYjVScVZpSkpiLWprUGd0M0k0WmhEZnhaUFFfeXdSZXZKbk54ZUpqWUYtdE9vdkttMGFsOWVHVl9kUGd1UF9Ua2dsZTRCdXJENTgyc1JEQ01OT25BcVA3bVRTeHVTQUVYREYxTFpaRVVUeUpETkdHam5RUUdIbkwzTUxLUFJXZklSekE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "leverkanker",
-          "related_drugs": [
-            {
-              "slug": "fluorouracil",
-              "name": "Fluorouracil",
-              "url": "/drugs/fluorouracil/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b75c2c0211b4",
       "title": "Zeeland telt 400 mensen die door long covid niet meer kunnen werken en een uitkering krijgen - Omroep Zeeland",
       "published": "2026-12-17T17:23:00+00:00",
@@ -1203,41 +1726,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c93353789369",
-      "title": "Leven vrouwen met longkanker langer dan mannen? Longarts Guus van den Heuvel zocht het uit - Longkanker Nederland",
-      "published": "2026-12-17T07:00:00+00:00",
-      "sources": [
-        {
-          "name": "Longkanker Nederland",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFJrcEk1TGdoRkpob2lGd29LdnBObHdTN2lGMzFMYzBhck9xQkpGeFluX2lZNUpBR0xPQkI3QXBzYTVuajRmWGE2SEdtdFNBWG1SWHdLMU9xMEtXTlJzT0ZheDJ2SVVMckxTczZ6cGNkNENjQUpKdVducWgwS1NOeC1IVU4yRXZHSWt3ODVBRVE0UVZ0bG1OWjVDREFfZ1F1U0VWNXhucFc0OFF0QWNZZTdVVFBLUkJQbE1MWTNLMUI2VU5sRmh3TWZ0Yw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
             }
           ]
         }
@@ -1383,63 +1871,6 @@
               "slug": "fludarabine",
               "name": "Fludarabine",
               "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e041074fa49c",
-      "title": "Advies - niet vergoeden amivantamab (Rybrevant®) in combinatie met chemotherapie voor de behandeling van gevorderde niet-kleincellige longkanker - Zorginstituut Nederland",
-      "published": "2026-12-16T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Zorginstituut Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGJPNlFkbW1fNTdzaGotLTdRWEhMUm5Cb2EzRGRFNWNwNGJ2MlgwTnRVY3JKVGE4REo2SDcwY0lfaTRoUVJ4RVFFWm9RZkFnTkdHNTNpd1ZTcjZHZVQ2QTRzZXlkV0gwQjJWV3c5Z2pvOHUxRmFfbkd3WDlkOHNXaXh1ak1GM0JENldRU3N3Z2NOcGNjSllOdFp3dTE3bF9KVV9fRXhqbkEtREN0UlJxV3h2RHQ0bTlNd1FfLUdpVkFxNUxFdkE2NTVzSTJNSUp3UWNxbm1BVDlaS0hJWEVhZUo5U3RHNE1Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "kleincellige longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "non-small cell lung carcinoma",
-          "keyword": "niet-kleincellige longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
             }
           ]
         }
@@ -3242,96 +3673,6 @@
       ]
     },
     {
-      "id": "a82a63324c4f",
-      "title": "Glaucoom: een minder belastende behandeling om beter te behandelen op lange termijn",
-      "published": "2026-12-18T00:32:13+00:00",
-      "sources": [
-        {
-          "name": "Artsenkrant",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoom",
-          "related_drugs": [
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "11600c6e4860",
-      "title": "Bedrijf Khloé Kardashian moet 9 miljoen dollar betalen aan voormalig werkneemster met kanker - De Telegraaf",
-      "published": "2026-12-17T21:56:18+00:00",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3lLeC1kNUVzdGpmUDdtaC1SUXBWM0xjWGcwSlUzdk96cFZMeU1tcGJ3ekR2YlB3SXdkSk1GRGJpMlFtQXNZQ2JJZGJhSGVyWndnekJya3ZBcDROZTBHZ3pjV3hLaW0wOVpPeGpfQzNBOWNwVHlsX3pJSUhxTUMxNDhudWRTWVVsb2NSZmQyWmRiUHZoaDBPNnA0Z3h5Uk1JYklNLThRNVRSN2xuazJweTVELWNLSmtpZm9aZXViWHVBQjRacHk0cnRUOWU3X2FNRVVwVDl1bDdfRklyNG5IbTU0SjFvamVmNVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "baadf3676b0a",
       "title": "Een zittende levensstijl en het risico op obesitas en diabetes.",
       "published": "2026-12-17T15:46:49+00:00",
@@ -3555,78 +3896,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "97ab988eb60d",
-      "title": "Mannelijke onvruchtbaarheid kan wijzen op verhoogd risico op kanker en hartziekten - Newsmonkey -",
-      "published": "2026-12-16T06:42:19+00:00",
-      "sources": [
-        {
-          "name": "Newsmonkey -",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hartziekten",
-          "related_drugs": [
-            {
-              "slug": "tolperisone",
-              "name": "Tolperisone",
-              "url": "/drugs/tolperisone/"
             }
           ]
         }

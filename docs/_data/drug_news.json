@@ -80,12 +80,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Nieuws over Amiodarone",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -126,12 +126,12 @@
     {
       "url": "/news/articaine/",
       "title": "Nieuws over Articaine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/atomoxetine/": [
@@ -145,12 +145,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Nieuws over Atosiban",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/alopecia/",
       "title": "Nieuws over haaruitval (alopecia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/azathioprine/": [
@@ -220,12 +220,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nieuws over Bimatoprost",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/alopecia/",
       "title": "Nieuws over haaruitval (alopecia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/budesonide/": [
@@ -280,12 +280,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/cefazolin/": [
@@ -471,12 +471,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Nieuws over Colchicine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cyclosporine/": [
@@ -563,29 +563,29 @@
     {
       "url": "/news/dobutamine/",
       "title": "Nieuws over Dobutamine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/alopecia/",
       "title": "Nieuws over haaruitval (alopecia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/dorzolamide/": [
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Nieuws over haaruitval (alopecia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/doxorubicin/": [
@@ -865,12 +865,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/glimepiride/": [
@@ -983,12 +983,12 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Nieuws over Levocarnitine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1048,12 +1048,12 @@
     {
       "url": "/news/lubiprostone/",
       "title": "Nieuws over Lubiprostone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Nieuws over haaruitval (alopecia)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1265,12 +1265,12 @@
     {
       "url": "/news/olmesartan/",
       "title": "Nieuws over Olmesartan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Nieuws over haaruitval (alopecia)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1513,12 +1513,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Nieuws over Tamsulosin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/alopecia/",
       "title": "Nieuws over haaruitval (alopecia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/thiopental/": [

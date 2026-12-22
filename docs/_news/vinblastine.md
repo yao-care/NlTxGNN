@@ -44,6 +44,26 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 
 ## Gerelateerd nieuws (50)
 
+### [Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [1Almere](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
+
+---
+
+### [Silvie uit Opgrimbie (Maasmechelen) maakt wenskaarten ten voordele van Kom op tegen Kanker](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8xQk9ySVR2QVotdU1nVlVIcWlrbFh3YnFnRjA5VlhuRG9IeHM1MGdkRFRQVXFqTGFyMElTREwwZHZYT2k1eUFvSmJmT0JyUDVpdUdMdzdfQjVEdHpvZ3YtTFJlTFFQY3h1NFhXbENBN0ZBckJfWlUwOTRHaVFab3ZzZUVfQkVELUUzX1dYcktLMUZ5X3JWMTl0dWgxMFpOOS00WlRQRktrWkVXdHpZWEVNR3hWczd0WHZzMWtOVlN3dllTZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8xQk9ySVR2QVotdU1nVlVIcWlrbFh3YnFnRjA5VlhuRG9IeHM1MGdkRFRQVXFqTGFyMElTREwwZHZYT2k1eUFvSmJmT0JyUDVpdUdMdzdfQjVEdHpvZ3YtTFJlTFFQY3h1NFhXbENBN0ZBckJfWlUwOTRHaVFab3ZzZUVfQkVELUUzX1dYcktLMUZ5X3JWMTl0dWgxMFpOOS00WlRQRktrWkVXdHpZWEVNR3hWczd0WHZzMWtOVlN3dllTZA?oc=5) · [HBVL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1c5MS1wS25NT3ZRcGRxX2FjOXZMM0NNWWR3ZUc3cmxpaThvMFVTb2dkaHBSZkxSajNWNzdxYnZxT2kyeWZLaXBmX0ZWWHp2eUdzMkhzMmZVY1k4Um96b3g4Rlh4R01obmxkN05TNV80ckFLclFVRDFrT3dHbkRhTUw5VjZyazFfSE14TXJpbjI0VklIZUpSQnlvZDJkUWNuYURBX0FrbGF6YWh2a0ZVUHk2VVBzSnljZFZPOVRDeFg?oc=5)
+
+---
+
 ### [Patiënten bij wie plotseling kanker in een vergevorderd stadium wordt vastgesteld.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1hQXQyaWJvTFhQSTdwY2RfZ0t2dTZBdFIzdzU4aDduRTJOOXo5SGZVV2czcjNGUmNkNEpsQjMyVzJLSFAxWDdHbjNUcm5yd0U0cHJoSEJ5Z0JhQWw5STRkMUZDeXd3T2Y4Z2FTb0pKV19id3R3d0Qya2NVX0d1dUxVSXhHcHFv?oc=5)
 
 2026-12-22 <span class="news-indication-tag">kanker</span>
@@ -521,26 +541,6 @@ Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxP
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5)
-
----
-
-### [WHO zet AI in om alcohol en kanker bespreekbaar te maken bij de arts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [MAROKKO.nl](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
-
----
-
-### [Wees alert op acute leukemie op basis van botpijnsymptomen bij kinderen.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjRKOEc4S2VpbEd3M0lmNFMxdzlyT25jYVlzYnN4eWZESXVzblowbkxLN25FZTVfOUJXd25sdEdPd25fWi1PRy1Uc3lMcGN0OUpRNnc5LTkwQWpqNFprQ0owRXdHLXRGWF94dFVCZExfQ0RZWVJzVHFxcGkwb3NfQW9CWVBodndZSXphTA?oc=5)
 
 ---
 

@@ -44,6 +44,26 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bendamustine met he
 
 ## Gerelateerd nieuws (50)
 
+### [Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [1Almere](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
+
+---
+
+### [Silvie uit Opgrimbie (Maasmechelen) maakt wenskaarten ten voordele van Kom op tegen Kanker](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8xQk9ySVR2QVotdU1nVlVIcWlrbFh3YnFnRjA5VlhuRG9IeHM1MGdkRFRQVXFqTGFyMElTREwwZHZYT2k1eUFvSmJmT0JyUDVpdUdMdzdfQjVEdHpvZ3YtTFJlTFFQY3h1NFhXbENBN0ZBckJfWlUwOTRHaVFab3ZzZUVfQkVELUUzX1dYcktLMUZ5X3JWMTl0dWgxMFpOOS00WlRQRktrWkVXdHpZWEVNR3hWczd0WHZzMWtOVlN3dllTZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8xQk9ySVR2QVotdU1nVlVIcWlrbFh3YnFnRjA5VlhuRG9IeHM1MGdkRFRQVXFqTGFyMElTREwwZHZYT2k1eUFvSmJmT0JyUDVpdUdMdzdfQjVEdHpvZ3YtTFJlTFFQY3h1NFhXbENBN0ZBckJfWlUwOTRHaVFab3ZzZUVfQkVELUUzX1dYcktLMUZ5X3JWMTl0dWgxMFpOOS00WlRQRktrWkVXdHpZWEVNR3hWczd0WHZzMWtOVlN3dllTZA?oc=5) · [HBVL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1c5MS1wS25NT3ZRcGRxX2FjOXZMM0NNWWR3ZUc3cmxpaThvMFVTb2dkaHBSZkxSajNWNzdxYnZxT2kyeWZLaXBmX0ZWWHp2eUdzMkhzMmZVY1k4Um96b3g4Rlh4R01obmxkN05TNV80ckFLclFVRDFrT3dHbkRhTUw5VjZyazFfSE14TXJpbjI0VklIZUpSQnlvZDJkUWNuYURBX0FrbGF6YWh2a0ZVUHk2VVBzSnljZFZPOVRDeFg?oc=5)
+
+---
+
 ### [Patiënten bij wie plotseling kanker in een vergevorderd stadium wordt vastgesteld.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1hQXQyaWJvTFhQSTdwY2RfZ0t2dTZBdFIzdzU4aDduRTJOOXo5SGZVV2czcjNGUmNkNEpsQjMyVzJLSFAxWDdHbjNUcm5yd0U0cHJoSEJ5Z0JhQWw5STRkMUZDeXd3T2Y4Z2FTb0pKV19id3R3d0Qya2NVX0d1dUxVSXhHcHFv?oc=5)
 
 2026-12-22 <span class="news-indication-tag">kanker</span>
@@ -521,26 +541,6 @@ Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV
 <span class="news-basis">Verband: “tumor” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
 
 Bron: [Drimble](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnowWl93WUNmTVBCb2d0V2pnX2hYX09xREdBV1pYNTRGQVhEUm00akkyY0dJTWRsNG9PcUVFcGNVZDlzNVYzOXZEbmEtVmtJMzVIdVVERWVSWEkycy15ZE05SFA0amFGcjlscEo2dk55RE9TMnZqWHhodmJNcnZ1THFYeTRlUDN3d0hBT3NDaGJ4bldQbmh5WFAtb2t6NDBMbk14clJfTi1WSjVfdGVyVDB4STFrTUJTdFlORE9ENWI2UEp0anZDODN5ZTRkekJ3RC0wRGtBM1A?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOF9LcUFnRzRuSEs2ZzE3dXZzdG1MejR5VnZwdHVKRWpTQzhRMldPRTVYZGlVb2ZHb2JJbnU3OXVkMVF5NEJOcml5blpwVFZScjZBbk5JbXBGT1VlYmV5dzNfSGpfY3llS25fR3B5RFloRXpQSldEaHJLNnVPcVpkaW10cDhyX0FIMmhyeFlMMXNuSDFRaDU1UWRIN0FUNUNCWkx5OWZtOC1vNnZaS19TZUpobTJnNWRfZk9vTGIzWUEwem1HLURWWkJOSGVmdTdFLUgxaGJFUmI?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUpRaGdhM2t3T3BDWGNLcUZTT0FwMFZHa3NSeU9tS3lHRE5xaExDSFlWR3ZuMkV1LURmVENwbHZwektKTFVjbHRaMVljV1pqajdkbmM0MW9ERExEV0RweTBrU01ZLUlOMnM4X1l5RU5QLWRzWmtWRjdxX0tNaktLV0tROGE0WmNUTlN1X3U3UkVhc3UzRDl1cDV0Rmh3aDhBUlBQWHBocEcyeU5LZGJuTTl3R01paHk4R3hnLVBpOFQ4cWFlRl95YnBDQjR0a1U?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0ZmeXAxRU9YUWtvYkxKTk1WRllEU0xqeXFpQWRGWXdySGhjSDVzcFFtM3BxWEM4YU5BaEZBejdKSTlwbFRNOUJjVXdTWE44YjFwdVpXLUhkblI1eFdaSFAxVEVqc29yWUJnMERqRkp3bEJ5ODViVzJJbnZUUFE4MDRaSlA3SUVYX1ZnSndVMjZXdG1lVWZ3UDVLdnNYTHFjbU9aeXJHSnU0TDVKd1NmTUJ1REJpS1Z0amhGdDlmZ1cxU2FiaU00b00tRW4zWTVobXVSbTR6QQ?oc=5)
-
----
-
-### [Faas (17) heeft voor vijfde keer tumor in zijn hoofd, familie haalt 300.000 euro op voor behandeling in Rome](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYlMySkZycG1Ea2IwS2RMRnNxZHBoWGdBMVdKaTNjUkQ3TmFXVEV4ZF9xd29nVmt5Q3FjUUZZN1VQQkZ5ZlBXWGNoejZRNjdvcjFxUnBtRVZhNWl4RENYMERTNzFWTWpxRW80YTFWbXRsanBQd29vbjA0dHJWOWtDcUl2UUhLMmNaeEVHQVlMWS1JUm5rSWxTb0lTU3p6YVVhUU1JNVlBQ1FrUWk0bGh3cFBiQlRBZDNnRkNRNmw5QkxlMVl1YUNsR054ZXdBWHZOMEF3eDJiNmtaSVBFS19FY09fb2hMZnB3VzA3ZHNBZ1RHQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
-
-Bron: [Drimble](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYlMySkZycG1Ea2IwS2RMRnNxZHBoWGdBMVdKaTNjUkQ3TmFXVEV4ZF9xd29nVmt5Q3FjUUZZN1VQQkZ5ZlBXWGNoejZRNjdvcjFxUnBtRVZhNWl4RENYMERTNzFWTWpxRW80YTFWbXRsanBQd29vbjA0dHJWOWtDcUl2UUhLMmNaeEVHQVlMWS1JUm5rSWxTb0lTU3p6YVVhUU1JNVlBQ1FrUWk0bGh3cFBiQlRBZDNnRkNRNmw5QkxlMVl1YUNsR054ZXdBWHZOMEF3eDJiNmtaSVBFS19FY09fb2hMZnB3VzA3ZHNBZ1RHQQ?oc=5) · [Drimble](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1RFMTBWZDJRT081UTZreVpmZEF0bWJUYzl1NWQ3SFNhNmV2Y2wtOVZSREtsck5lWkUzSHpfNjNLU0JzV3pKNUJmWDAyY1RZYUdTZVdiQWF6OTNGU09yc2hIeDRmVGJkeFVhY2lmOGpqQktHcExpZVBQbUVuaDdTZldIQXhwNmpHUjcxZlBpR2lTck5LWWlRajVxQnUtaEJEc3JxZFpqUk04b2dhYl9WT215N3Rjc2JiRXItbGtJbEJJZkdsN2JMQmwwS1dCOGxiWjJUVl9FWHl0SHN2R19VbWFnZDhtRHU0RUFEcmo4b1hndw?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaUZ1QVJKYkptZ0ZULWhLT1NOelpzU3hfdi01LWhrZURWT0JWUXk3LVhZNWhlZERGRC05VGYtTWdHOFBBVTVVanIyUm9RMkZGQURFbGppTTk4NUd6Y2F4VnNoWERCRFdfV3ozV3YyclM5c1V6NGhZT0NoWTR6NTh1eEQxb1paajlyN2RfSGdLY0FqQVZzRGtiYWVEVlNZeEZRejEwQnZLVVhMVFRVVHZBNVNvdXBxaTJkSXdMVnpKeE5OaWF1RGdOcFo3Z3VPRkktMGhfR05RVHNHVk9J?oc=5)
-
----
-
-### [Hun lunchroom draait door terwijl zoon Daley (12) vecht tegen kanker: ‘We zeggen zelf: 100 procent kans op herstel’ - BN DeStem](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZE50ZW10RVk1RFBiU0ItNzFWWkNFdDlSRjBScThtSlM3NExkblpBSHpidjVpSTloUlBHZlc3bW50SVVmOFZlTEFLRW5vZXpWcnNCMlp2aTJLNFJ1R1I4VHZTY1N2VjloNm9oVUVLSEZJYWFGNmFBNTBzRU1ZQmpNbUMzT1EtdVVkSWZuX3ZVN3Btb0JYeHBweWlMa3VaMy1WZ09zaGZmLUdMM1lyWExSZS00U29zQS1QeEdTMzVLZzNfTnFiTW9HUVR6czV2QUZxUm9vS2ZOZFVIaTVKcUZ2TlFzLWotZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
-
-Bron: [BN DeStem](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZE50ZW10RVk1RFBiU0ItNzFWWkNFdDlSRjBScThtSlM3NExkblpBSHpidjVpSTloUlBHZlc3bW50SVVmOFZlTEFLRW5vZXpWcnNCMlp2aTJLNFJ1R1I4VHZTY1N2VjloNm9oVUVLSEZJYWFGNmFBNTBzRU1ZQmpNbUMzT1EtdVVkSWZuX3ZVN3Btb0JYeHBweWlMa3VaMy1WZ09zaGZmLUdMM1lyWExSZS00U29zQS1QeEdTMzVLZzNfTnFiTW9HUVR6czV2QUZxUm9vS2ZOZFVIaTVKcUZ2TlFzLWotZw?oc=5)
 
 ---
 

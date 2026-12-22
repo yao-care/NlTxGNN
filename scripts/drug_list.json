@@ -1,6 +1,6 @@
 {
-  "total": 322,
-  "generated_at": "2026-12-21T20:29:17.485064",
+  "total": 323,
+  "generated_at": "2026-12-22T04:33:09.583459",
   "drugs": [
     {
       "name": "Abacavir",
@@ -4319,6 +4319,21 @@
         "cirrhotic cardiomyopathy"
       ],
       "approved_indication": "Niet vermeld in de lokale gegevens"
+    },
+    {
+      "name": "Propranolol Hydrochloride",
+      "file": "propranolol_hydrochloride.md",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "predicted_indication": "",
+      "inn": "Propranolol",
+      "predicted_indications": [
+        "distal myopathy, Tateyama type",
+        "congenital myopathy with excess of thin filaments",
+        "chondroma",
+        "cirrhotic cardiomyopathy"
+      ],
+      "approved_indication": ""
     },
     {
       "name": "Pyridostigmine",

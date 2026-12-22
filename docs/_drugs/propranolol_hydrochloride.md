@@ -49,7 +49,7 @@ Propranololhydrochloride is een niet-selectieve bètablokker die in Nederland op
 | Voorspelde nieuwe indicatie | Distale myopathie, type Tateyama (distal myopathy, Tateyama type) |
 | TxGNN-voorspellingsscore | 0.9940 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 14 van 15) |
 | Aantal vergunningen | 15 (geldig: 14) |
 | Aanbevolen beslissing | Hold |
 

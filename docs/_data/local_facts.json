@@ -12,13 +12,13 @@
  "public_pages": 335,
  "licence_snapshot": "nl_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 334,
-  "drugs_with_current": 324,
+  "drugs_with_data": 335,
+  "drugs_with_current": 325,
   "drugs_none_current": 10,
-  "drugs_without_data": 1,
+  "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 8902,
-  "items_current": 8533
+  "items_total": 8917,
+  "items_current": 8547
  },
  "reviews": {
   "records": 707,
@@ -486,7 +486,7 @@
   },
   "L5": {
    "n": 260,
-   "current": 251
+   "current": 252
   }
  },
  "cross": {

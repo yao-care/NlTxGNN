@@ -752,9 +752,9 @@
   "by_level": {
    "L5": 260
   },
-  "with_current": 251,
+  "with_current": 252,
   "none_current": 8,
-  "without_data": 1,
+  "without_data": 0,
   "with_reviews": 246,
   "rows": [
    {
@@ -2054,6 +2054,17 @@
     "r": 4,
     "rs": "Verwijderd: “Bevestiging van de marktstatus in Nederland: het middel is in de handel, met 1 geldige…",
     "x": 0
+   },
+   {
+    "t": "Propranolol Hydrochloride",
+    "u": "/drugs/propranolol-hydrochloride/",
+    "l": "L5",
+    "i": "type Tateyama",
+    "lt": 15,
+    "lv": 14,
+    "r": 1,
+    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "x": null
    },
    {
     "t": "Rocuronium",
@@ -3605,17 +3616,6 @@
     "r": 6,
     "rs": "„niet meer via deze vergunning beschikbaar” → beschikbaarheid bepaalt mede de toepasbaarheid",
     "x": 0
-   },
-   {
-    "t": "Propranolol Hydrochloride",
-    "u": "/drugs/propranolol-hydrochloride/",
-    "l": "L5",
-    "i": "type Tateyama",
-    "lt": null,
-    "lv": null,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
-    "x": null
    }
   ],
   "none_current_list": [

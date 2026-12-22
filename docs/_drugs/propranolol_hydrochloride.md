@@ -50,6 +50,7 @@ Propranololhydrochloride is een niet-selectieve bètablokker die in Nederland op
 | TxGNN-voorspellingsscore | 0.9940 |
 | Bewijsniveau | L5 |
 | Marktstatus in Nederland | In de handel |
+| Aantal vergunningen | 15 (geldig: 14) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling (on)waarschijnlijk redelijk?

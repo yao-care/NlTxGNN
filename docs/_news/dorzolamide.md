@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Dorzolamide. 7 voorspelde indicaties."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Dorzolamide?">
-<strong>Dorzolamide</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Dorzolamide</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dorzolamide met het
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (6)
+
+### [Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ademhalingsfalen</span> <span class="news-indication-tag">Obstructieve longziekte</span>
+
+<span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+---
 
 ### [Haaruitval op 24-jarige leeftijd](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kdk0wcFJJMjdrcE0xdHp4NkdCdVpSLUpDLS1KYjEyLXhiQjgtT2N6V0xuUjE2ZC1KaVU1MktObi1CN2pxTlRyNW1HRm56SDR1NlJoU21B?oc=5)
 

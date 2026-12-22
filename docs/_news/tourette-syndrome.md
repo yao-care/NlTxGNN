@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over Tourette (tourette syndrome)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over Tourette (tourette syndrome). 2 berichten, 11 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over Tourette (tourette syndrome). 6 berichten, 11 gerelateerde geneesmiddelen."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
+<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,39 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “Tourette” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (6)
+
+### [Eindelijk rust na jaren van kwelling door Gilles de la Tourette](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
+
+2026-12-21
+
+Bron: [RTL.nl](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
+
+---
+
+### [Zeldzame hersenoperatie rekt levens voor 21-jarige Mats uit Holten aan Gilles de la Tourette - Head Topics](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXkzTzZuWlVVYkU3Rkwydm0tZzgzbVZOc1BWMDJoMDBDdFVTNEg0MjQwd3JaTWN1UW5xeGFfZ0tFcGZ0MEVUSGFUMEl3dFJyOVBXY1hXamVoMHhyNzl6NlB1SDNVc0syc2pOT0R5RDBmUDNQUWZBQW40eXBPV2pncVEzeWNfblcxN0xxOGdaSGJEYkVSMzZfcXQwbUV4Z0VJ?oc=5)
+
+2026-12-18
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXkzTzZuWlVVYkU3Rkwydm0tZzgzbVZOc1BWMDJoMDBDdFVTNEg0MjQwd3JaTWN1UW5xeGFfZ0tFcGZ0MEVUSGFUMEl3dFJyOVBXY1hXamVoMHhyNzl6NlB1SDNVc0syc2pOT0R5RDBmUDNQUWZBQW40eXBPV2pncVEzeWNfblcxN0xxOGdaSGJEYkVSMzZfcXQwbUV4Z0VJ?oc=5)
+
+---
+
+### [Na jaren van kwelling door Tourette heeft Mats (21) eindelijk rust in zijn hoofd - RTV Oost](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFBzOHZ0RjBoY0JPbGppNU1EUkNtcTN2eTgzQ2ZvWWl1c1ltbGkwV0Q0UzN2eXVETTBCZDlvYkNaS0I2REdpVzN0RG9rOVZwU0FBOVNrbWx6dmFVNjlTaFdPYk9HOGxUM3pYdzI3RWFBNFItVHg2T0c4eGxKOV9uNllBdGQ0UVRRTnVCQWhqMl9rdFJLeW1Kai1ONmdCOEJ3Qm1iMVdyQzRoQUNJeXJ0cEZ4OHM?oc=5)
+
+2026-12-18
+
+Bron: [RTV Oost](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFBzOHZ0RjBoY0JPbGppNU1EUkNtcTN2eTgzQ2ZvWWl1c1ltbGkwV0Q0UzN2eXVETTBCZDlvYkNaS0I2REdpVzN0RG9rOVZwU0FBOVNrbWx6dmFVNjlTaFdPYk9HOGxUM3pYdzI3RWFBNFItVHg2T0c4eGxKOV9uNllBdGQ0UVRRTnVCQWhqMl9rdFJLeW1Kai1ONmdCOEJ3Qm1iMVdyQzRoQUNJeXJ0cEZ4OHM?oc=5)
+
+---
+
+### [Mats (21) heeft extreem Gilles de la Tourette, hij wilde een nieuw leven en dat is gelukt - de Stentor](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTdhNlBPNzNqWVdVYVRyMDl4TjdBTTVkQUlXOEIwRHcyUkEtN19DMi1vQWpobG5jRUd0QTA4a2tOaTdnYmx1cXBQZnBuQ2ZIRFA3S0RaLWtabmlqR0RvY19QUlRtaHlzWHVWYzlwZUtqc0k0SVIxWWJXVVRkamkwUXg1YTc4NUJSb3ZCbUV0ZkZBaTZ4YUNqc3VCOEFaZGRnTUJiZU4yRkhkQUdzaUpLY2RBSTU4MUQ5b2o0SjYzajRHaTYwaDZHTXhn?oc=5)
+
+2026-12-18
+
+Bron: [de Stentor](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTdhNlBPNzNqWVdVYVRyMDl4TjdBTTVkQUlXOEIwRHcyUkEtN19DMi1vQWpobG5jRUd0QTA4a2tOaTdnYmx1cXBQZnBuQ2ZIRFA3S0RaLWtabmlqR0RvY19QUlRtaHlzWHVWYzlwZUtqc0k0SVIxWWJXVVRkamkwUXg1YTc4NUJSb3ZCbUV0ZkZBaTZ4YUNqc3VCOEFaZGRnTUJiZU4yRkhkQUdzaUpLY2RBSTU4MUQ5b2o0SjYzajRHaTYwaDZHTXhn?oc=5)
+
+---
 
 ### [Documentaire Mats 2.0 volgt Holtenaar met ernstige vorm van Gilles de la Tourette - Hart van Rijssen](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZGQUt6dm1YYWlkYVdHWERLNTZqWW1LT0ZOTG5CdG1Fd0lrZDVPWVkwaXZSdkhtS2FIa2FETXRmQ1dXWkhrWGNtY0xWbmV6cVQ1TElUS3B4WWJNYzZsd3BMSnRCajlLb1JUQmZpaXdxeFlnVlJlMFNxTUNUaWdfdlRhcXRjWTA1cFFZQmI1RGVaM1R3Z1R3YUxBVEJLdzJ5UUxRVGtQTHAwX0s5SHpKdE1MbWhoUGFrNjV4cUtTV2hLaUxEdnln?oc=5)
 

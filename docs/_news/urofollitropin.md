@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Urofollitropin. 9 voorspelde indicaties."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Urofollitropin?">
-<strong>Urofollitropin</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Urofollitropin</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Urofollitropin met 
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Joren Pots wint bij De Lantaarn en nadert koploper Erik Tijhuis tot drie punten](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXhhSkZvbEFncldSZEdxQVZRZmV6Y3Q2NlRMdDdXRS0wcUl0anFqQUtfUGR1Qm8taTVHejE5VzM0R0ZGbElZVW5HTEFDSTZrdkhzUGVXeS00QUhmQTBVUUgxSXFlN1NRamk5RFQ2V2ZkaFpKZi1yTG9ycXVKVEE0YUZ4NXI5WGE2ZVBta05TOE1qbWRfNnBnLUdxVDFiWFpjalR5em9uaFlvTVFCWHZ6Rlk2cDNiSmM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Verband: “POTS” → voorspelde indicatie “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Bron: [Dartfreakz.nl](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXhhSkZvbEFncldSZEdxQVZRZmV6Y3Q2NlRMdDdXRS0wcUl0anFqQUtfUGR1Qm8taTVHejE5VzM0R0ZGbElZVW5HTEFDSTZrdkhzUGVXeS00QUhmQTBVUUgxSXFlN1NRamk5RFQ2V2ZkaFpKZi1yTG9ycXVKVEE0YUZ4NXI5WGE2ZVBta05TOE1qbWRfNnBnLUdxVDFiWFpjalR5em9uaFlvTVFCWHZ6Rlk2cDNiSmM?oc=5)
+
+---
 
 ### [Luca Brecel stoot door bij de Shoot Out - trakteert snookerfans op enkele fraaie pots](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZE9kMUNZUy1Ea1llMmJXVUpGMkhQUTNRVzV3a3U2MFROcTlVMnhKQ3hoVl9TOWFHYmpUTWUyZFUzS1MtSHFsT3lLN2s2VlhqUTF1M0wtYTRqRXQzVjZ2YjE3M3VzRlcxTmFWRGh3eDg5Mmplalp4eTZDR2NsZGhxWHItVG5YWFVlOWdKZUFSc1hxTHl5STRSQ2FUY0NBVVZ5X1NtZS1ScUUweHNYMUlnbDVfS2VxOHc3YlNoUjBoRmlSVlhnUE1TOEZnUFg2RG1xdDZvQVhRYWt6RTVmTXo5b1ZGZzhiQVd1RDBjQnN4bWsyX2VFRmlMQTZwUmYtQlpJMDR2WXJ2NXo?oc=5)
 

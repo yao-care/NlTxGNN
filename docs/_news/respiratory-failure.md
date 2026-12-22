@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over ademhalingsfalen (respiratory failure)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 3 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 4 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over ademhalingsfalen (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over ademhalingsfalen (respiratory failure)?">
-<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “ademhalingsfalen” en
 </ul>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+2026-12-21
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+---
 
 ### [Een 63-jarige vrouw verkeert in kritieke toestand door ademhalingsfalen nadat ze in contact is gekomen met haar kleinkind dat influenza A had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjE1NFA5bzNSdTdJN084U2RwYkYxRXFsZTVEaWFSODlIMnNGdURTR0V6dlhSSUtaZnh1VnRSZVhrOUszLXpOenpMcklyemNjTjZnS1pBNFZGT21Sc0lMa21obFl1WkZicDQ0REh3RnNYbHJjN0RIOGZMd2Rld1pmVEl5RVZqNUFXV2twNEdRRWwwR1FSX09UaEVFS01Mbjg?oc=5)
 

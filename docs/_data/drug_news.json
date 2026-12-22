@@ -68,12 +68,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 13
+      "count": 23
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 23
     }
   ],
   "/drugs/amiodarone/": [
@@ -138,7 +138,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/atosiban/": [
@@ -413,7 +413,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/clopidogrel/": [
@@ -459,7 +459,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -575,12 +575,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
@@ -617,14 +617,14 @@
       "count": 8
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 6
+    },
+    {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
       "count": 3
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
     }
   ],
   "/drugs/duloxetine/": [
@@ -655,24 +655,24 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 13
+      "count": 23
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 13
+      "count": 23
     }
   ],
   "/drugs/epinephrine/": [
     {
       "url": "/news/epinephrine/",
       "title": "Nieuws over Epinephrine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nieuws over Obstructieve longziekte (obstructive lung disease)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/epirubicin/": [
@@ -783,7 +783,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/flavoxate/": [
@@ -889,7 +889,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/hyaluronidase/": [
@@ -1135,17 +1135,17 @@
     {
       "url": "/news/methadone/",
       "title": "Nieuws over Methadone",
-      "count": 5
+      "count": 9
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nieuws over Tourette (tourette syndrome)",
+      "count": 6
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
       "count": 3
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
     }
   ],
   "/drugs/methionine/": [
@@ -1395,7 +1395,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/quetiapine/": [
@@ -1535,14 +1535,14 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/tizanidine/": [
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/tolperisone/": [
@@ -1621,24 +1621,24 @@
     {
       "url": "/news/tyrosine/",
       "title": "Nieuws over Tyrosine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Nieuws over POTS (postural orthostatic tachycardia syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/urofollitropin/": [
     {
       "url": "/news/urofollitropin/",
       "title": "Nieuws over Urofollitropin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Nieuws over POTS (postural orthostatic tachycardia syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/vancomycin/": [
@@ -1696,7 +1696,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/zuclopenthixol/": [

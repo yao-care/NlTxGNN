@@ -1,17 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-21T16:04:48.567240+00:00",
+  "fetched_at": "2026-12-22T00:58:14.978768+00:00",
   "count": 5,
   "news": [
     {
-      "id": "3281573222be",
-      "title": "MERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet - NU",
-      "published": "2026-12-21T10:31:58+00:00",
-      "summary": "MERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet&nbsp;&nbsp;NUDodelijk MERS-virus duikt plotseling op in China: viroloog legt uit hoe gevaarlijk het is&nbsp;&nbsp;De TelegraafWHO meldt nieuwe mers-besmettingen in China: één patiënt overleden&nbsp;&nbsp;AD.nlUitbraak kamelencorona in China baart virologen zorgen: ‘Alarmbellen gaan af’&nbsp;&nbsp;De MorgenMERS-virus duikt op in China: opvallend, maar nog geen reden tot paniek&nbsp;&nbsp;RTL.nl",
+      "id": "65b2c6f343b4",
+      "title": "Drie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid' - NOS",
+      "published": "2026-12-21T23:35:19+00:00",
+      "summary": "Drie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSMERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet&nbsp;&nbsp;NUChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantWHO meldt nieuwe Mers-besmettingen in China: één patiënt overleden&nbsp;&nbsp;AD.nlDodelijk MERS-virus duikt plotseling op in China: viroloog legt uit hoe gevaarlijk het is&nbsp;&nbsp;De Teleg",
       "sources": [
         {
-          "name": "NU",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmgwLUR4SUtSRE95SGw0RjJEZWVWNUFBRElZV0o2b1pid1pKc04zZG52UWN5NXA4Wll4NUdoMjJkWU1uVnFXaTZzbG9aQWNER1BsMEQ0eUp2cUdkMnFHMDdfYjZkdUVqZ1ZtWGdqdWNJTzlrb1ZXWWZQYk1PUDNYNmVYaVcxZ1pCYmpXT0pEVTJwNzJGMmcwOWhwOGlZdW16dG9FRExFS0RQMWNYYUtySw?oc=5"
+          "name": "NOS",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2gwNkFZamFjdTNWZ2pRQ0JtMjdRbDU0WXlnU3pIV2ZITlc2NDFjQ2g3VFlJMDVlLTk0UTh6TFN2N19tQXJNQXhWTlF2ZGc4ZjRaYTl4OC0ydk5peF9fOEJYM21pdWVSY2hIYXFpZ0R4NVVDNXAyajlXQ3VXWWsxcllUQm9kRk1QMWc5RXhxMEhoNEdoT3Fsb3lOLWdNS0taaDdOOTdraTY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bf12d73d0556",
+      "title": "‘Twee koppen koffie per dag is goed voor je hart’: Cardioloog Leonard Hofstra over het zwarte goud - Quest NL",
+      "published": "2026-12-21T05:06:28+00:00",
+      "summary": "‘Twee koppen koffie per dag is goed voor je hart’: Cardioloog Leonard Hofstra over het zwarte goud&nbsp;&nbsp;Quest NL",
+      "sources": [
+        {
+          "name": "Quest NL",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSG9pLTFQWG5hV2REMUI1UGNVb2xvd3BOa1lYZnNXb0hia2pMMVlPQTBrbnAzWFI2Q192TU1yMWc4M0xhdTJMWTF3UENSSU1YZUR0WjVUd2hVTmYxMl83VVp0YVlLekhITk5WMGxhbDd4aldLMUM3WEVQVlAwSjRYTndRcEJJc1h2Nkllb2s5WQ?oc=5"
         }
       ]
     },
@@ -19,7 +31,7 @@
       "id": "c72554a58d00",
       "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
       "published": "2026-12-16T15:25:00+00:00",
-      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlGriepgolf komt deze winter vroeg: relatief veel mensen met klachten&nbsp;&nbsp;NURIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiekLandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands DagbladDe griep grijpt om",
+      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
           "name": "AD.nl",
@@ -48,18 +60,6 @@
         {
           "name": "Flair",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjdYbGFFX1gzQ2FMT0ZGY3Y2WFNNUWpIdGREYmlmS3doempTQm5PQlR3RDRjT1JPSDhFcGo2bUV2dlV2MDc4OHlkaW53WFZzRDBzOXR3WGRZQXlOYWxrVUhNb3hGWnNQT3pOTXVLLTFBd2tZRFFaeVFyeVFFQTZTM0xNcHAweWFyZnFtV3ExbnllV2JwYUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "69a11913f41b",
-      "title": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen - HBVL",
-      "published": "2026-12-15T19:28:23+00:00",
-      "summary": "“Het ligt goed vol”: waarom het druk is in Limburgse ziekenhuizen&nbsp;&nbsp;HBVLDrie virussen tegelijk op de kinderafdeling: zo beleven artsen, verpleegkundigen en ouders de winterdrukte&nbsp;&nbsp;HLNTijdens het RSV-piekseizoen kunnen zelfs gezonde kinderen in het ziekenhuis worden opgenomen.&nbsp;&nbsp;Vietnam.vnBaby stopt met ademen als gevolg van RSV, wat wijst op ernstige complicaties.&nbsp;&nbsp;Vietnam.vnRSV piekt, maar minder bij baby’s: “Zonder antistoffen hadden we een groot probleem ",
-      "sources": [
-        {
-          "name": "HBVL",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmtyT1BfU2FQZDI0amhSWkczXzVOVXlaZjRIZnNHdllOOXBZaXZhTmk5V19ocFBEMDY3U1NyVGFoYXVmOGRDZHFoeXFuN1ZLVi1Ib1Z3T2FrX2ZsanJXbTQ1bVcxVm8xMFNzcHV6OUpFVEVhSFlpOGJERUIzR2VmcU1HeV9aVktBblhBaURxYVk2M0xGSHRnOTB3SU5rU3V0UWxybXpvSTQ4MGRVNXJqMi1wSGpOYXRhTlhB?oc=5"
         }
       ]
     }

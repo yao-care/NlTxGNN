@@ -1,7 +1,539 @@
 {
-  "generated": "2026-12-21T16:06:27.580916+00:00",
-  "count": 417,
+  "generated": "2026-12-22T00:59:31.173265+00:00",
+  "count": 432,
   "news": [
+    {
+      "id": "105dbba84dd4",
+      "title": "Eindelijk rust na jaren van kwelling door Gilles de la Tourette",
+      "published": "2026-12-21T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65c506532294",
+      "title": "Dit was het originele plan voor geschrapte 'Avengers: The Kang Dynasty'",
+      "published": "2026-12-21T19:02:00+00:00",
+      "sources": [
+        {
+          "name": "MovieMeter",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUG5ZSVI3UTM5ekwzMllwVTFqSmJ4S2lzWHhFU1lON2N1dHptUWhoeEN1c3k3SzJBTEUzNlRleGE1TU5WMUtiaG5taE5QYkMyR3NtRkJpM2I2cW80alNLb0R4U0lfZ0JKeHB1eTBYMnkyclkwVEVzM0EtWF9CZ3ZyRkVMZEpodkNRdTZVeUFOMjBZZU03RDV2U09WMWNQU001?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "633721d6810a",
+      "title": "Stem over verlenging sociaal plan Renewi - CNV Vakmensen",
+      "published": "2026-12-21T16:38:04+00:00",
+      "sources": [
+        {
+          "name": "CNV Vakmensen",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW54QkFUa0pUdU5SVHdpZ2UzN3lhSHJTdTlnZzVjWU5RWHRLRFpaTmppeGdxSTVVQVRkcGIwXzRBU0tsb1B2eVN5MWVSbms5aUdsaGwtNzlTYnhqZm1KTFMwVFg3LUxVQTJSMDVVa292SnJPeFZ2WFk4YXRJWWgwZGlER2FTWUpQQ3pKV2k4YVFiTGhQamlYMUZDbVRITDhmOGRPLW5yMjN6YjdGQkJqZmVBRzNNWXUxY3Q1dThTeUxDT2FYRHpOaTExb1AxNEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f35cb63a5e9",
+      "title": "Plan voor wijk Oosterkerkes in Zuidwolde moet 200 woningen opleveren voor starters en gezinnen",
+      "published": "2026-12-21T15:22:52+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNODZPNzh0cmVmUDJ1M29SNl83ZlJmVTBjeWJGNWlrRElrZlZIeTZSNDNhR3hoQVE0cFhiOXdXblFlZ0NRY1pNclpIbXRndDBvdTNFZkhMR21iMk9TVkZhYjZCZ1YwajM3V1hBRndlUXp3YXZ4eUJSUUgwNmZ0YnJVNWNLRFc2RmhNVXhWaVNXQjJDYWZzVXBMQi11Rm1tRkJrWDVobER3dERHTmtSYUhESUZ3Zmd0ZExwc1p3a0wzWGNMWFZTY1A2N0xxUUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f8e4bc27c76",
+      "title": "Plan voor 23 betaalbare koopappartementen in Baarn komt dichterbij, zorgen over parkeerdruk blijven - Noordhollands Dagblad",
+      "published": "2026-12-21T15:03:00+00:00",
+      "sources": [
+        {
+          "name": "Noordhollands Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTHJOQTFEdUVrS3BGUnFlQmFBaFR2aU4xZGtXSzZXSThYWXhmVTFaRUpDZ3EzbFhRN0dmalBNY1A4MExzamFnSUE2MFZ4b0lSYTRZMjNkX2pscHhabWNJRlMwSnlrWmtibnJMNlRGY0Q2bnhQR1hPMHFZQWlMMGlGSDNxNWxtUTRfOUd4eEl0QXNNX014NzRta2dxVmZMaTI0bXpDdXFUWHh3cVBZZUtVVE01TzAyVzRCLTVfQjhGSXJfZDIxZjlPRlVQSGN1Qk1HODRIbTNHaXF2S3MxN2Q5eDV3U3JYSlpwdFBaMmJycnVYdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bd8575cf1dc",
+      "title": "AI Fotowedstrijd #113 (Plan B): Panne!",
+      "published": "2026-12-21T14:32:39+00:00",
+      "sources": [
+        {
+          "name": "AutoWeek",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVE12eDh3VkxndTlBc3pkeUxlczVZWUE3ZmE1Z3JKbWpxQkJiWVdtQkVBTVJpNzVSZWt0dmNUbm5uU084M1NOdDV3Q21pMHFYb3JYcThzOGg0b2dGWGNWZGRqRzNyQWk1U3o0RXZiQk4zME9oQ2Z4RXF0VHdlenlBU3NxVVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c138d4f085f0",
+      "title": "Je experience-plan voor 2027",
+      "published": "2026-12-21T14:17:40+00:00",
+      "sources": [
+        {
+          "name": "Frankwatching",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBbDNvY3h3Mk5feGVJOGsyWkV6NXo4WXZsSDZrRlg4QTYwcm1Dc214cTRMM1B0QklhZFJyOFI0V2tESU1kdUdYb1NTX3RTUlZSMTAyRVM2VmJkVE1zWThyX1lTa0RiRzdDdTkxQm9QQUhrWi1KcFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffe3d9b71773",
+      "title": "Verlenging Sociaal Plan BAM - CNV Vakmensen",
+      "published": "2026-12-21T14:06:51+00:00",
+      "sources": [
+        {
+          "name": "CNV Vakmensen",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CSlFzSWNLelRIVFJsd2xFMnFGeEpoX1N6OEMxeTlWVGRDQkJTLTVXNC1QWnhIdHdXdTZlbUJrV3lGc2tGTEs3azI1UjlBdi15bWo4WUs5YW1mVk1JbnpxZmltcHA1X0ZKWHlneHM5ZEtzZ1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "491453b38427",
+      "title": "Renewi: Verlenging sociaal plan - De Unie",
+      "published": "2026-12-21T14:03:41+00:00",
+      "sources": [
+        {
+          "name": "De Unie",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMlg1a25IY3BCVVhIRC1YV21yZVM0MVRvWTkxQnlBMWVWWHY1V3Y2YkNEbm52SjB3X01qa1ZSenpObWMtczhtdGNnamNWcUVKZDN2OGw2MVRZOFhEaF8yRTVuUVhXN1hhclg4U1Y4ZXhWclFiVHpvaXRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39f7ba6dcfeb",
+      "title": "ASN Bank: Stem over de nieuwe cao en het sociaal plan - CNV Vakmensen",
+      "published": "2026-12-21T12:01:27+00:00",
+      "sources": [
+        {
+          "name": "CNV Vakmensen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2xIVHVjQXlwaFZ1QXhMal9PMXJoQmJZa3AxdC0tNVFsWHhtMkdnNHJaQjlSVWpoQ3ZPbk9PN2RzSkZmdkNZRGZYVGs3cUhtWGljOW1VVUt2bHg5WldPZVk5Y0dmNWozQ0Q1OVNyN0l1c1ZmbkN5UFhZcE1WeTFsazlGcEZjVC1VQVV6UUhQOHhTQnFoV2xPSW53VWcyS2xfTkx0eS1EcWZYWUNXTlNhZ1RzOTRPRlV6d2VzRTFCT1IzNmRP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37a1cfee0e7e",
+      "title": "Cultuur Ensemble Schagen stap dichterbij met integraal plan en voorbereidingskrediet",
+      "published": "2026-12-21T10:34:49+00:00",
+      "sources": [
+        {
+          "name": "Rodi.nl",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWhkbEhoRWlWMVlhcGlrcTdBVENYWDFyVzU2WEFDNTJxamRnSm9yTy1iVURxM05nZG92WC1KeGVldmdfRjYxOUF3Zk41aGJQSTg4Zkd3RUhMZGdLOUQ4QUNFMjhpcDJGUldzeTNEWG05UzRNSDVlM2dkZnBESzVNYU9GMVZKZEhscUN3NzZ1anpDM2VKOHpIRGxNd1NWQksybTB4X3hCTFdmMXJRLVM2eXhnaGo3RDhYMnBSU3Y3SlBrRUNLTkpkWFExTi1NT28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8fc228261ab",
+      "title": "Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.",
+      "published": "2026-12-21T02:23:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de1455e222b7",
+      "title": "Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -",
+      "published": "2026-12-19T06:07:34+00:00",
+      "sources": [
+        {
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "425023ebc5ac",
+      "title": "Zeldzame hersenoperatie rekt levens voor 21-jarige Mats uit Holten aan Gilles de la Tourette - Head Topics",
+      "published": "2026-12-18T16:59:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXkzTzZuWlVVYkU3Rkwydm0tZzgzbVZOc1BWMDJoMDBDdFVTNEg0MjQwd3JaTWN1UW5xeGFfZ0tFcGZ0MEVUSGFUMEl3dFJyOVBXY1hXamVoMHhyNzl6NlB1SDNVc0syc2pOT0R5RDBmUDNQUWZBQW40eXBPV2pncVEzeWNfblcxN0xxOGdaSGJEYkVSMzZfcXQwbUV4Z0VJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69c2b067a1a9",
+      "title": "Na jaren van kwelling door Tourette heeft Mats (21) eindelijk rust in zijn hoofd - RTV Oost",
+      "published": "2026-12-18T16:35:35+00:00",
+      "sources": [
+        {
+          "name": "RTV Oost",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFBzOHZ0RjBoY0JPbGppNU1EUkNtcTN2eTgzQ2ZvWWl1c1ltbGkwV0Q0UzN2eXVETTBCZDlvYkNaS0I2REdpVzN0RG9rOVZwU0FBOVNrbWx6dmFVNjlTaFdPYk9HOGxUM3pYdzI3RWFBNFItVHg2T0c4eGxKOV9uNllBdGQ0UVRRTnVCQWhqMl9rdFJLeW1Kai1ONmdCOEJ3Qm1iMVdyQzRoQUNJeXJ0cEZ4OHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b562129833f",
+      "title": "Mats (21) heeft extreem Gilles de la Tourette, hij wilde een nieuw leven en dat is gelukt - de Stentor",
+      "published": "2026-12-18T16:00:44+00:00",
+      "sources": [
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTdhNlBPNzNqWVdVYVRyMDl4TjdBTTVkQUlXOEIwRHcyUkEtN19DMi1vQWpobG5jRUd0QTA4a2tOaTdnYmx1cXBQZnBuQ2ZIRFA3S0RaLWtabmlqR0RvY19QUlRtaHlzWHVWYzlwZUtqc0k0SVIxWWJXVVRkamkwUXg1YTc4NUJSb3ZCbUV0ZkZBaTZ4YUNqc3VCOEFaZGRnTUJiZU4yRkhkQUdzaUpLY2RBSTU4MUQ5b2o0SjYzajRHaTYwaDZHTXhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3561819ca5c",
+      "title": "SCAD: niets doen is vaak beter dan behandelen - Care 4 Cure",
+      "published": "2026-12-17T10:03:37+00:00",
+      "sources": [
+        {
+          "name": "Care 4 Cure",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByS3FBLVduX25NQVdjbWNVeGtYbWtJNzhmRHQ5OE0zYTA0OVdQSXQyOVNLcWNuV3NyR0pLajd1V0thZDBmd3hTcXBsV1hyRnZlWWg4MUc4MDhKdFNfNTZYcEI0WW1pX1doNEd5Nk5jdTEzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c0b092c08c2",
+      "title": "Joren Pots wint bij De Lantaarn en nadert koploper Erik Tijhuis tot drie punten",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dartfreakz.nl",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXhhSkZvbEFncldSZEdxQVZRZmV6Y3Q2NlRMdDdXRS0wcUl0anFqQUtfUGR1Qm8taTVHejE5VzM0R0ZGbElZVW5HTEFDSTZrdkhzUGVXeS00QUhmQTBVUUgxSXFlN1NRamk5RFQ2V2ZkaFpKZi1yTG9ycXVKVEE0YUZ4NXI5WGE2ZVBta05TOE1qbWRfNnBnLUdxVDFiWFpjalR5em9uaFlvTVFCWHZ6Rlk2cDNiSmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2baf71f6cdb5",
       "title": "Nieuwe immuuntherapie geeft sommige patiënten met uitgezaaide darmkanker nu jaren extra leven",
@@ -3021,46 +3553,6 @@
       ]
     },
     {
-      "id": "de1455e222b7",
-      "title": "Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -",
-      "published": "2026-12-19T06:07:34+00:00",
-      "sources": [
-        {
-          "name": "Newsmonkey -",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "bloedkanker",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6a418b7b49ca",
       "title": "Deskundigen wijzen op waarschuwingssignalen van leukemie die veel mensen gemakkelijk over het hoofd zien.",
       "published": "2026-12-18T05:01:06+00:00",
@@ -4732,31 +5224,6 @@
               "slug": "lormetazepam",
               "name": "Lormetazepam",
               "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a3561819ca5c",
-      "title": "SCAD: niets doen is vaak beter dan behandelen - Care 4 Cure",
-      "published": "2026-12-17T10:03:37+00:00",
-      "sources": [
-        {
-          "name": "Care 4 Cure",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByS3FBLVduX25NQVdjbWNVeGtYbWtJNzhmRHQ5OE0zYTA0OVdQSXQyOVNLcWNuV3NyR0pLajd1V0thZDBmd3hTcXBsV1hyRnZlWWg4MUc4MDhKdFNfNTZYcEI0WW1pX1doNEd5Nk5jdTEzQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -15210,66 +15677,6 @@
         {
           "name": "NOS",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWxadGlLeTNVV19IUGhJUGtFeVlvWWhLRkVlSjVkQkY5TzM5cXVzX2JOUFdmUGVIWXo1UVFxWmdWclFEME44SFBPbmpCZEJnVE5ieEtlNTZSbVZOVDgwTzlKRE4zejA3Y3dDb1dNTEU5Q1VoS1B5TGtoRnk2djhJTjNMd1RqYmxxaV9IOVlsTF9PN3RZbnBlVHp3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "kanker",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "21a1df2bee7d",
-      "title": "Jarenlang de dodelijkste kanker, binnenkort te behandelen met een pilletje? ’Dit is echt een doorbraak’ - De Telegraaf",
-      "published": "2026-11-21T16:34:53+00:00",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQzd0UXh4VEpzTkMxTkxuNXpLaFpEYUxnZFVMZGNGY3lZZG1BQkNDNUtfUUtCa1FteVhMSlQ2cEVYN0dab0ltSUx2dDJ2cnBoOHZKRXJzUjNLeW5Xd2d3bUJyaExtR3ZVZ085cEI5TmpoanJRZjI0U0VCSkNHbHFkQzB3UndQUXlMQWlMSzBPVC02bHBIR1dJWmg5WW9SckpmVm1NZzFkZlE2WERWQWlpd0pYTnFIRE5UcFVRd20weVp1SmtMaEp1MHJzQjFaQ1kycjdWY2Y1UmdDNDZlemtUWXMxM1NnaGcxT2dxVEN3VDEwdw?oc=5"
         }
       ],
       "keywords": [

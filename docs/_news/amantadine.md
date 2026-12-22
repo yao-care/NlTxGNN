@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Amantadine. 4 voorspelde indicaties."
 permalink: /news/amantadine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Amantadine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Amantadine?">
-<strong>Amantadine</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Amantadine</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,107 @@ Deze pagina combineert de door AI voorspelde indicaties voor Amantadine met het 
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (23)
+
+### [Dit was het originele plan voor geschrapte 'Avengers: The Kang Dynasty'](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUG5ZSVI3UTM5ekwzMllwVTFqSmJ4S2lzWHhFU1lON2N1dHptUWhoeEN1c3k3SzJBTEUzNlRleGE1TU5WMUtiaG5taE5QYkMyR3NtRkJpM2I2cW80alNLb0R4U0lfZ0JKeHB1eTBYMnkyclkwVEVzM0EtWF9CZ3ZyRkVMZEpodkNRdTZVeUFOMjBZZU03RDV2U09WMWNQU001?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [MovieMeter](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUG5ZSVI3UTM5ekwzMllwVTFqSmJ4S2lzWHhFU1lON2N1dHptUWhoeEN1c3k3SzJBTEUzNlRleGE1TU5WMUtiaG5taE5QYkMyR3NtRkJpM2I2cW80alNLb0R4U0lfZ0JKeHB1eTBYMnkyclkwVEVzM0EtWF9CZ3ZyRkVMZEpodkNRdTZVeUFOMjBZZU03RDV2U09WMWNQU001?oc=5)
+
+---
+
+### [Stem over verlenging sociaal plan Renewi - CNV Vakmensen](https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW54QkFUa0pUdU5SVHdpZ2UzN3lhSHJTdTlnZzVjWU5RWHRLRFpaTmppeGdxSTVVQVRkcGIwXzRBU0tsb1B2eVN5MWVSbms5aUdsaGwtNzlTYnhqZm1KTFMwVFg3LUxVQTJSMDVVa292SnJPeFZ2WFk4YXRJWWgwZGlER2FTWUpQQ3pKV2k4YVFiTGhQamlYMUZDbVRITDhmOGRPLW5yMjN6YjdGQkJqZmVBRzNNWXUxY3Q1dThTeUxDT2FYRHpOaTExb1AxNEk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [CNV Vakmensen](https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW54QkFUa0pUdU5SVHdpZ2UzN3lhSHJTdTlnZzVjWU5RWHRLRFpaTmppeGdxSTVVQVRkcGIwXzRBU0tsb1B2eVN5MWVSbms5aUdsaGwtNzlTYnhqZm1KTFMwVFg3LUxVQTJSMDVVa292SnJPeFZ2WFk4YXRJWWgwZGlER2FTWUpQQ3pKV2k4YVFiTGhQamlYMUZDbVRITDhmOGRPLW5yMjN6YjdGQkJqZmVBRzNNWXUxY3Q1dThTeUxDT2FYRHpOaTExb1AxNEk?oc=5)
+
+---
+
+### [Plan voor wijk Oosterkerkes in Zuidwolde moet 200 woningen opleveren voor starters en gezinnen](https://news.google.com/rss/articles/CBMizAFBVV95cUxNODZPNzh0cmVmUDJ1M29SNl83ZlJmVTBjeWJGNWlrRElrZlZIeTZSNDNhR3hoQVE0cFhiOXdXblFlZ0NRY1pNclpIbXRndDBvdTNFZkhMR21iMk9TVkZhYjZCZ1YwajM3V1hBRndlUXp3YXZ4eUJSUUgwNmZ0YnJVNWNLRFc2RmhNVXhWaVNXQjJDYWZzVXBMQi11Rm1tRkJrWDVobER3dERHTmtSYUhESUZ3Zmd0ZExwc1p3a0wzWGNMWFZTY1A2N0xxUUg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMizAFBVV95cUxNODZPNzh0cmVmUDJ1M29SNl83ZlJmVTBjeWJGNWlrRElrZlZIeTZSNDNhR3hoQVE0cFhiOXdXblFlZ0NRY1pNclpIbXRndDBvdTNFZkhMR21iMk9TVkZhYjZCZ1YwajM3V1hBRndlUXp3YXZ4eUJSUUgwNmZ0YnJVNWNLRFc2RmhNVXhWaVNXQjJDYWZzVXBMQi11Rm1tRkJrWDVobER3dERHTmtSYUhESUZ3Zmd0ZExwc1p3a0wzWGNMWFZTY1A2N0xxUUg?oc=5)
+
+---
+
+### [Plan voor 23 betaalbare koopappartementen in Baarn komt dichterbij, zorgen over parkeerdruk blijven - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTHJOQTFEdUVrS3BGUnFlQmFBaFR2aU4xZGtXSzZXSThYWXhmVTFaRUpDZ3EzbFhRN0dmalBNY1A4MExzamFnSUE2MFZ4b0lSYTRZMjNkX2pscHhabWNJRlMwSnlrWmtibnJMNlRGY0Q2bnhQR1hPMHFZQWlMMGlGSDNxNWxtUTRfOUd4eEl0QXNNX014NzRta2dxVmZMaTI0bXpDdXFUWHh3cVBZZUtVVE01TzAyVzRCLTVfQjhGSXJfZDIxZjlPRlVQSGN1Qk1HODRIbTNHaXF2S3MxN2Q5eDV3U3JYSlpwdFBaMmJycnVYdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTHJOQTFEdUVrS3BGUnFlQmFBaFR2aU4xZGtXSzZXSThYWXhmVTFaRUpDZ3EzbFhRN0dmalBNY1A4MExzamFnSUE2MFZ4b0lSYTRZMjNkX2pscHhabWNJRlMwSnlrWmtibnJMNlRGY0Q2bnhQR1hPMHFZQWlMMGlGSDNxNWxtUTRfOUd4eEl0QXNNX014NzRta2dxVmZMaTI0bXpDdXFUWHh3cVBZZUtVVE01TzAyVzRCLTVfQjhGSXJfZDIxZjlPRlVQSGN1Qk1HODRIbTNHaXF2S3MxN2Q5eDV3U3JYSlpwdFBaMmJycnVYdw?oc=5)
+
+---
+
+### [AI Fotowedstrijd #113 (Plan B): Panne!](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVE12eDh3VkxndTlBc3pkeUxlczVZWUE3ZmE1Z3JKbWpxQkJiWVdtQkVBTVJpNzVSZWt0dmNUbm5uU084M1NOdDV3Q21pMHFYb3JYcThzOGg0b2dGWGNWZGRqRzNyQWk1U3o0RXZiQk4zME9oQ2Z4RXF0VHdlenlBU3NxVVQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [AutoWeek](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVE12eDh3VkxndTlBc3pkeUxlczVZWUE3ZmE1Z3JKbWpxQkJiWVdtQkVBTVJpNzVSZWt0dmNUbm5uU084M1NOdDV3Q21pMHFYb3JYcThzOGg0b2dGWGNWZGRqRzNyQWk1U3o0RXZiQk4zME9oQ2Z4RXF0VHdlenlBU3NxVVQ?oc=5)
+
+---
+
+### [Je experience-plan voor 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBbDNvY3h3Mk5feGVJOGsyWkV6NXo4WXZsSDZrRlg4QTYwcm1Dc214cTRMM1B0QklhZFJyOFI0V2tESU1kdUdYb1NTX3RTUlZSMTAyRVM2VmJkVE1zWThyX1lTa0RiRzdDdTkxQm9QQUhrWi1KcFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [Frankwatching](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBbDNvY3h3Mk5feGVJOGsyWkV6NXo4WXZsSDZrRlg4QTYwcm1Dc214cTRMM1B0QklhZFJyOFI0V2tESU1kdUdYb1NTX3RTUlZSMTAyRVM2VmJkVE1zWThyX1lTa0RiRzdDdTkxQm9QQUhrWi1KcFE?oc=5)
+
+---
+
+### [Verlenging Sociaal Plan BAM - CNV Vakmensen](https://news.google.com/rss/articles/CBMic0FVX3lxTE5CSlFzSWNLelRIVFJsd2xFMnFGeEpoX1N6OEMxeTlWVGRDQkJTLTVXNC1QWnhIdHdXdTZlbUJrV3lGc2tGTEs3azI1UjlBdi15bWo4WUs5YW1mVk1JbnpxZmltcHA1X0ZKWHlneHM5ZEtzZ1k?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [CNV Vakmensen](https://news.google.com/rss/articles/CBMic0FVX3lxTE5CSlFzSWNLelRIVFJsd2xFMnFGeEpoX1N6OEMxeTlWVGRDQkJTLTVXNC1QWnhIdHdXdTZlbUJrV3lGc2tGTEs3azI1UjlBdi15bWo4WUs5YW1mVk1JbnpxZmltcHA1X0ZKWHlneHM5ZEtzZ1k?oc=5)
+
+---
+
+### [Renewi: Verlenging sociaal plan - De Unie](https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMlg1a25IY3BCVVhIRC1YV21yZVM0MVRvWTkxQnlBMWVWWHY1V3Y2YkNEbm52SjB3X01qa1ZSenpObWMtczhtdGNnamNWcUVKZDN2OGw2MVRZOFhEaF8yRTVuUVhXN1hhclg4U1Y4ZXhWclFiVHpvaXRn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [De Unie](https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMlg1a25IY3BCVVhIRC1YV21yZVM0MVRvWTkxQnlBMWVWWHY1V3Y2YkNEbm52SjB3X01qa1ZSenpObWMtczhtdGNnamNWcUVKZDN2OGw2MVRZOFhEaF8yRTVuUVhXN1hhclg4U1Y4ZXhWclFiVHpvaXRn?oc=5)
+
+---
+
+### [ASN Bank: Stem over de nieuwe cao en het sociaal plan - CNV Vakmensen](https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2xIVHVjQXlwaFZ1QXhMal9PMXJoQmJZa3AxdC0tNVFsWHhtMkdnNHJaQjlSVWpoQ3ZPbk9PN2RzSkZmdkNZRGZYVGs3cUhtWGljOW1VVUt2bHg5WldPZVk5Y0dmNWozQ0Q1OVNyN0l1c1ZmbkN5UFhZcE1WeTFsazlGcEZjVC1VQVV6UUhQOHhTQnFoV2xPSW53VWcyS2xfTkx0eS1EcWZYWUNXTlNhZ1RzOTRPRlV6d2VzRTFCT1IzNmRP?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [CNV Vakmensen](https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2xIVHVjQXlwaFZ1QXhMal9PMXJoQmJZa3AxdC0tNVFsWHhtMkdnNHJaQjlSVWpoQ3ZPbk9PN2RzSkZmdkNZRGZYVGs3cUhtWGljOW1VVUt2bHg5WldPZVk5Y0dmNWozQ0Q1OVNyN0l1c1ZmbkN5UFhZcE1WeTFsazlGcEZjVC1VQVV6UUhQOHhTQnFoV2xPSW53VWcyS2xfTkx0eS1EcWZYWUNXTlNhZ1RzOTRPRlV6d2VzRTFCT1IzNmRP?oc=5)
+
+---
+
+### [Cultuur Ensemble Schagen stap dichterbij met integraal plan en voorbereidingskrediet](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWhkbEhoRWlWMVlhcGlrcTdBVENYWDFyVzU2WEFDNTJxamRnSm9yTy1iVURxM05nZG92WC1KeGVldmdfRjYxOUF3Zk41aGJQSTg4Zkd3RUhMZGdLOUQ4QUNFMjhpcDJGUldzeTNEWG05UzRNSDVlM2dkZnBESzVNYU9GMVZKZEhscUN3NzZ1anpDM2VKOHpIRGxNd1NWQksybTB4X3hCTFdmMXJRLVM2eXhnaGo3RDhYMnBSU3Y3SlBrRUNLTkpkWFExTi1NT28?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [Rodi.nl](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWhkbEhoRWlWMVlhcGlrcTdBVENYWDFyVzU2WEFDNTJxamRnSm9yTy1iVURxM05nZG92WC1KeGVldmdfRjYxOUF3Zk41aGJQSTg4Zkd3RUhMZGdLOUQ4QUNFMjhpcDJGUldzeTNEWG05UzRNSDVlM2dkZnBESzVNYU9GMVZKZEhscUN3NzZ1anpDM2VKOHpIRGxNd1NWQksybTB4X3hCTFdmMXJRLVM2eXhnaGo3RDhYMnBSU3Y3SlBrRUNLTkpkWFExTi1NT28?oc=5)
+
+---
 
 ### [Plan gratis gordelroosprik 61 t/m 69: 70-plus betaalt zelf - De Dagelijkse Standaard](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVpOQkdrQ1lXVTlSTkRSQUNBVzlBbUZyOFZzdWM0TUc1LWVEQ2drVzlDc3VwNUpQaGJJcHB1dTQ2ckpDRnBvSVRkNGI2NEh3XzFxWTRSeU5aanI3LTk2SnNiYllId3JyMDZiaTRPU1hjcmNGQjRzUGNGcXZMMi02cHZYaTYyWDlnUGpvRVE0MGJQeVVDdWNpRFlqOA?oc=5)
 

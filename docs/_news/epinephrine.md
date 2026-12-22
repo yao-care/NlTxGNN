@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epinephrine. 3 voorspelde indicaties."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Epinephrine?">
-<strong>Epinephrine</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 3 voorspelde indicaties.
+<strong>Epinephrine</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 3 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epinephrine met het
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ademhalingsfalen</span> <span class="news-indication-tag">Obstructieve longziekte</span>
+
+<span class="news-basis">Verband: “Obstructieve longziekte” → voorspelde indicatie “Obstructieve longziekte (obstructive lung disease)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+---
 
 ### [Tabak – de belangrijkste oorzaak van chronische obstructieve longziekte (COPD).](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFBjWEd0blVFcTdjY2JKLXZRRklXb09DOGE4UWdVckgyWkJ6VVgxNmlleTRLZ3N6VzJna1plLXIyT1lRcHBfdEppYUlFWDBzSUJMSVN4b1pJUUE5ZGhkWGhaNmlNMjZ4WC1KRXduY1dQazdIY3VVSUxlbktjYV9xZ2pGLS1QVU8tNnVhazBn?oc=5)
 

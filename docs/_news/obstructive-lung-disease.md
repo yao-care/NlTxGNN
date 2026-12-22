@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over Obstructieve longziekte (obstructive lung disease)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over Obstructieve longziekte (obstructive lung disease). 6 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over Obstructieve longziekte (obstructive lung disease). 7 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over Obstructieve longziekte (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Obstructieve longziekte (obstructive lung disease)?">
-<strong>Obstructieve longziekte (obstructive lung disease)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>Obstructieve longziekte (obstructive lung disease)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “Obstructieve longziekt
 </ul>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+2026-12-21
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+---
 
 ### [Tabak – de belangrijkste oorzaak van chronische obstructieve longziekte (COPD).](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFBjWEd0blVFcTdjY2JKLXZRRklXb09DOGE4UWdVckgyWkJ6VVgxNmlleTRLZ3N6VzJna1plLXIyT1lRcHBfdEppYUlFWDBzSUJMSVN4b1pJUUE5ZGhkWGhaNmlNMjZ4WC1KRXduY1dQazdIY3VVSUxlbktjYV9xZ2pGLS1QVU8tNnVhazBn?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: Alleen modelvoorspelling (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "260 geneesmiddelen met bewijsniveau L5 op deze site (Nederland), bijv. Valsartan, Ezetimibe, Amlodipine, met per middel de belangrijkste voorspelde indicatie, CBG-registraties en controlelogboek."
+description: "259 geneesmiddelen met bewijsniveau L5 op deze site (Nederland), bijv. Valsartan, Ezetimibe, Amlodipine, met per middel de belangrijkste voorspelde indicatie, CBG-registraties en controlelogboek."
 ---
 
 # Alleen modelvoorspelling (L5)

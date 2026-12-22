@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21",
-  "total_count": 335,
+  "generated": "2026-12-22",
+  "total_count": 334,
   "source": "NlTxGNN",
   "drugs": [
     {
@@ -2692,16 +2692,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/propranolol/"
-    },
-    {
-      "slug": "propranolol-hydrochloride",
-      "name": "Propranolol Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/propranolol-hydrochloride/"
     },
     {
       "slug": "pyridostigmine",

@@ -14,17 +14,17 @@ Bewijsniveaus lopen van L1 (sterker klinisch bewijs) tot L5 (alleen modelvoorspe
 ## Gegevens van deze site
 
 - Geneesmiddelendataset: CBG-MEB Geneesmiddeleninformatiebank, metadata.csv — https://www.geneesmiddeleninformatiebank.nl/metadata.csv
-- Bewijsniveaus van de 335 geneesmiddelrapporten: L1 3 · L2 20 · L3 15 · L4 25 · L5 260 · N/A 12 (N/A = Alleen bekend gebruik (geen nieuwe voorspellingen))
+- Bewijsniveaus van de 334 geneesmiddelrapporten: L1 3 · L2 20 · L3 15 · L4 25 · L5 259 · N/A 12 (N/A = Alleen bekend gebruik (geen nieuwe voorspellingen))
 <!-- site-data:end -->
 
 ## Belangrijkste inhoud
 
-- `/` Voorspellingen voor Geneesmiddelherpositionering — Nederland — AI-gestuurde voorspellingen voor herbestemming van geneesmiddelen voor 335 door het CBG-MEB goedgekeurde geneesmiddelen. Het TxGNN-model vindt mogelijke nieuwe therapeutische toepassingen met evidence-based validatie.
+- `/` Voorspellingen voor Geneesmiddelherpositionering — Nederland — AI-gestuurde voorspellingen voor herbestemming van geneesmiddelen voor 334 door het CBG-MEB goedgekeurde geneesmiddelen. Het TxGNN-model vindt mogelijke nieuwe therapeutische toepassingen met evidence-based validatie.
 - `/drugs/` Alle geneesmiddelen — Alle validatierapporten van geneesmiddelen en de statistieken per bewijsniveau in NlTxGNN.
 - `/evidence-high/` Sterk bewijs (L1-L2) — 23 geneesmiddelen met bewijsniveau L1–L2 op deze site (Nederland), bijv. Bendamustine, Bupropion, Ribavirin, met per middel de belangrijkste voorspelde indicatie, CBG-registraties en controlelogboek.
 - `/clinical-trial-evidence/` Geneesmiddelen met studiebewijs voor een nieuwe indicatie — Geneesmiddelen van het CBG-MEB waarvan de door TxGNN voorspelde nieuwe indicatie bewijs uit klinische studies heeft (L1-L2): indicatie, niveau, studies.
 - `/evidence-medium/` Matig bewijs (L3-L4) — 40 geneesmiddelen met bewijsniveau L3–L4 op deze site (Nederland), bijv. Acitretin, Alprazolam, Calcipotriol, met per middel de belangrijkste voorspelde indicatie, CBG-registraties en controlelogboek.
-- `/evidence-low/` Alleen modelvoorspelling (L5) — 260 geneesmiddelen met bewijsniveau L5 op deze site (Nederland), bijv. Valsartan, Ezetimibe, Amlodipine, met per middel de belangrijkste voorspelde indicatie, CBG-registraties en controlelogboek.
+- `/evidence-low/` Alleen modelvoorspelling (L5) — 259 geneesmiddelen met bewijsniveau L5 op deze site (Nederland), bijv. Valsartan, Ezetimibe, Amlodipine, met per middel de belangrijkste voorspelde indicatie, CBG-registraties en controlelogboek.
 - `/methodology/` Methodologie — Hoe NlTxGNN voorspellingen produceert en valideert: voorspelling met het TxGNN-model (deep learning), verzameling van bewijs, gradering L1-L5 en beslissingsaanbevelingen.
 - `/guide/` Gebruikershandleiding — Gebruikershandleiding van NlTxGNN: hoe u geneesmiddelen opzoekt, bewijsniveaus leest en aanbevelingen interpreteert.
 - `/sources/` Gegevensbronnen — De gegevensbronnen achter NlTxGNN: de Geneesmiddeleninformatiebank van CBG-MEB (metadata.csv), TxGNN, ClinicalTrials.gov, PubMed en DrugBank.

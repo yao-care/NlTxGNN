@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21",
-  "total_drugs": 335,
+  "generated": "2026-12-22",
+  "total_drugs": 334,
   "level_counts": {
     "L1": 3,
     "L2": 20,
     "L3": 15,
     "L4": 25,
-    "L5": 260
+    "L5": 259
   },
   "all_drugs": [
     {
@@ -1620,12 +1620,6 @@
     {
       "name": "Propranolol",
       "slug": "propranolol",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
-      "name": "Propranolol Hydrochloride",
-      "slug": "propranolol_hydrochloride",
       "level": "L5",
       "indication_count": 4
     },

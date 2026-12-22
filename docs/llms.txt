@@ -13,7 +13,7 @@
 ## Gegevens van deze site
 
 - Geneesmiddelendataset: CBG-MEB Geneesmiddeleninformatiebank, metadata.csv — https://www.geneesmiddeleninformatiebank.nl/metadata.csv
-- Bewijsniveaus van de 335 geneesmiddelrapporten: L1 3 · L2 20 · L3 15 · L4 25 · L5 260 · N/A 12 (N/A = Alleen bekend gebruik (geen nieuwe voorspellingen))
+- Bewijsniveaus van de 334 geneesmiddelrapporten: L1 3 · L2 20 · L3 15 · L4 25 · L5 259 · N/A 12 (N/A = Alleen bekend gebruik (geen nieuwe voorspellingen))
 <!-- site-data:end -->
 
 ## Belangrijke pagina's

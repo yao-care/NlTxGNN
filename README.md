@@ -19,7 +19,7 @@ Voorspellingen voor herpositionering van geneesmiddelen voor door CBG-MEB (Nethe
 
 | Item | Aantal |
 |------|------|
-| **Geneesmiddelrapporten** | 335 |
+| **Geneesmiddelrapporten** | 334 |
 | **Totale voorspellingen** | 3,189,049 |
 | **Unieke geneesmiddelen** | 430 |
 | **Unieke indicaties** | 17,081 |

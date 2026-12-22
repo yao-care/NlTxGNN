@@ -19,12 +19,12 @@ Voorspellingen voor herpositionering van geneesmiddelen voor door CBG-MEB (Nethe
 
 | Item | Aantal |
 |------|------|
-| **Geneesmiddelrapporten** | 334 |
+| **Geneesmiddelrapporten** | 335 |
 | **Totale voorspellingen** | 3,189,049 |
 | **Unieke geneesmiddelen** | 430 |
 | **Unieke indicaties** | 17,081 |
 | **DDI-gegevens** | 160,235 |
-| **FHIR-bronnen** | 334 MK / 1,842 CUD |
+| **FHIR-bronnen** | 335 MK / 1,846 CUD |
 
 ### Verdeling bewijsniveaus
 
@@ -34,7 +34,7 @@ Voorspellingen voor herpositionering van geneesmiddelen voor door CBG-MEB (Nethe
 | **L2** | 20 | Enkele RCT of meerdere Fase 2 |
 | **L3** | 15 | Observationele studies |
 | **L4** | 25 | Preklinische / mechanistische studies |
-| **L5** | 259 | Alleen computationele voorspelling |
+| **L5** | 260 | Alleen computationele voorspelling |
 | **N/A** | 12 | Alleen bekend gebruik (geen nieuwe voorspellingen) |
 
 ### Per bron

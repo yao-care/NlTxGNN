@@ -1,7 +1,596 @@
 {
-  "generated": "2026-12-22T23:31:21.700342+00:00",
-  "count": 463,
+  "generated": "2026-12-23T06:30:06.600286+00:00",
+  "count": 474,
   "news": [
+    {
+      "id": "c873b3cd7daa",
+      "title": "Wijkraad De Eng vreest opnieuw ongeregeldheden: ‘Bewoners durven zich uit angst niet uit te spreken’",
+      "published": "2026-12-23T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "GooiseMerenNieuws",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTgtSFFoZUNmM1VPeF9LZ2dNTlZjWGp5X1lHSGlkSTJfSllENUlLVW5YX25fekI2LWhhaE5fUEJqcndlOW80X0VNc01jZUFrRV9kWlpxaVIzSDZfMFMxVnFKUVRfN2p6Q0FSNlByQ2Y1bTB4d0Q2eGZhZjR0N0tFOG5PMEpEZHJXNS1aMjdUTHRsQ3RDNG9FY1VhMkN5bmVMTXA4M0pOanBXLVVVQ1ZDX2lFVDZQRDJ2Z1laTmhfdXFrZXV5N21BNGhaUUQwMFJwQjlCQTN4UURld1hSckNGUF9Qc0d6T25BUWJGSEVRdXE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f35a2d14ae8b",
+      "title": "Vogelgriep zorgt voor angst bij kalkoenenhouders: 'Wie is de volgende?' - Omroep Brabant",
+      "published": "2026-12-23T05:15:00+00:00",
+      "sources": [
+        {
+          "name": "Omroep Brabant",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0c4RFA1cGk4SzJjRG5fZE5temxteVBVeGxTb0ExR1JnN1hoQU1NZkEya0R4ZUFJcENBZUR3TWdsOVZJYWtfTnVjSUlkRTBNUVJXaE5YX19BamZVN1lIenJqZFg1MmNuUGNvN0Z5aHVGM2hWQ2twcWJydGd2Y1R2SkR5ZWstQ19wX2w1QmdpWEZ0ZEppeno3bWM3MVpnZWpqblM1NFp3djdkSWNXTF93cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a4c7cd95ad8",
+      "title": "De grote angst van elke cabriorijder? Dat er een dag komt dat...",
+      "published": "2026-12-22T18:24:37+00:00",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWVJTNGVra0xpRlRWV3k1S2M1eFQzcnVmci1aZ1RvbnN1eWtzbG9mNHJUc09yRS1lYkwyUmtrQVVaQXgxVnFEWDFjVWNQX0s3QnRKWURpbVVCZUJUSlptSkNYMDNhR1Z5czFQWWJTWWZGR28xeURuQkNNY2pSSWN3ckpXUHZjanduOWNRN1RmS0RGMlpFbFVIcUNzRVdRaWpVSVMza05DSE1rOHVLSnI1bXhzMWhjTUh0Rk53WlJJZw?oc=5"
+        },
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTFrTUVHX1NOZHQ2d0R2bE9zenhfVjhUazBuNEVHMHZMQm5IZDdtUmVDN0xlVktldW1OcWR2b3BxTWRzTU50YkhNNDZQV1dhMkd6TVJzXzNqVWVJdnpIV21QUEFFcFEwSzZPSE1SZXQ4TUJYM0o2cEZKcjJBWFE2UWlDZG5iVV81Zl9Sck1SdVdSUENicnd3UzJjanlOMFdPNENHbXlxNThMakk?oc=5"
+        },
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS00yRG1KclpHSmFTV3ZKX2ZUbXZUTTFYcDkzWkZXWVktc2Z6Qjl6QURiUTNpYU8wYjQ1RVlPRFpOZjNkdnpVeFZMajl0TlFvelJoZUVaZUtQZ0JmVENkajI3YmNFaTA2eTBodmsxd2RXY2RjcjZNTDRObTlIeXJLalI1SG5OMHczbDhQME1pZHZHeERmakxJM3NabWpjTjdlSE5LRmdCUnI3NFZ1?oc=5"
+        },
+        {
+          "name": "Tubantia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamY4Njg2dDA0UW91NTFmLU1aRzI1VVFsWlQzV1lOaXpITHhEOTZsTS16UGdxbkNlSGIycTVreFFIS2NTLVJfWXVabm54N0w3X1NhTjJyYUpIbjhtMXk5MEpZMU56N1NnUTdMejlDTHJhNGdORE5SbU45dVVfZk1GUVo0Y1d4aksxemdPVDZDY3AxSnFfZmtKVVRzOGdtejk3akpsSjhHYUR6N0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4ba58b2aeb7",
+      "title": "Verschillende livestreams worden in de ban gedaan uit angst voor spionage",
+      "published": "2026-12-22T22:10:46+00:00",
+      "sources": [
+        {
+          "name": "Bright",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeW1aTXBpMGswTXFwNDBDQ0F6R0RRblRxMk1uSU5KMDZ6QjlVQjFNMDNXZnFRTE8zMEF1ZVZjaXV6cmNOTTFMN0FJQWx4MEJZVTI0M2RsZEpYSDM5NVlWUzFhdV9QeFRtZWsxZjQ3cUdzNEVESGFzNVpORWdEQ0JqTTZkSzUxSm9xdDc0dkVnRWdqYjlIdVVzUkNUQ0xzcTFIM0EzTXZ3eUlBZ3ZNY3R2b0VFOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df0053109efb",
+      "title": "Russische deserteurs leven ook in Armenië nog in angst: ‘Er schijnen zelfs agenten hier te zijn. Straks sturen ze me naar het front’",
+      "published": "2026-12-22T21:00:09+00:00",
+      "sources": [
+        {
+          "name": "Trouw",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaklfRWZLdG9Xc0M5dmtHRGJsTmFTRmhTc05KeFZfTzBSajlhYnNvMERzUTFtNmhXbFRBVlVQY1Z3LXFrTHZndmd4MFU3UjZEWUg0dnpWeVdaZjU4LTMxdG1LdG1rTlFTeTNJc1RNLUFIa3FPZ1RpeFpFT0dDSUd4MVE1SzVodEpCbHFrbWRfV1N4TVViT2NZZDlmNnI2dEVRZFZVck1UYWV5b3FTdnF1S080eEttSEE5SnQtQ3VlZE9LQXg0dHladjBuYjJXU05iWlM1Yk80dmpDLXp5dHQ3QndNeTVfenk0bWtyMFFCVDNybXI2SkxNY2V6VEZYNkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb321c967169",
+      "title": "Het Waren 2 Fantastische Dagen: Emma Kok 'met angst naar school' - Veronica Superguide",
+      "published": "2026-12-22T20:33:02+00:00",
+      "sources": [
+        {
+          "name": "Veronica Superguide",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnctMlRmcVc4ZXByLWVuOWVmVjRqeDVZYmpfdVFhUVlmWTZJbnhJMnNDeXBVQUZYOFFVNUZGRmFnVm9FdVNXRkpnbHRTS1FjbzhLbkRPbnJzRkNNVlFpamFwcGRya0VKT19jWXBtbV9jSzNSbGtPWHBMVHVDUFgyQTVEeVk0WU9yd3Fka3FrREF1dVczMk4xVXpQRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b420bfaf579a",
+      "title": "Hoe het Nederlands elftal op het WK ten onder ging aan angst, twijfel en verdeeldheid",
+      "published": "2026-12-22T20:30:00+00:00",
+      "sources": [
+        {
+          "name": "nrc.nl",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNmFvZDEtYzJrQW9FSDlDQ0VSVU1Fek03Tkx3bG1KYm54eUN1RkpfOU1Sc1E0dTA3WUh2VzJqcmZadXZGVXZqRnQ1WDNzYlpHUDVCN3MyVWM2V2Z3MzdXTTc4Q0pzcUZ5TmZTcU51QkhMaWVtaFRTTDFkby1Cdy1nMEJiOTFKOEZLSFFJcVo2X25fR1lsRXlRdmRTeUJlYXdOTU1HbFdIUFdHQ2FJVFZjamdub05ua1Z2djZMT0VKTHVpNzU5LVdyS1N3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e5e06ad3371",
+      "title": "Darmkanker bij jonge mensen: let op deze signalen",
+      "published": "2026-12-22T07:30:52+00:00",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5596b1735622",
+      "title": "Eindelijk rust na jaren van kwelling door Gilles de la Tourette",
+      "published": "2026-12-21T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRKQkc2Ykx2NlBGLUV5Z0tZX25vcFgtT3B5dUg2emJmYWVGbDlGSHhzMGFCNFlLUjhtSHhhOFBMLXFaUFlOaXNzU19JTmpWT0s3cVNtQk9LLW4ycGFBZURQSDM4TlRHN3l6TXJGR3dCM3ZKSVFwSXZKcXFTWUFjbWNWdjdhaEtzLVB3bXZUN0JUVTB6S1dydk1hTDFVOHI1TU1JRmw4MnF1UEtyNTU4VTBR?oc=5"
+        },
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f27845865365",
+      "title": "Aanhoudende koorts, ademhalingsfalen als gevolg van Strongyloides-sepsis en meervoudig orgaanfalen.",
+      "published": "2026-12-21T07:36:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8fc228261ab",
+      "title": "Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.",
+      "published": "2026-12-21T02:23:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "899577c8d090",
+      "title": "Waarschuwing: het RSV-virus kan longontsteking en ernstig ademhalingsfalen veroorzaken.",
+      "published": "2026-12-20T04:54:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zS1FLOWZFWjdUZVdjdlVtS2VJSlhHU0F5czc5aFJmS1FldEtBYzZ3YzV6NjJZWGZtMFRsWkhqYVRqWDR2X1NmaFNJQjdGX1BaS3BaODdLa2UzbllVTkMwd18zNjBmcW9Xa3c0UVFra3NCQ0thSnktTDh3R1ZQZWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "longontsteking",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "425023ebc5ac",
+      "title": "Zeldzame hersenoperatie rekt levens voor 21-jarige Mats uit Holten aan Gilles de la Tourette - Head Topics",
+      "published": "2026-12-18T16:59:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXkzTzZuWlVVYkU3Rkwydm0tZzgzbVZOc1BWMDJoMDBDdFVTNEg0MjQwd3JaTWN1UW5xeGFfZ0tFcGZ0MEVUSGFUMEl3dFJyOVBXY1hXamVoMHhyNzl6NlB1SDNVc0syc2pOT0R5RDBmUDNQUWZBQW40eXBPV2pncVEzeWNfblcxN0xxOGdaSGJEYkVSMzZfcXQwbUV4Z0VJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69c2b067a1a9",
+      "title": "Na jaren van kwelling door Tourette heeft Mats (21) eindelijk rust in zijn hoofd - RTV Oost",
+      "published": "2026-12-18T16:35:35+00:00",
+      "sources": [
+        {
+          "name": "RTV Oost",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFBzOHZ0RjBoY0JPbGppNU1EUkNtcTN2eTgzQ2ZvWWl1c1ltbGkwV0Q0UzN2eXVETTBCZDlvYkNaS0I2REdpVzN0RG9rOVZwU0FBOVNrbWx6dmFVNjlTaFdPYk9HOGxUM3pYdzI3RWFBNFItVHg2T0c4eGxKOV9uNllBdGQ0UVRRTnVCQWhqMl9rdFJLeW1Kai1ONmdCOEJ3Qm1iMVdyQzRoQUNJeXJ0cEZ4OHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3f3493b3540",
+      "title": "Mats (21) heeft extreem Gilles de la Tourette, hij wilde een nieuw leven en dat is gelukt - De Gelderlander",
+      "published": "2026-12-18T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXRIYlNPV1IybmdlNDllM0JSN0xRNmlPOEZHU0E2cVdCRmowWWdPd0FLeTN6OGlSN0FOSS11N2NrTlY0UzFITW5OcXBfdy03a09CQjVCZkEtLVZaT182aTVGVUpmTC0tdmtVeEdMUnhhQlE3djZRQjhZLUJTMzhnZEE5cFlIT085ajNkUUJVQUgzVy11UjdsSTZNeUVWQzRMU0R5ZlNreUxuWHFHcFBWdUZJSWkwbWtqYkI0MGU4NWw0bkVXZ1JIOTB5RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0f72bcae67f",
+      "title": "Recensie: Dalton Jansen maakt angst voelbaar in dansvoorstelling Fear Me, waarin een man gevangen zit in de cirkel van zijn dwanggedachten - Het Parool",
+      "published": "2026-12-18T15:58:40+00:00",
+      "sources": [
+        {
+          "name": "Het Parool",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR3lJbmRTczEzMHAyTWtxdXUwdUJaeHJXS2xOd0l3SHdWWlc3X3FMMS02aXZ2czNNMUZ3WHNPYTZ4UGUySFRwTFRPMUpISy1ram5ycmRJMG9kQ2pDRnljQmQ4SVE3aldUTm01WkhsODRxMmNxMHNuTGlDeXd6UkdkUmdVWXR2WURXQzZZdEpIN05MS3hpMTdFM3B5RlRJeDE4LVotZ0paTk1ReF9sTGNYcGRKU1FQdEtIcjJSYVh4YmNGMS1BNVhPR2RSWlNCRWJpVm1uOTV0UFNRQTFiQjFyRFQxcURXbUYxU1dUaVhqeXZZVUFPb2VPZFo3QjFXNUNCVkNPWDY2aDVXQ003?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20f8a1b9b843",
+      "title": "Onderschat de jeuk na het innemen van medicijnen niet; het risico op anafylactische shock is levensbedreigend.",
+      "published": "2026-12-18T11:18:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckE3LVdreTBiSW5ZNzBSaTFyRGVMOWhMdjhuYVVPRDRKaFpFT25hQkxVRmpsYkxvd00wTGE4Vjg0WUdxMVRvRWVQcVFneTZ5ckF6LVpqbWJHZEcxM0k0TlY3M3NJQzhjMVl3ZWV2VWtQbEZXa2x2Z205OEJvWUhoVU9DVUlxVkhXVVlMcC11cl9qZFRXU3Q5ZWpRbHZ1Q3Qw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische shock",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fba0f29e5b44",
+      "title": "Jongeren met een angststoornis hebben een ouder brein - Mare Online",
+      "published": "2026-12-17T11:07:45+00:00",
+      "sources": [
+        {
+          "name": "Mare Online",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1ZOcnNJaS1jM2p3UFpOdnJpYmVnUUtzLVlrWXpwSjY2eXc0SDhyUFk4M3ptNTIyWlRsLVhsUjFQSjdOQU9pZnplbGZvMmtNS2VfLXFNRHZYaGhITlhXSGVNYWFobmtZZ3UxYzczRVZtampoSXpja2ZsZVA2SVZ6ek5Sd1BrU25UTHBNZS1NSUlKMmQz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angststoornis",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3561819ca5c",
+      "title": "SCAD: niets doen is vaak beter dan behandelen - Care 4 Cure",
+      "published": "2026-12-17T10:03:37+00:00",
+      "sources": [
+        {
+          "name": "Care 4 Cure",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByS3FBLVduX25NQVdjbWNVeGtYbWtJNzhmRHQ5OE0zYTA0OVdQSXQyOVNLcWNuV3NyR0pLajd1V0thZDBmd3hTcXBsV1hyRnZlWWg4MUc4MDhKdFNfNTZYcEI0WW1pX1doNEd5Nk5jdTEzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a988280e6a30",
+      "title": "Moderne waarschuwing voor de geestelijke gezondheid - Deel 2: Angststoornissen veroorzaakt door zelfonvolkomenheden en zelfopgelegde emoties",
+      "published": "2026-12-17T05:17:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2c5M1lHNmlBTDNmLUdjSEpQRHhCQUZhTlRYSDhUUENiVXdDUlRkUTVvbWxnX3pJWFlKVHBWZVlYWHZYd1M0UElacXhHc180Y1BtUjJFRzdkeWc4eVlkSl8ySS1JLWpyREtSajFtTE5wd05BaHk5cEl3aGVoSlJPd21wRmVZQXJOOTZnMTJIUFk5WmdwRlNSNGxnc3gyZkpTal9lVW5jelRfY3FuSHBSTDgwTHBFUnN6MlZmNVNoM3FmZnFuV1dxMDduTkJLZXZUNHRKVnlJVnZ3cjdXRFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angststoornissen",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "75cc1de8e369",
       "title": "Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker",
@@ -361,61 +950,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e5e06ad3371",
-      "title": "Darmkanker bij jonge mensen: let op deze signalen",
-      "published": "2026-12-22T07:30:52+00:00",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f27845865365",
-      "title": "Aanhoudende koorts, ademhalingsfalen als gevolg van Strongyloides-sepsis en meervoudig orgaanfalen.",
-      "published": "2026-12-21T07:36:45+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -1877,31 +2411,6 @@
       ]
     },
     {
-      "id": "105dbba84dd4",
-      "title": "Eindelijk rust na jaren van kwelling door Gilles de la Tourette",
-      "published": "2026-12-21T21:00:00+00:00",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "65c506532294",
       "title": "Dit was het originele plan voor geschrapte 'Avengers: The Kang Dynasty'",
       "published": "2026-12-21T19:02:00+00:00",
@@ -2202,43 +2711,6 @@
       ]
     },
     {
-      "id": "b8fc228261ab",
-      "title": "Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.",
-      "published": "2026-12-21T02:23:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "Obstructieve longziekte",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "de1455e222b7",
       "title": "Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -",
       "published": "2026-12-19T06:07:34+00:00",
@@ -2279,56 +2751,6 @@
       ]
     },
     {
-      "id": "425023ebc5ac",
-      "title": "Zeldzame hersenoperatie rekt levens voor 21-jarige Mats uit Holten aan Gilles de la Tourette - Head Topics",
-      "published": "2026-12-18T16:59:00+00:00",
-      "sources": [
-        {
-          "name": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXkzTzZuWlVVYkU3Rkwydm0tZzgzbVZOc1BWMDJoMDBDdFVTNEg0MjQwd3JaTWN1UW5xeGFfZ0tFcGZ0MEVUSGFUMEl3dFJyOVBXY1hXamVoMHhyNzl6NlB1SDNVc0syc2pOT0R5RDBmUDNQUWZBQW40eXBPV2pncVEzeWNfblcxN0xxOGdaSGJEYkVSMzZfcXQwbUV4Z0VJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "69c2b067a1a9",
-      "title": "Na jaren van kwelling door Tourette heeft Mats (21) eindelijk rust in zijn hoofd - RTV Oost",
-      "published": "2026-12-18T16:35:35+00:00",
-      "sources": [
-        {
-          "name": "RTV Oost",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFBzOHZ0RjBoY0JPbGppNU1EUkNtcTN2eTgzQ2ZvWWl1c1ltbGkwV0Q0UzN2eXVETTBCZDlvYkNaS0I2REdpVzN0RG9rOVZwU0FBOVNrbWx6dmFVNjlTaFdPYk9HOGxUM3pYdzI3RWFBNFItVHg2T0c4eGxKOV9uNllBdGQ0UVRRTnVCQWhqMl9rdFJLeW1Kai1ONmdCOEJ3Qm1iMVdyQzRoQUNJeXJ0cEZ4OHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0b562129833f",
       "title": "Mats (21) heeft extreem Gilles de la Tourette, hij wilde een nieuw leven en dat is gelukt - de Stentor",
       "published": "2026-12-18T16:00:44+00:00",
@@ -2348,31 +2770,6 @@
               "slug": "methadone",
               "name": "Methadone",
               "url": "/drugs/methadone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a3561819ca5c",
-      "title": "SCAD: niets doen is vaak beter dan behandelen - Care 4 Cure",
-      "published": "2026-12-17T10:03:37+00:00",
-      "sources": [
-        {
-          "name": "Care 4 Cure",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByS3FBLVduX25NQVdjbWNVeGtYbWtJNzhmRHQ5OE0zYTA0OVdQSXQyOVNLcWNuV3NyR0pLajd1V0thZDBmd3hTcXBsV1hyRnZlWWg4MUc4MDhKdFNfNTZYcEI0WW1pX1doNEd5Nk5jdTEzQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -6665,36 +7062,6 @@
       ]
     },
     {
-      "id": "a988280e6a30",
-      "title": "Moderne waarschuwing voor de geestelijke gezondheid - Deel 2: Angststoornissen veroorzaakt door zelfonvolkomenheden en zelfopgelegde emoties",
-      "published": "2026-12-17T05:17:19+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2c5M1lHNmlBTDNmLUdjSEpQRHhCQUZhTlRYSDhUUENiVXdDUlRkUTVvbWxnX3pJWFlKVHBWZVlYWHZYd1M0UElacXhHc180Y1BtUjJFRzdkeWc4eVlkSl8ySS1JLWpyREtSajFtTE5wd05BaHk5cEl3aGVoSlJPd21wRmVZQXJOOTZnMTJIUFk5WmdwRlNSNGxnc3gyZkpTal9lVW5jelRfY3FuSHBSTDgwTHBFUnN6MlZmNVNoM3FmZnFuV1dxMDduTkJLZXZUNHRKVnlJVnZ3cjdXRFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "angststoornissen",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6f40e397eeaa",
       "title": "Onderzoek naar colchicine als artrosemedicijn - De Brug Nijmegen",
       "published": "2026-12-16T18:00:00+00:00",
@@ -6843,36 +7210,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fba0f29e5b44",
-      "title": "Jongeren met een angststoornis hebben een ouder brein - Mare Online",
-      "published": "2026-12-17T11:07:45+00:00",
-      "sources": [
-        {
-          "name": "Mare Online",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1ZOcnNJaS1jM2p3UFpOdnJpYmVnUUtzLVlrWXpwSjY2eXc0SDhyUFk4M3ptNTIyWlRsLVhsUjFQSjdOQU9pZnplbGZvMmtNS2VfLXFNRHZYaGhITlhXSGVNYWFobmtZZ3UxYzczRVZtampoSXpja2ZsZVA2SVZ6ek5Sd1BrU25UTHBNZS1NSUlKMmQz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "angststoornis",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
             }
           ]
         }

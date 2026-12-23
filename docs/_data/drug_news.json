@@ -138,7 +138,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/atosiban/": [
@@ -292,12 +292,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Nieuws over Cefazolin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "Nieuws over longontsteking (pneumonia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/chlorambucil/": [
@@ -413,7 +413,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clopidogrel/": [
@@ -459,7 +459,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -575,12 +575,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
@@ -619,7 +619,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/common-cold/",
@@ -783,7 +783,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/flavoxate/": [
@@ -889,7 +889,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/hyaluronidase/": [
@@ -1135,12 +1135,12 @@
     {
       "url": "/news/methadone/",
       "title": "Nieuws over Methadone",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/common-cold/",
@@ -1395,7 +1395,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/quetiapine/": [
@@ -1467,17 +1467,17 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nieuws over Salbutamol",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nieuws over anafylactische shock (anaphylaxis)",
+      "count": 3
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
       "count": 3
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nieuws over anafylactische shock (anaphylaxis)",
-      "count": 2
     }
   ],
   "/drugs/spironolactone/": [
@@ -1535,14 +1535,14 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tizanidine/": [
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tolperisone/": [
@@ -1696,7 +1696,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/zuclopenthixol/": [

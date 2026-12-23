@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Salbutamol. 8 voorspelde indicaties."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Salbutamol?">
-<strong>Salbutamol</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Salbutamol</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Salbutamol met het 
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (6)
+
+### [Onderschat de jeuk na het innemen van medicijnen niet; het risico op anafylactische shock is levensbedreigend.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOckE3LVdreTBiSW5ZNzBSaTFyRGVMOWhMdjhuYVVPRDRKaFpFT25hQkxVRmpsYkxvd00wTGE4Vjg0WUdxMVRvRWVQcVFneTZ5ckF6LVpqbWJHZEcxM0k0TlY3M3NJQzhjMVl3ZWV2VWtQbEZXa2x2Z205OEJvWUhoVU9DVUlxVkhXVVlMcC11cl9qZFRXU3Q5ZWpRbHZ1Q3Qw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anafylactische shock</span>
+
+<span class="news-basis">Verband: “anafylactische shock” → voorspelde indicatie “anaphylaxis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOckE3LVdreTBiSW5ZNzBSaTFyRGVMOWhMdjhuYVVPRDRKaFpFT25hQkxVRmpsYkxvd00wTGE4Vjg0WUdxMVRvRWVQcVFneTZ5ckF6LVpqbWJHZEcxM0k0TlY3M3NJQzhjMVl3ZWV2VWtQbEZXa2x2Z205OEJvWUhoVU9DVUlxVkhXVVlMcC11cl9qZFRXU3Q5ZWpRbHZ1Q3Qw?oc=5)
+
+---
 
 ### [Een bijensteek veroorzaakte een anafylactische shock bij een 91-jarige man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcmM5WEF1cFNxNEI3Z245TFFYTXhFQkMwbXpZU2xQMTlpY0ZleU81d1VDUkZkUlA1VW5rMGFnQi1IalBuVUdRTmZoMmJZMW14MGZrRmlQd09BaFBOSGdsMk0xNkMyNXlZN1pOWUhzRzlJUGRzbGEzTnFlZ1JlZ1E?oc=5)
 

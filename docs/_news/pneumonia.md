@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over longontsteking (pneumonia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over longontsteking (pneumonia). 2 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over longontsteking (pneumonia). 3 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over longontsteking (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over longontsteking (pneumonia)?">
-<strong>longontsteking (pneumonia)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>longontsteking (pneumonia)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “longontsteking” en t
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Waarschuwing: het RSV-virus kan longontsteking en ernstig ademhalingsfalen veroorzaken.](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zS1FLOWZFWjdUZVdjdlVtS2VJSlhHU0F5czc5aFJmS1FldEtBYzZ3YzV6NjJZWGZtMFRsWkhqYVRqWDR2X1NmaFNJQjdGX1BaS3BaODdLa2UzbllVTkMwd18zNjBmcW9Xa3c0UVFra3NCQ0thSnktTDh3R1ZQZWM?oc=5)
+
+2026-12-20
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zS1FLOWZFWjdUZVdjdlVtS2VJSlhHU0F5czc5aFJmS1FldEtBYzZ3YzV6NjJZWGZtMFRsWkhqYVRqWDR2X1NmaFNJQjdGX1BaS3BaODdLa2UzbllVTkMwd18zNjBmcW9Xa3c0UVFra3NCQ0thSnktTDh3R1ZQZWM?oc=5)
+
+---
 
 ### [Wees je bewust van het risico op complicaties door longontsteking als je seizoensgriep hebt.](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5)
 

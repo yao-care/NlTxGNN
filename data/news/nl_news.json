@@ -1,13 +1,13 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-22T23:29:56.763433+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-23T06:28:43.300287+00:00",
+  "count": 6,
   "news": [
     {
       "id": "0d26a2f10cf1",
       "title": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? - Reformatorisch Dagblad",
       "published": "2026-12-22T18:39:34+00:00",
-      "summary": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen?&nbsp;&nbsp;Reformatorisch DagbladMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbs",
+      "summary": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen?&nbsp;&nbsp;Reformatorisch DagbladMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvi",
       "sources": [
         {
           "name": "Reformatorisch Dagblad",
@@ -40,14 +40,26 @@
       ]
     },
     {
-      "id": "540a8858c026",
-      "title": "De stof die de wereldwijde aardappeloogst redde, líjkt onschadelijk voor jonge hersenen – door gerommel met onderzoeksdata - nrc.nl",
-      "published": "2026-12-17T21:00:00+00:00",
-      "summary": "De stof die de wereldwijde aardappeloogst redde, líjkt onschadelijk voor jonge hersenen – door gerommel met onderzoeksdata&nbsp;&nbsp;nrc.nl",
+      "id": "2f0b31f765a2",
+      "title": "Van handen wassen tot ramen openzetten: HLN-huisarts legt uit hoe je besmettingen met wintervirussen aan de feesttafel beperkt - HLN",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Van handen wassen tot ramen openzetten: HLN-huisarts legt uit hoe je besmettingen met wintervirussen aan de feesttafel beperkt&nbsp;&nbsp;HLN",
       "sources": [
         {
-          "name": "nrc.nl",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYllTV0lLRVI3MzVDQm5LTnNUS2pUUTJacmdxVU5Ybmlxb3BQYkNCSnZTT0FsUEFDbmhCRTl4d0dkdExmUXc0M0FFdndwWXl0Y2dFaUh3Wk9RQ0hTdkw0elpvYUNFNGV3NnRXQlQ1NHRYVDRiUngybmNhMWE4STFFYWFNelJ2ei14ek5OTzNJSlpSVkNqNy1zR0Nqbk1vaWVoX2RMdTZLLU1zVVdYd3hxa21YUXpta3k4eUZCYUlvcE9MTTdVM2FqRF9JWnVKdTNRQ1kzSXNCNFZkM3hNSmRvTU1JSFBXTTlsaWdZWnZXQ2x1MDVDeDM3cQ?oc=5"
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObDhweC1ZSm1RREE0TXNpc2tYS0dMaGRHM0NIdktCOU1wRDFZZ3NUSS1DY1VoQ3p1U1FTcjZYSlJnV3lPT2tncGxiQ1NKMlViQUZZb0dNYXpDR1FqSHdHcDRRNEh5bHhWczBmOU5neDE3TVhvU3kwNGxRaXBKTENmS3l3cGxGNVZGY3dCeTY2aGJwek9uaFM2SkxEU2p1ZW16Y1VPLTRrZUI0SmY1eE1BU2pRNk94WGVTVEJmUHRUOGpQWk1KUDliVW1KYmY0S1ZOa2ZGR2NUQ1R5VWtYMGk3ZVFZcnktUEFLYm1waXNyN1RFZ0FWOUdIcA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e07618a9cf56",
+      "title": "Is het slecht voor je gezondheid om meerdere keren per nacht wakker te worden? - National Geographic",
+      "published": "2026-12-16T17:08:43+00:00",
+      "summary": "Is het slecht voor je gezondheid om meerdere keren per nacht wakker te worden?&nbsp;&nbsp;National Geographic",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2JwdEF5QXlrQkE4MXdPbHRDRmFNajRwcE1fQmJNZWtkbzdiakRveEU2VURsanBuT1FVMXJoSnFXV08yQXY1SlJVX1AxNV9VLWY5V1dqMk5CM0p6T1BCNzlTZTd5WjROc2g0UG92YjBtRUptZDE4RWRTWEpWQnhDcUZtaGNBa2FZUTlMLTd3?oc=5"
         }
       ]
     },

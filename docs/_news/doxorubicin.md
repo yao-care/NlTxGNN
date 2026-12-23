@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Doxorubicin. 8 voorspelde indicaties."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Doxorubicin
@@ -41,6 +41,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Doxorubicin met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Paige Seifert kreeg kanker op 24-jarige leeftijd – de symptomen waarvoor ze waarschuwt - Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+---
 
 ### [Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
 
@@ -529,16 +539,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWdZZVdh
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DUF9aWFg5ZUVXVHdYdWt0bUhaaUl1endzX2ZiYldHb2tZQjVEaThlYUFoNWJ5Y1BKakhKVzJyQUNlRDlucFBVWDZ0R2cxanlOWjJKdzQyVmdoay14MEtTY3lwbw?oc=5)
-
----
-
-### [Als kinderen langdurig last hebben van bot- en gewrichtspijn, moeten ouders alert zijn op tekenen van acute leukemie.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmpTVXAxOTc1MFZxdUp1c3dtTHdDNDdXYWdJczRmMTJmTi1HUk1EaEZmaHpQYmRxVG5DdzkxajFaQUJDR0JjV2pwVlNXZGNMQWNrV3Q3ckRSandJOGVLSjVqRTZjaVd3ejdLc0Z1TXRPWDE1ZHp3SmdSSTl2elNHaHlzN1ZvZDN4NlBhYTc2SXlEcENFVExVWURHQUR6WmRieTZPU3dzSQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmpTVXAxOTc1MFZxdUp1c3dtTHdDNDdXYWdJczRmMTJmTi1HUk1EaEZmaHpQYmRxVG5DdzkxajFaQUJDR0JjV2pwVlNXZGNMQWNrV3Q3ckRSandJOGVLSjVqRTZjaVd3ejdLc0Z1TXRPWDE1ZHp3SmdSSTl2elNHaHlzN1ZvZDN4NlBhYTc2SXlEcENFVExVWURHQUR6WmRieTZPU3dzSQ?oc=5)
 
 ---
 

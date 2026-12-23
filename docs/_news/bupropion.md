@@ -100,7 +100,7 @@ Bron: [NPO.nl](https://news.google.com/rss/articles/CBMihwVBVV95cUxPQVhoRldpUDhw
 
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L1)</span>
 
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5)
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5)
 
 ---
 

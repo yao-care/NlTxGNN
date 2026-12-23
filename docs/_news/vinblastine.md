@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vinblastine. 10 voorspelde indicaties."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Vinblastine
@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Paige Seifert kreeg kanker op 24-jarige leeftijd – de symptomen waarvoor ze waarschuwt - Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+---
 
 ### [Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
 
@@ -531,16 +541,6 @@ Bron: [Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2
 <span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVQ0VkZlNHk4UTZGaV9iTXpjM3VWLUplMzVhYUliRHVzeDlTdnF2dmFhNVRCSk50dlR0UEdjYlFiODVjRS1VaDFKRG0wc2lXbGRsUUpsdk1oOUlXaEZVNzNheFp1Q21uYWEyd3hxMHI3WF9rWDBncmhTbFBGTHZ4UlBzc2RUYVJzTkVqUm9qRC1vQUlqajhLLTV6OHpRNVVJ?oc=5)
-
----
-
-### [Mannelijke onvruchtbaarheid kan wijzen op verhoogd risico op kanker en hartziekten - Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">hartziekten</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5)
 
 ---
 

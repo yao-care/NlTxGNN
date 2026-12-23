@@ -1,7 +1,87 @@
 {
-  "generated": "2026-12-23T14:16:36.955094+00:00",
-  "count": 479,
+  "generated": "2026-12-23T23:28:54.802807+00:00",
+  "count": 488,
   "news": [
+    {
+      "id": "6fa277d356bc",
+      "title": "Bonnie St. Claire ontdekte als 3-jarige dat ze alcohol lekker vond, jaren later volgde een verslaving",
+      "published": "2026-12-23T20:36:50+00:00",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfVUo2NWZ4ekFzcGtUVFZTSHE0cF9YdW15SEwwOUFsZGtuclVhZ0dsbWY4cklUQTVkbjVNZWxPbm9XVnVpQTVzNVEyemcxLTJZYk9YbUU2S24zT0lUTDJuWC10cXBrM0RFYzZXZnkzSTZwQTNrXzRmNlZTcWtfN2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e0b74282b47",
+      "title": "Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.",
+      "published": "2026-12-23T14:42:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische shock",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4365637c9512",
+      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
+      "published": "2026-12-23T11:58:57+00:00",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "fbd03da1ae01",
       "title": "ADHD-coach deelt 5 kersttips: zo voorkom je overprikkeling en blijft het thuis gezellig dit jaar - J/M Ouders",
@@ -73,30 +153,179 @@
       ]
     },
     {
-      "id": "8e5e06ad3371",
-      "title": "Darmkanker bij jonge mensen: let op deze signalen",
-      "published": "2026-12-22T07:30:52+00:00",
+      "id": "0e282e6e46d9",
+      "title": "Mensen die herstellen van een verslaving de kans geven hun leven opnieuw op te bouwen.",
+      "published": "2026-12-23T09:43:52+00:00",
       "sources": [
         {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkdCb3hZWDRJQVRtbjQ2NE11WkFaZEEwUWRUNlQ1WURqSnZBZnpoMUQwUHhqOF8zNlNvNk02UU5nN1JNdi0yeFU3dmpqWFpFdnhDS1Bick90T3ZaNTRhY3U1dFNENTlIU1ZPYmV4cWVhc3FvY0JvbWRnVXJvcnpHZ3B5QjNPUQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
           "related_drugs": [
             {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a81acb0d40d8",
+      "title": "Waarom 2026 toch een paar lichtpuntjes kende voor meisjes - Plan International",
+      "published": "2026-12-23T08:04:24+00:00",
+      "sources": [
+        {
+          "name": "Plan International",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGllc3pabTFSSnp6UzNLR0VZUWE0cHdQT2dBdUx6Nk95YVhqcWdjc3ZiQUlaa1lYc0Z4RTV1VG1hM3pKenNkb1R5a2JvNENyanF1bzloRmQtUjZGNkVNVjdoZXA0TkZwd0NUeXdHdU05Y2ZyN3lzX3VWS2hfTGU3TzlvVTdWWGlhQVFQOE9DcEhtT0RJNGZPeTRTZ1JUa1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
             },
             {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "602c67967c99",
+      "title": "Man (46) dealt samen met minderjarige zoon vanuit woning en staat nu voor rechter: “Hij sleept kinderen mee in zijn verslaving”",
+      "published": "2026-12-23T04:35:00+00:00",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMnEzNFQ2T2xRenZtSzJQeFdLS2VWQi1FbDhLUUJYREtqc1BxSFJkRTgtcU9Mc0dhSGRuNVI0VkJZaW1FT2w2bUhLcnQtS2lSSjlkUzl6VmhBLTVjWkI1UlhaMlFaWWs4ZE5Xa3MxN1RQSlBnOFJWQ1RrcWhqalFDdDNtenV6eU5kb3hvOXlDbXNhWnpLTENfRTZSblV1M0tZSEtZZlRGS0ZhM2cxWGdHNFZobS1sSHZpWG1qVDFYYWE2QkUxc2ZZeE8zdGZHQlFRMHFNQUdhMWF1V3JiTmRnNWMtVDVCc1pnOXZfNXpsNkw3X3BVV01JYnNvNlQ0QQ?oc=5"
+        },
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObXcwU0xnS21BWEhqZzdaSnpuN3NPQ1NmQUIwaHpoUm9aZDlWc3Z4MUNaeHNkb1A4WDE4ZTV0MXh0RnhueF80VU1JUndickR4NTB2bmRYSXhnLUVGWUhkZ1lNSkU5SFR6aTZzNDdjN2xUcUtlYVI0c3d6am1yXzJFdTZ1bWFXZTdCZm9TYTVvbTRjSm5OZ1A0Ym5xaVVlb2MwTkxjUGIzT2ZrY2Y3RmRjbmRYY2ZGZElmSkd2YkFZUlNLZ2Z3OURKQW9IblBEUTlpZ3J0Z0RGeGNJWUZpTGtGMVRrWlNSR1Y0ZnJOaGF2SmJoU2ozTEcxWUpvV1M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d6b493618fe",
+      "title": "Paige Seifert kreeg kanker op 24-jarige leeftijd – de symptomen waarvoor ze waarschuwt - Newsner Nederlands",
+      "published": "2026-12-22T17:07:02+00:00",
+      "sources": [
+        {
+          "name": "Newsner Nederlands",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb647fa499b6",
+      "title": "Griep, corona of verkoudheid: zo herken je het verschil deze winter",
+      "published": "2026-12-22T11:56:54+00:00",
+      "sources": [
+        {
+          "name": "Nieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "verkoudheid",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -173,50 +402,35 @@
       ]
     },
     {
-      "id": "244c613ad43c",
-      "title": "112 blog zaterdag latest news accidents fires disruptions crimes - Head Topics",
-      "published": "2026-12-20T08:47:00+00:00",
+      "id": "f6930e5d3f45",
+      "title": "Hoe bescherm je jezelf tegen virussen aan de feesttafel? HLN-huisarts geeft advies: “Een nieuwjaarskus laat je beter achterwege bij verkoudheid”",
+      "published": "2026-12-21T08:00:59+00:00",
       "sources": [
         {
-          "name": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5"
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
+          "name": "common cold",
+          "keyword": "verkoudheid",
           "related_drugs": [
             {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae332db7362a",
-      "title": "The Amsterdam of podcast maker Sara de Monchy (32): ‘I’d love to build fires on Kompaseiland in the IJ again’ - Het Parool",
-      "published": "2026-12-20T02:00:14+00:00",
-      "sources": [
-        {
-          "name": "Het Parool",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR19XcDNIUnh4SzFkRVVxR0Q4c19OYmhpd2o5SmdXaVQ3LXpENUt2bDFvYThzR2hYeHlHVXVSaVNlb2thbmFvWGU3c3pIUU9pU2x2aG45UDJiZnAyRjRjZHVMZ3JXLTMyQzZuYnhoZ3prN0lkUVplcS1IMXJGWENWTGJ0WDl5RnZRTHFJQzRKZHRCS255WWlqbGZBdzh3SVRtYloyOFZTUC0waEFsWXp3dGJyZlF4Nm5NeFVZcmtBeHpOZkZfT2VsazlBOW1aS1pweGVOV0RwaVUxdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
             {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -363,6 +577,36 @@
       ]
     },
     {
+      "id": "22a47575c608",
+      "title": "Plan gratis gordelroosprik 61 t/m 69: 70-plus betaalt zelf - De Dagelijkse Standaard",
+      "published": "2026-12-19T03:35:00+00:00",
+      "sources": [
+        {
+          "name": "De Dagelijkse Standaard",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVpOQkdrQ1lXVTlSTkRSQUNBVzlBbUZyOFZzdWM0TUc1LWVEQ2drVzlDc3VwNUpQaGJJcHB1dTQ2ckpDRnBvSVRkNGI2NEh3XzFxWTRSeU5aanI3LTk2SnNiYllId3JyMDZiaTRPU1hjcmNGQjRzUGNGcXZMMi02cHZYaTYyWDlnUGpvRVE0MGJQeVVDdWNpRFlqOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "d694145f97cc",
       "title": "Over ADHD en Vluchteling zijn",
       "published": "2026-12-19T01:01:55+00:00",
@@ -440,6 +684,10 @@
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5"
+        },
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5"
         }
       ],
       "keywords": [
@@ -497,6 +745,171 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1dda2d6a8d13",
+      "title": "‘Ze overleefde vulvakanker, maar overleven heeft een prijs’",
+      "published": "2026-12-18T08:05:04+00:00",
+      "sources": [
+        {
+          "name": "LINDA.",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlZtUE85aGZIUU1PQ1F6RE5CVFJSdDc2bGVYdXktbWRUcmhNd3NQa2ZnZFFKRS1LTTM5eEpURWhWT1dKUkJVakV4UkI0QU96SlBiVE8tVzVrVGhVQmh1NlItSnZUajVUWTh1UUJvd1NCMnByLVlBV1ZxdG9uRjdua001U0k0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "vulvakanker",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f515b6e35df",
+      "title": "Case45 haalt $7,4 miljoen op in seedronde voor uitbreiding van zero-shot-AI voor oncologie",
+      "published": "2026-12-17T13:39:08+00:00",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "oncologie",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e5e06ad3371",
+      "title": "Darmkanker bij jonge mensen: let op deze signalen",
+      "published": "2026-12-22T07:30:52+00:00",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "244c613ad43c",
+      "title": "112 blog zaterdag latest news accidents fires disruptions crimes - Head Topics",
+      "published": "2026-12-20T08:47:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae332db7362a",
+      "title": "The Amsterdam of podcast maker Sara de Monchy (32): ‘I’d love to build fires on Kompaseiland in the IJ again’ - Het Parool",
+      "published": "2026-12-20T02:00:14+00:00",
+      "sources": [
+        {
+          "name": "Het Parool",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR19XcDNIUnh4SzFkRVVxR0Q4c19OYmhpd2o5SmdXaVQ3LXpENUt2bDFvYThzR2hYeHlHVXVSaVNlb2thbmFvWGU3c3pIUU9pU2x2aG45UDJiZnAyRjRjZHVMZ3JXLTMyQzZuYnhoZ3prN0lkUVplcS1IMXJGWENWTGJ0WDl5RnZRTHFJQzRKZHRCS255WWlqbGZBdzh3SVRtYloyOFZTUC0waEFsWXp3dGJyZlF4Nm5NeFVZcmtBeHpOZkZfT2VsazlBOW1aS1pweGVOV0RwaVUxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -5698,61 +6111,6 @@
       ]
     },
     {
-      "id": "22a47575c608",
-      "title": "Plan gratis gordelroosprik 61 t/m 69: 70-plus betaalt zelf - De Dagelijkse Standaard",
-      "published": "2026-12-19T03:35:00+00:00",
-      "sources": [
-        {
-          "name": "De Dagelijkse Standaard",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVpOQkdrQ1lXVTlSTkRSQUNBVzlBbUZyOFZzdWM0TUc1LWVEQ2drVzlDc3VwNUpQaGJJcHB1dTQ2ckpDRnBvSVRkNGI2NEh3XzFxWTRSeU5aanI3LTk2SnNiYllId3JyMDZiaTRPU1hjcmNGQjRzUGNGcXZMMi02cHZYaTYyWDlnUGpvRVE0MGJQeVVDdWNpRFlqOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1dda2d6a8d13",
-      "title": "‘Ze overleefde vulvakanker, maar overleven heeft een prijs’",
-      "published": "2026-12-18T08:05:04+00:00",
-      "sources": [
-        {
-          "name": "LINDA.",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlZtUE85aGZIUU1PQ1F6RE5CVFJSdDc2bGVYdXktbWRUcmhNd3NQa2ZnZFFKRS1LTTM5eEpURWhWT1dKUkJVakV4UkI0QU96SlBiVE8tVzVrVGhVQmh1NlItSnZUajVUWTh1UUJvd1NCMnByLVlBV1ZxdG9uRjdua001U0k0Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "vulvakanker",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d49cff406d6f",
       "title": "Tabak – de belangrijkste oorzaak van chronische obstructieve longziekte (COPD).",
       "published": "2026-12-19T06:47:13+00:00",
@@ -6426,66 +6784,6 @@
               "slug": "lactulose",
               "name": "Lactulose",
               "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f515b6e35df",
-      "title": "Case45 haalt $7,4 miljoen op in seedronde voor uitbreiding van zero-shot-AI voor oncologie",
-      "published": "2026-12-17T13:39:08+00:00",
-      "sources": [
-        {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "oncologie",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }

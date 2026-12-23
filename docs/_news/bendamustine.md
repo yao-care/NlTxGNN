@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bendamustine. 10 voorspelde indicaties."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Bendamustine
@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bendamustine met he
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Paige Seifert kreeg kanker op 24-jarige leeftijd – de symptomen waarvoor ze waarschuwt - Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
+
+Bron: [Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+---
 
 ### [Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
 
@@ -531,16 +541,6 @@ Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ
 <span class="news-basis">Verband: “bendamustine” → het nieuws noemt dit geneesmiddel; “Mantelcellymfoom” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
 
 Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnVXakstci1nejNBeGh4Nk5ETU9zSHRLZ3dVMVk1VXFYWFB5R0JmaGZ1Wjg2THB4V3YwRFFVU1BKcS05TnktZ0pTbXZDNzV0MEE3UTJuVzdvdzlKTmFmVHM0aGdsbExPNnotVXNfdEZUMS1tY04wMTZ2V2NjSTh3bExYMzJ6ZmY1RFY3UTh2RjJ0MWg2bXIyVXdab0lpX25zd0MxV2s2UFJJeDJ4Z2gzYmUxcUhxUk9LMXlic0dqY0VDaEs0N1o0cDZ1d0ZtVW44V010WWQ3ak03eEtibHUtWjRkUHhnZGlaZFRkN2o3TQ?oc=5)
-
----
-
-### [Faas (17) krijgt in Rome experimentele behandeling voor 5e tumor in zijn hoofd, 3 ton aan donaties](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Mantelcellymfoom (mantle cell lymphoma)” (L1)</span>
-
-Bron: [Drimble](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjhKMkp4YjZfMDY4MERUOURLa1VFY3dsQ3haLTdEY3hMS3B0WXNSc1FxQzdQSXJOZFpvX05KbDlnZi02dUtKcE1acTg2T2ZQcktGbnc4WUlscV8xa1RONVlPSlRJdzVLNWIzMGdaVE5samd0QlFWY1RnbFZidk5WUl9ETUVkcXJSall6Tmo0RUxwU29FbnBNSWl1aFhpZ095eFh2MW54VTZ6UVlJT2d5RzY4azBIZ0M3T1FqU1l6b3dOcWlJTzBKT3lmcWxiZXJ0UVlYR2RpdGlvUU1YeWxPWmlrX0tkdw?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnowWl93WUNmTVBCb2d0V2pnX2hYX09xREdBV1pYNTRGQVhEUm00akkyY0dJTWRsNG9PcUVFcGNVZDlzNVYzOXZEbmEtVmtJMzVIdVVERWVSWEkycy15ZE05SFA0amFGcjlscEo2dk55RE9TMnZqWHhodmJNcnZ1THFYeTRlUDN3d0hBT3NDaGJ4bldQbmh5WFAtb2t6NDBMbk14clJfTi1WSjVfdGVyVDB4STFrTUJTdFlORE9ENWI2UEp0anZDODN5ZTRkekJ3RC0wRGtBM1A?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOF9LcUFnRzRuSEs2ZzE3dXZzdG1MejR5VnZwdHVKRWpTQzhRMldPRTVYZGlVb2ZHb2JJbnU3OXVkMVF5NEJOcml5blpwVFZScjZBbk5JbXBGT1VlYmV5dzNfSGpfY3llS25fR3B5RFloRXpQSldEaHJLNnVPcVpkaW10cDhyX0FIMmhyeFlMMXNuSDFRaDU1UWRIN0FUNUNCWkx5OWZtOC1vNnZaS19TZUpobTJnNWRfZk9vTGIzWUEwem1HLURWWkJOSGVmdTdFLUgxaGJFUmI?oc=5) · [Brabants Dagblad](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUpRaGdhM2t3T3BDWGNLcUZTT0FwMFZHa3NSeU9tS3lHRE5xaExDSFlWR3ZuMkV1LURmVENwbHZwektKTFVjbHRaMVljV1pqajdkbmM0MW9ERExEV0RweTBrU01ZLUlOMnM4X1l5RU5QLWRzWmtWRjdxX0tNaktLV0tROGE0WmNUTlN1X3U3UkVhc3UzRDl1cDV0Rmh3aDhBUlBQWHBocEcyeU5LZGJuTTl3R01paHk4R3hnLVBpOFQ4cWFlRl95YnBDQjR0a1U?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0ZmeXAxRU9YUWtvYkxKTk1WRllEU0xqeXFpQWRGWXdySGhjSDVzcFFtM3BxWEM4YU5BaEZBejdKSTlwbFRNOUJjVXdTWE44YjFwdVpXLUhkblI1eFdaSFAxVEVqc29yWUJnMERqRkp3bEJ5ODViVzJJbnZUUFE4MDRaSlA3SUVYX1ZnSndVMjZXdG1lVWZ3UDVLdnNYTHFjbU9aeXJHSnU0TDVKd1NmTUJ1REJpS1Z0amhGdDlmZ1cxU2FiaU00b00tRW4zWTVobXVSbTR6QQ?oc=5)
 
 ---
 

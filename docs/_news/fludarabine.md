@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fludarabine. 10 voorspelde indicaties."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Fludarabine
@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Paige Seifert kreeg kanker op 24-jarige leeftijd – de symptomen waarvoor ze waarschuwt - Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+---
 
 ### [Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
 
@@ -531,16 +541,6 @@ Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1JKZjQ5b3FCdGZKRWg1aTJDQ3BLSVQxZGtEZE1YRVJ1QmtvNWRkaXJDSkdMVUtwcVlXVjZXQlducjV2ZmVyQlVfbk5qckFldHJzbDFrTEpQSTJWRmI4ZVRIUzBMajB0WmU5bXdRNnZUQWNFTEZPWEZzRUpoTVVwZU96bDN4LWkwYnhuekhvZ3FYbEZub0duXzJicmdWU2xYbHZoSUtZRGItdE1INEE?oc=5)
-
----
-
-### [Limburgse gynaecoloog: 'Vaccineren en uitstrijkje superbelangrijk in strijd tegen kanker' - L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [L1 Nieuws](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmM3endQYkRuWE5qV25Ock5MMlNaSlUzNnRQYTBzVWIyWjgyTGJsMHJKRVdidXVPLXJuSWhUNERfYUQ0TTg2c0hEeEI3aUJMUHBILXBsd29tN3p6dXFZUEZMQmdKUmlrVEV2b3oxbVEyWkFPNDEtZ0ZpODcyNjR1RFJYSnZzRFcxSVVuU1lsV0FTZjNKSlVUZzYyYUtXUEtqdy1MWE1NNmgwYS03TkxlVHpkaXBUZUtzMGJ3cjIxZHhmY2JUUWd5dg?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Droperidol?">
-<strong>Droperidol</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Droperidol</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Droperidol met het 
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (16)
 
 ### [ADHD-coach deelt 5 kersttips: zo voorkom je overprikkeling en blijft het thuis gezellig dit jaar - J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
 
@@ -54,6 +54,16 @@ Bron: [J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1H
 
 ---
 
+### [Griep, corona of verkoudheid: zo herken je het verschil deze winter](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Nieuws.nl](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+---
+
 ### [ADHD of toch iets anders? Psycholoog ontdekt nieuw profiel: ‘vip’. “Ze hebben vaak mini-obsessies”](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2xJaklENUUtZnpaLWduRFhibWpUX1FFVVIyQ0dtSWNEM2JhcEoxM1hZM0xhYkM2Nkhrbk1CbldLQUprVGIwNU44cmROSVBhZlFoYVpDdWhWdzJrbkRYZzF0TXZ4N0tDY0hObUt3cjV6aXFJQ21YNDRUUjE1ZVFaLW5wTV9PVWtIOE5YWW45VE1OV2U5ZjMxY0J3MzZGSk1VUzl2ZFBaS2N3TWVxbC1IeDY0RllvVE0wREQyWjFOcmZ2eW5DejdPOGxQYTI1U29zM18zVG1n?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ADHD</span>
@@ -61,6 +71,16 @@ Bron: [J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1H
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Bron: [HLN](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2xJaklENUUtZnpaLWduRFhibWpUX1FFVVIyQ0dtSWNEM2JhcEoxM1hZM0xhYkM2Nkhrbk1CbldLQUprVGIwNU44cmROSVBhZlFoYVpDdWhWdzJrbkRYZzF0TXZ4N0tDY0hObUt3cjV6aXFJQ21YNDRUUjE1ZVFaLW5wTV9PVWtIOE5YWW45VE1OV2U5ZjMxY0J3MzZGSk1VUzl2ZFBaS2N3TWVxbC1IeDY0RllvVE0wREQyWjFOcmZ2eW5DejdPOGxQYTI1U29zM18zVG1n?oc=5)
+
+---
+
+### [Hoe bescherm je jezelf tegen virussen aan de feesttafel? HLN-huisarts geeft advies: “Een nieuwjaarskus laat je beter achterwege bij verkoudheid”](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
 
 ---
 
@@ -100,7 +120,7 @@ Bron: [NPO.nl](https://news.google.com/rss/articles/CBMihwVBVV95cUxPQVhoRldpUDhw
 
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5)
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5)
 
 ---
 

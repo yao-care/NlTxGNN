@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over drugsverslaving (substance abuse/dependence)"
+title: "Nieuws over verslaving (substance abuse/dependence)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over drugsverslaving (substance abuse/dependence). 8 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over verslaving (substance abuse/dependence). 11 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
-# Nieuws over drugsverslaving (substance abuse/dependence)
+# Nieuws over verslaving (substance abuse/dependence)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over drugsverslaving (substance abuse/dependence)?">
-<strong>drugsverslaving (substance abuse/dependence)</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over verslaving (substance abuse/dependence)?">
+<strong>verslaving (substance abuse/dependence)</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “drugsverslaving” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “verslaving” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “drugsverslaving” en 
 </ul>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (11)
+
+### [Bonnie St. Claire ontdekte als 3-jarige dat ze alcohol lekker vond, jaren later volgde een verslaving](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfVUo2NWZ4ekFzcGtUVFZTSHE0cF9YdW15SEwwOUFsZGtuclVhZ0dsbWY4cklUQTVkbjVNZWxPbm9XVnVpQTVzNVEyemcxLTJZYk9YbUU2S24zT0lUTDJuWC10cXBrM0RFYzZXZnkzSTZwQTNrXzRmNlZTcWtfN2c?oc=5)
+
+2026-12-23
+
+Bron: [RTL.nl](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfVUo2NWZ4ekFzcGtUVFZTSHE0cF9YdW15SEwwOUFsZGtuclVhZ0dsbWY4cklUQTVkbjVNZWxPbm9XVnVpQTVzNVEyemcxLTJZYk9YbUU2S24zT0lUTDJuWC10cXBrM0RFYzZXZnkzSTZwQTNrXzRmNlZTcWtfN2c?oc=5)
+
+---
+
+### [Mensen die herstellen van een verslaving de kans geven hun leven opnieuw op te bouwen.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkdCb3hZWDRJQVRtbjQ2NE11WkFaZEEwUWRUNlQ1WURqSnZBZnpoMUQwUHhqOF8zNlNvNk02UU5nN1JNdi0yeFU3dmpqWFpFdnhDS1Bick90T3ZaNTRhY3U1dFNENTlIU1ZPYmV4cWVhc3FvY0JvbWRnVXJvcnpHZ3B5QjNPUQ?oc=5)
+
+2026-12-23
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkdCb3hZWDRJQVRtbjQ2NE11WkFaZEEwUWRUNlQ1WURqSnZBZnpoMUQwUHhqOF8zNlNvNk02UU5nN1JNdi0yeFU3dmpqWFpFdnhDS1Bick90T3ZaNTRhY3U1dFNENTlIU1ZPYmV4cWVhc3FvY0JvbWRnVXJvcnpHZ3B5QjNPUQ?oc=5)
+
+---
+
+### [Man (46) dealt samen met minderjarige zoon vanuit woning en staat nu voor rechter: “Hij sleept kinderen mee in zijn verslaving”](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMnEzNFQ2T2xRenZtSzJQeFdLS2VWQi1FbDhLUUJYREtqc1BxSFJkRTgtcU9Mc0dhSGRuNVI0VkJZaW1FT2w2bUhLcnQtS2lSSjlkUzl6VmhBLTVjWkI1UlhaMlFaWWs4ZE5Xa3MxN1RQSlBnOFJWQ1RrcWhqalFDdDNtenV6eU5kb3hvOXlDbXNhWnpLTENfRTZSblV1M0tZSEtZZlRGS0ZhM2cxWGdHNFZobS1sSHZpWG1qVDFYYWE2QkUxc2ZZeE8zdGZHQlFRMHFNQUdhMWF1V3JiTmRnNWMtVDVCc1pnOXZfNXpsNkw3X3BVV01JYnNvNlQ0QQ?oc=5)
+
+2026-12-23
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMnEzNFQ2T2xRenZtSzJQeFdLS2VWQi1FbDhLUUJYREtqc1BxSFJkRTgtcU9Mc0dhSGRuNVI0VkJZaW1FT2w2bUhLcnQtS2lSSjlkUzl6VmhBLTVjWkI1UlhaMlFaWWs4ZE5Xa3MxN1RQSlBnOFJWQ1RrcWhqalFDdDNtenV6eU5kb3hvOXlDbXNhWnpLTENfRTZSblV1M0tZSEtZZlRGS0ZhM2cxWGdHNFZobS1sSHZpWG1qVDFYYWE2QkUxc2ZZeE8zdGZHQlFRMHFNQUdhMWF1V3JiTmRnNWMtVDVCc1pnOXZfNXpsNkw3X3BVV01JYnNvNlQ0QQ?oc=5) · [HLN](https://news.google.com/rss/articles/CBMi_AFBVV95cUxObXcwU0xnS21BWEhqZzdaSnpuN3NPQ1NmQUIwaHpoUm9aZDlWc3Z4MUNaeHNkb1A4WDE4ZTV0MXh0RnhueF80VU1JUndickR4NTB2bmRYSXhnLUVGWUhkZ1lNSkU5SFR6aTZzNDdjN2xUcUtlYVI0c3d6am1yXzJFdTZ1bWFXZTdCZm9TYTVvbTRjSm5OZ1A0Ym5xaVVlb2MwTkxjUGIzT2ZrY2Y3RmRjbmRYY2ZGZElmSkd2YkFZUlNLZ2Z3OURKQW9IblBEUTlpZ3J0Z0RGeGNJWUZpTGtGMVRrWlNSR1Y0ZnJOaGF2SmJoU2ozTEcxWUpvV1M?oc=5)
+
+---
 
 ### [Nghe An: Het verbeteren van de effectiviteit van de behandeling van drugsverslaving en de ondersteuning van re-integratie in de maatschappij.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHFMbExwSkhPRmo5Nms2ZUFXYXlidlhTYklMYjVPNW11MU4zSTJybU9LeGQtYVo0OWxPLUlKT2xzYjlYYy1Kc3gxbmpwdmdxY0NKOVZiNUkwNlpVaVAySVpmYXBja3BwY3liNGxmNUtjVDVqVDg1SVhmNTFXX19qS0lCLUhLV25hWE5oYkJpV1l6aUk5NVZJYjJGQnM1T1dGb09QX0swbWttVUs5WUlNcw?oc=5)
 

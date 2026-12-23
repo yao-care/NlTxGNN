@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Salbutamol?">
-<strong>Salbutamol</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Salbutamol</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Salbutamol met het 
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (9)
+
+### [Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.](https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anafylactische shock</span>
+
+<span class="news-basis">Verband: “anafylactische shock” → voorspelde indicatie “anaphylaxis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5)
+
+---
+
+### [Griep, corona of verkoudheid: zo herken je het verschil deze winter](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Nieuws.nl](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+---
+
+### [Hoe bescherm je jezelf tegen virussen aan de feesttafel? HLN-huisarts geeft advies: “Een nieuwjaarskus laat je beter achterwege bij verkoudheid”](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
+
+---
 
 ### [Onderschat de jeuk na het innemen van medicijnen niet; het risico op anafylactische shock is levensbedreigend.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOckE3LVdreTBiSW5ZNzBSaTFyRGVMOWhMdjhuYVVPRDRKaFpFT25hQkxVRmpsYkxvd00wTGE4Vjg0WUdxMVRvRWVQcVFneTZ5ckF6LVpqbWJHZEcxM0k0TlY3M3NJQzhjMVl3ZWV2VWtQbEZXa2x2Z205OEJvWUhoVU9DVUlxVkhXVVlMcC11cl9qZFRXU3Q5ZWpRbHZ1Q3Qw?oc=5)
 

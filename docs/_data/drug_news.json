@@ -68,12 +68,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/amiodarone/": [
@@ -280,12 +280,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/cefazolin/": [
@@ -609,7 +609,7 @@
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -624,7 +624,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/duloxetine/": [
@@ -655,12 +655,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/epinephrine/": [
@@ -865,12 +865,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/glimepiride/": [
@@ -1135,7 +1135,7 @@
     {
       "url": "/news/methadone/",
       "title": "Nieuws over Methadone",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1145,7 +1145,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/methionine/": [
@@ -1467,17 +1467,17 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nieuws over Salbutamol",
-      "count": 6
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nieuws over anafylactische shock (anaphylaxis)",
-      "count": 3
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
-      "count": 3
+      "count": 5
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nieuws over anafylactische shock (anaphylaxis)",
+      "count": 4
     }
   ],
   "/drugs/spironolactone/": [
@@ -1525,12 +1525,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nieuws over Thiopental",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nieuws over drugsverslaving (substance abuse/dependence)",
-      "count": 8
+      "title": "Nieuws over verslaving (substance abuse/dependence)",
+      "count": 11
     },
     {
       "url": "/news/tourette-syndrome/",

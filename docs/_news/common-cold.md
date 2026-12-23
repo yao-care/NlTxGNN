@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over verkoudheid (common cold)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over verkoudheid (common cold). 3 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over verkoudheid (common cold). 5 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over verkoudheid (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over verkoudheid (common cold)?">
-<strong>verkoudheid (common cold)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>verkoudheid (common cold)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “verkoudheid” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (5)
+
+### [Griep, corona of verkoudheid: zo herken je het verschil deze winter](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+2026-12-22
+
+Bron: [Nieuws.nl](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+---
+
+### [Hoe bescherm je jezelf tegen virussen aan de feesttafel? HLN-huisarts geeft advies: “Een nieuwjaarskus laat je beter achterwege bij verkoudheid”](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
+
+2026-12-21
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
+
+---
 
 ### [Razendsnelle Spreekbeurt: Verkoudheid](https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRHBSSzc2MXRxb2Y5RUVnN2h4Y09PZS1WNThGR3RSdFduNlVnTUFDX1hjc1JYYkxJR2Y4SS1GX1ZuZU1xTUZqZndHS2xjeDdQaEVYM2J1b1RPWTZVdGw2d0RPcFZOOG9DYWtIYnF4S0x3a0NlNUJQb2RB?oc=5)
 

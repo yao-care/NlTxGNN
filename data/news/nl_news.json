@@ -1,41 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-23T14:15:10.021611+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-23T23:27:35.659432+00:00",
+  "count": 4,
   "news": [
     {
-      "id": "d3c1d2c16fca",
-      "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
-      "published": "2026-12-16T15:25:00+00:00",
-      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nl'Met griepverschijnselen op werk verschijnen is onverantwoord'&nbsp;&nbsp;NUGriep, corona en het RS-virus gaan rond met kerst, maar de griepgolf begon dit seizoen ongewoon vroeg&nbsp;&nbsp;DuurzaamnieuwsRIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;nrc.nlBlijf jij thuis als je (griep)klachten hebt?&nbsp;&nbsp;BN DeStem",
+      "id": "0d26a2f10cf1",
+      "title": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? - Reformatorisch Dagblad",
+      "published": "2026-12-22T18:39:34+00:00",
+      "summary": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen?&nbsp;&nbsp;Reformatorisch DagbladMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagDodelijk MERS-virus duikt plotseling op in China: viroloog legt uit hoe gevaarlijk het is&nbsp;&nbsp;De TelegraafIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt",
       "sources": [
         {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUc3dk91ZGxkaTltZmtKQVlHTWpabUFiakdNLVY2XzhjZGN0b2ZwQmtDamZpNlhXcjdhT1FYVXdWYUswOU9OWXBJTzFIUUpGbVdDTDJvcmhMRzl2REstQWFRMXNTVXNDX3hXRDNJZDNIVlJyeURLZGVHSmtyYzEyZnY3Z25oZEpEYmlCSHpzOG9TNGlkcU96dVNKcnM0Zw?oc=5"
+          "name": "Reformatorisch Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjVVR1Y3cnJCRG1DVzQ3X2hSdUtVWEktbERHbWd5WHcwdUxIeFM0a0dpbHV4V1NRVXpvQ1RFMlpQbUxFblM2TnN5T2tDVWxhanBvRU9mNVVwZ1FFN29Ba0xmeVRaemZlNVhpWmhNZ3hiRHFaLTV3Z3Ewd1Q1ektwZjlQcThXRkdSVnd3VXNUbjdzdlpD?oc=5"
         }
       ]
     },
     {
-      "id": "8e5e06ad3371",
-      "title": "Darmkanker bij jonge mensen: let op deze signalen - Scientias.nl",
-      "published": "2026-12-22T07:30:52+00:00",
-      "summary": "Darmkanker bij jonge mensen: let op deze signalen&nbsp;&nbsp;Scientias.nl",
+      "id": "4365637c9512",
+      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
+      "published": "2026-12-23T11:58:57+00:00",
+      "summary": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA&nbsp;&nbsp;National GeographicDeskundigen waarschuwen voor darmkanker bij jongeren: 3 symptomen die gemakkelijk voor spijsverteringsproblemen kunnen worden aangezien.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "bf12d73d0556",
-      "title": "‘Twee koppen koffie per dag is goed voor je hart’: Cardioloog Leonard Hofstra over het zwarte goud - Quest NL",
-      "published": "2026-12-21T05:06:28+00:00",
-      "summary": "‘Twee koppen koffie per dag is goed voor je hart’: Cardioloog Leonard Hofstra over het zwarte goud&nbsp;&nbsp;Quest NL",
-      "sources": [
-        {
-          "name": "Quest NL",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSG9pLTFQWG5hV2REMUI1UGNVb2xvd3BOa1lYZnNXb0hia2pMMVlPQTBrbnAzWFI2Q192TU1yMWc4M0xhdTJMWTF3UENSSU1YZUR0WjVUd2hVTmYxMl83VVp0YVlLekhITk5WMGxhbDd4aldLMUM3WEVQVlAwSjRYTndRcEJJc1h2Nkllb2s5WQ?oc=5"
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
         }
       ]
     },
@@ -52,22 +40,10 @@
       ]
     },
     {
-      "id": "e07618a9cf56",
-      "title": "Is het slecht voor je gezondheid om meerdere keren per nacht wakker te worden? - National Geographic",
-      "published": "2026-12-16T17:08:43+00:00",
-      "summary": "Is het slecht voor je gezondheid om meerdere keren per nacht wakker te worden?&nbsp;&nbsp;National Geographic",
-      "sources": [
-        {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2JwdEF5QXlrQkE4MXdPbHRDRmFNajRwcE1fQmJNZWtkbzdiakRveEU2VURsanBuT1FVMXJoSnFXV08yQXY1SlJVX1AxNV9VLWY5V1dqMk5CM0p6T1BCNzlTZTd5WjROc2g0UG92YjBtRUptZDE4RWRTWEpWQnhDcUZtaGNBa2FZUTlMLTd3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ddb7e2c7c257",
       "title": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit” - GVA",
       "published": "2026-12-19T03:00:00+00:00",
-      "summary": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit”&nbsp;&nbsp;GVAHannelien (41) neemt afscheid van haar boezem met ‘tits out’-party in het Atomium: “Ik ben mijn borsten dankbaar voor al die jaren dat ze er zijn geweest”&nbsp;&nbsp;HLNDe droomfabriek nu kijken of gemist?&nbsp;&nbsp;TVgids.nlNa topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\"&nbsp",
+      "summary": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit”&nbsp;&nbsp;GVAHannelien (41) neemt afscheid van haar boezem met ‘tits out’-party in het Atomium: “Ik ben mijn borsten dankbaar voor al die jaren dat ze er zijn geweest”&nbsp;&nbsp;HLNNa topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\"&nbsp;&nbsp;VRTHannelien kreeg bloteborstenparty in aanloop na",
       "sources": [
         {
           "name": "GVA",

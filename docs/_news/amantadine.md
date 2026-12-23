@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Amantadine. 4 voorspelde indicaties."
 permalink: /news/amantadine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Amantadine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Amantadine?">
-<strong>Amantadine</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Amantadine</strong> heeft momenteel <strong>24 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Amantadine met het 
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (23)
+## Gerelateerd nieuws (24)
+
+### [Waarom 2026 toch een paar lichtpuntjes kende voor meisjes - Plan International](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGllc3pabTFSSnp6UzNLR0VZUWE0cHdQT2dBdUx6Nk95YVhqcWdjc3ZiQUlaa1lYc0Z4RTV1VG1hM3pKenNkb1R5a2JvNENyanF1bzloRmQtUjZGNkVNVjdoZXA0TkZwd0NUeXdHdU05Y2ZyN3lzX3VWS2hfTGU3TzlvVTdWWGlhQVFQOE9DcEhtT0RJNGZPeTRTZ1JUa1k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Verband: “PLAN” → voorspelde indicatie “PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration)” (L5)</span>
+
+Bron: [Plan International](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGllc3pabTFSSnp6UzNLR0VZUWE0cHdQT2dBdUx6Nk95YVhqcWdjc3ZiQUlaa1lYc0Z4RTV1VG1hM3pKenNkb1R5a2JvNENyanF1bzloRmQtUjZGNkVNVjdoZXA0TkZwd0NUeXdHdU05Y2ZyN3lzX3VWS2hfTGU3TzlvVTdWWGlhQVFQOE9DcEhtT0RJNGZPeTRTZ1JUa1k?oc=5)
+
+---
 
 ### [Dit was het originele plan voor geschrapte 'Avengers: The Kang Dynasty'](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUG5ZSVI3UTM5ekwzMllwVTFqSmJ4S2lzWHhFU1lON2N1dHptUWhoeEN1c3k3SzJBTEUzNlRleGE1TU5WMUtiaG5taE5QYkMyR3NtRkJpM2I2cW80alNLb0R4U0lfZ0JKeHB1eTBYMnkyclkwVEVzM0EtWF9CZ3ZyRkVMZEpodkNRdTZVeUFOMjBZZU03RDV2U09WMWNQU001?oc=5)
 

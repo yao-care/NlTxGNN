@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Clobazam. 10 voorspelde indicaties."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Clobazam?">
-<strong>Clobazam</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Clobazam</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Clobazam met het la
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (6)
+
+### [112 blog zaterdag latest news accidents fires disruptions crimes - Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Verband: “FIRES” → voorspelde indicatie “febrile infection-related epilepsy syndroom (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5)
+
+---
+
+### [The Amsterdam of podcast maker Sara de Monchy (32): ‘I’d love to build fires on Kompaseiland in the IJ again’ - Het Parool](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR19XcDNIUnh4SzFkRVVxR0Q4c19OYmhpd2o5SmdXaVQ3LXpENUt2bDFvYThzR2hYeHlHVXVSaVNlb2thbmFvWGU3c3pIUU9pU2x2aG45UDJiZnAyRjRjZHVMZ3JXLTMyQzZuYnhoZ3prN0lkUVplcS1IMXJGWENWTGJ0WDl5RnZRTHFJQzRKZHRCS255WWlqbGZBdzh3SVRtYloyOFZTUC0waEFsWXp3dGJyZlF4Nm5NeFVZcmtBeHpOZkZfT2VsazlBOW1aS1pweGVOV0RwaVUxdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Verband: “FIRES” → voorspelde indicatie “febrile infection-related epilepsy syndroom (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Bron: [Het Parool](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR19XcDNIUnh4SzFkRVVxR0Q4c19OYmhpd2o5SmdXaVQ3LXpENUt2bDFvYThzR2hYeHlHVXVSaVNlb2thbmFvWGU3c3pIUU9pU2x2aG45UDJiZnAyRjRjZHVMZ3JXLTMyQzZuYnhoZ3prN0lkUVplcS1IMXJGWENWTGJ0WDl5RnZRTHFJQzRKZHRCS255WWlqbGZBdzh3SVRtYloyOFZTUC0waEFsWXp3dGJyZlF4Nm5NeFVZcmtBeHpOZkZfT2VsazlBOW1aS1pweGVOV0RwaVUxdw?oc=5)
+
+---
 
 ### [Vindalf – Through The Black Fires Of Ascension - Zware Metalen](https://news.google.com/rss/articles/CBMijAFBVV95cUxONGIwVDFHT01VODNpa0pHV1JYem5mVDQ1TVluMzZ4aWxpb3VsaWFackVhcEZFdXFJNW13bDVETmN1cWFGRmtzb0Y4X0R4UmJ2UFJUOFc5OXpyNHVJOEdrcWV2ZmNlSTc5NE1kaWd5X0R3elBoWERVMlZDUFQyWmo0RXVfeVloSkRBeUhCWA?oc=5)
 

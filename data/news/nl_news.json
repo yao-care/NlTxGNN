@@ -1,29 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-23T06:28:43.300287+00:00",
+  "fetched_at": "2026-12-23T14:15:10.021611+00:00",
   "count": 6,
   "news": [
-    {
-      "id": "0d26a2f10cf1",
-      "title": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? - Reformatorisch Dagblad",
-      "published": "2026-12-22T18:39:34+00:00",
-      "summary": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen?&nbsp;&nbsp;Reformatorisch DagbladMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvi",
-      "sources": [
-        {
-          "name": "Reformatorisch Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjVVR1Y3cnJCRG1DVzQ3X2hSdUtVWEktbERHbWd5WHcwdUxIeFM0a0dpbHV4V1NRVXpvQ1RFMlpQbUxFblM2TnN5T2tDVWxhanBvRU9mNVVwZ1FFN29Ba0xmeVRaemZlNVhpWmhNZ3hiRHFaLTV3Z3Ewd1Q1ektwZjlQcThXRkdSVnd3VXNUbjdzdlpD?oc=5"
-        }
-      ]
-    },
     {
       "id": "d3c1d2c16fca",
       "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
       "published": "2026-12-16T15:25:00+00:00",
-      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nl'Met griepverschijnselen op werk verschijnen is onverantwoord'&nbsp;&nbsp;NUBlijf jij thuis als je (griep)klachten hebt?&nbsp;&nbsp;BN DeStemRIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;nrc.nlLandelijk grijpen de luchtweginfecties en virussen om zich heen, maar verzorgingshuizen nemen nog geen extra maatregelen&nbsp;&nbsp;Noordhollands Dagblad",
+      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nl'Met griepverschijnselen op werk verschijnen is onverantwoord'&nbsp;&nbsp;NUGriep, corona en het RS-virus gaan rond met kerst, maar de griepgolf begon dit seizoen ongewoon vroeg&nbsp;&nbsp;DuurzaamnieuwsRIVM meldt griepgolf in Nederland en roept op tot preventieve maatregelen als afstand houden en mondkapjes&nbsp;&nbsp;nrc.nlBlijf jij thuis als je (griep)klachten hebt?&nbsp;&nbsp;BN DeStem",
       "sources": [
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUc3dk91ZGxkaTltZmtKQVlHTWpabUFiakdNLVY2XzhjZGN0b2ZwQmtDamZpNlhXcjdhT1FYVXdWYUswOU9OWXBJTzFIUUpGbVdDTDJvcmhMRzl2REstQWFRMXNTVXNDX3hXRDNJZDNIVlJyeURLZGVHSmtyYzEyZnY3Z25oZEpEYmlCSHpzOG9TNGlkcU96dVNKcnM0Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8e5e06ad3371",
+      "title": "Darmkanker bij jonge mensen: let op deze signalen - Scientias.nl",
+      "published": "2026-12-22T07:30:52+00:00",
+      "summary": "Darmkanker bij jonge mensen: let op deze signalen&nbsp;&nbsp;Scientias.nl",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
         }
       ]
     },
@@ -40,14 +40,14 @@
       ]
     },
     {
-      "id": "2f0b31f765a2",
-      "title": "Van handen wassen tot ramen openzetten: HLN-huisarts legt uit hoe je besmettingen met wintervirussen aan de feesttafel beperkt - HLN",
-      "published": "2026-12-21T08:00:00+00:00",
-      "summary": "Van handen wassen tot ramen openzetten: HLN-huisarts legt uit hoe je besmettingen met wintervirussen aan de feesttafel beperkt&nbsp;&nbsp;HLN",
+      "id": "0163d14267e8",
+      "title": "Kun je het risico op dementie verlagen door te wandelen? Dit weten onderzoekers nu - National Geographic",
+      "published": "2026-12-17T05:34:27+00:00",
+      "summary": "Kun je het risico op dementie verlagen door te wandelen? Dit weten onderzoekers nu&nbsp;&nbsp;National Geographic",
       "sources": [
         {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObDhweC1ZSm1RREE0TXNpc2tYS0dMaGRHM0NIdktCOU1wRDFZZ3NUSS1DY1VoQ3p1U1FTcjZYSlJnV3lPT2tncGxiQ1NKMlViQUZZb0dNYXpDR1FqSHdHcDRRNEh5bHhWczBmOU5neDE3TVhvU3kwNGxRaXBKTENmS3l3cGxGNVZGY3dCeTY2aGJwek9uaFM2SkxEU2p1ZW16Y1VPLTRrZUI0SmY1eE1BU2pRNk94WGVTVEJmUHRUOGpQWk1KUDliVW1KYmY0S1ZOa2ZGR2NUQ1R5VWtYMGk3ZVFZcnktUEFLYm1waXNyN1RFZ0FWOUdIcA?oc=5"
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUFDcjFiaG42VGVEZFBjU3hmZWItdDc4Vnkyc2dtVkVDN012cFhWU1RSenRmVkNDVTIyVmc3Q1dlY25OWlZxR3ZyVG9DTEFCRGNtclRoTXkzZGpENk5ucWhYSVgzdGNoM2lVbXpKbWo2bm1OQXNPWTA0cXEzUWNwNDdWNlc0ZDRWSEVteVJRWlM1Zw?oc=5"
         }
       ]
     },
@@ -64,14 +64,14 @@
       ]
     },
     {
-      "id": "8e5e06ad3371",
-      "title": "Darmkanker bij jonge mensen: let op deze signalen - Scientias.nl",
-      "published": "2026-12-22T07:30:52+00:00",
-      "summary": "Darmkanker bij jonge mensen: let op deze signalen&nbsp;&nbsp;Scientias.nl",
+      "id": "ddb7e2c7c257",
+      "title": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit” - GVA",
+      "published": "2026-12-19T03:00:00+00:00",
+      "summary": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit”&nbsp;&nbsp;GVAHannelien (41) neemt afscheid van haar boezem met ‘tits out’-party in het Atomium: “Ik ben mijn borsten dankbaar voor al die jaren dat ze er zijn geweest”&nbsp;&nbsp;HLNDe droomfabriek nu kijken of gemist?&nbsp;&nbsp;TVgids.nlNa topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\"&nbsp",
       "sources": [
         {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
+          "name": "GVA",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWk43eEVocWhqNWNnZ0pmODZUT1pxVFIxVk1Ub2RvNFVGUmJOOTJoY2lNX0lrLWVJeUxBX0k1MEYzNnhTNWxPVlRkX2VCQllWWU1SaGxBZ29YUHBBNS1WWHA0a0pjMEV0S0lmajVyMHJpVDNpaW82OVhTN3llNHJvWnVyZDlDT1N1dGFwTkZGbDhyV2N6WElTZG52eDlrLTI5RkRfVGdLakVwT3dkaEo4cFdBSGprRXM2dDZCd3dIbkstOFhNYThqekc2SEp4Y2pFTHVBdmJ4UWJ2TVN4eHQzMnJITmx5eWJWZ2pFYWtCdkhmaFozT0VJdjE0bW50Qi1RQndjanVkcUg3cGFiQzFzZkVLMnZsanltQS1Z?oc=5"
         }
       ]
     }

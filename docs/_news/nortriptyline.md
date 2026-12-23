@@ -36,6 +36,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nortriptyline met h
 
 ## Gerelateerd nieuws (50)
 
+### [ADHD-coach deelt 5 kersttips: zo voorkom je overprikkeling en blijft het thuis gezellig dit jaar - J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
+
+---
+
 ### [Wijkraad De Eng vreest opnieuw ongeregeldheden: ‘Bewoners durven zich uit angst niet uit te spreken’](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTgtSFFoZUNmM1VPeF9LZ2dNTlZjWGp5X1lHSGlkSTJfSllENUlLVW5YX25fekI2LWhhaE5fUEJqcndlOW80X0VNc01jZUFrRV9kWlpxaVIzSDZfMFMxVnFKUVRfN2p6Q0FSNlByQ2Y1bTB4d0Q2eGZhZjR0N0tFOG5PMEpEZHJXNS1aMjdUTHRsQ3RDNG9FY1VhMkN5bmVMTXA4M0pOanBXLVVVQ1ZDX2lFVDZQRDJ2Z1laTmhfdXFrZXV5N21BNGhaUUQwMFJwQjlCQTN4UURld1hSckNGUF9Qc0d6T25BUWJGSEVRdXE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">angst</span>
@@ -106,6 +116,16 @@ Bron: [Drimble](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWVJTNGVra0x
 
 ---
 
+### [ADHD of toch iets anders? Psycholoog ontdekt nieuw profiel: ‘vip’. “Ze hebben vaak mini-obsessies”](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2xJaklENUUtZnpaLWduRFhibWpUX1FFVVIyQ0dtSWNEM2JhcEoxM1hZM0xhYkM2Nkhrbk1CbldLQUprVGIwNU44cmROSVBhZlFoYVpDdWhWdzJrbkRYZzF0TXZ4N0tDY0hObUt3cjV6aXFJQ21YNDRUUjE1ZVFaLW5wTV9PVWtIOE5YWW45VE1OV2U5ZjMxY0J3MzZGSk1VUzl2ZFBaS2N3TWVxbC1IeDY0RllvVE0wREQyWjFOcmZ2eW5DejdPOGxQYTI1U29zM18zVG1n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2xJaklENUUtZnpaLWduRFhibWpUX1FFVVIyQ0dtSWNEM2JhcEoxM1hZM0xhYkM2Nkhrbk1CbldLQUprVGIwNU44cmROSVBhZlFoYVpDdWhWdzJrbkRYZzF0TXZ4N0tDY0hObUt3cjV6aXFJQ21YNDRUUjE1ZVFaLW5wTV9PVWtIOE5YWW45VE1OV2U5ZjMxY0J3MzZGSk1VUzl2ZFBaS2N3TWVxbC1IeDY0RllvVE0wREQyWjFOcmZ2eW5DejdPOGxQYTI1U29zM18zVG1n?oc=5)
+
+---
+
 ### [ADHD en overgang: dubbele uitdaging voor vrouwen - RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
 
 2026-12-19 <span class="news-indication-tag">ADHD</span>
@@ -113,6 +133,16 @@ Bron: [Drimble](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWVJTNGVra0x
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
 
 Bron: [RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
+
+---
+
+### [ADHD, wat moet je ermee?](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSkZSTi1sblFtZndiMXZLNmJOVnN3LTM4anZZeTJJaFNNNW9DZU1JT3RxT0hXMjYzYmpiZmhvbEd1NVBWSWJEV1FmWGF0ekdBNXlOeXhIQUgtS0wtakIwVGU5NUduR0tSdjJjbzRhWjJ5QjdSUHU4eGhlZXlkTTBVRS1OaXpRSnNORGEzMmZQU2t0QlZJSnMtTkdqT3duY3FkR3RjanlpZ3NKOXN3ZXl3bTZENWE1bk9pREJYSFNVMTJCalVDOUtkYlA0TnpTNWtfTmxuQWJFSkV6a2VNZmVGUnE4R0ZzSUxrZklpRUNhd3VoQkxBdFp6OFpwOHhYU3I1UXloOGxnWW95ZHNCSmlXS3hDTk5TYjk0WVNMTlh5cHhNdWNCWEJkM1YwQl95UmJacmM1T3dQNWhiN2pTSnJaUENIdDhGZFoyV3pZMm9ocVV0Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Bron: [NPO.nl](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSkZSTi1sblFtZndiMXZLNmJOVnN3LTM4anZZeTJJaFNNNW9DZU1JT3RxT0hXMjYzYmpiZmhvbEd1NVBWSWJEV1FmWGF0ekdBNXlOeXhIQUgtS0wtakIwVGU5NUduR0tSdjJjbzRhWjJ5QjdSUHU4eGhlZXlkTTBVRS1OaXpRSnNORGEzMmZQU2t0QlZJSnMtTkdqT3duY3FkR3RjanlpZ3NKOXN3ZXl3bTZENWE1bk9pREJYSFNVMTJCalVDOUtkYlA0TnpTNWtfTmxuQWJFSkV6a2VNZmVGUnE4R0ZzSUxrZklpRUNhd3VoQkxBdFp6OFpwOHhYU3I1UXloOGxnWW95ZHNCSmlXS3hDTk5TYjk0WVNMTlh5cHhNdWNCWEJkM1YwQl95UmJacmM1T3dQNWhiN2pTSnJaUENIdDhGZFoyV3pZMm9ocVV0Zw?oc=5)
 
 ---
 
@@ -132,7 +162,7 @@ Bron: [NPO.nl](https://news.google.com/rss/articles/CBMihwVBVV95cUxPQVhoRldpUDhw
 
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
 
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5) · [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVdpelMwLW5FeUdJYXFhak1PbDhDXzU3a2VhN0N5YXhSQlI4cXB0c2Z6dmpSdE5KOHBTYlYtR1ZoMndLeGVDVTRKOXhycWR2eDhtVzhBMjl5NHlOaU5kZzhLLUl4dVFOaDBpN29WdGdXOXQ5Nl9ma0xYTVBoSHFWZGRXY08ycVlJemdJM19mQ0hmaDlLbWdHZDFrUFY?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVlzRWx1ZWNCaHp5Q1BzdDczdXpiR3A3c1o0ajBjT2pSS1VPb2NLcWZTeWIyUjBjNzZ1N2RsblpLUi1iLURaUS1SOHVLZzZoM1AwQmdzT05mZ0l6X3VXcEo0OHIzWk9SX1ZzWEdfR1BoX1hmUWtrYkZZZVdmeExKR2VYY0M2NzhvOThRVVNkWEdpeWg0S2FYQ0xJbDRaMHV6dWRxLQ?oc=5)
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Bron: [GP33](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXFpTlZ1RUtJUm
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [VRT](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTZTM3kwQWxaTnhQOEF5ZEU4M2FoN213NUF2bmFhLWJCLS13WVY4UU9sdmxLRGd0aWxNMlB1U1lsLVpiYnZSUHNHX3M1d0xfbEpURi1NMEZsSWpUNkhqVDVTNm5WX09BcXlheVpTN01hN2tSMUJoRndrMjQ5dmxtRE1aT3NpQUJIbk5iYWYyOE93TUE?oc=5)
-
----
-
-### [Prijswinnend choreograaf Dalton Jansen weet een angststoornis invoelbaar te verbeelden - de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVJOdDUtbFNkM0ZjZDRtUnNlRnFkRWZzWkpIQk5lcHJLWHVyV1ZMSjRFdlVuem52eDBpVlVURS15Wnh6SGJsSTVIb2ladk40M0xLV3A3dDNTbXJXakctSGJQdkRVdS1iS1pjYWpGcTZzV0ZmTUZiTFFBOXRiNEdFMzJxWXBkRWYzUG9Gd0xuMW1KNzNGYXFyd0NybXJ0elBMdGMtWkUtc0x5NXZjYkJXSl85ZXRkaDljeEJ5b0twWldLenVaUjVyb3BB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">angststoornis</span>
-
-<span class="news-basis">Verband: “angststoornis” → oorspronkelijke indicatie</span>
-
-Bron: [de Volkskrant](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVJOdDUtbFNkM0ZjZDRtUnNlRnFkRWZzWkpIQk5lcHJLWHVyV1ZMSjRFdlVuem52eDBpVlVURS15Wnh6SGJsSTVIb2ladk40M0xLV3A3dDNTbXJXakctSGJQdkRVdS1iS1pjYWpGcTZzV0ZmTUZiTFFBOXRiNEdFMzJxWXBkRWYzUG9Gd0xuMW1KNzNGYXFyd0NybXJ0elBMdGMtWkUtc0x5NXZjYkJXSl85ZXRkaDljeEJ5b0twWldLenVaUjVyb3BB?oc=5)
-
----
-
-### [Wordt angst voor AI gebruikt om de macht van techmiljardairs te vergroten? - Nieuw Rechts](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlFFWHpORGZSN1YzamVlYnMxRk5WX29VV2xjS3NFcGtES2FUemhJRU9hMjBzUzZ0YkZPVUtQMFVTX01PakFYZmJwZm94MUVlUDdTenlsM1dQTnF1YzFFQjhvS1U3Qkhuc0hyN2ZZWVBFU1NRd2Rla1B0X0hRRS14d2ZrRTBHTnZwR2dWS1NrVG1XbW5MNWlyeENhYmtQTlo0NXlrOWRR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Nieuw Rechts](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlFFWHpORGZSN1YzamVlYnMxRk5WX29VV2xjS3NFcGtES2FUemhJRU9hMjBzUzZ0YkZPVUtQMFVTX01PakFYZmJwZm94MUVlUDdTenlsM1dQTnF1YzFFQjhvS1U3Qkhuc0hyN2ZZWVBFU1NRd2Rla1B0X0hRRS14d2ZrRTBHTnZwR2dWS1NrVG1XbW5MNWlyeENhYmtQTlo0NXlrOWRR?oc=5)
-
----
-
-### [Paulina (22) na winkelbezoek hersenschudding geslagen door jongeren op fatbike: “Sindsdien leef ik in angst en verkeert mijn lichaam in shock”](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNEFXcjZwNjZWS3I4M3kzb3lJNWpRQ1FMbm9tUzh5NW9BNWNKel9DT0laY2U3WXQ3MzhrQ0x2U3dlSUkyV0hXMTRTaGVTZE80QnVYMEhJY2pXT1p4VWpoRVk0RWlBaDYxYjFjRVhkVEhRMFktZVZYeE1aMnZoUzY1ejRpakdaT3JGcDVhRHVBNnAwUzMwLUx4V01UZjgzNTZpdTFJeHVndmFXbzh2SWxBV3FkbVp6b0tESjYyQVRPYnlWcmFnM2NwRmsyVlRyUHZMYVBxb2lZRjJyV1VFWW9ZUXNzbzRwZlVwbGprS3FMelF1d29waTUybGlKa1BaQklRVlpJa2tjRTBNSTduQVJpSWV2emtqUExDN0pFRnNIN0dTbGN1THBVc3pyaHRoNkpGVi1raUtteHJRTklIaGNQc3BQNFZadmsxenlueWs5bEgwQVZ6elpYOS1n?oc=5)
-
-2026-12-10 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNEFXcjZwNjZWS3I4M3kzb3lJNWpRQ1FMbm9tUzh5NW9BNWNKel9DT0laY2U3WXQ3MzhrQ0x2U3dlSUkyV0hXMTRTaGVTZE80QnVYMEhJY2pXT1p4VWpoRVk0RWlBaDYxYjFjRVhkVEhRMFktZVZYeE1aMnZoUzY1ejRpakdaT3JGcDVhRHVBNnAwUzMwLUx4V01UZjgzNTZpdTFJeHVndmFXbzh2SWxBV3FkbVp6b0tESjYyQVRPYnlWcmFnM2NwRmsyVlRyUHZMYVBxb2lZRjJyV1VFWW9ZUXNzbzRwZlVwbGprS3FMelF1d29waTUybGlKa1BaQklRVlpJa2tjRTBNSTduQVJpSWV2emtqUExDN0pFRnNIN0dTbGN1THBVc3pyaHRoNkpGVi1raUtteHJRTklIaGNQc3BQNFZadmsxenlueWs5bEgwQVZ6elpYOS1n?oc=5)
 
 ---
 

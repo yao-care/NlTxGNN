@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cytarabine. 9 voorspelde indicaties."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over Cytarabine
@@ -42,6 +42,46 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cytarabine met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Themabijeenkomst | Familiebetrokkenheid bij besluitvorming over de behandeling van oudere oncologie patiënten](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0tEYm13X2lWS0w1SWlnUmo2WGdBbmJJSVRDSTdXTnJiaF8wMXg2alRMNmxPdG1md1V6TUJaNmhEcG90R0ZCbHRkRnRUeGZnWnQ4ckRDMEh0TS1lVnpMQkhqTnQ5ekJMT1lZQmRWSkZaU204cUMtT3UwdlE4RmdYRlRKQmQ0WFFUdlNpSUsxNXF1ZWZsalcwYmVOWklxa09sOHhkU1ZvVnVlVUo1d0F2bm5Cb201b29jM3dQZ3d0Z3JtLVBkSmJTZmpCZ0prbWs4NnI1aDdmN2hsT2Y1Z1BUbVhpX0VnRzBxaUM0U1o5UENOc255ek1DaEt2ZU1YUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [V&VN](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0tEYm13X2lWS0w1SWlnUmo2WGdBbmJJSVRDSTdXTnJiaF8wMXg2alRMNmxPdG1md1V6TUJaNmhEcG90R0ZCbHRkRnRUeGZnWnQ4ckRDMEh0TS1lVnpMQkhqTnQ5ekJMT1lZQmRWSkZaU204cUMtT3UwdlE4RmdYRlRKQmQ0WFFUdlNpSUsxNXF1ZWZsalcwYmVOWklxa09sOHhkU1ZvVnVlVUo1d0F2bm5Cb201b29jM3dQZ3d0Z3JtLVBkSmJTZmpCZ0prbWs4NnI1aDdmN2hsT2Y1Z1BUbVhpX0VnRzBxaUM0U1o5UENOc255ek1DaEt2ZU1YUQ?oc=5)
+
+---
+
+### [Paige Seifert kreeg kanker op 24-jarige leeftijd – de symptomen waarvoor ze waarschuwt - Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Newsner Nederlands](https://news.google.com/rss/articles/CBMitgFBVV95cUxQczVISUFKanFEeUdaOGZFOUVoNGZ6NzMxYnZqdUstZTZFaGZGMzhBdEJTcHVPaUM2WDRqQVlqVWNQb0JQRVc4R1k1cDg0aENNS3lULTZISnFPVWd1Q1pwNzBqS3l1VEZmOVRNT3F3X1N2TEZEY3RnV2hPSTBlbk84YkZLMkhNNWY0V0pGOUtnc2pHUlc5RW5GNHRZc09iT2RGWTV6V1JvYmw4T1ZmYWRyWTZlY3A2Zw?oc=5)
+
+---
+
+### [Flevoziekenhuis start gratis beweegprogramma voor mensen met kanker](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [1Almere](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWhFaXNTU1N6MTY2QTRIS3pDY2VmM2hvTnd1cUJHSFM5UkVoLWFLa0MySWdCbXpyYTlmSFRUM1FzTnZkWHRqVUxfM1paYlRzajI5WXQ5bDFfZGRFbnl3dERJbFBuTFE5TzdUaXMzRWV2LVlVcnc3QmJfTkI4N1N6cU1oaExENXZFcTR2N3VVcVIyVFB4anB6d2hPVEFUSnR0Rk04NHh3WWdOc0E0UEE4Z0tnYTdkS1lWcnhMTkJEUklXZ0U?oc=5)
+
+---
+
+### [Silvie uit Opgrimbie (Maasmechelen) maakt wenskaarten ten voordele van Kom op tegen Kanker](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8xQk9ySVR2QVotdU1nVlVIcWlrbFh3YnFnRjA5VlhuRG9IeHM1MGdkRFRQVXFqTGFyMElTREwwZHZYT2k1eUFvSmJmT0JyUDVpdUdMdzdfQjVEdHpvZ3YtTFJlTFFQY3h1NFhXbENBN0ZBckJfWlUwOTRHaVFab3ZzZUVfQkVELUUzX1dYcktLMUZ5X3JWMTl0dWgxMFpOOS00WlRQRktrWkVXdHpZWEVNR3hWczd0WHZzMWtOVlN3dllTZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8xQk9ySVR2QVotdU1nVlVIcWlrbFh3YnFnRjA5VlhuRG9IeHM1MGdkRFRQVXFqTGFyMElTREwwZHZYT2k1eUFvSmJmT0JyUDVpdUdMdzdfQjVEdHpvZ3YtTFJlTFFQY3h1NFhXbENBN0ZBckJfWlUwOTRHaVFab3ZzZUVfQkVELUUzX1dYcktLMUZ5X3JWMTl0dWgxMFpOOS00WlRQRktrWkVXdHpZWEVNR3hWczd0WHZzMWtOVlN3dllTZA?oc=5) · [HBVL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1c5MS1wS25NT3ZRcGRxX2FjOXZMM0NNWWR3ZUc3cmxpaThvMFVTb2dkaHBSZkxSajNWNzdxYnZxT2kyeWZLaXBmX0ZWWHp2eUdzMkhzMmZVY1k4Um96b3g4Rlh4R01obmxkN05TNV80ckFLclFVRDFrT3dHbkRhTUw5VjZyazFfSE14TXJpbjI0VklIZUpSQnlvZDJkUWNuYURBX0FrbGF6YWh2a0ZVUHk2VVBzSnljZFZPOVRDeFg?oc=5)
+
+---
 
 ### [Patiënten bij wie plotseling kanker in een vergevorderd stadium wordt vastgesteld.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1hQXQyaWJvTFhQSTdwY2RfZ0t2dTZBdFIzdzU4aDduRTJOOXo5SGZVV2czcjNGUmNkNEpsQjMyVzJLSFAxWDdHbjNUcm5yd0U0cHJoSEJ5Z0JhQWw5STRkMUZDeXd3T2Y4Z2FTb0pKV19id3R3d0Qya2NVX0d1dUxVSXhHcHFv?oc=5)
 
@@ -233,6 +273,16 @@ Bron: [VRT](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk9TU3RFc0hsWTh
 
 ---
 
+### [Voor naasten van kankerpatiënten: Eenmalig gratis zorgmassage (herbalanceringsmassage) - Huis 9 - Hasselt - Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTXJIc3R2UDZlSFh0eEhoSWxkUzJ5T0FDSVJzemZHQXIzNlBRQy1HYnAxUmNRcXU1MlF5X1d2dGJTcFNYUXlqeGY0ajJhMk9Yd0p0dWhCbUg2NFp1cjBDbzJuNUZhaGFyRmxmcTg3blJEMk5PaHRIZF9rQVNLcXdCN0dQUDQ4dEQ5UE5sUjVwZFBsLUhEdjQ3TFM1R1RrSG5Zb3NHVDFOdTZfeDJWcnRiaVdvTEI3N21admZVbzluOS1PN3pkck1xZ3Z5dHQ2enBPS2luWEhwUXBzaEZPU09sS2FNQUhmWHFmeWNYVQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTXJIc3R2UDZlSFh0eEhoSWxkUzJ5T0FDSVJzemZHQXIzNlBRQy1HYnAxUmNRcXU1MlF5X1d2dGJTcFNYUXlqeGY0ajJhMk9Yd0p0dWhCbUg2NFp1cjBDbzJuNUZhaGFyRmxmcTg3blJEMk5PaHRIZF9rQVNLcXdCN0dQUDQ4dEQ5UE5sUjVwZFBsLUhEdjQ3TFM1R1RrSG5Zb3NHVDFOdTZfeDJWcnRiaVdvTEI3N21admZVbzluOS1PN3pkck1xZ3Z5dHQ2enBPS2luWEhwUXBzaEZPU09sS2FNQUhmWHFmeWNYVQ?oc=5)
+
+---
+
 ### [Een 52-jarige vrouw heeft kanker in stadium 4; artsen waarschuwen voor haar "verkeerde spaargewoonten".](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">kanker</span>
@@ -260,6 +310,16 @@ Bron: [L1](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3pMT1Y4UTV1b2JI
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [AD.nl](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5) · [HLN](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1I5N2tGV3ZPcndFNWd6Sm5CZHBHWF9sVF9BZDV4RWx2Um1Xem9mVmVfYWNMZ1VJaG1DRkFDTHN1cDkwRk00ekRGUkpUc25rVGpoeWVjZGVVU0ItMEhZQ250WVZiRGdnaVZIWl9EblpTUXAtRGNXVGFrSlAwQmJ0Y2pVbm02bUdPYWU1VVBjaDBSV3lVakJJYTlGai1HMEVYMU1zMTNGOVd5Q2JNRDd5eXA3R2V5WUVCZG1kSEhQV0JyR3Rn?oc=5)
+
+---
+
+### [Biocytogen sluit een exclusieve wereldwijde licentieovereenkomst met PharmaEssentia voor een volledig humaan VHH-antilichaam om de ontwikkeling van innovatieve geneesmiddelen in oncologie te ondersteunen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80TmgwZ2FDWV9iZTUzYWpZNnF2S2NWejJWa3dXYnZ5TmZGQ1lXRUNZYzhROWdTazIxSmlPbGlTOFQ5bnY4dVFfUC1qdm1OY0p4aUVsTFA3R0JjWC1CSUFFb01YUjJ2N1k?oc=5)
+
+2026-12-18 <span class="news-indication-tag">oncologie</span>
+
+<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80TmgwZ2FDWV9iZTUzYWpZNnF2S2NWejJWa3dXYnZ5TmZGQ1lXRUNZYzhROWdTazIxSmlPbGlTOFQ5bnY4dVFfUC1qdm1OY0p4aUVsTFA3R0JjWC1CSUFFb01YUjJ2N1k?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Bron: [AD.nl](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLUVPeG1MQ240N
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [pzc.nl](https://news.google.com/rss/articles/CBMixwFBVV95cUxQODRtYzVHTUVoM0paNFBNaW03dVBPWmVKalp3aEtUTXBUSHM2amdNeE02SU5zeGtsVHpCc1JCRG1uWHlTbXJfVUk3UkNiNzJZY0l0bkh1Q2JDQm9xeG1vT1AzRnMzcUZtS1E0SXN6QU5wWjlIR2ZGU2haVHpLVUd4V2VnRFVhdXlzSEFoTU9CblI3aXpMX2xseWVna2x5UTQ2VUh4Q0JmRC1LclJWNzJBSHhrT2otRlpJZ0VWNW1rc2p6QjlqamhZ?oc=5) · [BN DeStem](https://news.google.com/rss/articles/CBMiygFBVV95cUxPejBkdmpDX0wxU29jNzBUeXlXaXJrYzNRdUt2NHAwZTYwQWZ2SzFtSkF3VC1iejdCc1Nzc2dqWFlNWVk0bmlDemFiNjNxZzZrcHhIalRidjNfRUpUempkS2Vwa1QwOUlQa1RlN1JIXzM3V2w5eUtlbU83aTdxZmhpWHhFZG91Sk1iZ0tWY3ZCTGdpbG1jN0c3c0tldld5T29WY3JUNml2LWlOdl9BckpjWDQxYUZGVGQ3SUptb2NZWGhSTlFPZVN2UXZR?oc=5)
-
----
-
-### [5 groepen mensen die zich zouden moeten laten screenen op longkanker.](https://news.google.com/rss/articles/CBMifkFVX3lxTE5fSzNhQjhqcFh4OGtfVUNjRDFyUkV1aEwzNjhQaHp0cURfMFZOcF9ZZnZ6Zy15NXk1ZUhoVlg2N3lTWmVLbGF4bFYxZ2l2UUZGcTh2ckF5MUxrMzctNzlXa1NJaFBBODZiN3NYdGpXUTVOeGExOGFoN3FNY1BRUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5fSzNhQjhqcFh4OGtfVUNjRDFyUkV1aEwzNjhQaHp0cURfMFZOcF9ZZnZ6Zy15NXk1ZUhoVlg2N3lTWmVLbGF4bFYxZ2l2UUZGcTh2ckF5MUxrMzctNzlXa1NJaFBBODZiN3NYdGpXUTVOeGExOGFoN3FNY1BRUQ?oc=5)
-
----
-
-### [Geen infuus, maar een fijne nevel: UZ Gent en UGent onderzoeken andere aanpak van kanker](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdml2VnZsRmtsY3Z4ZjM3OGh5RGZrd3hJbndacjByVnlhazhZc19TVU9kcnhEMDZGNkpTMjNhLXZHSzVsREZWSHg2Slc5YkE1MzkyWFhaVENjeHhpYjZpcVVvaThCNmFfc0VXTkZacGFuUUdKWjZ3T2JfWjdaSkJGNVNCSEJhdVpZNjlxREtPS0NKRjdZaWVrX3ZyUHZSNHNuZjRKU09kNDh5LXBCWGIzZWM2MDVhNEFBbk11dDVqMGJpbzdicnc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdml2VnZsRmtsY3Z4ZjM3OGh5RGZrd3hJbndacjByVnlhazhZc19TVU9kcnhEMDZGNkpTMjNhLXZHSzVsREZWSHg2Slc5YkE1MzkyWFhaVENjeHhpYjZpcVVvaThCNmFfc0VXTkZacGFuUUdKWjZ3T2JfWjdaSkJGNVNCSEJhdVpZNjlxREtPS0NKRjdZaWVrX3ZyUHZSNHNuZjRKU09kNDh5LXBCWGIzZWM2MDVhNEFBbk11dDVqMGJpbzdicnc?oc=5)
-
----
-
-### [Veel te doen in de binnenstad en mooie opbrengst voor het Maxima oncologie centrum [video]](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2FOREtBbjkwdFY2Y2dBNXluZW51ZHlWRFZJc182eVNGaWt0WlQyTVFHQmlJY0VGWk5zY2R4bm4wcW85NmJfaW93aU1qbDFjNmxKZmZaOTAwenBuOTEzNlNMTTh0T1VodUJVVGUxRGl0dGZDcVhvYTRhZlNDLXJ6a0FpRGZ6clJuNVdnck41VGhzZVBfamlneWd2ZERURWpCSFk0Y18wY2dJVmMzUTRMXzBrLTA1cXYwWjBrMm5zYXBRXy1pci1zYkRqSEg5ZTJrWWpic3cyWXdVQ2tVOVBSbWlsaw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">oncologie</span>
-
-<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Drimble](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2FOREtBbjkwdFY2Y2dBNXluZW51ZHlWRFZJc182eVNGaWt0WlQyTVFHQmlJY0VGWk5zY2R4bm4wcW85NmJfaW93aU1qbDFjNmxKZmZaOTAwenBuOTEzNlNMTTh0T1VodUJVVGUxRGl0dGZDcVhvYTRhZlNDLXJ6a0FpRGZ6clJuNVdnck41VGhzZVBfamlneWd2ZERURWpCSFk0Y18wY2dJVmMzUTRMXzBrLTA1cXYwWjBrMm5zYXBRXy1pci1zYkRqSEg5ZTJrWWpic3cyWXdVQ2tVOVBSbWlsaw?oc=5)
-
----
-
-### [Renée (57) heeft uitgezaaide longkanker en leeft met de dag: ’Dan is het klaar’ - De Telegraaf](https://news.google.com/rss/articles/CBMijgJBVV95cUxQOTgzVmp4aUJJTTVUWnJoX0d6RmdYWDY0clBIeW02ZGpZdHZkVnoyTTZHcHg2ZmxtTnZ4elpXWFNuLU1wYUg4eVRFM1c2ZHlhWFlrNEg5cjJ1Y1JLVEJDYnBXSm9Wckl4bDZzMk9tRFZ3RGlVemVfM0h2dm9NMTQ0NWw1bndVeDNFXzRYcF8xQi1KV1M0eUNUdE9Oc2lUbW9MenhTamszT2V4RXpxODV3Y05IWC1hcnVUSDFlQjNwcDZKc0pSRzhnNUFtUDZPcU1iY1VldUxidHVFQUY4eUpPRGRxMUJrdG5qMlJPTzBxT0k0LVlMOFQ4c1F5eWhsa1NxSjEwQWpMQk8yNFdtRFE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMijgJBVV95cUxQOTgzVmp4aUJJTTVUWnJoX0d6RmdYWDY0clBIeW02ZGpZdHZkVnoyTTZHcHg2ZmxtTnZ4elpXWFNuLU1wYUg4eVRFM1c2ZHlhWFlrNEg5cjJ1Y1JLVEJDYnBXSm9Wckl4bDZzMk9tRFZ3RGlVemVfM0h2dm9NMTQ0NWw1bndVeDNFXzRYcF8xQi1KV1M0eUNUdE9Oc2lUbW9MenhTamszT2V4RXpxODV3Y05IWC1hcnVUSDFlQjNwcDZKc0pSRzhnNUFtUDZPcU1iY1VldUxidHVFQUY4eUpPRGRxMUJrdG5qMlJPTzBxT0k0LVlMOFQ4c1F5eWhsa1NxSjEwQWpMQk8yNFdtRFE?oc=5)
-
----
-
-### [FDA geeft groen licht voor Foundayo-tablet van Eli Lilly bij diabetes en vooruitgang in de oncologie - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
-
-2026-12-14 <span class="news-indication-tag">oncologie</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONzZNYWR5c09hdU9QUlVFa09Yc3NKc0hZRDBpbm53MTRFOWpXT09oQ2Jxb1R1a1dWaW1qbFhBUTV1OS1ycjFYMC1JZ3VvNTRzNEttM0tpVEF1TWVkcmVXcm5jbWFYSWFsLXdBUWR1ck44bFpJVEZmdlMzVm1CZ2FlaDNsRkV6SmFRZndjZGEzQlNmS0JFRVpLbG90Tl9hMVRjTHRYUXlTWXdkakEtWmFQZHI0eEswb0dJb1N2Q1llY1NCZDU2UXUxM3E2SmlTWGIyLVVSNmt0TlNvNUIyWDVSdkVzOGJsWEZ6V3ozaWRtLWI?oc=5)
-
----
-
-### [Daiichi Sankyo kondigt aan dat de DS-7300 Fase 2 studie is gestart bij patiënten met een voorbehandelde ernstige vorm van kleincellige longkanker. - MarketScreener Nederland](https://news.google.com/rss/articles/CBMinwJBVV95cUxQS3FnUXBQMkpranR0SjRIc3RWSnFrYWVIbG5yd09uRHdBLWJLNUZISWxZc1RXMTNYQmhCMnBFVm5Ma2RLaVZSZzBQZUxxYThFODdRNElhMjNLaUc4dmZocFBLTDg5cUdHMVloMXo5d1BYR3JGNnYyYXdMZWtSZmw4Tjd0bC1EQ3dFSW9kYnRhWHJYNXBHajAxaGdpS0UwMUdJaTFoRERqdUM1YTZWRTM0YU9qVjAxNEwyYzZ1VmZpamNPTVlXZndFZEdJVWRmODRqS0dob2hHR3dnbkk2LWZiYzFnb3pqUUNzbWNJSGNfaWx3cDYxWU55aDdLQzZtWVFEcjZFekpjMkRmX3dUbXFJOHBJYjhodkFNZWs1VDAzNA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kleincellige longkanker</span> <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3); “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMinwJBVV95cUxQS3FnUXBQMkpranR0SjRIc3RWSnFrYWVIbG5yd09uRHdBLWJLNUZISWxZc1RXMTNYQmhCMnBFVm5Ma2RLaVZSZzBQZUxxYThFODdRNElhMjNLaUc4dmZocFBLTDg5cUdHMVloMXo5d1BYR3JGNnYyYXdMZWtSZmw4Tjd0bC1EQ3dFSW9kYnRhWHJYNXBHajAxaGdpS0UwMUdJaTFoRERqdUM1YTZWRTM0YU9qVjAxNEwyYzZ1VmZpamNPTVlXZndFZEdJVWRmODRqS0dob2hHR3dnbkk2LWZiYzFnb3pqUUNzbWNJSGNfaWx3cDYxWU55aDdLQzZtWVFEcjZFekpjMkRmX3dUbXFJOHBJYjhodkFNZWs1VDAzNA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Dorzolamide. 7 voorspelde indicaties."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Dorzolamide?">
-<strong>Dorzolamide</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Dorzolamide</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dorzolamide met het
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (9)
+
+### [Aanhoudende koorts, ademhalingsfalen als gevolg van Strongyloides-sepsis en meervoudig orgaanfalen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ademhalingsfalen</span>
+
+<span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5)
+
+---
 
 ### [Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
 
@@ -48,6 +58,26 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dorzolamide met het
 <span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
+
+---
+
+### [Alopecia en trots op kale kop: Noor deelt haar verhaal - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNSMkthQ2sydGl3Q05iZWl4cnhxTXlnVUlPcWxtTGs4NlUxT20wTWRkTEhJalluZ3Rha2F4dHZqd1o3VlM0RkJJd0JJMzZ4ekFYbUVkeFRWaWE5c1FPcWFlbC11NEZYLUxjMFV3Q3lrYktXdkVxRkQ1WUFKQVk1dW1wY2Nsbng2eEJIbER0SHpnSURPRVhZWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Verband: “alopecia” → voorspelde indicatie “alopecia” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNSMkthQ2sydGl3Q05iZWl4cnhxTXlnVUlPcWxtTGs4NlUxT20wTWRkTEhJalluZ3Rha2F4dHZqd1o3VlM0RkJJd0JJMzZ4ekFYbUVkeFRWaWE5c1FPcWFlbC11NEZYLUxjMFV3Q3lrYktXdkVxRkQ1WUFKQVk1dW1wY2Nsbng2eEJIbER0SHpnSURPRVhZWQ?oc=5)
+
+---
+
+### [Waarschuwing: het RSV-virus kan longontsteking en ernstig ademhalingsfalen veroorzaken.](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zS1FLOWZFWjdUZVdjdlVtS2VJSlhHU0F5czc5aFJmS1FldEtBYzZ3YzV6NjJZWGZtMFRsWkhqYVRqWDR2X1NmaFNJQjdGX1BaS3BaODdLa2UzbllVTkMwd18zNjBmcW9Xa3c0UVFra3NCQ0thSnktTDh3R1ZQZWM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">longontsteking</span> <span class="news-indication-tag">ademhalingsfalen</span>
+
+<span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zS1FLOWZFWjdUZVdjdlVtS2VJSlhHU0F5czc5aFJmS1FldEtBYzZ3YzV6NjJZWGZtMFRsWkhqYVRqWDR2X1NmaFNJQjdGX1BaS3BaODdLa2UzbllVTkMwd18zNjBmcW9Xa3c0UVFra3NCQ0thSnktTDh3R1ZQZWM?oc=5)
 
 ---
 

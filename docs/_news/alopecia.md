@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over haaruitval (alopecia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over haaruitval (alopecia). 2 berichten, 7 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over haaruitval (alopecia). 3 berichten, 7 gerelateerde geneesmiddelen."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over haaruitval (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over haaruitval (alopecia)?">
-<strong>haaruitval (alopecia)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 7 gerelateerde geneesmiddelen.
+<strong>haaruitval (alopecia)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 7 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “haaruitval” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Alopecia en trots op kale kop: Noor deelt haar verhaal - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNSMkthQ2sydGl3Q05iZWl4cnhxTXlnVUlPcWxtTGs4NlUxT20wTWRkTEhJalluZ3Rha2F4dHZqd1o3VlM0RkJJd0JJMzZ4ekFYbUVkeFRWaWE5c1FPcWFlbC11NEZYLUxjMFV3Q3lrYktXdkVxRkQ1WUFKQVk1dW1wY2Nsbng2eEJIbER0SHpnSURPRVhZWQ?oc=5)
+
+2026-12-20
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNSMkthQ2sydGl3Q05iZWl4cnhxTXlnVUlPcWxtTGs4NlUxT20wTWRkTEhJalluZ3Rha2F4dHZqd1o3VlM0RkJJd0JJMzZ4ekFYbUVkeFRWaWE5c1FPcWFlbC11NEZYLUxjMFV3Q3lrYktXdkVxRkQ1WUFKQVk1dW1wY2Nsbng2eEJIbER0SHpnSURPRVhZWQ?oc=5)
+
+---
 
 ### [Haaruitval op 24-jarige leeftijd](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kdk0wcFJJMjdrcE0xdHp4NkdCdVpSLUpDLS1KYjEyLXhiQjgtT2N6V0xuUjE2ZC1KaVU1MktObi1CN2pxTlRyNW1HRm56SDR1NlJoU21B?oc=5)
 

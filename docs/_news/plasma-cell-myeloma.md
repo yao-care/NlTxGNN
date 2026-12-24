@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over multipel myeloom (plasma cell myeloma). 6 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over multipel myeloom (plasma cell myeloma)
@@ -32,19 +32,19 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “multipel myeloom” en
 
 ## Gerelateerd nieuws (6)
 
+### [Gilead Sciences en Kite krijgen versnelde goedkeuring van de FDA voor Zenddmya bij multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSktoR19oYnF4a1QydHpXV2NxbE9Xdm14djF0U3NCZGUzSkVIMDExUi1OUWtCQjlxcWpGYzQ0RWdVR1pUQW5OV204RlJHZTdBRzhWU3RWRzlKUFI5T2JMaVJyZnBFdS1oSTdOSG9wVDFtNDlMdUUwVnVfSzhQcHFCSXR5V0JVWmM2WVRMaVRsWnRVRjlKTlc5bmVYcXdYWXZXNTcyUnhqYkhvanhiaVlES2Y3dmd0c2pod1B1X1ZIcHdGQTJ5Q3ZfU0ZCcFVaLUQwTndjRWpJbDlFOUNLQW8xaGMtbVpFcWFJbF9oUEhlaw?oc=5)
+
+2026-12-22
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSktoR19oYnF4a1QydHpXV2NxbE9Xdm14djF0U3NCZGUzSkVIMDExUi1OUWtCQjlxcWpGYzQ0RWdVR1pUQW5OV204RlJHZTdBRzhWU3RWRzlKUFI5T2JMaVJyZnBFdS1oSTdOSG9wVDFtNDlMdUUwVnVfSzhQcHFCSXR5V0JVWmM2WVRMaVRsWnRVRjlKTlc5bmVYcXdYWXZXNTcyUnhqYkhvanhiaVlES2Y3dmd0c2pod1B1X1ZIcHdGQTJ5Q3ZfU0ZCcFVaLUQwTndjRWpJbDlFOUNLQW8xaGMtbVpFcWFJbF9oUEhlaw?oc=5)
+
+---
+
 ### [Gilead Sciences krijgt versnelde FDA-goedkeuring voor celtherapie Zenddmya bij multipel myeloom](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5)
 
 2026-12-22
 
 Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5)
-
----
-
-### [Gilead Sciences en Kite krijgen versnelde goedkeuring van de FDA voor Zenddmya bij multipel myeloom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSktoR19oYnF4a1QydHpXV2NxbE9Xdm14djF0U3NCZGUzSkVIMDExUi1OUWtCQjlxcWpGYzQ0RWdVR1pUQW5OV204RlJHZTdBRzhWU3RWRzlKUFI5T2JMaVJyZnBFdS1oSTdOSG9wVDFtNDlMdUUwVnVfSzhQcHFCSXR5V0JVWmM2WVRMaVRsWnRVRjlKTlc5bmVYcXdYWXZXNTcyUnhqYkhvanhiaVlES2Y3dmd0c2pod1B1X1ZIcHdGQTJ5Q3ZfU0ZCcFVaLUQwTndjRWpJbDlFOUNLQW8xaGMtbVpFcWFJbF9oUEhlaw?oc=5)
-
-2026-12-21
-
-Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSktoR19oYnF4a1QydHpXV2NxbE9Xdm14djF0U3NCZGUzSkVIMDExUi1OUWtCQjlxcWpGYzQ0RWdVR1pUQW5OV204RlJHZTdBRzhWU3RWRzlKUFI5T2JMaVJyZnBFdS1oSTdOSG9wVDFtNDlMdUUwVnVfSzhQcHFCSXR5V0JVWmM2WVRMaVRsWnRVRjlKTlc5bmVYcXdYWXZXNTcyUnhqYkhvanhiaVlES2Y3dmd0c2pod1B1X1ZIcHdGQTJ5Q3ZfU0ZCcFVaLUQwTndjRWpJbDlFOUNLQW8xaGMtbVpFcWFJbF9oUEhlaw?oc=5)
 
 ---
 

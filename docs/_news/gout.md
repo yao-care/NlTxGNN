@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over jicht (gout)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over jicht (gout). 3 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over jicht (gout). 4 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/gout/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nieuws over jicht (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over jicht (gout)?">
-<strong>jicht (gout)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<strong>jicht (gout)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “jicht” en toont afzo
 </ul>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [De nachtmerrie van "verkrampte benen en slapeloze nachten" als gevolg van jicht en de strijd om op 54-jarige leeftijd weer soepele benen te krijgen.](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2ZWb1p1bm1DWmFSeVN2X2NhVFF3RmFiRUNPYUkyMldDc0JfdGhtQ2hKRGVSWU85Ui1KdHd1YkVCTGh3bHhkSWtnQ0phQlZfMUVreXJqWS00MHRGZEoyZmpfbmxrQlNER0pQaHNDTW1LYlFVbnVERmZMSWJHcm9FWmt0b2dBYUU0bHluSEF1b2FmQmRPTnN6ODN4ZU1qaGllUnlNQzJhSUVkUzFGclhBbHdqOElpZkVjb1J4MC10QmNZMF9f?oc=5)
+
+2026-12-21
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2ZWb1p1bm1DWmFSeVN2X2NhVFF3RmFiRUNPYUkyMldDc0JfdGhtQ2hKRGVSWU85Ui1KdHd1YkVCTGh3bHhkSWtnQ0phQlZfMUVreXJqWS00MHRGZEoyZmpfbmxrQlNER0pQaHNDTW1LYlFVbnVERmZMSWJHcm9FWmt0b2dBYUU0bHluSEF1b2FmQmRPTnN6ODN4ZU1qaGllUnlNQzJhSUVkUzFGclhBbHdqOElpZkVjb1J4MC10QmNZMF9f?oc=5)
+
+---
 
 ### [Het combineren van traditionele en moderne geneeskunde bij de behandeling van jicht en beroerte.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEpQSkN6blU3VDhwR2c3MUpvVTFVOXhMc3F0bEV2RUg3bVo2N2pKT19McEd4SkVnaW5FRm4xamZjd081bzJyTFZhTktqUGIyNV9Yb0tfbzVIR2U0NDdobkNXZFJhMm1zUlZsMTM5ODl4d0VZUFd2UFRqX2RuQzVNX055UXFVdXFXbUhIdFRxSjBmVXM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over Tourette (tourette syndrome)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over Tourette (tourette syndrome). 6 berichten, 11 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over Tourette (tourette syndrome). 7 berichten, 11 gerelateerde geneesmiddelen."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
+<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,13 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “Tourette” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
 
-### [Eindelijk rust na jaren van kwelling door Gilles de la Tourette](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
+### [Eindelijk rust na jaren van kwelling door Gilles de la Tourette](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRKQkc2Ykx2NlBGLUV5Z0tZX25vcFgtT3B5dUg2emJmYWVGbDlGSHhzMGFCNFlLUjhtSHhhOFBMLXFaUFlOaXNzU19JTmpWT0s3cVNtQk9LLW4ycGFBZURQSDM4TlRHN3l6TXJGR3dCM3ZKSVFwSXZKcXFTWUFjbWNWdjdhaEtzLVB3bXZUN0JUVTB6S1dydk1hTDFVOHI1TU1JRmw4MnF1UEtyNTU4VTBR?oc=5)
 
 2026-12-21
 
-Bron: [RTL.nl](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
+Bron: [RTL.nl](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRKQkc2Ykx2NlBGLUV5Z0tZX25vcFgtT3B5dUg2emJmYWVGbDlGSHhzMGFCNFlLUjhtSHhhOFBMLXFaUFlOaXNzU19JTmpWT0s3cVNtQk9LLW4ycGFBZURQSDM4TlRHN3l6TXJGR3dCM3ZKSVFwSXZKcXFTWUFjbWNWdjdhaEtzLVB3bXZUN0JUVTB6S1dydk1hTDFVOHI1TU1JRmw4MnF1UEtyNTU4VTBR?oc=5) · [RTL.nl](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
 
 ---
 
@@ -71,6 +71,14 @@ Bron: [RTV Oost](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFBzOHZ0Rj
 2026-12-18
 
 Bron: [de Stentor](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTdhNlBPNzNqWVdVYVRyMDl4TjdBTTVkQUlXOEIwRHcyUkEtN19DMi1vQWpobG5jRUd0QTA4a2tOaTdnYmx1cXBQZnBuQ2ZIRFA3S0RaLWtabmlqR0RvY19QUlRtaHlzWHVWYzlwZUtqc0k0SVIxWWJXVVRkamkwUXg1YTc4NUJSb3ZCbUV0ZkZBaTZ4YUNqc3VCOEFaZGRnTUJiZU4yRkhkQUdzaUpLY2RBSTU4MUQ5b2o0SjYzajRHaTYwaDZHTXhn?oc=5)
+
+---
+
+### [Mats (21) heeft extreem Gilles de la Tourette, hij wilde een nieuw leven en dat is gelukt - De Gelderlander](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXRIYlNPV1IybmdlNDllM0JSN0xRNmlPOEZHU0E2cVdCRmowWWdPd0FLeTN6OGlSN0FOSS11N2NrTlY0UzFITW5OcXBfdy03a09CQjVCZkEtLVZaT182aTVGVUpmTC0tdmtVeEdMUnhhQlE3djZRQjhZLUJTMzhnZEE5cFlIT085ajNkUUJVQUgzVy11UjdsSTZNeUVWQzRMU0R5ZlNreUxuWHFHcFBWdUZJSWkwbWtqYkI0MGU4NWw0bkVXZ1JIOTB5RQ?oc=5)
+
+2026-12-18
+
+Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXRIYlNPV1IybmdlNDllM0JSN0xRNmlPOEZHU0E2cVdCRmowWWdPd0FLeTN6OGlSN0FOSS11N2NrTlY0UzFITW5OcXBfdy03a09CQjVCZkEtLVZaT182aTVGVUpmTC0tdmtVeEdMUnhhQlE3djZRQjhZLUJTMzhnZEE5cFlIT085ajNkUUJVQUgzVy11UjdsSTZNeUVWQzRMU0R5ZlNreUxuWHFHcFBWdUZJSWkwbWtqYkI0MGU4NWw0bkVXZ1JIOTB5RQ?oc=5)
 
 ---
 

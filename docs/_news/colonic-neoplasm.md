@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over darmkanker (colonic neoplasm)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 14 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 16 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over darmkanker (colonic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over darmkanker (colonic neoplasm)?">
-<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “darmkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (16)
+
+### [Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5)
+
+2026-12-23
+
+Bron: [National Geographic](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5)
+
+---
+
+### [Darmkanker bij jonge mensen: let op deze signalen](https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5)
+
+2026-12-22
+
+Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5)
+
+---
 
 ### [Nieuwe combinatie van immuuntherapie biedt deel patiënten met uitgezaaide darmkanker hoop op jarenlang leven - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX21zN2syLWo1OTFuM3hZaUdxZzQ2emNxZ2tHZTJHOVRlT3ljTWNPOHlWN2VXVXBGcENycnItV1RVV2hhMGsydnI5TlhVNzk0OUFUV2d0bmRkNTRVMjlTcDlGZUtTSXdrMzlnMnY2eE1RWmU5X2dDUExhYkIyekE5VEczSDdpQUVBR2RPVE9QU0gwSTV1TlZ0Q1ZCUUhEdzZzMzhNanZHeTFzS0tXZ0RlNFZ0NVl0QnlTNjV1ZkdrX1JNWGpvcTBQSzZOMUpNNWFGWXhZeFNGRmhhOXFs?oc=5)
 

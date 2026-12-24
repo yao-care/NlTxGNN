@@ -1,65 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-22T14:31:54.052277+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-24T06:38:57.142690+00:00",
+  "count": 2,
   "news": [
     {
-      "id": "65b2c6f343b4",
-      "title": "Drie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid' - NOS",
-      "published": "2026-12-21T23:35:19+00:00",
-      "summary": "Drie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSDodelijk MERS-virus duikt plotseling op in China: viroloog legt uit hoe gevaarlijk het is&nbsp;&nbsp;De TelegraafIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantMERS-coronavirus duikt op in China, maar grote zorgen zijn er nog",
+      "id": "4365637c9512",
+      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
+      "published": "2026-12-23T11:58:57+00:00",
+      "summary": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA&nbsp;&nbsp;National GeographicDeskundigen waarschuwen voor darmkanker bij jongeren: 3 symptomen die gemakkelijk voor spijsverteringsproblemen kunnen worden aangezien.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "NOS",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2gwNkFZamFjdTNWZ2pRQ0JtMjdRbDU0WXlnU3pIV2ZITlc2NDFjQ2g3VFlJMDVlLTk0UTh6TFN2N19tQXJNQXhWTlF2ZGc4ZjRaYTl4OC0ydk5peF9fOEJYM21pdWVSY2hIYXFpZ0R4NVVDNXAyajlXQ3VXWWsxcllUQm9kRk1QMWc5RXhxMEhoNEdoT3Fsb3lOLWdNS0taaDdOOTdraTY?oc=5"
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
         }
       ]
     },
     {
-      "id": "c72554a58d00",
-      "title": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren - AD.nl",
-      "published": "2026-12-16T15:25:00+00:00",
-      "summary": "Griepgolf in Nederland, eerder begonnen dan in vorige jaren&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "ddb7e2c7c257",
+      "title": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit” - GVA",
+      "published": "2026-12-19T03:00:00+00:00",
+      "summary": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit”&nbsp;&nbsp;GVAHannelien (41) neemt afscheid van haar boezem met ‘tits out’-party in het Atomium: “Ik ben mijn borsten dankbaar voor al die jaren dat ze er zijn geweest”&nbsp;&nbsp;HLNNa topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\"&nbsp;&nbsp;VRTHannelien kreeg bloteborstenparty in aanloop na",
       "sources": [
         {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnQyMTA5eFU4ckxRU1pJWF92d0E2d1pmaWVoSEowamRyXzM5OVJITHRLNDl4TUR3bG9hYlIzQ0Y2MC00aEVrSTEwc0xfWEl6TnBEMVRFZ2pyd3cwaHlnc25BdXJyRWRuRkUtOXpfekNmd0NSS0d4VS1oN3Z0ZzhvVnBVSzUtOUg1SzhzekNqVktacjJtOWJITXYzelgtM0JxSy1TSA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "bf12d73d0556",
-      "title": "‘Twee koppen koffie per dag is goed voor je hart’: Cardioloog Leonard Hofstra over het zwarte goud - Quest NL",
-      "published": "2026-12-21T05:06:28+00:00",
-      "summary": "‘Twee koppen koffie per dag is goed voor je hart’: Cardioloog Leonard Hofstra over het zwarte goud&nbsp;&nbsp;Quest NL",
-      "sources": [
-        {
-          "name": "Quest NL",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSG9pLTFQWG5hV2REMUI1UGNVb2xvd3BOa1lYZnNXb0hia2pMMVlPQTBrbnAzWFI2Q192TU1yMWc4M0xhdTJMWTF3UENSSU1YZUR0WjVUd2hVTmYxMl83VVp0YVlLekhITk5WMGxhbDd4aldLMUM3WEVQVlAwSjRYTndRcEJJc1h2Nkllb2s5WQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "55d579ada742",
-      "title": "De stof die de wereldwijde aardappeloogst redde, líjkt onschadelijk voor jonge hersenen – door gerommel met onderzoeksdata - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "published": "2026-12-17T21:00:00+00:00",
-      "summary": "De stof die de wereldwijde aardappeloogst redde, líjkt onschadelijk voor jonge hersenen – door gerommel met onderzoeksdata&nbsp;&nbsp;NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-      "sources": [
-        {
-          "name": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYllTV0lLRVI3MzVDQm5LTnNUS2pUUTJacmdxVU5Ybmlxb3BQYkNCSnZTT0FsUEFDbmhCRTl4d0dkdExmUXc0M0FFdndwWXl0Y2dFaUh3Wk9RQ0hTdkw0elpvYUNFNGV3NnRXQlQ1NHRYVDRiUngybmNhMWE4STFFYWFNelJ2ei14ek5OTzNJSlpSVkNqNy1zR0Nqbk1vaWVoX2RMdTZLLU1zVVdYd3hxa21YUXpta3k4eUZCYUlvcE9MTTdVM2FqRF9JWnVKdTNRQ1kzSXNCNFZkM3hNSmRvTU1JSFBXTTlsaWdZWnZXQ2x1MDVDeDM3cQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a5142f607767",
-      "title": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’ - Flair",
-      "published": "2026-12-17T18:04:05+00:00",
-      "summary": "Sharon (43) had niet door dat ze een hartaanval kreeg: ‘Dacht eerst dat ik last had van een jetlag’&nbsp;&nbsp;Flair",
-      "sources": [
-        {
-          "name": "Flair",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjdYbGFFX1gzQ2FMT0ZGY3Y2WFNNUWpIdGREYmlmS3doempTQm5PQlR3RDRjT1JPSDhFcGo2bUV2dlV2MDc4OHlkaW53WFZzRDBzOXR3WGRZQXlOYWxrVUhNb3hGWnNQT3pOTXVLLTFBd2tZRFFaeVFyeVFFQTZTM0xNcHAweWFyZnFtV3ExbnllV2JwYUE?oc=5"
+          "name": "GVA",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWk43eEVocWhqNWNnZ0pmODZUT1pxVFIxVk1Ub2RvNFVGUmJOOTJoY2lNX0lrLWVJeUxBX0k1MEYzNnhTNWxPVlRkX2VCQllWWU1SaGxBZ29YUHBBNS1WWHA0a0pjMEV0S0lmajVyMHJpVDNpaW82OVhTN3llNHJvWnVyZDlDT1N1dGFwTkZGbDhyV2N6WElTZG52eDlrLTI5RkRfVGdLakVwT3dkaEo4cFdBSGprRXM2dDZCd3dIbkstOFhNYThqekc2SEp4Y2pFTHVBdmJ4UWJ2TVN4eHQzMnJITmx5eWJWZ2pFYWtCdkhmaFozT0VJdjE0bW50Qi1RQndjanVkcUg3cGFiQzFzZkVLMnZsanltQS1Z?oc=5"
         }
       ]
     }

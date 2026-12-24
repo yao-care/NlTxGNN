@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Gemcitabine. 8 voorspelde indicaties."
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Gemcitabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Gemcitabine?">
-<strong>Gemcitabine</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Gemcitabine</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Gemcitabine met het
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (16)
+
+### [Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [National Geographic](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5)
+
+---
+
+### [Darmkanker bij jonge mensen: let op deze signalen](https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5)
+
+---
 
 ### [Nieuwe combinatie van immuuntherapie biedt deel patiënten met uitgezaaide darmkanker hoop op jarenlang leven - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX21zN2syLWo1OTFuM3hZaUdxZzQ2emNxZ2tHZTJHOVRlT3ljTWNPOHlWN2VXVXBGcENycnItV1RVV2hhMGsydnI5TlhVNzk0OUFUV2d0bmRkNTRVMjlTcDlGZUtTSXdrMzlnMnY2eE1RWmU5X2dDUExhYkIyekE5VEczSDdpQUVBR2RPVE9QU0gwSTV1TlZ0Q1ZCUUhEdzZzMzhNanZHeTFzS0tXZ0RlNFZ0NVl0QnlTNjV1ZkdrX1JNWGpvcTBQSzZOMUpNNWFGWXhZeFNGRmhhOXFs?oc=5)
 

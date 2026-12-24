@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Baclofen. 2 voorspelde indicaties."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Baclofen?">
-<strong>Baclofen</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Baclofen</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Baclofen met het la
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (11)
+
+### [ADHD-coach deelt 5 kersttips: zo voorkom je overprikkeling en blijft het thuis gezellig dit jaar - J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
+
+---
+
+### [ADHD of toch iets anders? Psycholoog ontdekt nieuw profiel: ‘vip’. “Ze hebben vaak mini-obsessies”](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2xJaklENUUtZnpaLWduRFhibWpUX1FFVVIyQ0dtSWNEM2JhcEoxM1hZM0xhYkM2Nkhrbk1CbldLQUprVGIwNU44cmROSVBhZlFoYVpDdWhWdzJrbkRYZzF0TXZ4N0tDY0hObUt3cjV6aXFJQ21YNDRUUjE1ZVFaLW5wTV9PVWtIOE5YWW45VE1OV2U5ZjMxY0J3MzZGSk1VUzl2ZFBaS2N3TWVxbC1IeDY0RllvVE0wREQyWjFOcmZ2eW5DejdPOGxQYTI1U29zM18zVG1n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2xJaklENUUtZnpaLWduRFhibWpUX1FFVVIyQ0dtSWNEM2JhcEoxM1hZM0xhYkM2Nkhrbk1CbldLQUprVGIwNU44cmROSVBhZlFoYVpDdWhWdzJrbkRYZzF0TXZ4N0tDY0hObUt3cjV6aXFJQ21YNDRUUjE1ZVFaLW5wTV9PVWtIOE5YWW45VE1OV2U5ZjMxY0J3MzZGSk1VUzl2ZFBaS2N3TWVxbC1IeDY0RllvVE0wREQyWjFOcmZ2eW5DejdPOGxQYTI1U29zM18zVG1n?oc=5)
+
+---
 
 ### [ADHD en overgang: dubbele uitdaging voor vrouwen - RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
 
@@ -43,6 +63,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Baclofen met het la
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Bron: [RTV Midden Holland](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG4tNS1iU2R5T2x4bEdQWTdTTHE5SjlXRTlsWEJ4cEhIMzk3NWhVbDJxdG9faXFJaWJKSGNWSy1KSXlhT25aRDZUWXR0akVjUEVQbVZJMDY1NmhyOE1wbVBQM1lzSTBFdHRkRUZUS29Za1RHVzUzTFhXZDBxazI0UnFKMjRTNHdkU2Vz?oc=5)
+
+---
+
+### [ADHD, wat moet je ermee?](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSkZSTi1sblFtZndiMXZLNmJOVnN3LTM4anZZeTJJaFNNNW9DZU1JT3RxT0hXMjYzYmpiZmhvbEd1NVBWSWJEV1FmWGF0ekdBNXlOeXhIQUgtS0wtakIwVGU5NUduR0tSdjJjbzRhWjJ5QjdSUHU4eGhlZXlkTTBVRS1OaXpRSnNORGEzMmZQU2t0QlZJSnMtTkdqT3duY3FkR3RjanlpZ3NKOXN3ZXl3bTZENWE1bk9pREJYSFNVMTJCalVDOUtkYlA0TnpTNWtfTmxuQWJFSkV6a2VNZmVGUnE4R0ZzSUxrZklpRUNhd3VoQkxBdFp6OFpwOHhYU3I1UXloOGxnWW95ZHNCSmlXS3hDTk5TYjk0WVNMTlh5cHhNdWNCWEJkM1YwQl95UmJacmM1T3dQNWhiN2pTSnJaUENIdDhGZFoyV3pZMm9ocVV0Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [NPO.nl](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSkZSTi1sblFtZndiMXZLNmJOVnN3LTM4anZZeTJJaFNNNW9DZU1JT3RxT0hXMjYzYmpiZmhvbEd1NVBWSWJEV1FmWGF0ekdBNXlOeXhIQUgtS0wtakIwVGU5NUduR0tSdjJjbzRhWjJ5QjdSUHU4eGhlZXlkTTBVRS1OaXpRSnNORGEzMmZQU2t0QlZJSnMtTkdqT3duY3FkR3RjanlpZ3NKOXN3ZXl3bTZENWE1bk9pREJYSFNVMTJCalVDOUtkYlA0TnpTNWtfTmxuQWJFSkV6a2VNZmVGUnE4R0ZzSUxrZklpRUNhd3VoQkxBdFp6OFpwOHhYU3I1UXloOGxnWW95ZHNCSmlXS3hDTk5TYjk0WVNMTlh5cHhNdWNCWEJkM1YwQl95UmJacmM1T3dQNWhiN2pTSnJaUENIdDhGZFoyV3pZMm9ocVV0Zw?oc=5)
 
 ---
 
@@ -62,7 +92,7 @@ Bron: [NPO.nl](https://news.google.com/rss/articles/CBMihwVBVV95cUxPQVhoRldpUDhw
 
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5) · [Eindhovens Dagblad](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVdpelMwLW5FeUdJYXFhak1PbDhDXzU3a2VhN0N5YXhSQlI4cXB0c2Z6dmpSdE5KOHBTYlYtR1ZoMndLeGVDVTRKOXhycWR2eDhtVzhBMjl5NHlOaU5kZzhLLUl4dVFOaDBpN29WdGdXOXQ5Nl9ma0xYTVBoSHFWZGRXY08ycVlJemdJM19mQ0hmaDlLbWdHZDFrUFY?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVlzRWx1ZWNCaHp5Q1BzdDczdXpiR3A3c1o0ajBjT2pSS1VPb2NLcWZTeWIyUjBjNzZ1N2RsblpLUi1iLURaUS1SOHVLZzZoM1AwQmdzT05mZ0l6X3VXcEo0OHIzWk9SX1ZzWEdfR1BoX1hmUWtrYkZZZVdmeExKR2VYY0M2NzhvOThRVVNkWEdpeWg0S2FYQ0xJbDRaMHV6dWRxLQ?oc=5)
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ4czN3ckNtSFhmY2MyR0dtVkloOUdNcTFmVEVfQnBPMElpOFZsRlhnQWRHLUJOTWRjXzhXQmFEakNtakVtZ3FPNDN5TlgwQUdRRkRoemg1SmJ0c2FZRE9VbmtTUmtHaERZVkhrazRPN0dPQ3Q5eXNnSHQzaW1zZ3RwcVZMNmlHUEFPeGphVG1lNFdEay1nUGdzOFc?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3J5UE80R3JoaGlRTnZud3hNV0NHRWo0SFZ1VFFyaTRWU0VfSGFyTWZ4bXZtMHJuLVN3bzZqSWtZem9xdngxRHFoWktyWE5mWjFidmVfOTQ5R2dvMkhITndLR1Q4VU12UjNPT0thMnNfMENHdXNIbkR6UHc2VHBJWHRTZjlXcFMwcDE1YkpfX01KeTduYW5BQjV0ZGYzWEJiTVh1WGtuNnk5QQ?oc=5)
 
 ---
 

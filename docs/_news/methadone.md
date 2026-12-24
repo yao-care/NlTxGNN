@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Methadone. 7 voorspelde indicaties."
 permalink: /news/methadone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nieuws over Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Methadone?">
-<strong>Methadone</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Methadone</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,15 +39,35 @@ Deze pagina combineert de door AI voorspelde indicaties voor Methadone met het l
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (9)
+## Gerelateerd nieuws (12)
 
-### [Eindelijk rust na jaren van kwelling door Gilles de la Tourette](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
+### [Griep, corona of verkoudheid: zo herken je het verschil deze winter](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Nieuws.nl](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
+
+---
+
+### [Eindelijk rust na jaren van kwelling door Gilles de la Tourette](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRKQkc2Ykx2NlBGLUV5Z0tZX25vcFgtT3B5dUg2emJmYWVGbDlGSHhzMGFCNFlLUjhtSHhhOFBMLXFaUFlOaXNzU19JTmpWT0s3cVNtQk9LLW4ycGFBZURQSDM4TlRHN3l6TXJGR3dCM3ZKSVFwSXZKcXFTWUFjbWNWdjdhaEtzLVB3bXZUN0JUVTB6S1dydk1hTDFVOHI1TU1JRmw4MnF1UEtyNTU4VTBR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Tourette</span>
 
 <span class="news-basis">Verband: “Tourette” → voorspelde indicatie “Tourette-syndroom (Tourette syndrome)” (L4)</span>
 
-Bron: [RTL.nl](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
+Bron: [RTL.nl](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRKQkc2Ykx2NlBGLUV5Z0tZX25vcFgtT3B5dUg2emJmYWVGbDlGSHhzMGFCNFlLUjhtSHhhOFBMLXFaUFlOaXNzU19JTmpWT0s3cVNtQk9LLW4ycGFBZURQSDM4TlRHN3l6TXJGR3dCM3ZKSVFwSXZKcXFTWUFjbWNWdjdhaEtzLVB3bXZUN0JUVTB6S1dydk1hTDFVOHI1TU1JRmw4MnF1UEtyNTU4VTBR?oc=5) · [RTL.nl](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRzBPQ2t2Y0J3bXViazAwNzc1U0ZwOE82dkNQbURIYXo1b1NEVnZUdmVrRFNQS3N6V2tuRmpLU1E3czQ4ZjgwY1FBTm5mSGdRSVFZSl9iZnI5RUIzRTZrS0gwQXM3SXhNeW9DSVU3UUxqUXp4N05QODBULWN4aG5xaXk2NExCSUxKNG9MMnNwbVBtMzV5ZzktWDdfYWg3SGJiTFR3ZU5PNU9xeUVIYzNiTWQyWUZIZjMx?oc=5)
+
+---
+
+### [Hoe bescherm je jezelf tegen virussen aan de feesttafel? HLN-huisarts geeft advies: “Een nieuwjaarskus laat je beter achterwege bij verkoudheid”](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeU9wZ3NITTRwbzFuYW9mbWVGa2d3MlhmOXlMbzUyblcwYmdFeWVKZ0o4LXRvUVhLNU5SZGtRdnJQaGdiN0VaLUNYLTlGRzkxYjlaWTEwVWtoZF9UQWU5MWxNTWs1cUl5NzN5ZzBKaklPWkZKWC1fRUUxMUNJNkg2aFdVbHhPSEFDOE9jUDBLcDVBalNQNVB6TExOT1pqSDY0SUstVllfWG82a0NudEVzM3ptQXZkZnZLdE9TWS1VY0xsOWZoV2NrNk9tVVpqZjYzd0tRbERieGlXSVRabktIV0lZTDdjbDFuM2l6eF8tMUR4cWNNd3EtbTNJNG0wVEFUY2hEVmE0RVVMLVBz?oc=5)
 
 ---
 
@@ -78,6 +98,16 @@ Bron: [RTV Oost](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFBzOHZ0Rj
 <span class="news-basis">Verband: “Tourette” → voorspelde indicatie “Tourette-syndroom (Tourette syndrome)” (L4)</span>
 
 Bron: [de Stentor](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTdhNlBPNzNqWVdVYVRyMDl4TjdBTTVkQUlXOEIwRHcyUkEtN19DMi1vQWpobG5jRUd0QTA4a2tOaTdnYmx1cXBQZnBuQ2ZIRFA3S0RaLWtabmlqR0RvY19QUlRtaHlzWHVWYzlwZUtqc0k0SVIxWWJXVVRkamkwUXg1YTc4NUJSb3ZCbUV0ZkZBaTZ4YUNqc3VCOEFaZGRnTUJiZU4yRkhkQUdzaUpLY2RBSTU4MUQ5b2o0SjYzajRHaTYwaDZHTXhn?oc=5)
+
+---
+
+### [Mats (21) heeft extreem Gilles de la Tourette, hij wilde een nieuw leven en dat is gelukt - De Gelderlander](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXRIYlNPV1IybmdlNDllM0JSN0xRNmlPOEZHU0E2cVdCRmowWWdPd0FLeTN6OGlSN0FOSS11N2NrTlY0UzFITW5OcXBfdy03a09CQjVCZkEtLVZaT182aTVGVUpmTC0tdmtVeEdMUnhhQlE3djZRQjhZLUJTMzhnZEE5cFlIT085ajNkUUJVQUgzVy11UjdsSTZNeUVWQzRMU0R5ZlNreUxuWHFHcFBWdUZJSWkwbWtqYkI0MGU4NWw0bkVXZ1JIOTB5RQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Verband: “Tourette” → voorspelde indicatie “Tourette-syndroom (Tourette syndrome)” (L4)</span>
+
+Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXRIYlNPV1IybmdlNDllM0JSN0xRNmlPOEZHU0E2cVdCRmowWWdPd0FLeTN6OGlSN0FOSS11N2NrTlY0UzFITW5OcXBfdy03a09CQjVCZkEtLVZaT182aTVGVUpmTC0tdmtVeEdMUnhhQlE3djZRQjhZLUJTMzhnZEE5cFlIT085ajNkUUJVQUgzVy11UjdsSTZNeUVWQzRMU0R5ZlNreUxuWHFHcFBWdUZJSWkwbWtqYkI0MGU4NWw0bkVXZ1JIOTB5RQ?oc=5)
 
 ---
 

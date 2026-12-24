@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Anastrozole. 5 voorspelde indicaties."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Anastrozole?">
-<strong>Anastrozole</strong> heeft momenteel <strong>36 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Anastrozole</strong> heeft momenteel <strong>37 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (36)
+## Gerelateerd nieuws (37)
+
+### [Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bloedkanker</span>
+
+<span class="news-basis">Verband: “bloedkanker” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
+
+---
 
 ### [Dochter overwint leukemie na 19 jaar en herinnert zich de woorden van haar vader tijdens beenmergtransplantatie.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmlBeXhMTzBXVEtOR05qZ1JaUU5veE5EOExvQ3lHWFZuQXhLS3BrVlJ0NFV5WU1UWWN2MGgycElXZnFkZ095WFlwaUxKLWJHNmZpUmtXcWJMVWd0NFQ2UUhLZkp1cUQwanBoRmg4aUJjWm5xaGlKbDAxNHZoeGgtd1ptYXE2aWs0ckUtVWZmQ0U5eDdwRjNDVDZn?oc=5)
 

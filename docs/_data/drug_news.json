@@ -109,12 +109,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 35
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 36
     },
     {
       "url": "/news/neuroblastoma/",
@@ -185,7 +185,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     },
     {
@@ -499,7 +499,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     },
     {
@@ -596,13 +596,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 35
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 36
     }
   ],
   "/drugs/droperidol/": [
@@ -683,8 +683,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 35
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 36
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -701,12 +701,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/peritonitis/",
@@ -746,7 +746,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     }
   ],
@@ -811,7 +811,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     },
     {
@@ -842,6 +842,18 @@
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
       "count": 13
+    }
+  ],
+  "/drugs/fosfomycin/": [
+    {
+      "url": "/news/fosfomycin/",
+      "title": "Nieuws over Fosfomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/pyelitis/",
+      "title": "Nieuws over nierbekkenontsteking (pyelitis)",
+      "count": 1
     }
   ],
   "/drugs/fulvestrant/": [
@@ -970,7 +982,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     },
     {
@@ -1286,7 +1298,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     }
   ],
@@ -1673,13 +1685,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over kanker",
+      "title": "Nieuws over oncologie",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 35
+      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "count": 36
     },
     {
       "url": "/news/liver-sarcoma/",

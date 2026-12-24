@@ -1,20 +1,8 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-23T23:27:35.659432+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-24T06:38:57.142690+00:00",
+  "count": 2,
   "news": [
-    {
-      "id": "0d26a2f10cf1",
-      "title": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? - Reformatorisch Dagblad",
-      "published": "2026-12-22T18:39:34+00:00",
-      "summary": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen?&nbsp;&nbsp;Reformatorisch DagbladMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagDodelijk MERS-virus duikt plotseling op in China: viroloog legt uit hoe gevaarlijk het is&nbsp;&nbsp;De TelegraafIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt",
-      "sources": [
-        {
-          "name": "Reformatorisch Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjVVR1Y3cnJCRG1DVzQ3X2hSdUtVWEktbERHbWd5WHcwdUxIeFM0a0dpbHV4V1NRVXpvQ1RFMlpQbUxFblM2TnN5T2tDVWxhanBvRU9mNVVwZ1FFN29Ba0xmeVRaemZlNVhpWmhNZ3hiRHFaLTV3Z3Ewd1Q1ektwZjlQcThXRkdSVnd3VXNUbjdzdlpD?oc=5"
-        }
-      ]
-    },
     {
       "id": "4365637c9512",
       "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
@@ -24,18 +12,6 @@
         {
           "name": "National Geographic",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0163d14267e8",
-      "title": "Kun je het risico op dementie verlagen door te wandelen? Dit weten onderzoekers nu - National Geographic",
-      "published": "2026-12-17T05:34:27+00:00",
-      "summary": "Kun je het risico op dementie verlagen door te wandelen? Dit weten onderzoekers nu&nbsp;&nbsp;National Geographic",
-      "sources": [
-        {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUFDcjFiaG42VGVEZFBjU3hmZWItdDc4Vnkyc2dtVkVDN012cFhWU1RSenRmVkNDVTIyVmc3Q1dlY25OWlZxR3ZyVG9DTEFCRGNtclRoTXkzZGpENk5ucWhYSVgzdGNoM2lVbXpKbWo2bm1OQXNPWTA0cXEzUWNwNDdWNlc0ZDRWSEVteVJRWlM1Zw?oc=5"
         }
       ]
     },

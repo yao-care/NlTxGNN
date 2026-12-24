@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ethambutol. 5 voorspelde indicaties."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ethambutol?">
-<strong>Ethambutol</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Ethambutol</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,17 +37,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ethambutol met het 
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (17)
-
-### [Het voorkomen dat meningokokkenziekte een bedreiging voor de volksgezondheid wordt.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkxUQ3ZOMHlkMHBxTE5KWEh5akhGTlBqUm9welNMb0trVzJWc1VtZzhoOG5jWi1qUXE1cnI2WVg5TlhNWndPcUhlNmlFazBLOTQ2MUUtX0FwZC11MGluZzE0LWZfRmtoU3JCblQwbnFNU0dqVHBTb3h0UGo1S0J1SXVPOVNQNWRGU1phcTVn?oc=5)
-
-2026-12-20 <span class="news-indication-tag">meningokokkenziekte</span>
-
-<span class="news-basis">Verband: “meningokokkenziekte” → voorspelde indicatie “meningococcal infection” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkxUQ3ZOMHlkMHBxTE5KWEh5akhGTlBqUm9welNMb0trVzJWc1VtZzhoOG5jWi1qUXE1cnI2WVg5TlhNWndPcUhlNmlFazBLOTQ2MUUtX0FwZC11MGluZzE0LWZfRmtoU3JCblQwbnFNU0dqVHBTb3h0UGo1S0J1SXVPOVNQNWRGU1phcTVn?oc=5)
-
----
+## Gerelateerd nieuws (16)
 
 ### [Meningokokkenziekte is gevaarlijk omdat de symptomen, zoals koorts en hoofdpijn, gemakkelijk over het hoofd worden gezien.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmlNYndKS3VQNjEzRjJka0gzSnh5VzVyUWZzTlJZcUxXTkdjb0p1VG1TamVwOVN4RlFCR04zRERxMlhJbzhGVGNhR05xN0x5YXh3T3hOTXhiMzlub3RSMkdYZWpLSFNEakt2ZjV1R09pcVhHQkNla0NKNGpHd3hySTd2RU5heGRuLWhRdWctRGc0R19MVk1fWQ?oc=5)
 

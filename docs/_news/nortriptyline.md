@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nortriptyline. 2 voorspelde indicaties."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over Nortriptyline
@@ -35,6 +35,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nortriptyline met h
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### ["Ik leefde constant met de angst: dit mag niet uitkomen"](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5jUkh3algxVHdRT3N2M0xOdmJ2d3dMTEdFa1hjQk9SVmxGMzRPYmo4S01lbU93eFVwUU5HWTduZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Cvandaag](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5jUkh3algxVHdRT3N2M0xOdmJ2d3dMTEdFa1hjQk9SVmxGMzRPYmo4S01lbU93eFVwUU5HWTduZw?oc=5)
+
+---
 
 ### [ADHD-coach deelt 5 kersttips: zo voorkom je overprikkeling en blijft het thuis gezellig dit jaar - J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
 
@@ -529,16 +539,6 @@ Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMijAJBVV95cUxNbHBkdElD
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [GP33](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXFpTlZ1RUtJUm1qR0phYmFydGl0MUwyVjFyTkF5RnRYVmQ0YThaUUFUSzd6eUVBb3dFQmFnTTJqOUlXV0l0VnF5cmNLTUsxV1hxelpjNC1tekEySEFQX3kycDZjckN5TmY2WlFKTHBFNHhPbmx5RlFNYmt4bjFFd3VlX3MwbllJU0pubE1Obk1lem9rUWxBQlNZRnNHeVJzWFHSAacBQVVfeXFMTWdORkROUUVMZnNmSlEwaVNCS1JSMUY3VDZCSWd5QjhIRm5aZlVRNDI1aldEVGlEa1VtVDR3N0Y3SlZZS1BwaTBCNjFfYWR6UFg2NEVyUTVKQUt5RFJZQU41V1lGOXFhczhYa01TdGZfcTBsMlkyeEc0bGFvMy1YZVp0NG9vYnU1Zi1hRlY1SG03b09XQ2Z5OUlPLUl3M0dZc2o0NmlDY1k?oc=5)
-
----
-
-### [Linde Merckpoel kon na geboorte van dochter niet meer slapen uit angst om niet te kunnen slapen, en ze is daarin niet alleen](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTZTM3kwQWxaTnhQOEF5ZEU4M2FoN213NUF2bmFhLWJCLS13WVY4UU9sdmxLRGd0aWxNMlB1U1lsLVpiYnZSUHNHX3M1d0xfbEpURi1NMEZsSWpUNkhqVDVTNm5WX09BcXlheVpTN01hN2tSMUJoRndrMjQ5dmxtRE1aT3NpQUJIbk5iYWYyOE93TUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [VRT](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTZTM3kwQWxaTnhQOEF5ZEU4M2FoN213NUF2bmFhLWJCLS13WVY4UU9sdmxLRGd0aWxNMlB1U1lsLVpiYnZSUHNHX3M1d0xfbEpURi1NMEZsSWpUNkhqVDVTNm5WX09BcXlheVpTN01hN2tSMUJoRndrMjQ5dmxtRE1aT3NpQUJIbk5iYWYyOE93TUE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>28 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>29 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (28)
+## Gerelateerd nieuws (29)
 
 ### [Van long covid naar een eigen horlogemerk › GROC - Groninger Ondernemers Courant](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWo2UWtMbGxQZzBNaEJSQ2tKV29FSER3ZEc4VEozMGRiWGJ2RGVkMVZJVmo1VG5ER0ttNXRUTEZ6Ml9ZdVFEcFVabUhXNUdjUGhBXzFrdHVDU2s0R1ZqVWU2NGJvbHdLWlh4MnRZUXh5bHIwYTZhU1JQRWNIakdKZkE1d3BkNHY2NVNBNWlNRUwzWTlBYmc?oc=5)
 
@@ -60,6 +60,16 @@ Bron: [Groninger Ondernemers Courant](https://news.google.com/rss/articles/CBMil
 <span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
 
 Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVC1iZzYyY0Z5bG9zR1dSRnA2b1hJLUxyLWR5RmlycnluMWpGYmw5SFRxUGJ4TU5TalBid25nNjRMcHhWXzktU3FscDZFdHJINXQ3bmpMVlU0QVNTQ1ZaMURHVVhTY2RjMF9hZjNZV0lmdUZudlRmcWpXc3lwMG8xbTdrV2tLOFZkSkFPeFVPOTRpX1F3REVwYmM3aTEzUGpvVlJEVjJYMk9OX1czdHJFOGdsVm5oXzFYdlIzMzFMeUU4RWd4bzZXMzJKYWhPZl9QYTJ3MDFXYldvelJoRU1HYWRkVGVZTjVxaVdBNUxIRVhqdGt4RXUxQ05qaw?oc=5)
+
+---
+
+### [Het Centrum voor Ziektebestrijding en -preventie houdt de inspanningen ter preventie en bestrijding van waterpokken op de Hoang Tung basisschool en middelbare school in de gaten.](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEYzTzlCZ3FoTzJhV2lCU0VBcmM3V0lrYVlKYUFiaFFOQTRNTlFYYWxJT095aHRQM2lfNDViVVJvbE1iRmFMX1FqZC1HUHdZdk5aX2xzSTczNG5BcjNiNVBwclpEOWpXVXBqZVh4V0ptX3FSYzlGSndrTVpzY2dpMHZFVzdvejVYdXBqS3VBdU9WTzJsYWtIYllRdlk3UE5RSXY4OFlkS2RvQ1VRbDRyMXExTnlKVWJYTmxoc3FsbjBrSUZZOHdJMVlrSFZfLTQ4dTlj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">waterpokken</span>
+
+<span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEYzTzlCZ3FoTzJhV2lCU0VBcmM3V0lrYVlKYUFiaFFOQTRNTlFYYWxJT095aHRQM2lfNDViVVJvbE1iRmFMX1FqZC1HUHdZdk5aX2xzSTczNG5BcjNiNVBwclpEOWpXVXBqZVh4V0ptX3FSYzlGSndrTVpzY2dpMHZFVzdvejVYdXBqS3VBdU9WTzJsYWtIYllRdlk3UE5RSXY4OFlkS2RvQ1VRbDRyMXExTnlKVWJYTmxoc3FsbjBrSUZZOHdJMVlrSFZfLTQ4dTlj?oc=5)
 
 ---
 

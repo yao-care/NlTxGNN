@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over angst (anxiety disorder). 50 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over angst (anxiety disorder)
@@ -41,6 +41,14 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “angst” en toont afzo
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### ["Ik leefde constant met de angst: dit mag niet uitkomen"](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5jUkh3algxVHdRT3N2M0xOdmJ2d3dMTEdFa1hjQk9SVmxGMzRPYmo4S01lbU93eFVwUU5HWTduZw?oc=5)
+
+2026-12-23
+
+Bron: [Cvandaag](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5jUkh3algxVHdRT3N2M0xOdmJ2d3dMTEdFa1hjQk9SVmxGMzRPYmo4S01lbU93eFVwUU5HWTduZw?oc=5)
+
+---
 
 ### [Wijkraad De Eng vreest opnieuw ongeregeldheden: ‘Bewoners durven zich uit angst niet uit te spreken’](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTgtSFFoZUNmM1VPeF9LZ2dNTlZjWGp5X1lHSGlkSTJfSllENUlLVW5YX25fekI2LWhhaE5fUEJqcndlOW80X0VNc01jZUFrRV9kWlpxaVIzSDZfMFMxVnFKUVRfN2p6Q0FSNlByQ2Y1bTB4d0Q2eGZhZjR0N0tFOG5PMEpEZHJXNS1aMjdUTHRsQ3RDNG9FY1VhMkN5bmVMTXA4M0pOanBXLVVVQ1ZDX2lFVDZQRDJ2Z1laTmhfdXFrZXV5N21BNGhaUUQwMFJwQjlCQTN4UURld1hSckNGUF9Qc0d6T25BUWJGSEVRdXE?oc=5)
 
@@ -437,14 +445,6 @@ Bron: [BLOX | Nieuws](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlYyd
 2026-12-09
 
 Bron: [NU](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMldYRXozUWpjdnBldTNkY05Zb3FZbjBQMkI1bVBjaXZ6RzQ5Qmozdm5BSVRVMWhSOS1kWm84VFp0M1p3VXRwV1dSc0Y0aW1VMHNDZTljcEhsS3F5LU5QUHdwNXl2eWpDeWhhWl96VWdLVHBSLUFwS19VQTFEZTFOZXRyU1hWbmJZU3BGOXdJcVZDNzZFbWlFcDAxbGZUUlVsTkpCMllKMlM?oc=5)
-
----
-
-### [Wanneer gaat veiligheid ten koste van menselijkheid? Uit angst dat er iets misgaat, beperken we de vrijheid van mensen met dementie. Maar wat doet dat met hun kwaliteit van leven? Volgens Teun Toebes moeten we in de zorg meer oog hebben voor de we](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZEJIVFIzLWNzUDAyZEhVenN5d0wwekwtMTFhT1RGSUZQMlgzMEF5UWdSOVpVS1o4YU4xWUNlZ2tvaGp5QkVaZlZaU0p2VHA1SGpCNVFR?oc=5)
-
-2026-12-09
-
-Bron: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZEJIVFIzLWNzUDAyZEhVenN5d0wwekwtMTFhT1RGSUZQMlgzMEF5UWdSOVpVS1o4YU4xWUNlZ2tvaGp5QkVaZlZaU0p2VHA1SGpCNVFR?oc=5)
 
 ---
 

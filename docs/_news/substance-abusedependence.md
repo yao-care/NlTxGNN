@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over verslaving (substance abuse/dependence)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over verslaving (substance abuse/dependence). 11 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over verslaving (substance abuse/dependence). 12 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over verslaving (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over verslaving (substance abuse/dependence)?">
-<strong>verslaving (substance abuse/dependence)</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>verslaving (substance abuse/dependence)</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “verslaving” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (12)
+
+### [3FM-dj Barend van Deelen openhartig over verslaving: 'Vier keer per week bij de pinautomaat'](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjdWZ3N5YjNNd21oa05neVdjVVA4Q2J1Q1dVUkRYRTUwVFMycW9ZU0h6NmJaYmZCVDIyTmdhQVM2X1dGUzB2dF9MMTdpdU9RdTBxYzlyQXZIOGhjR1BWRFBpOUdTLVp6WG96Qnp6d1I4ekh6bzdUNUR0TnZkZnN4Uw?oc=5)
+
+2026-12-24
+
+Bron: [Panorama](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjdWZ3N5YjNNd21oa05neVdjVVA4Q2J1Q1dVUkRYRTUwVFMycW9ZU0h6NmJaYmZCVDIyTmdhQVM2X1dGUzB2dF9MMTdpdU9RdTBxYzlyQXZIOGhjR1BWRFBpOUdTLVp6WG96Qnp6d1I4ekh6bzdUNUR0TnZkZnN4Uw?oc=5)
+
+---
 
 ### [Bonnie St. Claire ontdekte als 3-jarige dat ze alcohol lekker vond, jaren later volgde een verslaving](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfVUo2NWZ4ekFzcGtUVFZTSHE0cF9YdW15SEwwOUFsZGtuclVhZ0dsbWY4cklUQTVkbjVNZWxPbm9XVnVpQTVzNVEyemcxLTJZYk9YbUU2S24zT0lUTDJuWC10cXBrM0RFYzZXZnkzSTZwQTNrXzRmNlZTcWtfN2c?oc=5)
 

@@ -1,8 +1,44 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-24T06:38:57.142690+00:00",
-  "count": 2,
+  "fetched_at": "2026-12-24T19:11:43.940319+00:00",
+  "count": 5,
   "news": [
+    {
+      "id": "a375a5ae5bf6",
+      "title": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven - NU",
+      "published": "2026-12-24T10:00:24+00:00",
+      "summary": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUMeer koppen en standpunten bekijken via Google Nieuws",
+      "sources": [
+        {
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVER3THhZcEFDMVJ0dkl4ZU9hbXlQaTlRQVNPQ1FDRWpiMTQ5WlBKMTNnYzZ5R0VsaXh0ZTVyYjVmenRrZFozc29BVFgySjNROWJYeGZsRTlnWmd5SzdwRjd4a3FEbURXQnhJaVFtOXlCa2lQYkhsRkk4YS1fd2ZZb3BET1VBUG9CdkhYcHFDcFl0TlhwanRGZ01JZUttaHktY2t4Y0JfRnZ3cFBiWFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f2d31650ef50",
+      "title": "Zelf vragen om DNA-test: veel mannen weten niet dat hun prostaatkanker erfelijk is - RTL.nl",
+      "published": "2026-12-24T05:42:26+00:00",
+      "summary": "Zelf vragen om DNA-test: veel mannen weten niet dat hun prostaatkanker erfelijk is&nbsp;&nbsp;RTL.nlErfelijke prostaatkanker: DNA en familierisico&nbsp;&nbsp;UMC UtrechtZit prostaatkanker in de familie? Vraag zelf om een DNA-test&nbsp;&nbsp;Nationale Zorggids",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkZpOWdaVUF3UEtnblo0SFdUZkZiMTFCMF9qc3VkX2tVNzVIbW5idVNVOE4yNTQzZHVVa015el9yVEM4dlRGcTF5N3M4WDF6eWdpWVZ0X0U2cmsyem10VXJHOXRkb3NWU1lIQ0V3cG8tLV9iSzdqQ1ctQWR1T29BQVl4Yi1BMDgtaGdPdC1Wcw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8634eda2919e",
+      "title": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig - Westlanders.nu",
+      "published": "2026-12-24T14:16:30+00:00",
+      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nu",
+      "sources": [
+        {
+          "name": "Westlanders.nu",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0xXOVFQZzVWS0RtY3VNT1NUeVplOEhFTWoxaEdfNzRwd2g4NjRib0lJWC1HMGlRZnZTaEtHRHoyUWtPTFdQUWxTUS1wU2NPdXlqalFWOGF2VVhYb0V4NXB1X1pvZDJtQkhkekZ4aXVTNzFUZUVnSG9hY1UxRktFeE9rc0xUbElGMFNEbnRndFNPNHBKR1ZOSnh3?oc=5"
+        }
+      ]
+    },
     {
       "id": "4365637c9512",
       "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",

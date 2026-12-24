@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over waterpokken (chickenpox)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over waterpokken (chickenpox). 6 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over waterpokken (chickenpox). 7 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over waterpokken (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over waterpokken (chickenpox)?">
-<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “waterpokken” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Het Centrum voor Ziektebestrijding en -preventie houdt de inspanningen ter preventie en bestrijding van waterpokken op de Hoang Tung basisschool en middelbare school in de gaten.](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEYzTzlCZ3FoTzJhV2lCU0VBcmM3V0lrYVlKYUFiaFFOQTRNTlFYYWxJT095aHRQM2lfNDViVVJvbE1iRmFMX1FqZC1HUHdZdk5aX2xzSTczNG5BcjNiNVBwclpEOWpXVXBqZVh4V0ptX3FSYzlGSndrTVpzY2dpMHZFVzdvejVYdXBqS3VBdU9WTzJsYWtIYllRdlk3UE5RSXY4OFlkS2RvQ1VRbDRyMXExTnlKVWJYTmxoc3FsbjBrSUZZOHdJMVlrSFZfLTQ4dTlj?oc=5)
+
+2026-12-21
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEYzTzlCZ3FoTzJhV2lCU0VBcmM3V0lrYVlKYUFiaFFOQTRNTlFYYWxJT095aHRQM2lfNDViVVJvbE1iRmFMX1FqZC1HUHdZdk5aX2xzSTczNG5BcjNiNVBwclpEOWpXVXBqZVh4V0ptX3FSYzlGSndrTVpzY2dpMHZFVzdvejVYdXBqS3VBdU9WTzJsYWtIYllRdlk3UE5RSXY4OFlkS2RvQ1VRbDRyMXExTnlKVWJYTmxoc3FsbjBrSUZZOHdJMVlrSFZfLTQ4dTlj?oc=5)
+
+---
 
 ### [Waterpokken bij volwassenen: wees niet zelfgenoegzaam.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1bGhXZnd1RC1rQ2xyNmdvOTJjLU1VYTlrRGwtRS1tSHZFTVVyb0lWaU5lZDhEWE5fTGVBRVVqbjBRcmZDUmRuLVIzR3JqeUZqQVllTGJlYzlzdHFaTGROS0JMMTJuZG5sY296RDA?oc=5)
 

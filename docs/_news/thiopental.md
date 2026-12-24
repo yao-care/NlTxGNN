@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Thiopental. 8 voorspelde indicaties."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nieuws over Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Thiopental?">
-<strong>Thiopental</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Thiopental</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Thiopental met het 
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (12)
+
+### [3FM-dj Barend van Deelen openhartig over verslaving: 'Vier keer per week bij de pinautomaat'](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjdWZ3N5YjNNd21oa05neVdjVVA4Q2J1Q1dVUkRYRTUwVFMycW9ZU0h6NmJaYmZCVDIyTmdhQVM2X1dGUzB2dF9MMTdpdU9RdTBxYzlyQXZIOGhjR1BWRFBpOUdTLVp6WG96Qnp6d1I4ekh6bzdUNUR0TnZkZnN4Uw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Panorama](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjdWZ3N5YjNNd21oa05neVdjVVA4Q2J1Q1dVUkRYRTUwVFMycW9ZU0h6NmJaYmZCVDIyTmdhQVM2X1dGUzB2dF9MMTdpdU9RdTBxYzlyQXZIOGhjR1BWRFBpOUdTLVp6WG96Qnp6d1I4ekh6bzdUNUR0TnZkZnN4Uw?oc=5)
+
+---
 
 ### [Bonnie St. Claire ontdekte als 3-jarige dat ze alcohol lekker vond, jaren later volgde een verslaving](https://news.google.com/rss/articles/CBMif0FVX3lxTFBfVUo2NWZ4ekFzcGtUVFZTSHE0cF9YdW15SEwwOUFsZGtuclVhZ0dsbWY4cklUQTVkbjVNZWxPbm9XVnVpQTVzNVEyemcxLTJZYk9YbUU2S24zT0lUTDJuWC10cXBrM0RFYzZXZnkzSTZwQTNrXzRmNlZTcWtfN2c?oc=5)
 

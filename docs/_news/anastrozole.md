@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Anastrozole. 5 voorspelde indicaties."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Anastrozole?">
-<strong>Anastrozole</strong> heeft momenteel <strong>37 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Anastrozole</strong> heeft momenteel <strong>38 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (37)
+## Gerelateerd nieuws (38)
+
+### [De jongeman kreeg op 24-jarige leeftijd de diagnose leukemie, maar is nu, twaalf jaar later, gezond.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5)
+
+---
 
 ### [Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
 

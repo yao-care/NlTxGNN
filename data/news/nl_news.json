@@ -1,17 +1,29 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-24T19:11:43.940319+00:00",
+  "fetched_at": "2026-12-25T06:53:05.494995+00:00",
   "count": 5,
   "news": [
     {
-      "id": "a375a5ae5bf6",
-      "title": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven - NU",
-      "published": "2026-12-24T10:00:24+00:00",
-      "summary": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "b0024b070e24",
+      "title": "Advies aan minister: geef baby drie keer een hoge dosis vitamine K - RTL.nl",
+      "published": "2026-12-24T08:27:21+00:00",
+      "summary": "Advies aan minister: geef baby drie keer een hoge dosis vitamine K&nbsp;&nbsp;RTL.nlMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "NU",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVER3THhZcEFDMVJ0dkl4ZU9hbXlQaTlRQVNPQ1FDRWpiMTQ5WlBKMTNnYzZ5R0VsaXh0ZTVyYjVmenRrZFozc29BVFgySjNROWJYeGZsRTlnWmd5SzdwRjd4a3FEbURXQnhJaVFtOXlCa2lQYkhsRkk4YS1fd2ZZb3BET1VBUG9CdkhYcHFDcFl0TlhwanRGZ01JZUttaHktY2t4Y0JfRnZ3cFBiWFE?oc=5"
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPSHAtSnNoOEVHN2lGTTFKTXVtS2RGSG0tTzZGb2c0U1lVOVlDbWdRRG5vNV9YZlB6dTZ2cjEyZkMxZ0l0Q0tCaUtfUkJTQkFEODlnQk5haDNjd3FWS0ZtTjZNU20weDJ5VzF2TlRDLXBzREx0UkVqaHVrX2Nadw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "75ed4a5d0d63",
+      "title": "MERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid' - EenVandaag",
+      "published": "2026-12-22T16:31:01+00:00",
+      "summary": "MERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagMERS-coronavirus vastgesteld in China&nbsp;&nbsp;Het Nederlands Huisartsen GenootschapIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSMERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet&nbsp;&nbsp;NU",
+      "sources": [
+        {
+          "name": "EenVandaag",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2lWcW84ZmkzcnZuaHBabkNZTjc3eWhud1F0Q3VGXzNFbFBYYjF1LVo5RmQyVlFlSlFVUjBxdGtoYmVHWVNURE14aUg3RTJTTmN6QXYxX2xIRHhJY3l4NWZsb0FyZmVsb3ptZndmeGx6R0JQMnpOTjFsLVh3RTlOOFc1RVBPR0ljUHdNTFd1T0ZBNXRIQzhXc0hicUxaOFJxdEVwOUQyR0c4aWdjUVVTNFpWbTh5aU9ZaERIaldn?oc=5"
         }
       ]
     },
@@ -28,18 +40,6 @@
       ]
     },
     {
-      "id": "8634eda2919e",
-      "title": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig - Westlanders.nu",
-      "published": "2026-12-24T14:16:30+00:00",
-      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nu",
-      "sources": [
-        {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0xXOVFQZzVWS0RtY3VNT1NUeVplOEhFTWoxaEdfNzRwd2g4NjRib0lJWC1HMGlRZnZTaEtHRHoyUWtPTFdQUWxTUS1wU2NPdXlqalFWOGF2VVhYb0V4NXB1X1pvZDJtQkhkekZ4aXVTNzFUZUVnSG9hY1UxRktFeE9rc0xUbElGMFNEbnRndFNPNHBKR1ZOSnh3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "4365637c9512",
       "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
       "published": "2026-12-23T11:58:57+00:00",
@@ -52,14 +52,14 @@
       ]
     },
     {
-      "id": "ddb7e2c7c257",
-      "title": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit” - GVA",
-      "published": "2026-12-19T03:00:00+00:00",
-      "summary": "Dankzij ‘De droomfabriek’ kreeg Hannelien een bloteborstenparty in aanloop naar borstamputatie: “Eerste beha vloog snel uit”&nbsp;&nbsp;GVAHannelien (41) neemt afscheid van haar boezem met ‘tits out’-party in het Atomium: “Ik ben mijn borsten dankbaar voor al die jaren dat ze er zijn geweest”&nbsp;&nbsp;HLNNa topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\"&nbsp;&nbsp;VRTHannelien kreeg bloteborstenparty in aanloop na",
+      "id": "8634eda2919e",
+      "title": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig - Westlanders.nu",
+      "published": "2026-12-24T14:16:30+00:00",
+      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nu",
       "sources": [
         {
-          "name": "GVA",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWk43eEVocWhqNWNnZ0pmODZUT1pxVFIxVk1Ub2RvNFVGUmJOOTJoY2lNX0lrLWVJeUxBX0k1MEYzNnhTNWxPVlRkX2VCQllWWU1SaGxBZ29YUHBBNS1WWHA0a0pjMEV0S0lmajVyMHJpVDNpaW82OVhTN3llNHJvWnVyZDlDT1N1dGFwTkZGbDhyV2N6WElTZG52eDlrLTI5RkRfVGdLakVwT3dkaEo4cFdBSGprRXM2dDZCd3dIbkstOFhNYThqekc2SEp4Y2pFTHVBdmJ4UWJ2TVN4eHQzMnJITmx5eWJWZ2pFYWtCdkhmaFozT0VJdjE0bW50Qi1RQndjanVkcUg3cGFiQzFzZkVLMnZsanltQS1Z?oc=5"
+          "name": "Westlanders.nu",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0xXOVFQZzVWS0RtY3VNT1NUeVplOEhFTWoxaEdfNzRwd2g4NjRib0lJWC1HMGlRZnZTaEtHRHoyUWtPTFdQUWxTUS1wU2NPdXlqalFWOGF2VVhYb0V4NXB1X1pvZDJtQkhkekZ4aXVTNzFUZUVnSG9hY1UxRktFeE9rc0xUbElGMFNEbnRndFNPNHBKR1ZOSnh3?oc=5"
         }
       ]
     }

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epirubicin. 7 voorspelde indicaties."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over Epirubicin
@@ -40,6 +40,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epirubicin met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [De jongeman kreeg op 24-jarige leeftijd de diagnose leukemie, maar is nu, twaalf jaar later, gezond.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5)
+
+---
 
 ### [Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
 
@@ -528,16 +538,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUNnRlBG
 <span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
 
 Bron: [Longkanker Nederland](https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3JYbjNNM2J3UUMwNlFRSmNXdTVqeDVsbnE5LWh2NThyWThwMVdXQ2JHRjNYb09oX0t5RnRKT1ctTldpY3JzVzF3eDNzb0FEcnNKSGlJVnVQLV84QVNCeDhEQ19iNGl0WERIZTdQcEFKV3FnMVF5RDFwSUZCQmlSSWhzWTNXTDk1dWJJMlpqU1dJdFZTcHVsWXRGRkZXNVU?oc=5)
-
----
-
-### [Pageant Aficionado meldt dat TikToker Dan Thy op 23-jarige leeftijd is overleden na een strijd tegen leukemie.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0TFphblZQQmVWQ0tjRW42ekhKeF9Mc3FuUHFoZjFoYWdWNnNlcnM2VkdtX2c5MnJTNm42UW5nV2RWZE91MTZjdGZtck5sY09QcURBTjhvUU9Bckowa0NjYVpoVl9QSjM3dmpWU28zWXhoWkhJekYtVV82eGhUNGhmNC1NNlIyZTBZX3I1NFpVOUpuakhrRkFnTDUxN1NNLWdXSFhrQTJsSEpYbUxxUG8?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cabergoline. 4 voorspelde indicaties."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over Cabergoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cabergoline?">
-<strong>Cabergoline</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Cabergoline</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cabergoline met het
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [De langetermijneffecten van Selectieve Laser Trabeculoplastiek bij glaucoom](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkZrWHo2VDVDVmIzUENOa1hhQXB0c1FLTEo5SEFfTDNEQUlicW03WTVxY3ZWZGU3anBKbVhuQjltUHBqWTJtQ1ZnaTQ1T2ZLRUlFY1p1TmhXMlBUeEtSNGdqa3R1djNqa0pYellFQ2g2eUVGNFVEeF9CU0RBVTdyN29vc25HUlNSZGNCVUcydjdrVUUzX0lDQno4NDY1OEdybm9fNmpuUnI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoom</span>
+
+<span class="news-basis">Verband: “glaucoom” → voorspelde indicatie “Glaucoom (glaucoma)” (L5)</span>
+
+Bron: [Mednet](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkZrWHo2VDVDVmIzUENOa1hhQXB0c1FLTEo5SEFfTDNEQUlicW03WTVxY3ZWZGU3anBKbVhuQjltUHBqWTJtQ1ZnaTQ1T2ZLRUlFY1p1TmhXMlBUeEtSNGdqa3R1djNqa0pYellFQ2g2eUVGNFVEeF9CU0RBVTdyN29vc25HUlNSZGNCVUcydjdrVUUzX0lDQno4NDY1OEdybm9fNmpuUnI?oc=5)
+
+---
 
 ### [Glaucoom: een minder belastende behandeling om beter te behandelen op lange termijn](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5)
 

@@ -68,12 +68,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 24
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 24
+      "count": 33
     }
   ],
   "/drugs/amiodarone/": [
@@ -109,12 +109,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 36
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 37
     },
     {
       "url": "/news/neuroblastoma/",
@@ -256,12 +256,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Nieuws over Cabergoline",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nieuws over glaucoom (glaucoma)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/calcipotriol/": [
@@ -479,6 +479,18 @@
       "count": 4
     }
   ],
+  "/drugs/cyclizine/": [
+    {
+      "url": "/news/cyclizine/",
+      "title": "Nieuws over Cyclizine",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Nieuws over Koude-urticaria (cold urticaria)",
+      "count": 1
+    }
+  ],
   "/drugs/cyclosporine/": [
     {
       "url": "/news/cyclosporine/",
@@ -601,8 +613,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 36
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 37
     }
   ],
   "/drugs/droperidol/": [
@@ -655,12 +667,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 24
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 24
+      "count": 33
     }
   ],
   "/drugs/epinephrine/": [
@@ -683,8 +695,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 36
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 37
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -902,6 +914,16 @@
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 7
+    },
+    {
+      "url": "/news/granisetron/",
+      "title": "Nieuws over Granisetron",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Nieuws over Koude-urticaria (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/hyaluronidase/": [
@@ -1450,12 +1472,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nieuws over Rivastigmine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nieuws over glaucoom (glaucoma)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ropinirole/": [
@@ -1479,17 +1501,17 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nieuws over Salbutamol",
-      "count": 9
+      "count": 10
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nieuws over anafylactische reactie (anaphylaxis)",
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
       "count": 5
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nieuws over anafylactische shock (anaphylaxis)",
-      "count": 4
     }
   ],
   "/drugs/spironolactone/": [
@@ -1690,8 +1712,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 36
+      "title": "Nieuws over leukemie (myeloid leukemia)",
+      "count": 37
     },
     {
       "url": "/news/liver-sarcoma/",

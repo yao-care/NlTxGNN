@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vinblastine. 10 voorspelde indicaties."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over Vinblastine
@@ -51,6 +51,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 <span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Bron: [V&VN](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0tEYm13X2lWS0w1SWlnUmo2WGdBbmJJSVRDSTdXTnJiaF8wMXg2alRMNmxPdG1md1V6TUJaNmhEcG90R0ZCbHRkRnRUeGZnWnQ4ckRDMEh0TS1lVnpMQkhqTnQ5ekJMT1lZQmRWSkZaU204cUMtT3UwdlE4RmdYRlRKQmQ0WFFUdlNpSUsxNXF1ZWZsalcwYmVOWklxa09sOHhkU1ZvVnVlVUo1d0F2bm5Cb201b29jM3dQZ3d0Z3JtLVBkSmJTZmpCZ0prbWs4NnI1aDdmN2hsT2Y1Z1BUbVhpX0VnRzBxaUM0U1o5UENOc255ek1DaEt2ZU1YUQ?oc=5)
+
+---
+
+### [De jongeman kreeg op 24-jarige leeftijd de diagnose leukemie, maar is nu, twaalf jaar later, gezond.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNHMW1Z
 <span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
 
 Bron: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGEtakhsN2lldDNxVnN6Y2J3d0swc0licWFKd3hWU09lZ2ZTcTBOdlpiallxazg0YUY0cHhZeDhiREtIQ3kxM05kQVZNeWFxTjdCa002MmFHdmNmTERWUnNUaUdsZk9fc0xyRVRzcEQwNDRpSEk2UldydUp1c3JmSDlhUl93S2VPVS04VUdlZTV3WXV1VUlEdXByRjZkRkU?oc=5)
-
----
-
-### [Chef Piet Huysentruyt beklimt Kilimanjaro voor Stop Darmkanker: “Voor mijn mama, die zelf darm- en leverkanker had”](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JrWGJ6QWR1SzdxeXg1VlZzbFZrWExUX29waHRTOTNnZENqR2dGN3hrZ2JGNmgxVnhxeFhZd19oYVZfOGlqblJteHRJcjNhQ3YzWXZ4aHlNc1ZmR3BNdWotTW9fS1Z3NExFMmJDZ0NpeEI2c1FXek5pbk9QQ3RlMDd4ZV93M3kwbDE2aUhXRXpQcDVBMmY0YlBXNUIyeEYyc3FTSi1Bc0czZ1BnemhYNHRSZ1ZCMXd2dllrSm5XM2dtYzFqeGRFZFFIaFhGeFRXa1I4cXNOMnc1Y1Jx?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leverkanker</span> <span class="news-indication-tag">darmkanker</span>
-
-<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
-
-Bron: [KW.be](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JrWGJ6QWR1SzdxeXg1VlZzbFZrWExUX29waHRTOTNnZENqR2dGN3hrZ2JGNmgxVnhxeFhZd19oYVZfOGlqblJteHRJcjNhQ3YzWXZ4aHlNc1ZmR3BNdWotTW9fS1Z3NExFMmJDZ0NpeEI2c1FXek5pbk9QQ3RlMDd4ZV93M3kwbDE2aUhXRXpQcDVBMmY0YlBXNUIyeEYyc3FTSi1Bc0czZ1BnemhYNHRSZ1ZCMXd2dllrSm5XM2dtYzFqeGRFZFFIaFhGeFRXa1I4cXNOMnc1Y1Jx?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over glaucoom (glaucoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over glaucoom (glaucoma). 4 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over glaucoom (glaucoma). 5 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over glaucoom (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over glaucoom (glaucoma)?">
-<strong>glaucoom (glaucoma)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>glaucoom (glaucoma)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “glaucoom” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [De langetermijneffecten van Selectieve Laser Trabeculoplastiek bij glaucoom](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkZrWHo2VDVDVmIzUENOa1hhQXB0c1FLTEo5SEFfTDNEQUlicW03WTVxY3ZWZGU3anBKbVhuQjltUHBqWTJtQ1ZnaTQ1T2ZLRUlFY1p1TmhXMlBUeEtSNGdqa3R1djNqa0pYellFQ2g2eUVGNFVEeF9CU0RBVTdyN29vc25HUlNSZGNCVUcydjdrVUUzX0lDQno4NDY1OEdybm9fNmpuUnI?oc=5)
+
+2026-12-23
+
+Bron: [Mednet](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkZrWHo2VDVDVmIzUENOa1hhQXB0c1FLTEo5SEFfTDNEQUlicW03WTVxY3ZWZGU3anBKbVhuQjltUHBqWTJtQ1ZnaTQ1T2ZLRUlFY1p1TmhXMlBUeEtSNGdqa3R1djNqa0pYellFQ2g2eUVGNFVEeF9CU0RBVTdyN29vc25HUlNSZGNCVUcydjdrVUUzX0lDQno4NDY1OEdybm9fNmpuUnI?oc=5)
+
+---
 
 ### [Glaucoom: een minder belastende behandeling om beter te behandelen op lange termijn](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sci1udlltLVV5aDY1ako3NzBYelpxYnFlc2VFVWF2TUlyOVh5UHdaVHZnamdIZEEtaU1YRWpIZFhNVExtaWdCNnU0dFd5V1dzTno3OTVFWEhyOXBPLWVHVXdITQ?oc=5)
 

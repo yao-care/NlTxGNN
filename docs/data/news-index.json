@@ -1,7 +1,610 @@
 {
-  "generated": "2026-12-24T19:13:31.364582+00:00",
-  "count": 492,
+  "generated": "2026-12-25T06:54:38.185710+00:00",
+  "count": 504,
   "news": [
+    {
+      "id": "218f22cd94a3",
+      "title": "Boeren en burgers presenteren plan maatschappelijke landbouw - Sterke Erven",
+      "published": "2026-12-25T06:00:52+00:00",
+      "sources": [
+        {
+          "name": "Sterke Erven",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnlSTDUzMUwzRVRRU0U0bmxHMWllYWFpMXo2cUs2TnY1NXl0dE40YkVhYWloMFdVeWswOXdkOVJueXBIVEtWbjh0T3VBc2lzVXFwbFdXTGdzMTg3dlJTaVVNTmozNjVOcVJWRmQwajZmMk5aSnRRMzV2WWNfOElBeW92YUpPLWNZNkFNemRpM0Z2bzVnZkdYV0ZrQjlYbVZpbUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9eb5ddea44a8",
+      "title": "Een koude douche kan een anafylactische reactie uitlokken bij mensen met koude-urticaria.",
+      "published": "2026-12-25T01:29:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVNpS1RWSUU5em42SUUtYllsTWxVMzQ4bU1pVDg3S0VGQXZZNmFqY1MwOW1qdE1jM0ZEcTAwdlNHM3pQMGlNMjJjZTVUbUpCb1pJSDFVWUdjNEkzcXJBbjQ0dFc4TUptWklsVmNrOTJPU19hc2lveTI0TFdLR1djZXFqUl8zR1JLNjJtZ3M1RzVOY3BteDQ4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "Koude-urticaria",
+          "related_drugs": [
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische reactie",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c33a66840082",
+      "title": "Plan vakantiedagen slim in voor 2027: zo maak je van 3 dagen verlof een vakantie van 9 dagen - De Telegraaf",
+      "published": "2026-12-24T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFpXNGhPMHV3RzFKUnBOZUdmSHVQSzFrZ2hPVWJUYkpIZHFLcHdab3RyOTE4U3lfWGJvOE1icHVXenhCMVZtNzg2ek9xUldIZlNBQ01SeVptMXRxS1g2NjRGWlZjYlE4WDloUUtXQnFpYWs2Wno2MXlSQUxBOHNoNXVkMHBQQjF6SERmc0p3STlXQVBiWDB2R2JGWTZxak5YSldvdzRfQ1NZWWRKTUdWWVBzZTRjUU5aa0RIdEVRVXRKYXg2R1Q5VXlobkI3d1FibzViVG1GZ21RR29YM1NuOHhMWDVPTlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d96273bcd6d",
+      "title": "Nieuw plan voor veiligheid - Amstelveen Blog",
+      "published": "2026-12-24T21:52:44+00:00",
+      "sources": [
+        {
+          "name": "Amstelveen Blog",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51SFZQVUdZQS1PRFRDYV8yb2NSZGlHSktXbjloVTU0LTJaY212TUk5MmdLamtiNjZpSmNGZERtLXJWZ19wQ2tNY09OcWV6dUxsNHNXQTZXTG5oZWt5UHlqalcxWHdUSFNFNTRweGd0cnV0QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39a632ac993c",
+      "title": "Plan voor drijvend dorp met woonboten en horeca op Goudse singels - Gouds Dagblad",
+      "published": "2026-12-24T19:56:41+00:00",
+      "sources": [
+        {
+          "name": "Gouds Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOalg5MWtfOVY4dThuaWU3M0lCNjJERnVOVGN1am9raUhPQ2JLRVA5ck90VnpRY2ljV05ETllDSHBFRFMwbElTeERlSnR6WGt2MjVTYmlBdmhSS2xLMkJ0a0JzQXh5SlI1V0RBNGlqQUFRYWVGc1piSDh4UHVtUmFJcVZMd216SWk3bGtRTlBoNmVaUWJWZnlyakYwYW0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf6dd20b62ac",
+      "title": "🔴 Kritiek op plan meer damherten af te schieten • 200 kilo heroïne gevonden bij ripdeal in woning - NH Nieuws",
+      "published": "2026-12-24T18:21:35+00:00",
+      "sources": [
+        {
+          "name": "NH Nieuws",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVkdZRU5QYkZpYkRaMW8zbEpnQ3lQV3FmME1kTkxCd2l2Wkp1Nkl1UXhtcWd6dm84SDhWTlVjaDZLQmItUENab05fNHV2ZjBrQVNZR0lDYU5KdExUMmViQ2I2Z0Nka0VJMDlEQ04yTlQ0NUhZbEtHa0Q1LXFxRXh6NkZuejJaZVl6QlVIYkg4VjdUTkJzZGdNVnRjWGxIUVJ6ZjM4Z25SWlY4LU1lelYtWk9lNXVHenpFVDZJemU1aThkX1hfeExyQzd0RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57cabe7fabbc",
+      "title": "Raad Oegstgeest stemt in met plan flexwoningen, maar wil noodrem",
+      "published": "2026-12-24T15:58:42+00:00",
+      "sources": [
+        {
+          "name": "Sleutelstad",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2xvYXR1OEphX3NqdXd3TTVDdjNwSF81c2t2Q2ZaZ01EdzZfQUdtcG4yZjlQcS1xc3pEQ1AyeHBIbGJVMm9KU1dMRzFMcE9SbkJwSXkyZ2lhbWIzZHFxUmdTcFZYaXpDcFNWUFJLS1dGS2w5YVozXzBSS2RRcHlEM1ZTcmljRkZtVFdTWGtnaWVweG1FN0ZvaE5hQ2ZyUTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27e6b39771f6",
+      "title": "Na kwart eeuw plan voor woningbouw op brandweerterrein in Zwijndrecht",
+      "published": "2026-12-24T14:44:00+00:00",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWF3ZlhPTE42TC1XX05NZlVSMy14UGFhdTBvWHJWYjRJbmRpUi1NcjkyX2toMEl6amVBSjlsNTVyaFM2ZU5vaS1OeU5hWU82c294anlnQXg4WmNpMDJvU0dHVXBnd2ZNelF4MlFPMlNybWk2eUJPUjRFbjh6VG5laU1rdVZKSXF5dkxOYUNQYVozYlRuOXlPWkRsNEpMYy01SnpqNmlRZklJbDVMUFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4ca25894668",
+      "title": "Boxtel moet plan voor 48 zorgwoningen herstellen",
+      "published": "2026-12-24T10:28:55+00:00",
+      "sources": [
+        {
+          "name": "Vastgoedjournaal.nl",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd1MzZVpVWjRHYTdBMXgtd2dLOEpxR3JxaVQ2ZFFZbWtjRFI5WGdKRDlKVlFuREpjeFVfbGVxTHg4VVJZRzlHTm1Wdk1CZlJJcmF0dk1JU1FpWU83WExQRUxoMWpwRmw3YVFpV0NyQjBoNHhPNVhQMzQybjVOZ3FDM1NocU1oWlpVQ0Z6ckZaZ2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94ab88628785",
+      "title": "Oost Gelre steunt plan voor maatschappelijke voorziening in voormalig pand Fox in Vragender - De Gelderlander",
+      "published": "2026-12-24T10:21:16+00:00",
+      "sources": [
+        {
+          "name": "De Gelderlander",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSnJGaTBJVFpCcmQtX3V2SGF2eTU2eFBQNThUZ0FfeTFhbGpYSmMwbWExMDJZaHAyNGo1amxIRXBzWG82X2tXOW5JcG83aUtvRS1OWkx3dW1DQmljeE1yZFdDal9BemY0eHBocEJHdjZwdWY2amVUTXVBYlhkWXlraGI1WmNJa1NIMXVGMk9lTWM5VWFJS1hna1VSNnZpWW9kelhLdWlpa0l3b3ZOSkVFV2FncV80LUllUkFab2d6a015YTVZOHhNNXBfclZ1bW8wbmpsUllDSQ?oc=5"
+        },
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTmZoMnNfTFI4VVJPNlBNN20zX0FIc2s5Rl9VYXFROS0zTlYyWTNQdDBHYnBidEl1ekI1a0N1MHRGYklaWm15Q1FvSmQ5R0dfRnZGS2d6RjhFaURTdXZrNEtMSjR1WnloTlc2VWNaaW9RMnJvTHVJOTBSb0Jtb3djNU9ha3JfVlRCWkhVc0ZNMzIwQmZueHY4ZGFzMXFjMGJuQlp4cGkzYlQ2VUNaMW5vaUlpSVpFdmEta0E4UE1feHVNQmN6My1QaTdjb0RjWl8tSDJGRA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0dea59d749f4",
+      "title": "De langetermijneffecten van Selectieve Laser Trabeculoplastiek bij glaucoom",
+      "published": "2026-12-23T16:00:45+00:00",
+      "sources": [
+        {
+          "name": "Mednet",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkZrWHo2VDVDVmIzUENOa1hhQXB0c1FLTEo5SEFfTDNEQUlicW03WTVxY3ZWZGU3anBKbVhuQjltUHBqWTJtQ1ZnaTQ1T2ZLRUlFY1p1TmhXMlBUeEtSNGdqa3R1djNqa0pYellFQ2g2eUVGNFVEeF9CU0RBVTdyN29vc25HUlNSZGNCVUcydjdrVUUzX0lDQno4NDY1OEdybm9fNmpuUnI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoom",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e0b74282b47",
+      "title": "Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.",
+      "published": "2026-12-23T14:42:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische shock",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4365637c9512",
+      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
+      "published": "2026-12-23T11:58:57+00:00",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a154548ba73e",
+      "title": "De jongeman kreeg op 24-jarige leeftijd de diagnose leukemie, maar is nu, twaalf jaar later, gezond.",
+      "published": "2026-12-23T03:11:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2be14612e63",
+      "title": "De nachtmerrie van \"verkrampte benen en slapeloze nachten\" als gevolg van jicht en de strijd om op 54-jarige leeftijd weer soepele benen te krijgen.",
+      "published": "2026-12-21T05:21:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2ZWb1p1bm1DWmFSeVN2X2NhVFF3RmFiRUNPYUkyMldDc0JfdGhtQ2hKRGVSWU85Ui1KdHd1YkVCTGh3bHhkSWtnQ0phQlZfMUVreXJqWS00MHRGZEoyZmpfbmxrQlNER0pQaHNDTW1LYlFVbnVERmZMSWJHcm9FWmt0b2dBYUU0bHluSEF1b2FmQmRPTnN6ODN4ZU1qaGllUnlNQzJhSUVkUzFGclhBbHdqOElpZkVjb1J4MC10QmNZMF9f?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "jicht",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8fc228261ab",
+      "title": "Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.",
+      "published": "2026-12-21T02:23:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstructieve longziekte",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "244c613ad43c",
+      "title": "112 blog zaterdag latest news accidents fires disruptions crimes - Head Topics",
+      "published": "2026-12-20T08:47:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae332db7362a",
+      "title": "The Amsterdam of podcast maker Sara de Monchy (32): ‘I’d love to build fires on Kompaseiland in the IJ again’ - Het Parool",
+      "published": "2026-12-20T02:00:14+00:00",
+      "sources": [
+        {
+          "name": "Het Parool",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR19XcDNIUnh4SzFkRVVxR0Q4c19OYmhpd2o5SmdXaVQ3LXpENUt2bDFvYThzR2hYeHlHVXVSaVNlb2thbmFvWGU3c3pIUU9pU2x2aG45UDJiZnAyRjRjZHVMZ3JXLTMyQzZuYnhoZ3prN0lkUVplcS1IMXJGWENWTGJ0WDl5RnZRTHFJQzRKZHRCS255WWlqbGZBdzh3SVRtYloyOFZTUC0waEFsWXp3dGJyZlF4Nm5NeFVZcmtBeHpOZkZfT2VsazlBOW1aS1pweGVOV0RwaVUxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de1455e222b7",
+      "title": "Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -",
+      "published": "2026-12-19T06:07:34+00:00",
+      "sources": [
+        {
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "7ff894235f37",
       "title": "3FM-dj Barend van Deelen openhartig over verslaving: 'Vier keer per week bij de pinautomaat'",
@@ -77,61 +680,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7e0b74282b47",
-      "title": "Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.",
-      "published": "2026-12-23T14:42:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylactische shock",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4365637c9512",
-      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
-      "published": "2026-12-23T11:58:57+00:00",
-      "sources": [
-        {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
             }
           ]
         }
@@ -1575,56 +2123,6 @@
       ]
     },
     {
-      "id": "244c613ad43c",
-      "title": "112 blog zaterdag latest news accidents fires disruptions crimes - Head Topics",
-      "published": "2026-12-20T08:47:00+00:00",
-      "sources": [
-        {
-          "name": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae332db7362a",
-      "title": "The Amsterdam of podcast maker Sara de Monchy (32): ‘I’d love to build fires on Kompaseiland in the IJ again’ - Het Parool",
-      "published": "2026-12-20T02:00:14+00:00",
-      "sources": [
-        {
-          "name": "Het Parool",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR19XcDNIUnh4SzFkRVVxR0Q4c19OYmhpd2o5SmdXaVQ3LXpENUt2bDFvYThzR2hYeHlHVXVSaVNlb2thbmFvWGU3c3pIUU9pU2x2aG45UDJiZnAyRjRjZHVMZ3JXLTMyQzZuYnhoZ3prN0lkUVplcS1IMXJGWENWTGJ0WDl5RnZRTHFJQzRKZHRCS255WWlqbGZBdzh3SVRtYloyOFZTUC0waEFsWXp3dGJyZlF4Nm5NeFVZcmtBeHpOZkZfT2VsazlBOW1aS1pweGVOV0RwaVUxdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a82a63324c4f",
       "title": "Glaucoom: een minder belastende behandeling om beter te behandelen op lange termijn",
       "published": "2026-12-18T00:32:13+00:00",
@@ -1975,43 +2473,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b8fc228261ab",
-      "title": "Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.",
-      "published": "2026-12-21T02:23:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "Obstructieve longziekte",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
             }
           ]
         }
@@ -2622,41 +3083,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e2be14612e63",
-      "title": "De nachtmerrie van \"verkrampte benen en slapeloze nachten\" als gevolg van jicht en de strijd om op 54-jarige leeftijd weer soepele benen te krijgen.",
-      "published": "2026-12-21T05:21:03+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2ZWb1p1bm1DWmFSeVN2X2NhVFF3RmFiRUNPYUkyMldDc0JfdGhtQ2hKRGVSWU85Ui1KdHd1YkVCTGh3bHhkSWtnQ0phQlZfMUVreXJqWS00MHRGZEoyZmpfbmxrQlNER0pQaHNDTW1LYlFVbnVERmZMSWJHcm9FWmt0b2dBYUU0bHluSEF1b2FmQmRPTnN6ODN4ZU1qaGllUnlNQzJhSUVkUzFGclhBbHdqOElpZkVjb1J4MC10QmNZMF9f?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "jicht",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "articaine",
-              "name": "Articaine",
-              "url": "/drugs/articaine/"
-            },
-            {
-              "slug": "levocarnitine",
-              "name": "Levocarnitine",
-              "url": "/drugs/levocarnitine/"
             }
           ]
         }
@@ -4002,46 +4428,6 @@
               "slug": "entacapone",
               "name": "Entacapone",
               "url": "/drugs/entacapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de1455e222b7",
-      "title": "Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -",
-      "published": "2026-12-19T06:07:34+00:00",
-      "sources": [
-        {
-          "name": "Newsmonkey -",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "bloedkanker",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }

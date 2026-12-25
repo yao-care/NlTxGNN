@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over anafylactische shock (anaphylaxis)"
+title: "Nieuws over anafylactische reactie (anaphylaxis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over anafylactische shock (anaphylaxis). 4 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over anafylactische reactie (anaphylaxis). 5 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
-# Nieuws over anafylactische shock (anaphylaxis)
+# Nieuws over anafylactische reactie (anaphylaxis)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over anafylactische shock (anaphylaxis)?">
-<strong>anafylactische shock (anaphylaxis)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over anafylactische reactie (anaphylaxis)?">
+<strong>anafylactische reactie (anaphylaxis)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “anafylactische shock” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “anafylactische reactie” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “anafylactische shock�
 </ul>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [Een koude douche kan een anafylactische reactie uitlokken bij mensen met koude-urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVNpS1RWSUU5em42SUUtYllsTWxVMzQ4bU1pVDg3S0VGQXZZNmFqY1MwOW1qdE1jM0ZEcTAwdlNHM3pQMGlNMjJjZTVUbUpCb1pJSDFVWUdjNEkzcXJBbjQ0dFc4TUptWklsVmNrOTJPU19hc2lveTI0TFdLR1djZXFqUl8zR1JLNjJtZ3M1RzVOY3BteDQ4?oc=5)
+
+2026-12-25
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVNpS1RWSUU5em42SUUtYllsTWxVMzQ4bU1pVDg3S0VGQXZZNmFqY1MwOW1qdE1jM0ZEcTAwdlNHM3pQMGlNMjJjZTVUbUpCb1pJSDFVWUdjNEkzcXJBbjQ0dFc4TUptWklsVmNrOTJPU19hc2lveTI0TFdLR1djZXFqUl8zR1JLNjJtZ3M1RzVOY3BteDQ4?oc=5)
+
+---
 
 ### [Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.](https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5)
 

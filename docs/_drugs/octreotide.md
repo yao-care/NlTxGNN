@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 250
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "octreotide"
 predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic keratosis"]
 description: "Octreotide: voorspelde nieuwe indicatie Vulvaire inverted follicular keratosis (vulvar inverted follicular keratosis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 27 (geldig: 27)"
@@ -119,6 +119,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-octreotide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Siroctid 0,05 mg/ml oplossing voor injectie in een voorgevulde spuit (registratienummer RVG 112909), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Symptomatische controle en reductie van plasmaspiegels van groeihormoon (GH) en IGF-1 bij patiënten met acromegalie, die onvoldoende reageren op behandeling met chirurgie, of radiotherapie.
+> Siroctid kan ook worden toegepast bij patiënten met acromegalie die geen operatie kunnen of willen ondergaan, resp. in de tussenperiode tot radiotherapie volledig effectief wordt.
+
+Bron: [Siroctid 0,05 mg/ml oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112909_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 112909; SmPC bijgewerkt op 08-DEC-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-octreotide-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties volgens de kennisgraaf** (afgeleid uit de TxGNN-kennisgraaf, niet uit de officiële productinformatie):
@@ -163,6 +176,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Er is één vergunning, en deze is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “Daarbij is de voorspelde indicatie goedaardig met effectieve lokale behandelingen, is er een grote interactielast en is de enige Nederlandse” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Siroctid 0,05 mg/ml oplossing voor injectie in een voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Siroctid 0,05 mg/ml oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112909_smpc.pdf) |
 
 <!-- review:end log -->
 

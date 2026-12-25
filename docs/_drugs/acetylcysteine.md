@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 17
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "acetylcysteine"
 predicted_indications: ["thrombotic disease", "closed-angle glaucoma", "nasal cavity disease", "dry eye syndrome", "pharyngitis", "acute laryngopharyngitis", "tracheal disease", "transient ischemic attack (disease)", "laryngotracheitis", "angle-closure glaucoma"]
 description: "Acetylcysteine: voorspelde nieuwe indicatie trombotische aandoening (thrombotic disease) (bewijsniveau L2). In Nederland, CBG-vergunningen: 53 (geldig: 48)"
@@ -126,6 +126,18 @@ Het CBG-MEB heeft in de lokale gegevens geldige vergunningen vastgelegd (aantall
 
 <!-- review:end nl-lic-20261124b-acetylcysteine-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-acetylcysteine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fluimucil 200 mg bruistabletten (registratienummer RVG 09988), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Acetylcysteïne kan toegepast worden bij aandoeningen van de luchtwegen, waarbij een verlaging van de viscositeit van het bronchus-secreet wordt vereist om het ophoesten te vergemakkelijken, zoals bij astma, bronchitis, emfyseem, mucoviscidose en bronchiëctasieën.
+
+Bron: [Fluimucil 200 mg bruistabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09988_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 09988; SmPC bijgewerkt op 01-AUG-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-acetylcysteine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in totaal zijn 622 interacties vastgelegd. Voorbeelden zijn actieve kool (gering) en humane inhalatie-insuline, snelwerkend (matig). Voor de meeste vermelde interacties is het niveau onbekend.
@@ -155,6 +167,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
 | 2026-11-24 | “Het CBG-MEB heeft in de lokale gegevens één vergunning vastgelegd. Deze is geldi” → “Het CBG-MEB heeft in de lokale gegevens geldige vergunningen” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluimucil 200 mg bruistabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fluimucil 200 mg bruistabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09988_smpc.pdf) |
 
 <!-- review:end log -->
 

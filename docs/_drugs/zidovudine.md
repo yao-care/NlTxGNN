@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 345
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "zidovudine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
 description: "Zidovudine: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 7)"
@@ -105,6 +105,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-zidovudine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Retrovir 100 mg capsules, hard (registratienummer RVG 12639), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Retrovir orale toedieningsvormen zijn bestemd voor antiretrovirale combinatietherapie voor de behandeling van met Humaan Immunodefiëntie Virus (hiv) geïnfecteerde volwassenen en kinderen.
+> Retrovir chemoprofylaxe is bestemd voor toepassing bij hiv-positieve zwangere vrouwen (met een zwangerschapsduur vanaf 14 weken) voor de preventie van de maternale-foetale overdracht van hiv en voor de primaire profylaxe van hiv-infectie bij pasgeborenen.
+
+Bron: [Retrovir 100 mg capsules, hard — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12639_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 12639; SmPC bijgewerkt op 07-DEC-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-zidovudine-1 -->
+
 ## Veiligheidsoverwegingen
 
 De gegevens uit de kennisgraaf zijn geen bijsluitertekst. Voor de officiële waarschuwingen en contra-indicaties moet de SmPC worden geraadpleegd.
@@ -140,11 +153,12 @@ De gegevens uit de kennisgraaf zijn geen bijsluitertekst. Voor de officiële waa
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Retrovir 100 mg capsules, hard als citaat toegevoegd | Sectie met bronnen toegevoegd | [Retrovir 100 mg capsules, hard — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12639_smpc.pdf) |
 
 <!-- review:end log -->
 

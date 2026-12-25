@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 336
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "urofollitropin"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "His bundle tachycardia", "restless legs syndrome", "obsolete neurogenic bladder (disease)", "multifocal atrial tachycardia (disease)", "postural orthostatic tachycardia syndrome", "Raynaud disease"]
 description: "Urofollitropin: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L5). In Nederland, CBG-vergunningen: 6 (geldig: 6)"
@@ -97,6 +97,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-urofollitropin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fostimon Set 75 IE, poeder en oplosmiddel voor oplossing voor injectie in een voorgevulde spuit (registratienummer RVG 110120), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Onvruchtbaarheid bij vrouwen:
+>  Anovulatie (inclusief het polycysteus ovariumsyndroom) bij vrouwen die niet reageerden op eerdere behandeling met clomifeencitraat.
+
+Bron: [Fostimon Set 75 IE, poeder en oplosmiddel voor oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110120_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 110120; SmPC bijgewerkt op 23-JUL-19; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-urofollitropin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: één interactie gevonden, met **ganirelix** (niveau: matig; bron: DDInter).
@@ -142,6 +155,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken de veiligheidsgegevens uit de CBG-MEB-bijsluiter, waardoor veiligheids” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “aangezien er 1 geldige vergunning is (van 1)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fostimon Set 75 IE, poeder en oplosmiddel voor oplossing voor injectie in een voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fostimon Set 75 IE, poeder en oplosmiddel voor oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110120_smpc.pdf) |
 
 <!-- review:end log -->
 

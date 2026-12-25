@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 348
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Zuclopenthixol: voorspelde nieuwe indicatie Retinale dystrofie met of zonder extraoculaire afwijkingen (bewijsniveau L5). Oorspronkelijke indicatie: Schizofrenie"
 monitor_inn: "zuclopenthixol"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia X-linked", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
@@ -109,6 +109,20 @@ Het product is op de markt (CBG-MEB).
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-zuclopenthixol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Cisordinol 2, tabletten 2 mg (registratienummer RVG 04294), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Psychosen
+> Manieën
+> Symptomatische behandeling van ernstige vormen van opwinding en onrust.
+
+Bron: [Cisordinol 2, tabletten 2 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h04294_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 04294; SmPC bijgewerkt op 23-JAN-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-zuclopenthixol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie.
@@ -153,6 +167,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Deze vergunning is geldig: 1 van de 1 vergunningen is geldig en h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning geschrapt.” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Duidelijkheid over de beschikbaarheid van het middel in Nederland, aangezien de ” → “Duidelijkheid over de beschikbaarheid van het middel in Nede” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cisordinol 2, tabletten 2 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Cisordinol 2, tabletten 2 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h04294_smpc.pdf) |
 
 <!-- review:end log -->
 

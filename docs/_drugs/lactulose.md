@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 193
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Lactulose"
 predicted_indications: ["acute urate nephropathy", "nephrolithiasis", "obstructive jaundice", "bile duct disease", "biliary tract disease", "hyperphosphatemia (disease)", "exercise-induced malignant hyperthermia", "bile duct neoplasm"]
 description: "Lactulose: voorspelde nieuwe indicatie Acute urate nephropathy (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 7)"
@@ -113,6 +113,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-lactulose-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Duphalac, stroop 667 mg/ml (registratienummer RVG 01467), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Obstipatie, ter regulering van het fysiologische ritme van het colon.
+> • Wanneer zachte ontlasting gewenst is (bijvoorbeeld bij aambeien, na een operatie aan colon of anus).
+
+Bron: [Duphalac, stroop 667 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01467_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 01467; SmPC bijgewerkt op 13-JUL-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lactulose-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid uit het TxGNN-model, niet uit de bijsluitertekst): diabetes mellitus, diabetische ketoacidose, appendicitis, galactosemie, glycogeenststapelingsziekte, G6PD-deficiëntie, cystinurie en glucose-galactose-malabsorptie.
@@ -166,6 +179,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-10-31 | Verwijderd: “Opheldering over de vergunningsstatus in Nederland (alleen een doorgehaalde vergunning)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Enulose (lactulose) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa3aae7c-6f98-4fbb-85dc-32affe9874d5) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Duphalac, stroop 667 mg/ml als citaat toegevoegd | Sectie met bronnen toegevoegd | [Duphalac, stroop 667 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01467_smpc.pdf) |
 
 <!-- review:end log -->
 

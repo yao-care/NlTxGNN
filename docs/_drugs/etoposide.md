@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Etoposide"
 predicted_indications: ["well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "Ewing sarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "rhabdomyosarcoma (disease)", "embryonal extrahepatic bile duct rhabdomyosarcoma", "parameningeal embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Etoposide: voorspelde nieuwe indicatie Goed gedifferentieerd foetaal adenocarcinoom van de long (well-differentiated fetal adenocarcinoma of the lung) (bewijsniveau L5). Oorspronkelijke indicatie: Ni…"
 ---
 
@@ -103,6 +103,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-etoposide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Vepesid 100 mg, capsules, zacht (registratienummer RVG 08543), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Recidiverend of refractair testiscarcinoom
+> Vepesid is geïndiceerd in combinatie met andere goedgekeurde chemotherapeutica voor het behandelen van recidiverend of refractair testiscarcinoom bij volwassenen.
+
+Bron: [Vepesid 100 mg, capsules, zacht — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08543_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08543; SmPC bijgewerkt op 29-FEB-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-etoposide-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -141,11 +154,12 @@ Raadpleeg voor de volledige veiligheidsinformatie de SmPC (Samenvatting van de P
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vepesid 100 mg, capsules, zacht als citaat toegevoegd | Sectie met bronnen toegevoegd | [Vepesid 100 mg, capsules, zacht — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08543_smpc.pdf) |
 
 <!-- review:end log -->
 

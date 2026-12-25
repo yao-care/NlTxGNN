@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 300
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "sertraline"
 predicted_indications: ["schizoid personality disorder", "histrionic personality disorder (disease)", "schizotypal personality disorder", "paranoid personality disorder", "benign paroxysmal torticollis of infancy", "dependent personality disorder", "narcissistic personality disorder"]
 description: "Sertraline: voorspelde nieuwe indicatie Schizoïde persoonlijkheidsstoornis (schizoid personality disorder) (bewijsniveau L5). In Nederland, CBG-vergunningen: 34 (geldig: 33)"
@@ -111,6 +111,19 @@ Volgens de gegevens van het CBG-MEB zijn er geldige vergunningen (aantallen en d
 
 <!-- review:end nl-lic-20261124b-sertraline-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-sertraline-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Zoloft 25, filmomhulde tabletten 25 mg (registratienummer RVG 105254), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Sertraline is geïndiceerd voor de behandeling van:
+> Depressieve episodes. Preventie van heroptreden van depressieve episodes.
+
+Bron: [Zoloft 25, filmomhulde tabletten 25 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h105254_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 105254; SmPC bijgewerkt op 28-AUG-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-sertraline-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit rapport zijn geen gegevens uit de productinformatie over waarschuwingen en contra-indicaties beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor de volledige veiligheidsinformatie.
@@ -149,6 +162,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-15 | “RVG 120699//16292 (doorgehaald)” → “RVG 120699//16292 (niet geregistreerd)” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Volgens de gegevens van het CBG-MEB is er 1 vergunning, en deze is geldig.” → “Volgens de gegevens van het CBG-MEB zijn er geldige vergunni” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zoloft 25, filmomhulde tabletten 25 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Zoloft 25, filmomhulde tabletten 25 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h105254_smpc.pdf) |
 
 <!-- review:end log -->
 

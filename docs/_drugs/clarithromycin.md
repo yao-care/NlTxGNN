@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "clarithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clarithromycin: voorspelde nieuwe indicatie Polyklonaal hyperviscositeitssyndroom (polyclonal hyperviscosity syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 20 (geldig: 19)"
 ---
 
@@ -99,6 +99,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Volgens de lokale registratiegegevens (CBG-MEB) is de marktstatus: in de handel.
 
+<!-- review:begin nl-lsmpc-20261225-clarithromycin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Claritromycine Aurobindo 250 mg, filmomhulde tabletten (registratienummer RVG 107044), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Claritromycine is geïndiceerd voor de behandeling van de volgende infecties, veroorzaakt door voor claritromycine gevoelige organismen (zie rubrieken 4.4 en 5.1).
+> • Bacteriële faryngitis.
+
+Bron: [Claritromycine Aurobindo 250 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107044_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 107044; SmPC bijgewerkt op 03-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-clarithromycin-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor claritromycine zijn in de verzamelde gegevens geen productteksten (waarschuwingen of contra-indicaties) beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor de veiligheidsinformatie.
@@ -130,11 +143,12 @@ Daarnaast zijn er interacties van gemiddelde ernst, onder andere met paclitaxel,
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Claritromycine Aurobindo 250 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Claritromycine Aurobindo 250 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107044_smpc.pdf) |
 
 <!-- review:end log -->
 

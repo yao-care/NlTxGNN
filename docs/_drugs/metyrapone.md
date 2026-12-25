@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 230
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Metyrapone: voorspelde nieuwe indicatie Exercise-induced malignant hyperthermia (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens (de enige vergunning bevat geen indic…"
 monitor_inn: "metyrapone"
 predicted_indications: ["exercise-induced malignant hyperthermia", "King-Denborough syndrome", "central core myopathy", "moderate multiminicore disease with hand involvement", "congenital multicore myopathy with external ophthalmoplegia", "myopathy, centronuclear", "familial periodic paralysis", "renal tubular acidosis", "malignant hyperthermia of anesthesia"]
@@ -117,6 +117,19 @@ De waarschuwingen en contra-indicaties uit de officiële productinformatie ontbr
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-metyrapone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Metopirone 250 mg capsules, zacht (registratienummer RVG 113510), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Als een diagnostische test voor ACTH-insufficiëntie en bij de differentiële diagnose van ACTH-afhankelijk cushingsyndroom.
+> Voor de behandeling van patiënten met het endogeen cushingsyndroom.
+
+Bron: [Metopirone 250 mg capsules, zacht — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113510_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 113510; SmPC bijgewerkt op 24-MAR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-metyrapone-1 -->
+
 ## Conclusie en vervolgstappen
 
 **Beslissing: Hold**
@@ -148,6 +161,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald en ontbreken de officiële veiligheidsgegevens, wat de veiligheidsscreening blokkeer” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Metopirone (metyrapone) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4046b167-7a46-8f4a-e063-6394a90a147f) |
 | 2026-12-01 | „momenteel op de markt … 1 van de 1 vergunningen geldig” → verwijzing naar overzicht en vergunningstabel | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Metopirone 250 mg capsules, zacht als citaat toegevoegd | Sectie met bronnen toegevoegd | [Metopirone 250 mg capsules, zacht — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113510_smpc.pdf) |
 
 <!-- review:end log -->
 

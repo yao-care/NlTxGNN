@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "eletriptan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis", "sciatic neuropathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eletriptan: voorspelde nieuwe indicatie Atrofoderma vermiculata (atrophoderma vermiculata) (bewijsniveau L5). In Nederland, CBG-vergunningen: 10 (geldig: 9)"
 ---
 
@@ -95,6 +95,18 @@ Volgens de lokale CBG-MEB-gegevens is eletriptan in Nederland in de handel (onde
 
 <!-- review:end nl-lic-20261124b-eletriptan-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-eletriptan-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Eletriptan Viatris 20 mg, filmomhulde tabletten (registratienummer RVG 112571), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Eletriptan Viatris is geïndiceerd voor gebruik bij volwassenen ter acute behandeling van de hoofdpijnfase van migraineaanvallen met of zonder aura.
+
+Bron: [Eletriptan Viatris 20 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112571_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 112571; SmPC bijgewerkt op 05-APR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-eletriptan-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor waarschuwingen en contra-indicaties zijn in de data die voor dit rapport zijn verzameld geen gegevens uit de bijsluitertekst beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL).
@@ -138,6 +150,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e) |
 | 2026-11-24 | “Volgens de lokale CBG-MEB-gegevens is eletriptan in Nederland in de handel (prod” → “Volgens de lokale CBG-MEB-gegevens is eletriptan in Nederlan” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Eletriptan Viatris 20 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Eletriptan Viatris 20 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112571_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 190
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ivermectin"
 predicted_indications: ["vulvovaginal candidiasis", "esophageal candidiasis", "anogenital human papillomavirus infection", "vulvovaginitis", "neonatal candidiasis", "candida glabrata", "congenital candidiasis", "postmenopausal atrophic vaginitis", "candidiasis, invasive"]
 description: "Ivermectin: voorspelde nieuwe indicatie Vulvovaginale candidiasis (vulvovaginal candidiasis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 17 (geldig: 17)"
@@ -121,6 +121,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-ivermectin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Soolantra 10 mg/g crème (registratienummer RVG 115310), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Soolantra is geïndiceerd voor de topische behandeling van inflammatoire laesies als gevolg van rosacea (papulopustuleus) bij volwassen patiënten.
+
+Bron: [Soolantra 10 mg/g crème — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115310_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115310; SmPC bijgewerkt op 07-APR-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ivermectin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf** (geen productteksten): loiasis en filariasis. Dit is een aanwijzing uit het model en moet aan de SmPC worden getoetst.
@@ -161,6 +173,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “De enige bij het CBG-MEB bekende vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “De enige Nederlandse vergunning is bovendien doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Soolantra 10 mg/g crème als citaat toegevoegd | Sectie met bronnen toegevoegd | [Soolantra 10 mg/g crème — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115310_smpc.pdf) |
 
 <!-- review:end log -->
 

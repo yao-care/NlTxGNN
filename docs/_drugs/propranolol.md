@@ -6,7 +6,7 @@ nav_order: 283
 drugbank_id: DB00571
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Propranolol"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
 description: "Propranolol: voorspelde nieuwe indicatie Distale myopathie, type Tateyama (distal myopathy, Tateyama type) (bewijsniveau L5). In Nederland, CBG-vergunningen: 15 (geldig: 14)"
@@ -129,6 +129,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-propranolol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Propranolol HCl Teva 10 mg, tabletten (registratienummer RVG 10216), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+>  angina pectoris
+
+Bron: [Propranolol HCl Teva 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10216_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 10216; SmPC bijgewerkt op 10-DEC-20; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-propranolol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afkomstig uit de kennisgraaf, niet uit de bijsluitertekst): bronchitis, angststoornis, neurotische stoornis, dysthyme stoornis, nierziekte, pyoureter, pancreatitis, leverziekte, galblaasziekte, systemische lupus erythematosus (ook pediatrisch), myopathie, spierziekte, skeletspierziekte, familiaire periodieke paralyse, kaliumtekort, diabetes mellitus, diabetische ketoacidose, hyperurikemie, hyperparathyreoïdie, osteïtis fibrosa, hepatische coma, hepatische encefalopathie, neonatale geelzucht, anurie, jicht, hypercalciëmie, nefrocalcinose, fosformetabolisme-stoornis en myasthenia gravis.
@@ -179,6 +191,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Bevestiging van de marktstatus in Nederland: het middel is in de handel, met 1 geldige vergunning van 1” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 57202: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Propranolol HCl Teva 10 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Propranolol HCl Teva 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10216_smpc.pdf) |
 
 <!-- review:end log -->
 

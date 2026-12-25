@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 271
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "pioglitazone"
 predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Pioglitazone: voorspelde nieuwe indicatie Opsismodysplasie (opsismodysplasia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 12 (geldig: 12)"
@@ -91,6 +91,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-pioglitazone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Pioglitazon Aurobindo 30 mg tabletten (registratienummer RVG 108655), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Pioglitazon is geïndiceerd voor de 2e of 3e lijnsbehandeling van type 2 diabetes mellitus:
+> als monotherapie
+> - bij volwassen patiënten (in het bijzonder bij patiënten met overgewicht) met onvoldoende glykemische controle ondanks een dieet en lichaamsbeweging, en voor wie metformine niet geschikt is vanwege contra-indicaties of intolerantie
+
+Bron: [Pioglitazon Aurobindo 30 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108655_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 108655; SmPC bijgewerkt op 29-AUG-19; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-pioglitazone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afkomstig uit kennisgraafrelaties, niet uit de productinformatie): onder andere nierziekte, leverziekte, galblaasziekte, congestief hartfalen, hypofyse-insufficiëntie (inclusief groeihormoondeficiëntie en hypogonadotroop hypogonadisme), bijnierschorsinsufficiëntie/ziekte van Addison, thymusziekte en infectieziekten.
@@ -123,6 +137,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 108791: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pioglitazon Aurobindo 30 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Pioglitazon Aurobindo 30 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108655_smpc.pdf) |
 
 <!-- review:end log -->
 

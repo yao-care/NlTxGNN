@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "chloroquine"
 predicted_indications: ["rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis", "juvenile chronic polyarthritis", "juvenile idiopathic arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Chloroquine: voorspelde nieuwe indicatie Reumafactor-positieve polyarticulaire juveniele idiopathische artritis (rheumatoid factor-positive polyarticular juveni… (bewijsniveau L5). Oorspronkelijke in…"
 ---
 
@@ -82,6 +82,25 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-chloroquine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van A-CQ 100 Chloroquine 100 mg, tabletten (registratienummer RVG 106659), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> A-CQ 100 Chloroquine 100 mg is bestemd voor:
+> - Profylaxe en behandeling van alle vormen van malaria.
+> \* Behandeling van Plasmodium vivax en P. ovale moet steeds worden afgesloten met een behandeling met primaquine ten einde de extra- erytrocytaire fase van de plasmodiumcyclus te elimineren.
+> \* Chloroquine-resistente Plasmodium falciparum komt in vele streken voor, wat de bruikbaarheid van chloroquine in deze gebieden beperkt.
+> \* Bij het voorschrijven van malariamiddelen dient men rekening te houden met de door de Hoofdinspectie van de volksgezondheid in overeenstemming met de WHO-uitgevaardigde richtlijnen.
+> - Reumatoïde arthritis (en juveniele reumatoïde arthritis), die niet op een zes maanden durende behandeling met een prostaglandinesynthetaseremmer hebben gereageerd.
+> - Lupus erythematodes.
+> - Leveramoebiasis in combinatie met een contactamoebicide middel in gevallen die onvoldoende reageren op een algemeen amoebicide middel (metronidazol, tinidazol) of bij patiënten bij wie zulke middelen gecontraindiceerd zijn.
+
+Bron: [A-CQ 100 Chloroquine 100 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106659_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106659; SmPC bijgewerkt op 04-NOV-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-chloroquine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de data zijn 693 interacties vastgelegd. Voorbeelden van ernstige (major) interacties zijn agalsidase bèta, bupropion, cisapride, claritromycine, dolasetron en granisetron. Matige interacties zijn onder meer famotidine, loperamide, aprepitant, metronidazol, cimetidine en antidiabetica uit de sulfonylureumgroep (glimepiride, glipizide, glibenclamide).
@@ -102,6 +121,19 @@ Raadpleeg voor volledige veiligheidsinformatie (waarschuwingen en contra-indicat
 - Een beoordeling van de SmPC-waarschuwingen en contra-indicaties, met name voor oogtoxiciteit en hartritmestoornissen bij kinderen
 - Een vergelijking met hydroxychloroquine, dat in de praktijk vaker wordt gebruikt
 - Een beoordeling van de huidige vergunningsituatie van het Nederlandse product
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van A-CQ 100 Chloroquine 100 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [A-CQ 100 Chloroquine 100 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106659_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

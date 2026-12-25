@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "eplerenone"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome"]
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 description: "Eplerenone: voorspelde nieuwe indicatie pulmonale hypertensie door longziekte en/of hypoxie (pulmonary hypertension owing to lung disease and/or hypoxia) (bewijsniveau L5). Oorspronkelijke indicatie:…"
 ---
 
@@ -114,6 +114,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-eplerenone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Eplerenon Mylan 25 mg, filmomhulde tabletten (registratienummer RVG 115712), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Eplerenon Mylan is geïndiceerd
+> • als adjuvans aan de standaardtherapie, waaronder bètablokkers, voor reductie van het risico van cardiovasculaire mortaliteit en morbiditeit bij stabiele patiënten met linkerventrikeldisfunctie (LVEF ≤ 40%) en klinisch bewijs van hartfalen na een recent myocardinfarct.
+
+Bron: [Eplerenon Mylan 25 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115712_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115712; SmPC bijgewerkt op 14-DEC-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-eplerenone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de data zijn 138 interacties vastgelegd. Voorbeelden van ernstige (Major) interacties zijn aprepitant, clarithromycine, clotrimazol en kaliumpreparaten (kaliumchloride, kaliumcitraat, kaliumbicarbonaat). Matige interacties betreffen onder meer corticosteroïden (hydrocortison, dexamethason, prednison), acetylsalicylzuur, bupropion en SGLT2-remmers (canagliflozine, dapagliflozine, empagliflozine).
@@ -138,11 +151,12 @@ Er is geen enkele klinische studie of publicatie die eplerenon direct bij pulmon
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Inspra (eplerenone) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a52bedc-8e2c-4116-a296-a87770676b4a) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Eplerenon Mylan 25 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Eplerenon Mylan 25 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115712_smpc.pdf) |
 
 <!-- review:end log -->
 

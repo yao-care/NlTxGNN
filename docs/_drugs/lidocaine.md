@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "lidocaine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "papillary conjunctivitis", "rosacea conjunctivitis", "exposure keratitis", "atopic conjunctivitis", "conjunctival disorder", "nephrotic syndrome", "non-human animal disease", "tinea corporis", "sporadic idiopathic steroid-resistant nephrotic syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lidocaine: voorspelde nieuwe indicatie Punctate epitheliale keratoconjunctivitis (punctate epithelial keratoconjunctivitis) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lokale geg…"
 ---
 
@@ -113,6 +113,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Opmerking: enkele producten bevatten naast lidocaïne ook prilocaïne. De vergunningsgegevens zijn in de verzamelde gegevens als enkelvoudig geclassificeerd. Geen van deze producten is vergund voor oogaandoeningen op basis van de beschikbare gegevens.
 
+<!-- review:begin nl-lsmpc-20261225-lidocaine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Otalgan 5 mg/g, oordruppels (registratienummer RVG 00334), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van oorpijn
+
+Bron: [Otalgan 5 mg/g, oordruppels — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00334_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 00334; SmPC bijgewerkt op 05-JUL-18; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lidocaine-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties volgens de kennisgraaf** (relaties uit de kennisgraaf, geen tekst uit de bijsluiter): onder meer hypertensie, leverfalen, levercirrose, epilepsie, nierziekte, bijnierschorsinsufficiëntie, hypothyreoïdie, openhoekglaucoom, herpes-simplexkeratitis, waterpokken/gordelroos (varicella zoster), atopisch eczeem, schimmelinfecties, psychotische stoornissen en gastritis.
@@ -150,6 +162,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-24 | “Er zijn 4 vergunningen voor lidocaïne als enkelvoudig middel.” → “Er zijn vergunningen voor lidocaïne als enkelvoudig middel e” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Otalgan 5 mg/g, oordruppels als citaat toegevoegd | Sectie met bronnen toegevoegd | [Otalgan 5 mg/g, oordruppels — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00334_smpc.pdf) |
 
 <!-- review:end log -->
 

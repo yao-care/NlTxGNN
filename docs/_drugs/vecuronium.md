@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 340
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vecuronium: voorspelde nieuwe indicatie Slapeloosheid (insomnia) (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens van het CBG-MEB (indicatietekst ontbr…"
 monitor_inn: "Vecuronium"
 predicted_indications: ["insomnia (disease)", "irritable bowel syndrome"]
@@ -94,6 +94,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-vecuronium-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Vecuronium SUN 10 mg poeder voor oplossing voor injectie en intraveneuze infusie (registratienummer RVG 118278), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Vecuronium is geïndiceerd als adjuvans bij algehele anesthesie, om de tracheale intubatie te vergemakkelijken en een algemene verslapping van de dwarsgestreepte spieren te verkrijgen gedurende chirurgische ingrepen bij volwassenen, pasgeborenen, zuigelingen, kinderen en adolescenten.
+
+Bron: [Vecuronium SUN 10 mg poeder voor oplossing voor injectie en intraveneuze infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118278_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 118278; SmPC bijgewerkt op 12-JAN-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-vecuronium-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** In totaal zijn 85 interacties gevonden. Hieronder staan de belangrijkste uit de beschikbare lijst.
@@ -135,6 +147,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: vecuronium bromide prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b012b1b1-9e59-4525-8f4d-dae98344d15f) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vecuronium SUN 10 mg poeder voor oplossing voor injectie en intraveneuze infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Vecuronium SUN 10 mg poeder voor oplossing voor injectie en intraveneuze infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118278_smpc.pdf) |
 
 <!-- review:end log -->
 

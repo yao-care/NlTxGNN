@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Clobazam"
 predicted_indications: ["febrile infection-related epilepsy syndrome", "perioral myoclonia with absences", "atypical childhood epilepsy with centrotemporal spikes", "photosensitive occipital lobe epilepsy", "cryptogenic late-onset epileptic spasms", "childhood onset epileptic encephalopathy", "benign occipital epilepsy", "early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation", "restless legs syndrome", "polymicrogyria with optic nerve hypoplasia"]
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 description: "Clobazam: voorspelde nieuwe indicatie Febrile infection-related epilepsy syndroom (febrile infection-related epilepsy syndrome) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lokale…"
 ---
 
@@ -101,6 +101,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-clobazam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Frisium 10, tabletten 10 mg (registratienummer RVG 09600), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Pathologische angst en spanningstoestanden.
+> Benzodiazepinen dienen slechts gebruikt te worden als de aandoening ernstig is, invaliderend is of indien de patiënt als gevolg van de stoornis extreem lijdt.
+
+Bron: [Frisium 10, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09600_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 09600; SmPC bijgewerkt op 08-SEP-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-clobazam-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties**: de gegevens bevatten 100 geregistreerde interacties; hieronder een selectie van de belangrijkste.
@@ -134,6 +147,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “De lokale gegevens bevatten één registratie, die als ingetrokken staat vermeld” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Onfi (clobazam) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de03bd69-2dca-459c-93b4-541fd3e9571c) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Frisium 10, tabletten 10 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Frisium 10, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09600_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Cabergoline"
 predicted_indications: ["progeria-short stature-pigmented nevi syndrome", "pituitary cancer", "cerebral palsy, spastic quadriplegic", "glaucoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cabergoline: voorspelde nieuwe indicatie Progeria-kleine gestalte-gepigmenteerde naevi-syndroom (progeria-short stature-pigmented nevi syndrome) (bewijsniveau L5). Oorspronkelijke indicatie: Niet ver…"
 ---
 
@@ -85,6 +85,22 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Volgens de lokale gegevens is de marktstatus "In de handel". De registratiegegevens zijn afkomstig van het CBG-MEB.
 
+<!-- review:begin nl-lsmpc-20261225-cabergoline-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Cabergoline Aurobindo 0,5 mg, tabletten (registratienummer RVG 129447), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Preventie of onderdrukking van post-partumlactatie:
+> Cabergoline Aurobindo is bestemd voor het voorkómen van de lactatie post partum direct na de bevalling en voor de onderdrukking van doorlopende lactatie om medische redenen, zoals:
+> • Na de bevalling, wanneer borstvoeding gecontra-indiceerd is om moeder- of kindgerelateerde medische redenen.
+> • de geboorte van een dood kind of abortus;
+> • hyperprolactinemie post partum na een graviditeit welke mogelijk werd gemaakt door een behandeling met een dopamine-agonist;
+
+Bron: [Cabergoline Aurobindo 0,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h129447_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 129447; SmPC bijgewerkt op 15-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cabergoline-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: voor cabergoline zijn in totaal 60 interacties geregistreerd. De belangrijkste zijn:
@@ -111,11 +127,12 @@ Voor waarschuwingen en contra-indicaties raadpleegt u de SmPC (Samenvatting van 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: cabergoline prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e497366b-a124-4d7f-bd45-a883c392d4bb) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cabergoline Aurobindo 0,5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Cabergoline Aurobindo 0,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h129447_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 148
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "felbamate"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
 description: "Felbamate: voorspelde nieuwe indicatie Trigeminuszenuwneoplasma (trigeminal nerve neoplasm) (bewijsniveau L5). In Nederland, CBG-vergunningen: 6 (geldig: 6)"
@@ -94,6 +94,18 @@ Er zijn geldige vergunningen bij het CBG-MEB (aantallen en de status per registr
 
 <!-- review:end nl-lic-20261124b-felbamate-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-felbamate-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Taloxa-TABS 600 mg, tabletten (registratienummer RVG 110909), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Felbamaat is niet geïndiceerd als eerstelijnsbehandeling bij epilepsie. Na zorgvuldig afwegen van de risico’s en de voordelen met betrekking tot bloeddyscrasie, meer in het bijzonder aplastische anemie en ernstige levertoxiciteit, wordt felbamaat aanbevolen voor toepassing bij de volgende indicatie. Het mogelijke risico als gevolg van het gebruik van felbamaat moet afgewogen worden tegen de risico’s als gevolg van afwezigheid van een alternatieve medische behandeling.
+
+Bron: [Taloxa-TABS 600 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110909_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 110909; SmPC bijgewerkt op 02-JUN-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-felbamate-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Aandoeningen met een contra-indicatie volgens de kennisgrafiek** (niet afkomstig uit de bijsluitertekst): langeQT-syndroom (ook familiair), torsades de pointes, leverfalen, leverziekte, nierziekte, galblaasziekte, hematologische aandoeningen, idiopathische aplastische anemie en aplastische anemie, porfyrie (erfelijke porfyrie en stoornissen van het porfyrinemetabolisme), angststoornis, neurotische stoornis, dysthyme stoornis en pyoureter.
@@ -133,6 +145,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 119849//16889: “(doorgehaald)” verwijderd (geldig ingeschreven) | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Felbatol (felbamate) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f522701-397a-11de-8a39-0800200c9a66) |
 | 2026-11-24 | “Er is een geldige vergunning bij het CBG-MEB (1 van 1 vergunning).” → “Er zijn geldige vergunningen bij het CBG-MEB (aantallen en d” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Taloxa-TABS 600 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Taloxa-TABS 600 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110909_smpc.pdf) |
 
 <!-- review:end log -->
 

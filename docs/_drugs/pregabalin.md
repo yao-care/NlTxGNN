@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 278
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pregabalin: voorspelde nieuwe indicatie Tendinitis (bewijsniveau L5). Oorspronkelijke indicatie: Angststoornis, fibromyalgie, myofasciaal pijnsyndroom…"
 monitor_inn: "pregabalin"
 predicted_indications: ["tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
@@ -128,6 +128,19 @@ De geregistreerde indicatietekst van deze vergunningen is niet beschikbaar in de
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-pregabalin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Pregabaline Amarox 25 mg, harde capsules (registratienummer RVG 115800), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Neuropathische pijn
+> Pregabaline Amarox is geïndiceerd voor de behandeling van perifere en centrale neuropathische pijn bij volwassenen.
+
+Bron: [Pregabaline Amarox 25 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115800_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115800; SmPC bijgewerkt op 10-MAY-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-pregabalin-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Tegenindicaties volgens de kennisgraaf (geen bijsluitertekst):** de TxGNN-kennisgraaf koppelt pregabaline aan de volgende aandoeningen als mogelijke tegenindicatie. Dit zijn modelsignalen en moeten worden geverifieerd aan de hand van de SmPC.
@@ -180,6 +193,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Daarnaast heeft de enige Nederlandse vergunning in de gegevens de status "doorgehaald"” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-20 | "Gedetailleerde gegevens over het werkingsmechanisme uit DrugBank ontbreken in de voor dit rapport samengestelde gegevens. De beschrijving hierboven is de algemeen bekende farmacologie" replaced with a sourced mechanism-of-action statement | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
 | 2026-11-24 | “De geregistreerde indicatietekst van deze vergunning is niet beschikbaar in de g” → “De geregistreerde indicatietekst van deze vergunningen is ni” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pregabaline Amarox 25 mg, harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Pregabaline Amarox 25 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115800_smpc.pdf) |
 
 <!-- review:end log -->
 

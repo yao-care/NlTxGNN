@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 207
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "levofloxacin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "congenital hematological disorder"]
 description: "Levofloxacin: voorspelde nieuwe indicatie Puntvormige epitheliale keratoconjunctivitis (punctate epithelial keratoconjunctivitis) (bewijsniveau L5)."
@@ -101,6 +101,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-levofloxacin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Levofloxacine Sandoz 250 mg, filmomhulde tabletten (registratienummer RVG 100799), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Levofloxacine Sandoz 250 mg is geïndiceerd bij volwassenen voor de behandeling van de volgende infecties (zie rubrieken 4.4 en 5.1):
+> • Acute pyelonefritis en gecompliceerde urineweginfecties (zie rubriek 4.4)
+> • Chronische bacteriële prostatitis
+> • Inhalatie-anthrax (profylaxe na blootstelling en curatieve behandeling (zie rubriek 4.4))
+
+Bron: [Levofloxacine Sandoz 250 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100799_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100799; SmPC bijgewerkt op 19-DEC-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-levofloxacin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de verzamelde gegevens zijn 645 interacties vastgelegd. Voorbeelden van ernstige (major) interacties zijn tramadol en hydrocortison. Voorbeelden van matige interacties zijn onder meer abirateron, acarbose, famotidine, formoterol, ketorolac, adenosine, ibuprofen, ethinylestradiol, metformine en pioglitazon.
@@ -124,11 +139,12 @@ Raadpleeg voor de overige veiligheidsinformatie (waarschuwingen en contra-indica
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: levofloxacin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levofloxacine Sandoz 250 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Levofloxacine Sandoz 250 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100799_smpc.pdf) |
 
 <!-- review:end log -->
 

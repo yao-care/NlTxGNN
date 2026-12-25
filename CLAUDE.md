@@ -681,3 +681,85 @@ PAGE_NOTE（license_adapter 讀同一份）放行新標題行。全量量測 0 �
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 84 則、對到 29 則；新聞頁 藥物 28、適應症 8；關鍵字 663 個（有預測藥物 648、有原適應症藥物 27；太寬的詞 8 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地仿單（SmPC）區塊：30 站試點站（2026-12-25）
+
+用戶 2026-12-25 決定：藥物頁差異化改做**在地資料**，在地仿單從本站試點，跑通再推 ES／FR／Ca／NZ。
+理由：NZTxGNN 先前試做的作用機轉與藥物動力學區塊都取自**美國仿單**，在英文站之間是完全一樣的文字，
+反而加重跨站重複（英文 10 站公開藥物頁彼此重疊 28–60%，重疊藥物裡 84% 的 predicted_indications 逐位元組相同）。
+在地仿單是該國語言、該國主管機關的原文，別站不會有。來源量測見母目錄 `.claude/LOCAL_SOURCES_20261225.md`。
+
+### 架構（母 repo 共用、本站只放薄殼）
+
+| 層 | 檔案 | 內容 |
+|----|------|------|
+| 共用 | 母 repo `.claude/local_smpc_lib.py` → `tools/txgnn/.claude/local_smpc_lib.py`（sync_site_tools.py 同步） | adapter 註冊表、索引與文件抓取、切段、節錄、區塊產生、紀錄寫入、gate、CLI |
+| 薄殼 | `scripts/build_local_smpc_reviews.py` | 只有一份 `CFG`：adapter 名（`cbg`）、語言（nl）、段落的在地字樣、從快照取哪個欄位當鍵、頁面文字 |
+
+adapter 這次只實作 `cbg`；`cima`（ES nregistro→分節 API）、`bdpm`（FR CIS）、`ema`（多語 EPAR）、
+`hc-pm`（Ca DIN）、`medsafe`（NZ 索引）的介面與鍵已寫在共用程式的說明裡，各寫一個子類別即可，不動共用流程。
+
+### 取哪一節：4.1 Therapeutische indicaties（不是 5.1）
+
+(1) 本站頁面已經有一個作用機轉區塊，取自美國 FDA 仿單；荷蘭 SmPC 的 5.1（Farmacodynamische eigenschappen）
+講的也是作用機轉與藥效學，加上去是重複、不是差異化。
+(2) 4.1 是「這個藥在荷蘭核准治什麼」，頁面上原本沒有任何地方講：快速總覽的原適應症格寫
+「Niet vermeld in de lokale gegevens」（許可證快照只有登記號與狀態，沒有適應症文字）。
+(3) 核准適應症各國真的不一樣，是 30 站之間最不會重複的一段文字。
+**不翻譯**：原文本來就是荷蘭文，所以 2026-11-19 的「當地語言摘要＋英文原文」與 `auto_translate`、譯文 gate 一律不跑，
+這條線也不相依 claude CLI。
+
+### 來源、鍵與挑選規則
+
+- 索引：`https://www.geneesmiddeleninformatiebank.nl/metadata.csv`（整份下載，19,517 列）；SmPC PDF 在同一網域
+  （EU 集中許可的列指向 EMA 的荷蘭文 PDF）。
+- 鍵：`snapshots/nl_licenses.json.gz` 的 `own`（「RVG 100915」「EU/1/04/298」）→ metadata.csv 的
+  `SOORT + REGISTRATIENUMMER`（本體與含平行輸入尾碼兩種寫法）**完全比對**。對不到就列待查，**不做名稱比對**。
+- 只用**單一活性主體**的產品：`WERKZAMESTOFFEN` 以「#」分隔，去重音與括號註記後以前綴相含收斂
+  （`DONEPEZIL` 與 `DONEPEZILHYDROCHLORIDE 1-WATER` 算同一個主體），> 1 個主體就是複方、不用
+  （複方的 4.1 講的是複方的適應症）。只用荷蘭文 SmPC（檔名 `_smpc_en.pdf` 的英文版跳過）。
+- 候選排序：有效在前 → RVG 在前 → CBG 自己託管的在前 → 登記號；逐個試到切得出 4.1 為止（最多 6 個）。
+- 節錄：`pdftotext -layout`（欄位順序才對：risperidone 的項目符號與文字在不同欄），切出 4.1 到 4.2 之間，
+  只用段落所在的那一頁（換頁後夾著 MODULE I／rvg … 頁首頁尾，接下去就不是原文的連續片段），
+  硬換行接回去、單獨一行的項目符號併進下一行、頁首頁尾（`junk_re`）丟掉，照原文取 1～4 句、清單一路收完，
+  **不改寫、不跳句、不重排**。確定性的：同一段原文永遠得到同一個節錄。
+
+### 紀錄與 gate
+
+- 紀錄走既有的 `action: section`（同 NZ 的藥動學區塊），id `nl-lsmpc-<日期>-<藥>-1`，
+  `sources` 帶 url／accessed／section／regulator／licence_id／product／holder／doc_date／substances／atc，
+  由 `scripts/apply_drug_reviews.py` 套用（`--touch` 會把改到的頁 last_modified_at 設成當天）。
+- 切段結果（整段 4.1 原文＋來源 PDF 的 sha256）存 `config/local_smpc_sections.json`，gate 用同一支節錄程式
+  從那段原文重切一次、重組整個區塊，跟紀錄與頁面逐字比。`--verify` 會重新下載原始 PDF、重切一次段，
+  確認存起來的那段原文沒有跟來源脫鉤。
+- gate：`scripts/check_seo_docs.py` 第 24 項（函式 `build_local_smpc_reviews.gate_errors`）四條——
+  (1) 紀錄的登記號不在本藥快照的 `own` 裡就擋（鍵對不到不准靜默寫進頁面）；
+  (2) 區塊 ≠「依紀錄的 url＋段落重新切出來的原文」就擋（紀錄被改寫、頁面被手改、段落原文檔不見都擋得住）；
+  (3) 公開頁沒有區塊也沒列待查就擋；同一頁兩個同名標題就擋；
+  (4) 本區塊不吃 `data/`，沒有 data/ 時照常只比頁面與紀錄。
+  四條都以假資料實測會擋（改登記號、手改頁面、改紀錄 markdown、刪紀錄與區塊、插第二個標題、移走段落原文檔）。
+- 查不到的進 `docs/_data/drug_reviews_uncertain.json`（source＝`local smpc`），`searched` 逐筆寫明試過哪個登記號、
+  哪個網址、回什麼（HTTP 429、沒有文字層、沒有 4.1、非荷蘭文文件、複方）。
+
+### 2026-12-25 結果
+
+公開藥物頁 334：**新區塊 297（89%）**、**列待查 37**（297＋37＝334，剩餘數＝待查數）。
+待查 37 筆的原因：34 筆只有複方或只有英文 SmPC（acarbose、arginine、articaine、histidine、isoleucine、
+levodopa 等胺基酸與複方製劑；ambroxol、piroxicam、ranitidine 等 CBG 現行清單已不列的藥），
+3 筆（ammonia、emtricitabine、levodopa）的候選是 EMA 的 `_nl.pdf`，實際送出的是英文版、沒有荷蘭文 4.1。
+鍵的命中率：快照 338 個藥裡 327 個（96.7%）對得到 metadata.csv 的列、326 個有 SmPC 網址。
+
+驗證（母目錄「交付前驗證」）：全量跑不抽樣（334 頁）、另寫一支獨立寬偵測全量掃
+（引文是否逐字出現在 PDF 原文、該有區塊卻沒有、登記號是否在本頁自己的程式許可證表、引文是否取到別的段落）
+→ 引文不是原文 0、該有卻沒有 0、列了待查但其實有 4.1 0、登記號不屬本頁 0、引錯段落 2 筆經逐句讀過是誤中
+（chloramphenicol「overgevoeligheid voor aminoglycosiden」、pioglitazone「contra-indicaties of intolerantie」
+本來就是適應症句的一部分）；抽樣讀 5 頁成品；`--verify` 對原始 PDF 重新切段 297 筆不符 0 筆
+（另對 15 筆清空快取真的重新下載，也是 0）；`scripts/check_seo_docs.py` exit 0；
+母目錄 `bash .claude/full_check.sh NlTxGNN` checker 0、skipped 0、row-status 0。
+
+### 賦形劑（HULPSTOFFEN）：這次不做，先記涵蓋率
+
+metadata.csv 另有 `HULPSTOFFEN`（賦形劑）欄，18,149 列有值。本站公開藥物頁 334 頁裡
+**324 頁**的某一個登記號有賦形劑清單、**297 頁**（這次選到的那一張登記號）直接就有，
+每張的賦形劑筆數中位數 6、最多 20。要不要做成區塊由用戶決定（賦形劑是逐張產品不同的，
+要寫清楚是哪一張產品的，不能寫成「這個成分的賦形劑」）。

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 298
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "salbutamol"
 predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "anaphylaxis", "common cold", "atopic conjunctivitis", "anorectal stricture"]
 description: "Salbutamol: voorspelde nieuwe indicatie Papillaire conjunctivitis (papillary conjunctivitis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 34 (geldig: 33)"
@@ -105,6 +105,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-salbutamol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Ventolin 5 mg/ml verneveloplossing (registratienummer RVG 06676), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ventolin verneveloplossing is geïndiceerd voor toepassing samen met intermitterende positieve drukbeademing, als regel met zuurstofrijke lucht, ter behandeling van status astmaticus en andere vormen van ernstige bronchospasmen waarbij intermitterende positieve drukbeademing nodig is, zoals acute exacerbaties van chronische bronchitis, ernstige astma bronchiale, bronchiëctasie.
+> Ventolin verneveloplossing is bestemd voor volwassenen, adolescenten en kinderen van 4 tot en met 11 jaar. Voor baby’s en kinderen jonger dan 4 jaar, zie rubriek 4.2.
+
+Bron: [Ventolin 5 mg/ml verneveloplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06676_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06676; SmPC bijgewerkt op 07-MAR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-salbutamol-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** In de interactiedatabase zijn in totaal 1104 interacties geregistreerd. Voorbeelden van interacties van matig niveau zijn acarbose, epinefrine, famotidine, clarithromycine, cisapride, canagliflozine en dapagliflozine. Interacties met corticosteroïden zoals hydrocortison, budesonide en dexamethason zijn als gering ingedeeld.
@@ -134,6 +147,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Alle drie de vergunningen zijn geldig” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ventolin 5 mg/ml verneveloplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Ventolin 5 mg/ml verneveloplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06676_smpc.pdf) |
 
 <!-- review:end log -->
 

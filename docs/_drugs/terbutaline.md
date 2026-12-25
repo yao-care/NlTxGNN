@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 315
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "terbutaline"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
 description: "Terbutaline: voorspelde nieuwe indicatie Respiratoire malformatie (respiratory malformation) (bewijsniveau L5). In Nederland, CBG-vergunningen: 3 (geldig: 2)"
@@ -114,6 +114,22 @@ Terbutaline is geregistreerd bij het CBG-MEB (aantallen en de status per registr
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-terbutaline-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Bricanyl 500 Turbuhaler, inhalatiepoeder 500 microgram/dosis (registratienummer RVG 12480), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Bricanyl is geïndiceerd voor gebruik bij opheffing van de bronchospasmen bij:
+> • asthma bronchiale;
+> • chronische bronchitis;
+> • emfyseem waarbij spastische componenten een rol spelen;
+> • andere aandoeningen van de tractus respiratorius die gepaard gaan met bronchospasmen.
+
+Bron: [Bricanyl 500 Turbuhaler, inhalatiepoeder 500 microgram/dosis — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12480_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 12480; SmPC bijgewerkt op 24-NOV-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-terbutaline-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** in de samengestelde gegevens zijn 599 interacties geregistreerd. Voorbeelden van matige interacties zijn:
@@ -151,6 +167,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: terbutaline sulfate prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=859267c6-3d14-4123-9b9d-4fc248f09726) |
 | 2026-11-24 | “Het product is geregistreerd bij het CBG-MEB en de vergunning is geldig.” → “Terbutaline is geregistreerd bij het CBG-MEB (aantallen en d” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bricanyl 500 Turbuhaler, inhalatiepoeder 500 microgram/dosis als citaat toegevoegd | Sectie met bronnen toegevoegd | [Bricanyl 500 Turbuhaler, inhalatiepoeder 500 microgram/dosis — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12480_smpc.pdf) |
 
 <!-- review:end log -->
 

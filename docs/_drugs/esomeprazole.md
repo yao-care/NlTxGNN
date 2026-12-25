@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "esomeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Esomeprazole: voorspelde nieuwe indicatie Duodenale obstructie (duodenal obstruction) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vastgelegd in de lokale gegevens"
 ---
 
@@ -107,6 +107,19 @@ Aantallen en de status per registratie staan in het snelle overzicht en in de ve
 
 <!-- review:end nl-lic-20261124b-esomeprazole-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-esomeprazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Nexium 10 mg, granulaat voor maagsapresistente suspensie voor oraal gebruik in sachet (registratienummer RVG 101600), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Nexium orale suspensie is primair geïndiceerd voor:
+> Pediatrische patiënten
+
+Bron: [Nexium 10 mg, granulaat voor maagsapresistente suspensie voor oraal gebruik in sachet — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101600_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101600; SmPC bijgewerkt op 17-JUN-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-esomeprazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in totaal zijn 231 interacties vastgelegd. Voorbeelden van interacties met niveau *Majeur*: acalabrutinib en atazanavir. Voorbeelden met niveau *Matig*: hydrochloorthiazide, atorvastatine, fenofibraat, bosutinib, bendamustine, bumetanide en amfetamine. Voorbeelden met niveau *Gering*: acetylsalicylzuur, cyanocobalamine, axitinib en bortezomib.
@@ -136,6 +149,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
 | 2026-11-24 | “De status van de vergunningen is in de lokale gegevens niet eenduidig vastgelegd” → “Aantallen en de status per registratie staan in het snelle o” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nexium 10 mg, granulaat voor maagsapresistente suspensie voor oraal gebruik in sachet als citaat toegevoegd | Sectie met bronnen toegevoegd | [Nexium 10 mg, granulaat voor maagsapresistente suspensie voor oraal gebruik in sachet — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101600_smpc.pdf) |
 
 <!-- review:end log -->
 

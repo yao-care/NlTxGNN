@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 235
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Minoxidil"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "pseudopelade of Brocq", "pulmonary arterial hypertension", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "primary hereditary glaucoma", "pulmonary arterial hypertension associated with schistosomiasis", "pulmonary arterial hypertension associated with HIV infection"]
 description: "Minoxidil: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L4). In Nederland, CBG-vergunningen: 14 (geldig: 13)"
@@ -117,6 +117,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-minoxidil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Lonnoten, tabletten 10 mg (registratienummer RVG 08426), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Lonnoten is bestemd voor de behandeling van ernstige hypertensie, die onvoldoende gereageerd heeft op een behandeling met zoutbeperking, diuretica en één of meer bloeddrukverlagende middelen in een voor de patiënt maximaal te verdragen dosis. Lonnoten mag uitsluitend worden toegepast in combinatie met een diureticum ter voorkoming van retentie van water en zout en met een ß-blokker ter onderdrukking van de door de perifere vasodilatatie veroorzaakte reflectoire tachycardie.
+
+Bron: [Lonnoten, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08426_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08426; SmPC bijgewerkt op 01-DEC-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-minoxidil-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor veiligheidsinformatie wordt verwezen naar de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter. De bijsluitertekst van het CBG-MEB kon voor dit rapport niet worden verwerkt.
@@ -157,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De Nederlandse registratie is doorgehaald en de veiligheidsgegevens zijn onvolledig, waardoor de veiligheidsscreening niet kan worden afgero” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-15 | “RVG 119952//08426 (doorgehaald)” → “RVG 119952//08426 (niet geregistreerd)” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lonnoten, tabletten 10 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Lonnoten, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08426_smpc.pdf) |
 
 <!-- review:end log -->
 

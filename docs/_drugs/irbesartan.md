@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 185
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Irbesartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
 description: "Irbesartan: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 71 (geldig: 70)"
@@ -142,6 +142,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-irbesartan-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Artibesan 75 mg tabletten, tabletten (registratienummer RVG 101243), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Artibesan is geïndiceerd voor de behandeling van essentiële hypertensie bij volwassenen.
+> Het is ook geïndiceerd voor de behandeling van nefropathie bij volwassen patiënten met hypertensie en type 2 diabetes mellitus als onderdeel van een antihypertensieve medicatie (zie rubrieken 4.3, 4.4, 4.5 en 5.1).
+
+Bron: [Artibesan 75 mg tabletten, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101243_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101243; SmPC bijgewerkt op 22-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-irbesartan-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties volgens de kennisgraaf (geen productteksten):** de TxGNN-kennisgraaf koppelt irbesartan aan de volgende aandoeningen. Dit is geen officiële SmPC-tekst.
@@ -211,6 +224,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Verduidelijking van de vergunningsstatus in Nederland, aangezien de enige vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 113084: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Artibesan 75 mg tabletten, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Artibesan 75 mg tabletten, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101243_smpc.pdf) |
 
 <!-- review:end log -->
 

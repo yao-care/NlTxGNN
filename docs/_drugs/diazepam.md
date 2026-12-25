@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "Diazepam"
 predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "sleep disorder, initiating and maintaining sleep", "attention deficit hyperactivity disorder, inattentive type", "antidepressant type abuse", "hallucinogen abuse", "barbiturate abuse", "specific developmental disorder", "attention deficit-hyperactivity disorder", "obsolete neurogenic bladder (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Diazepam: voorspelde nieuwe indicatie Slapeloosheid (insomnia (disease)) (bewijsniveau L2). In Nederland, CBG-vergunningen: 28 (geldig: 28)"
 ---
 
@@ -128,6 +128,20 @@ Volgens de lokale gegevens van het CBG-MEB zijn er geldige vergunningen (aantall
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-diazepam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Stesolid 5 mg/2,5 ml rektiolen, oplossing voor rectaal gebruik (registratienummer RVG 07606), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Stesolid rektiolen zijn bijzonder geschikt voor de onmiddellijke behandeling van:
+> • Status epilepticus
+> • Koortsconvulsies bij kinderen.
+
+Bron: [Stesolid 5 mg/2,5 ml rektiolen, oplossing voor rectaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07606_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 07606; SmPC bijgewerkt op 14-MAR-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-diazepam-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor diazepam zijn de volgende interacties bekend, waarvan de belangrijkste hier staan (in totaal 100 gevonden):
@@ -166,6 +180,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Valium (diazepam) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6) |
 | 2026-11-24 | “Volgens de lokale gegevens van het CBG-MEB is de vergunning geldig en is het pro” → “Volgens de lokale gegevens van het CBG-MEB zijn er geldige v” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Stesolid 5 mg/2,5 ml rektiolen, oplossing voor rectaal gebruik als citaat toegevoegd | Sectie met bronnen toegevoegd | [Stesolid 5 mg/2,5 ml rektiolen, oplossing voor rectaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07606_smpc.pdf) |
 
 <!-- review:end log -->
 

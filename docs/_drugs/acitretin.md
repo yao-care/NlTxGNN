@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 19
 evidence_level: L3
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acitretin: voorspelde nieuwe indicatie Acne (bewijsniveau L3). Oorspronkelijke indicatie: Niet beschikbaar in de samengestelde gegevens"
 monitor_inn: "acitretin"
 predicted_indications: ["acne (disease)", "pediatric systemic lupus erythematosus", "fetal erythroblastosis", "familial cutaneous telangiectasia and oropharyngeal predisposition cancer syndrome"]
@@ -114,6 +114,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-acitretin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Acitretine IFC 10 mg, capsules (registratienummer RVG 107057), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Vergaande, ernstige en hardnekkige vormen van psoriasis;
+> • Pustuleuze psoriasis op handen en voeten;
+
+Bron: [Acitretine IFC 10 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107057_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 107057; SmPC bijgewerkt op 11-OCT-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-acitretin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf (TxGNN/PrimeKG, geen bijsluitertekst):** leverfalen, geneesmiddelgeïnduceerde leverschade, pancreatitis, hypertriglyceridemie, diabetes mellitus, diabetische ketoacidose, obesitas, pseudotumor cerebri/intracraniële hypertensie, visusstoornissen (waaronder nachtblindheid), hyperostose, angst- en stemmingsstoornissen en middelenmisbruik/-afhankelijkheid.
@@ -159,6 +172,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De enige Nederlandse vergunning is bovendien ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 119746//13103: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-12-01; eerdere versie bewaard in het record) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Acitretine IFC 10 mg, capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Acitretine IFC 10 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107057_smpc.pdf) |
 
 <!-- review:end log -->
 

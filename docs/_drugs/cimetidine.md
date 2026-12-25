@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Cimetidine"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "acne (disease)", "abnormality of glucagon secretion"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cimetidine: voorspelde nieuwe indicatie Maagzweerperforatie (peptic ulcer perforation) (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 4)"
 ---
 
@@ -92,6 +92,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-cimetidine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Cimetidine Accord 200 mg, filmomhulde tabletten (registratienummer RVG 24021), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> - Ulcus pepticum, zoals ulcus duodeni, benigne ulcus ventriculi en anastomose ulcus.
+> - Het Zollinger-Ellison syndroom.
+
+Bron: [Cimetidine Accord 200 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h24021_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 24021; SmPC bijgewerkt op 17-DEC-18; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cimetidine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties:** in de verzamelde gegevens zijn 100 interacties geregistreerd. Voorbeelden van matige interacties zijn paclitaxel, fentanyl, acalabrutinib, lidocaïne, acebutolol, nifedipine, codeïne, tramadol en alfentanil. Voorbeelden van geringe interacties zijn dolutegravir, zidovudine, paracetamol, ibuprofen en ketorolac.
@@ -110,6 +123,19 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de 
 - Gecontroleerd onderzoek dat cimetidine direct bij deze aandoening evalueert
 - Uitwerking van de SmPC-gegevens over waarschuwingen en contra-indicaties
 - Een analyse van het veiligheidssignaal van perforaties tijdens cimetidinegebruik
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cimetidine Accord 200 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Cimetidine Accord 200 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h24021_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

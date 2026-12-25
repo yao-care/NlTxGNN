@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 238
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Modafinil"
 predicted_indications: ["insomnia (disease)"]
 description: "Modafinil: voorspelde nieuwe indicatie Slapeloosheid (insomnia (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 7)"
@@ -99,6 +99,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-modafinil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Modafinil Emona 100 mg tabletten (registratienummer RVG 102358), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Modafinil Emona zijn geïndiceerd bij volwassenen voor de behandeling van overmatige slaperigheid geassocieerd met narcolepsie met of zonder kataplexie.
+> Overmatige slaperigheid wordt gedefinieerd als moeite hebben met waakzaam blijven en een vergrote kans om in slaap te vallen in daarvoor niet passende situaties.
+
+Bron: [Modafinil Emona 100 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102358_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102358; SmPC bijgewerkt op 14-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-modafinil-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties** (100 interacties gevonden, onder meer): matige interacties met rabeprazol, omeprazol, esomeprazol, dexamethason, eliglustat, linagliptine en cisapride; overige onderzochte interacties (o.a. hydrocortison, pioglitazon, aprepitant, clarithromycine) zijn gering.
@@ -122,11 +135,12 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Provigil (modafinil) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Modafinil Emona 100 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Modafinil Emona 100 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102358_smpc.pdf) |
 
 <!-- review:end log -->
 

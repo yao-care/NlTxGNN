@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 74
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cefazolin: voorspelde nieuwe indicatie Infectieuze otitis media (bewijsniveau L5). Oorspronkelijke indicatie: Bacteriële pneumonie (en o.a. cholangitis, endocarditis…"
 monitor_inn: "cefazolin"
 predicted_indications: ["infectious otitis media", "bronchitis", "middle ear disease", "chronic otitis media", "suppurative otitis media", "otosalpingitis", "non-suppurative otitis media", "allergic otitis media"]
@@ -103,6 +103,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-cefazolin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Kefzol, poeder voor oplossing voor injectie 1 g (registratienummer RVG 06836), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Kefzol is bestemd voor de behandeling van infecties veroorzaakt door voor cefazoline gevoelige micro-organismen:
+> • infecties van de huid en weke delen
+> • infectie van de botten en gewrichten
+> • peri-operatieve profylaxe: pre-operatief, intra-operatief en postoperatief om de incidentie van bepaalde postoperatieve infecties te verlagen in patiënten die chirurgische ingrepen ondergaan waarbij besmettingsgevaar of mogelijk besmettingsgevaar is.
+
+Bron: [Kefzol, poeder voor oplossing voor injectie 1 g — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06836_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06836; SmPC bijgewerkt op 22-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cefazolin-1 -->
+
 ## Veiligheidsoverwegingen
 
 De volgende informatie is afkomstig uit de kennisgraaf en niet uit de bijsluitertekst:
@@ -151,6 +166,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Beoordeling van de praktische toepasbaarheid, gezien de uitsluitend parenterale toediening en de ingetrokken vergunning in Nederland” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 57366: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Kefzol, poeder voor oplossing voor injectie 1 g als citaat toegevoegd | Sectie met bronnen toegevoegd | [Kefzol, poeder voor oplossing voor injectie 1 g — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06836_smpc.pdf) |
 
 <!-- review:end log -->
 

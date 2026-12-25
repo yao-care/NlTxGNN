@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 204
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Levocarnitine"
 predicted_indications: ["autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "diabetic nephropathy", "rheumatoid arthritis", "sclerosing cholangitis", "gout", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congestive heart failure", "hypoalphalipoproteinemia"]
 description: "Levocarnitine: voorspelde nieuwe indicatie Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de l…"
@@ -106,6 +106,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-levocarnitine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Levocarnitine, drank 1 g/10 ml (registratienummer RVG 100232//11193), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> - Primaire (systemische) carnitinedeficiënties.
+
+Bron: [Levocarnitine, drank 1 g/10 ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h11193_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100232//11193; SmPC bijgewerkt op 05-JAN-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-levocarnitine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de bijsluiterinformatie van het CBG-MEB (waarschuwingen en contra-indicaties) ontbreken de gegevens. Raadpleeg daarom de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie.
@@ -147,6 +159,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Dit is de enige vergunning voor deze stof en de status is ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “e enige Nederlandse vergunning is ingetrokken en d” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levocarnitine, drank 1 g/10 ml als citaat toegevoegd | Sectie met bronnen toegevoegd | [Levocarnitine, drank 1 g/10 ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h11193_smpc.pdf) |
 
 <!-- review:end log -->
 

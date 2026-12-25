@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 202
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "Levetiracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 75 (geldig: 71)"
@@ -124,6 +124,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-levetiracetam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van TRUND 100mg/ml, drank (registratienummer RVG 108486), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> TRUND is geïndiceerd als monotherapie voor de behandeling van partieel beginnende aanvallen met of zonder secundaire generalisatie bij volwassenen en adolescenten vanaf 16 jaar met nieuw gediagnosticeerde epilepsie.
+> TRUND is geïndiceerd als adjuvante therapie
+
+Bron: [TRUND 100mg/ml, drank — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108486_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 108486; SmPC bijgewerkt op 18-FEB-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-levetiracetam-1 -->
+
 ## Veiligheidsoverwegingen
 
 Gegevens uit de kennisgraaf (geen bijsluitertekst) vermelden contra-indicatierelaties met onder meer:
@@ -180,6 +193,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 118335: “(ingetrokken)” verwijderd (geldig ingeschreven) | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Keppra (levetiracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6d5784d-abf9-45fe-ac5a-d5c53bd50f7e) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van TRUND 100mg/ml, drank als citaat toegevoegd | Sectie met bronnen toegevoegd | [TRUND 100mg/ml, drank — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108486_smpc.pdf) |
 
 <!-- review:end log -->
 

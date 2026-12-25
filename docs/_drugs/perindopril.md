@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 266
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
 description: "Perindopril: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 124 (geldig: 110)"
@@ -128,6 +128,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-perindopril-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Perindopril tert-butylamine Teva 8 mg, tabletten (registratienummer RVG 101126), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hypertensie
+> Behandeling van hypertensie.
+> Stabiel coronair vaatlijden
+
+Bron: [Perindopril tert-butylamine Teva 8 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101126_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101126; SmPC bijgewerkt op 20-OCT-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-perindopril-1 -->
+
 ## Veiligheidsoverwegingen
 
 De volgende gegevens komen uit de kennisgraaf (niet uit de officiële productinformatie van het CBG-MEB):
@@ -152,6 +166,19 @@ Raadpleeg de SmPC voor de officiële waarschuwingen en contra-indicaties.
 - Gegevens over het werkingsmechanisme (bijv. via DrugBank).
 - Gerichte literatuursearch en klinische studies naar ACE-remmers bij maligne hypertensieve nefropathie.
 - Een beoordeling van de veiligheid bij nierarteriestenose en een solitaire nier.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Perindopril tert-butylamine Teva 8 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Perindopril tert-butylamine Teva 8 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101126_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

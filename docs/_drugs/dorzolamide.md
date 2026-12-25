@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "dorzolamide"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "alopecia", "diffuse alopecia areata", "congestive heart failure", "acute pulmonary heart disease", "respiratory failure"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dorzolamide: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 18)"
 ---
 
@@ -101,6 +101,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Volgens de lokale registergegevens van het CBG-MEB is dorzolamide in Nederland **in de handel**. De vergunningsgegevens (RVG-nummers, producten en registratietekst) worden door het systeem apart toegevoegd.
 
+<!-- review:begin nl-lsmpc-20261225-dorzolamide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Dorzolamide Viatris 20 mg/ml, oogdruppels, oplossing (registratienummer RVG 101854), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Dorzolamide Viatris is geïndiceerd:
+> • als bijkomende therapie bij bètablokkers;
+> • als monotherapie bij patiënten die niet reageren op bètablokkers of bij wie bètablokkers gecontra- indiceerd zijn;
+
+Bron: [Dorzolamide Viatris 20 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101854_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101854; SmPC bijgewerkt op 31-MAR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-dorzolamide-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de voorspelde indicatie is geen veiligheidsonderzoek beschikbaar. Raadpleeg voor veiligheidsinformatie de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL) via het CBG-MEB.
@@ -121,11 +135,12 @@ Voor de voorspelde indicatie is geen veiligheidsonderzoek beschikbaar. Raadpleeg
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Dorzolamide Hydrochloride Ophthalmic Solution (dorzolamide hydrochloride) prescribing information, Micro Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4698e4e1-c5f6-4db1-9328-74464a85afea) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dorzolamide Viatris 20 mg/ml, oogdruppels, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Dorzolamide Viatris 20 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101854_smpc.pdf) |
 
 <!-- review:end log -->
 

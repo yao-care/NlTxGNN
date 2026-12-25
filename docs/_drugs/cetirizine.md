@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "cetirizine"
 predicted_indications: ["nasal cavity disease", "rosacea conjunctivitis", "recalcitrant atopic dermatitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cetirizine: voorspelde nieuwe indicatie Neusholteaandoening (nasal cavity disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 26 (geldig: 26)"
 ---
 
@@ -119,6 +119,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-cetirizine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Cetirizine diHCl Triangle Pharma 10 mg hooikoortstabletten, filmomhulde tablettten (registratienummer RVG 100881), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Cetirizine diHCl Triangle Pharma 10 mg hooikoortstabletten is geïndiceerd voor gebruik bij volwassenen en kinderen van 6 jaar en ouder:
+> • ter verlichting van neusklachten en oogklachten bij seizoensgebonden en niet- seizoensgebonden allergische rhinitis
+> • ter verlichting van symptomen van chronische idiopatische urticaria
+
+Bron: [Cetirizine diHCl Triangle Pharma 10 mg hooikoortstabletten, filmomhulde tablettten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100881_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100881; SmPC bijgewerkt op 10-MAR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cetirizine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie die is goedgekeurd door het CBG-MEB.
@@ -144,11 +158,12 @@ Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor v
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Quzyttir (cetirizine hydrochloride) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=573770f6-b76e-f6ba-e063-6294a90aa54d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cetirizine diHCl Triangle Pharma 10 mg hooikoortstabletten, filmomhulde tablettten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Cetirizine diHCl Triangle Pharma 10 mg hooikoortstabletten, filmomhulde tablettten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100881_smpc.pdf) |
 
 <!-- review:end log -->
 

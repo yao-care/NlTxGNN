@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 2
 monitor_inn: "Alprazolam"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Alprazolam: voorspelde nieuwe indicatie Slapeloosheid (insomnia (disease)) (bewijsniveau L3). In Nederland, CBG-vergunningen: 24 (geldig: 23)"
 ---
 
@@ -128,6 +128,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-alprazolam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Alprazolam Aurobindo 0,25 mg tabletten (registratienummer RVG 117982), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Alprazolam Aurobindo is geïndiceerd voor kortdurende symptomatische behandeling van gegeneraliseerde angststoornissen bij volwassenen.
+> Alprazolam Aurobindo dient slechts gebruikt te worden als de aandoening ernstig is, invaliderend is of indien de patiënt als gevolg van de stoornis extreem lijdt.
+
+Bron: [Alprazolam Aurobindo 0,25 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117982_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 117982; SmPC bijgewerkt op 11-NOV-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-alprazolam-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit rapport zijn geen waarschuwingen of contra-indicaties uit de productinformatie beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor de veiligheidsinformatie.
@@ -161,6 +174,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Volgens de gegevens van het CBG-MEB is er 1 geldige vergunning voor een product met alprazolam als enige werkzame stof” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alprazolam Aurobindo 0,25 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Alprazolam Aurobindo 0,25 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117982_smpc.pdf) |
 
 <!-- review:end log -->
 

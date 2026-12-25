@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 231
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mianserin"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "Ohdo syndrome and variants", "neurotic disorder"]
 description: "Mianserin: voorspelde nieuwe indicatie Benigne paroxismale torticollis van de kinderleeftijd (benign paroxysmal torticollis of infancy) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in d…"
@@ -90,6 +90,18 @@ De evidentie voor een nieuwe indicatie blijft beperkt.
 
 <!-- review:end nl-lic-20261112-mianserin-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-mianserin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Tolvon, tabletten 10 mg (registratienummer RVG 09041), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Episode van depressies in engere zin, in het bijzonder die met vitale kenmerken.
+
+Bron: [Tolvon, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09041_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 09041; SmPC bijgewerkt op 29-APR-16; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-mianserin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Leeftijdsgroep:** de voorspelde indicatie betreft zuigelingen. Voor deze groep is geen veiligheids- of doseringsinformatie in de gegevens opgenomen, en dit is een groot punt van zorg.
@@ -128,6 +140,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Mianserine is in Nederland op de markt, met 1 geldige vergunning van 1” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Het mechanistische verband is speculatief, het gebruik bij zuigelingen is zorgwe” → “Het mechanistische verband is speculatief en het gebruik bij” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tolvon, tabletten 10 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Tolvon, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09041_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 267
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "phenylephrine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
 description: "Phenylephrine: voorspelde nieuwe indicatie Aandoening van de neusholte (nasal cavity disease) (bewijsniveau L4). In Nederland, CBG-vergunningen: 16 (geldig: 15)"
@@ -123,6 +123,18 @@ Er zijn momenteel geldige vergunningen bij het CBG-MEB voor fenylefrine als enke
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-phenylephrine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Minims Fenylefrinehydrochloride 100 mg/ml, oogdruppels, oplossing (registratienummer RVG 09366), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Als mydriaticum. Fenylefrine is geïndiceerd om de pupil te verwijden voor diagnostische of therapeutische procedures.
+
+Bron: [Minims Fenylefrinehydrochloride 100 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09366_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 09366; SmPC bijgewerkt op 28-MAR-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-phenylephrine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid uit TxGNN/PrimeKG, niet uit de officiële productinformatie): onder meer hypertensie, leverfalen en leverziekte, epilepsie, slapeloosheid, COPD, maagzweer en maagdarmzweren, porfyrie, nierziekte, pancreatitis, galblaasziekte, trombocytopenie, bijnierschorsinsufficiëntie (ziekte van Addison), hypothyreoïdie, inflammatoire darmziekten, psychotische stoornissen en gastritis.
@@ -174,6 +186,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Biorphen (phenylephrine hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f715e4e-b269-b935-d2c9-003cb29770be) |
 | 2026-11-24 | “Beide registraties bij het CBG-MEB zijn geldig; er zijn momenteel geldige vergun” → “Er zijn momenteel geldige vergunningen bij het CBG-MEB voor ” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Beoordeling van toedieningsroute en formulering (de vergunningen betreffen allee” → “Beoordeling van toedieningsroute en formulering (neusgebruik” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minims Fenylefrinehydrochloride 100 mg/ml, oogdruppels, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Minims Fenylefrinehydrochloride 100 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09366_smpc.pdf) |
 
 <!-- review:end log -->
 

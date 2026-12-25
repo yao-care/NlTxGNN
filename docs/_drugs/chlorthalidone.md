@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "chlorthalidone"
 predicted_indications: ["primary hereditary glaucoma", "open-angle glaucoma", "malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "chronic pulmonary heart disease", "acute pulmonary heart disease", "congenital hypotrichosis milia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Chlorthalidone: voorspelde nieuwe indicatie Primair erfelijk glaucoom (primary hereditary glaucoma) (bewijsniveau L5). In Nederland, CBG-vergunningen: 18 (geldig: 15)"
 ---
 
@@ -97,6 +97,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Opmerking: de lokale gegevens bevatten geen indicatietekst voor deze registraties. Sommige producten zijn combinatiepreparaten en zeggen niets over de registratie van chloortalidon als enkelvoudig middel.
 
+<!-- review:begin nl-lsmpc-20261225-chlorthalidone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Chloortalidon 12,5 mg Focus Care, tabletten (registratienummer RVG 125763), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> - Arteriële hypertensie, essentieel of nefrogeen, voor zover de creatinineklaring meer bedraagt dan 30 ml/min; als monotherapie of in combinatie met andere antihypertensiva.
+> - Stabiele, chronische lichte tot matig ernstige hartinsufficiëntie (functionele klasse II of III), voor zover de creatinineklaring meer bedraagt dan 30 ml/min.
+
+Bron: [Chloortalidon 12,5 mg Focus Care, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h125763_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 125763; SmPC bijgewerkt op 12-APR-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-chlorthalidone-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit rapport zijn geen waarschuwingen of contra-indicaties uit de productinformatie beschikbaar.
@@ -122,11 +135,12 @@ Raadpleeg voor volledige veiligheidsinformatie de SmPC (Samenvatting van de Prod
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Thalitone (chlorthalidone) prescribing information, Casper Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc5a0299-115b-4e60-bb3f-c75a95c51c15) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Chloortalidon 12,5 mg Focus Care, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Chloortalidon 12,5 mg Focus Care, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h125763_smpc.pdf) |
 
 <!-- review:end log -->
 

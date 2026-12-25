@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 342
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "vinblastine"
 predicted_indications: ["rhabdomyosarcoma (disease)", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "liver sarcoma", "monocytic leukemia", "neuroblastoma", "ganglioneuroblastoma (disease)"]
 description: "Vinblastine: voorspelde nieuwe indicatie Rhabdomyosarcoom (rhabdomyosarcoma (disease)) (bewijsniveau L4). In Nederland, CBG-vergunningen: 1 (geldig: 1)"
@@ -94,6 +94,19 @@ De marktstatus en de status per registratie staan in het snelle overzicht en in 
 
 <!-- review:end nl-lic-20261201s-vinblastine-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-vinblastine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Vinblastinesulfaat 1 mg/ml PCH, oplossing voor injectie (registratienummer RVG 101349), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Vinblastinesulfaat kan soms als monotherapie maar meestal in combinatie met andere cytostatica en/of radiotherapie bij de volgende maligniteiten worden toegediend:
+>  maligne non-Hodgkin lymfomen
+
+Bron: [Vinblastinesulfaat 1 mg/ml PCH, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101349_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101349; SmPC bijgewerkt op 06-APR-20; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-vinblastine-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -138,6 +151,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-20 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: vinblastine sulfate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f073b58e-56d6-4c8d-a2ce-b37719402d77) |
 | 2026-12-01 | „De marktstatus is In de handel; de vergunning is geldig” → verwijzing naar overzicht en vergunningstabel | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vinblastinesulfaat 1 mg/ml PCH, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Vinblastinesulfaat 1 mg/ml PCH, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101349_smpc.pdf) |
 
 <!-- review:end log -->
 

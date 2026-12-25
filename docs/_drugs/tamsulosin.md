@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 308
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Tamsulosin: voorspelde nieuwe indicatie Ambras-type hypertrichosis universalis congenita (bewijsniveau L5). Oorspronkelijke indicatie: Benigne prostaathyperplasie (BPH)"
 monitor_inn: "tamsulosin"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "migraine with brainstem aura"]
@@ -113,6 +113,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-tamsulosin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Tamsulosine HCl Sandoz retard tablet 0,4 mg, filmomhulde tabletten met verlengde afgifte (registratienummer RVG 103584), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Lage urinewegsymptomen (LUTS) gerelateerd aan benigne prostaathyperplasie (BPH).
+
+Bron: [Tamsulosine HCl Sandoz retard tablet 0,4 mg, filmomhulde tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103584_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 103584; SmPC bijgewerkt op 04-MAR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-tamsulosin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit het kennisnetwerk** (niet afkomstig uit de bijsluitertekst): multipele systeematrofie, posturaal orthostatisch tachycardiesyndroom (POTS), orthostatische hypotensie, leverziekte, galblaasziekte, priapisme en intra-operatief floppy-iris-syndroom (IFIS).
@@ -157,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Tamsulosine is in Nederland wel in de handel, met 5 geldige vergunningen van de 5” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-15 | Verwijderd: “, gezien de ingetrokken vergunningsstatus” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: tamsulosin hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6b6aeab-bedd-4254-8811-4f65cf8a351f) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tamsulosine HCl Sandoz retard tablet 0,4 mg, filmomhulde tabletten met verlengde afgifte als citaat toegevoegd | Sectie met bronnen toegevoegd | [Tamsulosine HCl Sandoz retard tablet 0,4 mg, filmomhulde tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103584_smpc.pdf) |
 
 <!-- review:end log -->
 

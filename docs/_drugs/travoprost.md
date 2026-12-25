@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 329
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Travoprost"
 predicted_indications: ["visceral calciphylaxis", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "vascular disease", "angiodysplasia of stomach", "blue toe syndrome", "idiopathic spontaneous coronary artery dissection", "lymphangiectasis", "hemangioendothelioma"]
 description: "Travoprost: voorspelde nieuwe indicatie Visceral calciphylaxis (bewijsniveau L5). In Nederland, CBG-vergunningen: 21 (geldig: 21)"
@@ -105,6 +105,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-travoprost-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Travoprost CF 40 microgram/ml, oogdruppels, oplossing (registratienummer RVG 111943), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Verlaging van verhoogde intra-oculaire druk bij volwassen patiënten met oculaire hypertensie of openkamerhoekglaucoom (zie rubriek 5.1).
+> Verlaging van verhoogde intraoculaire druk bij pediatrische patiënten in de leeftijd van 2 maanden tot &lt; 18 jaar met oculaire hypertensie of pediatrisch glaucoom (zie rubriek 5.1).
+
+Bron: [Travoprost CF 40 microgram/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111943_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 111943; SmPC bijgewerkt op 22-NOV-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-travoprost-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid van relaties in de kennisgraaf, niet van de bijsluitertekst): uveïtis, irisaandoeningen, aandoeningen van het corpus ciliare, panuveïtis, iritis, cystoïd maculaoedeem en maculair netvliesoedeem.
@@ -141,6 +154,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Het enige Nederlandse product is doorgehaald en lokale oogtoediening geeft nauwelijks systemische blootstelling” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Travoprost CF 40 microgram/ml, oogdruppels, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Travoprost CF 40 microgram/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111943_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 150
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fentanyl: voorspelde nieuwe indicatie Nefrogeen syndroom van inadequate antidiurese (NSIAD) (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de samengestelde gegevens (de vergunnings…"
 monitor_inn: "Fentanyl"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
@@ -113,6 +113,19 @@ Dit geneesmiddel is in Nederland op de markt.
 
 <!-- review:end nl-lic-20261112-fentanyl-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-fentanyl-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fentanyl Sandoz matrixpleister 12 µg/uur, pleisters voor transdermaal gebruik (registratienummer RVG 100316), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Volwassenen
+> Fentanyl Sandoz matrixpleister is geïndiceerd voor de bestrijding van ernstige chronische pijn waarbij langdurige toediening van opioïden vereist is.
+
+Bron: [Fentanyl Sandoz matrixpleister 12 µg/uur, pleisters voor transdermaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100316_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100316; SmPC bijgewerkt op 29-DEC-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fentanyl-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Aandoeningen met mogelijke contra-indicatie (afgeleid uit de kennisgrafiek, niet uit de bijsluitertekst):** onder andere hypertensie en hypotensie, orthostatische hypotensie, het lange-QT-syndroom en torsades de pointes, leverfalen en leverziekte, nierziekte, COPD en astma, pancreatitis, galblaasziekte, inflammatoire darmziekte, angststoornissen, goedaardige prostaathyperplasie, kaliumdeficiëntie en middelenmisbruik/-afhankelijkheid.
@@ -150,6 +163,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “1 van de 1 vergunningen is geldig” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “De enige Nederlandse vergunning is doorgehaald, en de veiligheidsgegevens uit de bijsluiter ontbreken (blokkerende datalacune)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fentanyl Sandoz matrixpleister 12 µg/uur, pleisters voor transdermaal gebruik als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fentanyl Sandoz matrixpleister 12 µg/uur, pleisters voor transdermaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100316_smpc.pdf) |
 
 <!-- review:end log -->
 

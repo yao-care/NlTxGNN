@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 326
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "topotecan"
 predicted_indications: ["female breast carcinoma", "adult germ cell tumor"]
 description: "Topotecan: voorspelde nieuwe indicatie Mammacarcinoom (female breast carcinoma) (bewijsniveau L5). In Nederland, CBG-vergunningen: 8 (geldig: 7)"
@@ -122,6 +122,20 @@ Het registratienummer RVG 112402 (Topotecan Fresenius Kabi 1 mg/ml, concentraat 
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-topotecan-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Topotecan Sandoz 1 mg/ml, concentraat voor oplossing voor infusie (registratienummer RVG 105701), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Topotecan monotherapie wordt toegepast bij de behandeling van:
+> • patiënten met gemetastaseerd ovariumcarcinoom indien eerstelijnstherapie of daaropvolgende behandelingen niet aanslaan
+> • patiënten met recidiverend kleincellig longcarcinoom (SCLC) voor wie opnieuw behandelen met een eerstelijnstherapie niet geschikt wordt geacht (zie rubriek 5.1).
+
+Bron: [Topotecan Sandoz 1 mg/ml, concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h105701_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 105701; SmPC bijgewerkt op 26-AUG-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-topotecan-1 -->
+
 ## Cytotoxiciteit
 
 | Onderdeel | Inhoud |
@@ -174,6 +188,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-24 | “Deze vergunning is doorgehaald. Bij een eventuele vervolgsta” → “Dit registratienummer komt niet voor in de actuele Geneesmid” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Topotecan Sandoz 1 mg/ml, concentraat voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Topotecan Sandoz 1 mg/ml, concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h105701_smpc.pdf) |
 
 <!-- review:end log -->
 

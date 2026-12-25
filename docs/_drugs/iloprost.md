@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 182
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Iloprost"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "pulmonary arteriovenous malformation (disease)", "diffuse alopecia areata"]
 description: "Iloprost: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L5). In Nederland, CBG-vergunningen: 8 (geldig: 7)"
@@ -93,6 +93,19 @@ Deze vergunning (CBG-MEB) is **geldig**. Het product is op de markt.
 
 <!-- review:end nl-lic-20261112-iloprost-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-iloprost-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Iloprost Waymade 20 microgram/ml, concentraat voor oplossing voor infusie (registratienummer RVG 118323), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van het gevorderde stadium van thromboangiitis obliterans (ziekte van Buerger) met ernstige ischemie in de extremiteit, in gevallen waarbij revascularisatie niet is geïndiceerd.
+> Behandeling van ernstige, chronische ischemie in de extremiteiten (perifere arteriële occlusieve ziekte (PAOD) stadium III & IV volgens Fontaine) in gevallen waarbij reconstructieve vaatchirurgie of percutane transluminale angioplastiek niet meer mogelijk is.
+
+Bron: [Iloprost Waymade 20 microgram/ml, concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118323_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 118323; SmPC bijgewerkt op 09-MAR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-iloprost-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (geen bijsluitertekst, dus indicatief): leverfalen, chronische obstructieve longziekte (COPD), ernstige vroege COPD, hypotensie, longoedeem en bronchiale aandoeningen.
@@ -132,6 +145,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Er is momenteel 1 geldige vergunning van de 1 voor een iloprost-product in de verzamelde gegevens, en h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Het werkingsmechanisme is niet gedocumenteerd en de enige Nederlandse vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Iloprost Waymade 20 microgram/ml, concentraat voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Iloprost Waymade 20 microgram/ml, concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118323_smpc.pdf) |
 
 <!-- review:end log -->
 

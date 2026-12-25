@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "pitavastatin"
 predicted_indications: ["cholesterol-ester transfer protein deficiency", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "feline acquired immunodeficiency syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pitavastatin: voorspelde nieuwe indicatie Cholesterylester-transfereiwitdeficiëntie (cholesterol-ester transfer protein deficiency) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lo…"
 ---
 
@@ -91,6 +91,18 @@ Er zijn vergunningen bij het CBG-MEB geregistreerd (aantallen en de status per r
 
 <!-- review:end nl-lic-20261124b-pitavastatin-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-pitavastatin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Livazo 2 mg filmomhulde tabletten (registratienummer RVG 103768), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Livazo is geïndiceerd voor het verlagen van verhoogd totaal cholesterol (TC) en LDL-C, bij volwassenen, adolescenten en kinderen in de leeftijd van 6 jaar of ouder met primaire hypercholesterolemie, inclusief heterozygote familiaire hypercholesterolemie en gecombineerde (gemengde) dyslipidemie, wanneer respons op dieet en andere niet-farmacologische maatregelen onvoldoende zijn.
+
+Bron: [Livazo 2 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103768_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 103768; SmPC bijgewerkt op 04-FEB-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-pitavastatin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Aandoeningen met een contra-indicatierelatie in de kennisgraaf** (geen tekst uit de SmPC): leverziekte, galblaasziekte, hypothyreoïdie, myxoedeem, congenitale hypothyreoïdie, myopathie, spierziekte, skeletspierziekte, familiaire periodieke paralyse, hypotensie, rabdomyolyse, nodulaire fasciitis, verminderde nierfunctie en letsel.
@@ -129,6 +141,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Livalo (pitavastatin calcium) prescribing information, Kowa Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44dcbf97-99ec-427c-ba50-207e0069d6d2) |
 | 2026-11-24 | “Er is één vergunning (CBG-MEB).” → “Er zijn vergunningen bij het CBG-MEB geregistreerd (aantalle” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Livazo 2 mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Livazo 2 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103768_smpc.pdf) |
 
 <!-- review:end log -->
 

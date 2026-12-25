@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 317
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "tetracaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "bronchitis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "acne keloid", "hydroa vacciniforme, familial", "amyopathic dermatomyositis", "cauda equina syndrome", "irritable bowel syndrome"]
 description: "Tetracaine: voorspelde nieuwe indicatie Acrodermatitis chronica atrophicans (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 4)"
@@ -134,6 +134,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-tetracaine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Minims Tetracainehydrochloride 5 mg/ml, oogdruppels, oplossing (registratienummer RVG 09372), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Oculair anestheticum, gebruikt bij het verwijderen van corpus alienum en kleine chirurgische ingrepen.
+
+Bron: [Minims Tetracainehydrochloride 5 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09372_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 09372; SmPC bijgewerkt op 11-APR-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-tetracaine-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties uit de kennisgraaf** (afkomstig uit de kennisgraaf, niet uit de officiële productinformatie): epilepsie, nierziekte, leverziekte, galblaasziekte, hartziekte en cardiovasculaire aandoeningen, plotselinge hartstilstand, hartgeleidingsstoornissen, ademhalingsfalen, myasthenia gravis en andere neuromusculaire-overgangsaandoeningen, butyrylcholinesterasedeficiëntie, hyperthyreoïdie (Graves, thyreotoxicose), uveïtis en andere oogaandoeningen (iris, corpus ciliare, oogontsteking, conjunctivitis) en pyoureter.
@@ -179,6 +191,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Tetracaïne is in Nederland op de markt: 1 van de 1 vergunningen is geldig” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “(1 van de 1 vergunningen is geldig)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: tetracaine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01fba5f8-a60a-444c-9abd-299540b8815a) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minims Tetracainehydrochloride 5 mg/ml, oogdruppels, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Minims Tetracainehydrochloride 5 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09372_smpc.pdf) |
 
 <!-- review:end log -->
 

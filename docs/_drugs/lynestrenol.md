@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 4
 monitor_inn: "Lynestrenol"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "insomnia (disease)", "leprosy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lynestrenol: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L4). Oorspronkelijke indicatie: Niet vermeld in de voor dit rapport verzamelde vergunningsgegevens"
 ---
 
@@ -94,6 +94,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-lynestrenol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Orgametril, 5 mg tabletten (registratienummer RVG 00278), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+>  Polymenorroe;
+>  Menorragie en metrorragie;
+>  Bepaalde gevallen van primaire en secundaire amenorroe en oligomenorroe met onvoldoende eigen oestrogeenvorming;
+
+Bron: [Orgametril, 5 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00278_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 00278; SmPC bijgewerkt op 07-MAR-18; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lynestrenol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit product zijn in de verzamelde gegevens geen waarschuwingen, contra-indicaties of interacties beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter via het CBG-MEB voor veiligheidsinformatie.
@@ -126,6 +140,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-24 | “Lynestrenol is een progestageen (voorloper van norethisteron) dat in Nederland i” → “Lynestrenol is een progestageen (voorloper van norethisteron” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Orgametril, 5 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Orgametril, 5 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00278_smpc.pdf) |
 
 <!-- review:end log -->
 

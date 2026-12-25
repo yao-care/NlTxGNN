@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 232
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "miconazole"
 predicted_indications: ["acne (disease)"]
 description: "Miconazole: voorspelde nieuwe indicatie acne (acne (disease)) (bewijsniveau L4). In Nederland, CBG-vergunningen: 20 (geldig: 19)"
@@ -128,6 +128,18 @@ Er zijn geldige vergunningen geregistreerd (aantallen en de status per registrat
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-miconazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Daktarin creme 20 mg/g, creme (registratienummer RVG 06193), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Infecties van huid en nagels door dermatofyten en Candida-soorten.
+
+Bron: [Daktarin creme 20 mg/g, creme — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06193_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06193; SmPC bijgewerkt op 02-MAR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-miconazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de veiligheidsinformatie wordt verwezen naar de SmPC en de bijsluiter.
@@ -171,6 +183,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 109548//07461: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Er is 1 vergunning geregistreerd, en deze is geldig.” → “Er zijn geldige vergunningen geregistreerd (aantallen en de ” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Daktarin creme 20 mg/g, creme als citaat toegevoegd | Sectie met bronnen toegevoegd | [Daktarin creme 20 mg/g, creme — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06193_smpc.pdf) |
 
 <!-- review:end log -->
 

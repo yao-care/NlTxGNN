@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Adenosine"
 predicted_indications: ["obsolete bundle branch block"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Adenosine: voorspelde nieuwe indicatie Verouderde bundeltakblok (obsolete bundle branch block) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 5)"
 ---
 
@@ -82,6 +82,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-adenosine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Adenosine Fresenius Kabi 3 mg/ml, oplossing voor injectie in een voorgevulde spuit (registratienummer RVG 114014), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Enkel voor volwassenen:
+> Snelle omzetting naar een normaal sinusritme van paroxismale, supraventriculaire tachycardieën, met inbegrip van accessoire geleidingsweg tachycardieën (syndroom van Wolff-ParkinsonWhite).
+
+Bron: [Adenosine Fresenius Kabi 3 mg/ml, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114014_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 114014; SmPC bijgewerkt op 11-JUL-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-adenosine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de gegevens zijn 100 interacties gevonden. Belangrijke (ernstige) interacties zijn onder meer met **cisapride**, **dolasetron** en **papaverine**. Matige interacties zijn onder meer met famotidine, claritromycine, granisetron, levofloxacine, ondansetron en palonosetron. Meerdere andere interacties hebben een niet-bepaald niveau.
@@ -106,11 +119,12 @@ Voor de overige veiligheidsinformatie (waarschuwingen en contra-indicaties) word
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: adenosine prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9508caf5-0e3a-4d32-909d-bff7ea40ec30) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Adenosine Fresenius Kabi 3 mg/ml, oplossing voor injectie in een voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Adenosine Fresenius Kabi 3 mg/ml, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114014_smpc.pdf) |
 
 <!-- review:end log -->
 

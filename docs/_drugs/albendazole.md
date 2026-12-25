@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "albendazole"
 predicted_indications: ["coenurosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Albendazole: voorspelde nieuwe indicatie Coenurose (coenurosis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 4)"
 ---
 
@@ -131,6 +131,18 @@ Raadpleeg voor de officiële indicatietekst de SmPC (Samenvatting van de Product
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-albendazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Eskazole 400 mg, tabletten (registratienummer RVG 118764//15437), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Eskazole kan worden gebruikt voor de behandeling van hydatide-cysten veroorzaakt door Echinococcus granulosus of E. multilocularis. Het kan worden gebruikt als medicinale therapie bij patiënten bij wie operatie onmogelijk is. Tevens kan het worden gebruikt als pre- of postoperatieve toevoeging bij chirurgische ingrepen (zie rubriek 4.2).
+
+Bron: [Eskazole 400 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h15437_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 118764//15437; SmPC bijgewerkt op 13-NOV-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-albendazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** in de bronnen zijn 139 interacties met albendazol gevonden. De volgende zijn een greep daaruit.
@@ -166,6 +178,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
 | 2026-11-24 | “Er is 1 vergunning, en die is geldig.” → “Er zijn geldige vergunningen (aantallen en de status per reg” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Eskazole 400 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Eskazole 400 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h15437_smpc.pdf) |
 
 <!-- review:end log -->
 

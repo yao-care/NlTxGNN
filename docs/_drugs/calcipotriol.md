@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 67
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Calcipotriol: voorspelde nieuwe indicatie Seborroïsche keratose (bewijsniveau L3). Oorspronkelijke indicatie: Niet vastgelegd in de beschikbare vergunningsgegevens (de indicatiete…"
 monitor_inn: "Calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -122,6 +122,18 @@ Het middel is op de markt.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-calcipotriol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Calcipotriol Sandoz lotion 0,05 mg/ml, oplossing voor cutaan gebruik (registratienummer RVG 101239), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Calcipotriol Sandoz lotion 0,05 mg/ml is geïndiceerd voor de lokale behandeling van mild tot matige hoofdhuidpsoriasis (psoriasis vulgaris).
+
+Bron: [Calcipotriol Sandoz lotion 0,05 mg/ml, oplossing voor cutaan gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101239_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101239; SmPC bijgewerkt op 10-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-calcipotriol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor waarschuwingen en contra-indicaties uit de officiële productinformatie zijn in de voor dit rapport samengestelde gegevens geen gegevens beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter van het CBG-MEB voor de officiële veiligheidsinformatie.
@@ -183,6 +195,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Er is momenteel 1 geldige vergunning van de 1 vergunning(en) voor calcipotriol in de gebruikte gegevens; h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken gegevens over de officiële veiligheidsinformatie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Calcipotriol Sandoz lotion 0,05 mg/ml, oplossing voor cutaan gebruik als citaat toegevoegd | Sectie met bronnen toegevoegd | [Calcipotriol Sandoz lotion 0,05 mg/ml, oplossing voor cutaan gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101239_smpc.pdf) |
 
 <!-- review:end log -->
 

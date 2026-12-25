@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 306
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Sulpiride"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "syndromic myopia", "atypical glycine encephalopathy"]
 description: "Sulpiride: voorspelde nieuwe indicatie Retinale dystrofie met of zonder extraoculaire afwijkingen (retinal dystrophy with or without extraocular anomalies) (bewijsniveau L5). Oorspronkelijke indicati…"
@@ -99,6 +99,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-sulpiride-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Dogmatil 50, capsules 50 mg (registratienummer RVG 06279), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Psychosen
+> Manie
+> Symptomatische behandeling van ernstige vormen van opwinding en onrust.
+
+Bron: [Dogmatil 50, capsules 50 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06279_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06279; SmPC bijgewerkt op 09-FEB-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-sulpiride-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties (farmacologische doelwitten):** de verzamelde gegevens vermelden geen interacties met andere geneesmiddelen, maar wel de doelwitten van sulpiride: dopamine D2- en D3-receptoren en koolzuuranhydrase 1, 7 en 12.
@@ -135,6 +149,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-15 | “RVG 120540//06279 (ingetrokken)” → “RVG 120540//06279 (niet geregistreerd)” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL26 (sulpiride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL26) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dogmatil 50, capsules 50 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Dogmatil 50, capsules 50 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06279_smpc.pdf) |
 
 <!-- review:end log -->
 

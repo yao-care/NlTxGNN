@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 211
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "loperamide"
 predicted_indications: ["acute contagious conjunctivitis", "amebic dysentery", "conjunctivitis", "gastroduodenitis", "pseudomembranous conjunctivitis", "chronic follicular conjunctivitis", "conjunctival folliculosis", "serous conjunctivitis except viral", "parasitic conjunctivitis", "Angelucci syndrome"]
 description: "Loperamide: voorspelde nieuwe indicatie Acute contagious conjunctivitis (bewijsniveau L5). In Nederland, CBG-vergunningen: 34 (geldig: 31)"
@@ -126,6 +126,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-loperamide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Imodium 2 mg harde capsules (registratienummer RVG 06945), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> De symptomatische behandeling van acute of chronische diarree, wanneer geen effectieve causale therapie mogelijk is.
+
+Bron: [Imodium 2 mg harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06945_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06945; SmPC bijgewerkt op 06-AUG-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-loperamide-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afkomstig uit het TxGNN-netwerk, geen bijsluitertekst): leverziekte, galblaasaandoening, paralytische ileus, darmobstructie, familiaire viscerale myopathie, dysenterie, diarree, infectieuze diarree en infectieuze darmziekten.
@@ -147,6 +159,19 @@ Raadpleeg voor de officiële waarschuwingen en contra-indicaties de SmPC (Samenv
 - SmPC/bijsluitertekst van het CBG-MEB (waarschuwingen en contra-indicaties) ophalen en verwerken.
 - Gegevens over het werkingsmechanisme aanvullen vanuit DrugBank.
 - Een plausibele biologische hypothese met preklinisch bewijs voordat verdere evaluatie zinvol is; gezien de oogindicatie ook een beoordeling van de toedieningsroute (lokaal oogpreparaat versus oraal).
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Imodium 2 mg harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Imodium 2 mg harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06945_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Etoricoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "benign prostatic hyperplasia (disease)", "kyphoscoliotic heart disease", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Etoricoxib: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L5). In Nederland, CBG-vergunningen: 47 (geldig: 46)"
 ---
 
@@ -115,6 +115,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-etoricoxib-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Etoricoxib Sandoz 30 mg, filmomhulde tabletten (registratienummer RVG 114108), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Etoricoxib Sandoz is geïndiceerd bij volwassenen en adolescenten van 16 jaar en ouder voor de symptomatische verlichting van artrose, reumatoïde artritis (RA), spondylitis ankylopoetica en de pijn en verschijnselen van ontsteking bij acute jichtartritis.
+> Etoricoxib Sandoz is geïndiceerd bij volwassenen en adolescenten van 16 jaar en ouder voor de kortdurende behandeling van matige pijn na tandheelkundige ingrepen.
+
+Bron: [Etoricoxib Sandoz 30 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114108_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 114108; SmPC bijgewerkt op 25-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-etoricoxib-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de veiligheid wordt verwezen naar de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL) van het product, zoals beoordeeld door het CBG-MEB. In de samengestelde data zijn geen waarschuwingen of contra-indicaties beschikbaar.
@@ -145,11 +158,12 @@ Uit de literatuur over andere hoofdpijnaandoeningen komen wel veiligheidssignale
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL416146 (etoricoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416146) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Etoricoxib Sandoz 30 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Etoricoxib Sandoz 30 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114108_smpc.pdf) |
 
 <!-- review:end log -->
 

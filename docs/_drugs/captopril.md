@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "captopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Captopril: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 6 (geldig: 5)"
 ---
 
@@ -105,6 +105,19 @@ Volgens de lokale gegevens van het CBG-MEB is de marktstatus van captopril: **in
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-captopril-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Captopril Accord 12,5 mg, tabletten (registratienummer RVG 23055), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hypertensie:
+> Captopril is bestemd voor de behandeling van hypertensie. Het kan als monotherapie worden toegepast of, bij onvoldoende resultaat, in combinatie met andere antihypertensiva, in het bijzonder diuretica (zie rubrieken 4.3, 4.4, 4.5 en 5.1).
+
+Bron: [Captopril Accord 12,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h23055_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 23055; SmPC bijgewerkt op 13-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-captopril-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de interactiegegevens staan 289 interacties. De meeste zijn van matig niveau, enkele van licht niveau. Voorbeelden:
@@ -140,6 +153,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: captopril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017) |
 | 2026-11-24 | “De vergunningstabel wordt door het programma toegevoegd. De enige in de lokale g” → “De registraties in de gegevens omvatten enkelvoudige captopr” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Captopril Accord 12,5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Captopril Accord 12,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h23055_smpc.pdf) |
 
 <!-- review:end log -->
 

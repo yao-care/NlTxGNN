@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 295
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rivastigmine: voorspelde nieuwe indicatie Glaucoom (bewijsniveau L5). Oorspronkelijke indicatie: Ziekte van Alzheimer (en verwante aandoeningen…"
 monitor_inn: "Rivastigmine"
 predicted_indications: ["glaucoma"]
@@ -126,6 +126,19 @@ Dit kan de beschikbaarheid van een geschikte formulering voor oculair gebruik be
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-rivastigmine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Rivastigmine Viatris 1,5 mg, harde capsule (registratienummer RVG 102697), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Symptomatische behandeling van lichte tot matig ernstige dementie bij de ziekte van Alzheimer.
+> Symptomatische behandeling van lichte tot matig ernstige dementie bij patiënten met idiopathische ziekte van Parkinson.
+
+Bron: [Rivastigmine Viatris 1,5 mg, harde capsule — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102697_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102697; SmPC bijgewerkt op 14-MAY-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-rivastigmine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf (geen productteksten):** de TxGNN-kennisgraaf koppelt rivastigmine aan onder meer epilepsie, astma, chronische obstructieve longziekte (COPD), actieve maagzweer, urinewegobstructie, hartgeleidingsstoornissen (waaronder sick-sinussyndroom en atrioventriculair blok), plotselinge hartstilstand, ziekte van Parkinson en andere parkinsonistische aandoeningen, basaalganglialaandoeningen, focale handdystonie, blefarospasme, diarree en anorexia nervosa. Deze koppelingen zijn niet afkomstig van de officiële bijsluiter en moeten worden geverifieerd.
@@ -174,6 +187,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse vergunning ingetrokken en ontbreekt productgebonden veiligheidsinformatie, waardoor verdere beoordeling nu” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “Beoordelen of een geschikte oculaire formulering mogelijk is en hoe de ingetrokken vergunning daarop van invloed is” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: rivastigmine tartrate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52781229-ee82-43f9-a113-4419a611978d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rivastigmine Viatris 1,5 mg, harde capsule als citaat toegevoegd | Sectie met bronnen toegevoegd | [Rivastigmine Viatris 1,5 mg, harde capsule — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102697_smpc.pdf) |
 
 <!-- review:end log -->
 

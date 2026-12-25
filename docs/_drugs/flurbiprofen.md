@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 163
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Flurbiprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "hypermobility of coccyx"]
 description: "Flurbiprofen: voorspelde nieuwe indicatie Acromesomele dysplasie, type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (bewijsniveau L5)."
@@ -106,6 +106,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-flurbiprofen-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Strepfen Citroen & Honing 8,75 mg, zuigtabletten (registratienummer RVG 101477), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Strepfen Citroen & Honing 8,75 mg, zuigtabletten zijn geïndiceerd voor het symptomatisch verlichten van keelpijn gedurende een korte periode voor volwassenen en kinderen ouder dan 12 jaar.
+
+Bron: [Strepfen Citroen & Honing 8,75 mg, zuigtabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101477_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101477; SmPC bijgewerkt op 26-MAY-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-flurbiprofen-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor veiligheidsinformatie (waarschuwingen en contra-indicaties) wordt verwezen naar de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL).
@@ -141,6 +153,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Het CBG-MEB registreert voor dit middel één geldige vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Lurbiro (flurbiprofen) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7ebf7427-eaae-4035-a6b2-0ea6381e8763) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Strepfen Citroen & Honing 8,75 mg, zuigtabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Strepfen Citroen & Honing 8,75 mg, zuigtabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101477_smpc.pdf) |
 
 <!-- review:end log -->
 

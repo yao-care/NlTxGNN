@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "benzylpenicillin"
 predicted_indications: ["pericoronitis", "gingival recession", "canker sore", "ulcerative stomatitis", "denture stomatitis", "chemotherapy-induced oral mucositis", "leukoplakia of gingiva"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Benzylpenicillin: voorspelde nieuwe indicatie Pericoronitis (bewijsniveau L5). In Nederland, CBG-vergunningen: 24 (geldig: 23)"
 ---
 
@@ -115,6 +115,18 @@ Het CBG-MEB (College ter Beoordeling van Geneesmiddelen) is de bevoegde instanti
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-benzylpenicillin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Benzathinebenzylpenicilline Sandoz 600.000 IE, poeder en oplosmiddel voor suspensie voor injectie (registratienummer RVG 118693), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Benzathinebenzylpenicilline Sandoz is geïndiceerd bij volwassenen, adolescenten, kinderen en neonaten voor de behandeling en profylaxe van de volgende infecties veroorzaakt door pathogenen die gevoelig zijn voor penicilline (zie rubriek 5.1):
+
+Bron: [Benzathinebenzylpenicilline Sandoz 600.000 IE, poeder en oplosmiddel voor suspensie voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118693_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 118693; SmPC bijgewerkt op 17-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-benzylpenicillin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de samengestelde gegevens zijn 22 interacties geregistreerd. De belangrijkste:
@@ -143,11 +155,12 @@ Voor waarschuwingen en contra-indicaties: raadpleeg de SmPC (Samenvatting van de
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Pfizerpen (penicillin g potassium) prescribing information, Roerig](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efef4846-9497-41af-8dd6-518f86eca7f2) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Benzathinebenzylpenicilline Sandoz 600.000 IE, poeder en oplosmiddel voor suspensie voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Benzathinebenzylpenicilline Sandoz 600.000 IE, poeder en oplosmiddel voor suspensie voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118693_smpc.pdf) |
 
 <!-- review:end log -->
 

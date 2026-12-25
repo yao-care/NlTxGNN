@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Sulfasalazine"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "WHIM syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis"]
 description: "Sulfasalazine: voorspelde nieuwe indicatie Brachydactylie-syndactylie-syndroom (brachydactyly-syndactyly syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
@@ -112,6 +112,18 @@ Raadpleeg voor actuele informatie het CBG-MEB.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-sulfasalazine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Salazopyrine zetpil, zetpillen 500 mg (registratienummer RVG 00633), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Salazopyrine zetpillen zijn geïndiceerd voor de behandeling van proctitis.
+
+Bron: [Salazopyrine zetpil, zetpillen 500 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00633_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 00633; SmPC bijgewerkt op 11-SEP-19; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-sulfasalazine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit rapport zijn geen waarschuwingen of contra-indicaties uit de officiële productinformatie (SmPC) beschikbaar. Raadpleeg de SmPC voor de volledige veiligheidsinformatie.
@@ -162,6 +174,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Een afweging van de marktstatus, omdat de enige Nederlandse registratie is ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Azulfidine En-Tabs (sulfasalazine) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b9ef541a-93c8-4428-ba45-398aa0b327d1) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Salazopyrine zetpil, zetpillen 500 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Salazopyrine zetpil, zetpillen 500 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00633_smpc.pdf) |
 
 <!-- review:end log -->
 

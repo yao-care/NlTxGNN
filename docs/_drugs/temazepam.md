@@ -5,7 +5,7 @@ parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 312
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Temazepam: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 ---
@@ -88,6 +88,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-temazepam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Temazepam Aurobindo 10 mg, capsules (registratienummer RVG 12905), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Korte termijn-behandeling van slapeloosheid.
+> Benzodiazepinen zijn alleen geïndiceerd wanneer de aandoening ernstig of invaliderend is of bij het individu extreem veel leed veroorzaakt.
+
+Bron: [Temazepam Aurobindo 10 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12905_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 12905; SmPC bijgewerkt op 18-JUN-18; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-temazepam-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor veiligheidsinformatie uit de officiële productinformatie ontbreken gegevens. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter.
@@ -109,6 +122,18 @@ Deze lijst is afkomstig uit een kennisgraaf en moet worden gecontroleerd aan de 
 **Overige aandachtspunten uit de literatuur:** rebound-insomnie na staken, risico op tolerantie en afhankelijkheid, en extra voorzichtigheid bij ouderen.
 
 ---
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Temazepam Aurobindo 10 mg, capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Temazepam Aurobindo 10 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12905_smpc.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

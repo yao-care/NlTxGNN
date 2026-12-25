@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 50
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Baclofen: voorspelde nieuwe indicatie ADHD (attention deficit-hyperactivity disorder) (bewijsniveau L5). Oorspronkelijke indicatie: Spasticiteit (algemeen bekend gebruik"
 monitor_inn: "Baclofen"
 predicted_indications: ["attention deficit-hyperactivity disorder", "nicotine dependence"]
@@ -129,6 +129,19 @@ Het middel is in Nederland op de markt. Voor de actuele situatie en de goedgekeu
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-baclofen-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Lioresal 10, tabletten 10 mg (registratienummer RVG 06347), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van spierspasmen van spinale of cerebrale origine.
+> Pediatrische patiënten
+
+Bron: [Lioresal 10, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06347_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06347; SmPC bijgewerkt op 21-OCT-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-baclofen-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Aandoeningen met een mogelijke contra-indicatie volgens de kennisgraaf (geen bijsluitertekst):** epilepsie, nierziekte, pyoureter, psychotische stoornis, schizofreniforme stoornis, psychische stoornis, schizoaffectieve stoornis, schizofrenie, beroerte en cerebrovasculaire aandoeningen, herseninfarct, aandoeningen van het autonome zenuwstelsel (waaronder het syndroom van Horner en autonome dysreflexie) en aandoeningen van de blaashals. Dit zijn signalen uit het model. Ze zijn geen vervanging van de officiële contra-indicaties en moeten worden getoetst aan de SmPC. Bij ADHD is vooral de overlap met psychiatrische aandoeningen en epilepsie van belang.
@@ -189,6 +202,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “e enige Nederlandse vergunning is doorgehaald en d” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Er is 1 geldige vergunning (van 1 vergunning in totaal); h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lioresal 10, tabletten 10 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Lioresal 10, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06347_smpc.pdf) |
 
 <!-- review:end log -->
 

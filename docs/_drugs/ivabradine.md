@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 189
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ivabradine: voorspelde nieuwe indicatie Hypertrichose (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens van het CBG-MEB (indicatietekst ontbr…"
 monitor_inn: "ivabradine"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
@@ -131,6 +131,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-ivabradine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Ivabradine Synthon 2,5 mg, filmomhulde tabletten (registratienummer RVG 118292), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Symptomatische behandeling van chronische stabiele angina pectoris
+> Ivabradine is geïndiceerd voor de symptomatische behandeling van chronische stabiele angina pectoris bij volwassenen met coronaire hartziekte die een normaal sinusritme hebben en een hartfrequentie ≥ 70 spm. Ivabradine is geïndiceerd voor gebruik:
+> - bij volwassenen die intolerant zijn of een contra-indicatie hebben voor bètablokkers
+> - of in combinatie met bètablokkers bij patiënten die met een optimale bètablokkerdosis onvoldoende onder controle zijn.
+
+Bron: [Ivabradine Synthon 2,5 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118292_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 118292; SmPC bijgewerkt op 13-APR-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ivabradine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Waarschuwingen en contra-indicaties uit de bijsluiter/SmPC zijn niet beschikbaar in de samengestelde gegevens. Raadpleeg de SmPC voor veiligheidsinformatie.
@@ -166,6 +181,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Alle vijf vergunningen zijn geldig en h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ivabradine Synthon 2,5 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Ivabradine Synthon 2,5 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h118292_smpc.pdf) |
 
 <!-- review:end log -->
 

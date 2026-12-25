@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 341
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "verapamil"
 predicted_indications: ["obsolete bundle branch block", "malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "periodic paralysis with transient compartment-like syndrome"]
 description: "Verapamil: voorspelde nieuwe indicatie Obsolete bundle branch block (bewijsniveau L5). In Nederland, CBG-vergunningen: 20 (geldig: 19)"
@@ -142,6 +142,19 @@ Raadpleeg het CBG-MEB voor de actuele status.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-verapamil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Isoptin SR 240, tabletten met gereguleerde afgifte 240 mg (registratienummer RVG 12102), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Lichte tot matige hypertensie.
+> Angina pectoris, inclusief Prinzmetal-angina (profylactisch), in het bijzonder bij patiënten bij wie bètablokkers gecontra-indiceerd zijn.
+
+Bron: [Isoptin SR 240, tabletten met gereguleerde afgifte 240 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12102_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 12102; SmPC bijgewerkt op 06-FEB-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-verapamil-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties volgens de kennisgraaf (niet gebaseerd op bijsluitertekst):** nier- en leverziekte, galblaasziekte, angio-oedeem (diverse vormen), neutropenie en agranulocytose, aortastenose, hypotensie, hypertrofische cardiomyopathie, nierarterie-obstructie, myasthenia gravis en neuromusculaire aandoeningen, ventriculaire tachycardie (waaronder catecholaminerge polymorfe vorm), atrioventriculair blok en hartfalen.
@@ -187,6 +200,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 57532: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Beoordeling van de regulatoire route, gezien het ontbreken van een geldige Neder” → “Beoordeling van de regulatoire route” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Isoptin SR 240, tabletten met gereguleerde afgifte 240 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Isoptin SR 240, tabletten met gereguleerde afgifte 240 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12102_smpc.pdf) |
 
 <!-- review:end log -->
 

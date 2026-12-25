@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 325
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Topiramate: voorspelde nieuwe indicatie Trigeminuszenuwneoplasma (bewijsniveau L5). Oorspronkelijke indicatie: Epilepsie met gegeneraliseerde tonisch-clonische aanvallen…"
 monitor_inn: "topiramate"
 predicted_indications: ["trigeminal nerve neoplasm"]
@@ -130,6 +130,19 @@ Het middel wordt in Nederland op de markt gebracht.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-topiramate-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Topiramaat Accord 25 mg filmomhulde tabletten (registratienummer RVG 102978), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Monotherapie bij volwassenen, adolescenten en kinderen ouder dan 6 jaar met partiële aanvallen met of zonder secundaire gegeneraliseerde aanvallen en primair gegeneraliseerde tonisch-clonische aanvallen.
+> Adjuvante therapie bij kinderen van 2 jaar en ouder, adolescenten en volwassenen met partiële aanvallen met of zonder secundaire generalisatie of met primair gegeneraliseerde tonisch-clonische aanvallen en voor de behandeling van aanvallen geassocieerd met het Lennox-Gastaut syndroom.
+
+Bron: [Topiramaat Accord 25 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102978_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102978; SmPC bijgewerkt op 17-OCT-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-topiramate-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor waarschuwingen en contra-indicaties uit de productinformatie zijn geen gegevens beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor veiligheidsinformatie.
@@ -176,6 +189,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Topamax is in Nederland wel op de markt met 1 geldige vergunning van 1” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
 | 2026-11-24 | “Opheldering van de vergunningsstatus in Nederland (de enige vergunning is geannu” → “Opheldering van de vergunningsstatus in Nederland en de besc” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Topiramaat Accord 25 mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Topiramaat Accord 25 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102978_smpc.pdf) |
 
 <!-- review:end log -->
 

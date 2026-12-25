@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 124
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Duloxetine: voorspelde nieuwe indicatie Benigne paroxismale torticollis van de kindertijd (bewijsniveau L5). Oorspronkelijke indicatie: Unipolaire depressie (verder o.a. majeure depressieve stoornis…"
 monitor_inn: "duloxetine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "schizoid personality disorder", "paranoid personality disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type"]
@@ -123,6 +123,19 @@ Raadpleeg voor actuele productinformatie de SmPC en de bijsluiter van de duloxet
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-duloxetine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Duloxetine Krka 30 mg harde maagsapresistente capsules (registratienummer RVG 116063), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van depressie in engere zin.
+> Behandeling van diabetische perifere neuropathische pijn.
+
+Bron: [Duloxetine Krka 30 mg harde maagsapresistente capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h116063_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 116063; SmPC bijgewerkt op 28-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-duloxetine-1 -->
+
 ## Veiligheidsaspecten
 
 - **Aandoeningen met een mogelijke contra-indicatie (uit de kennisgraaf, niet uit de productinformatie):** hypertensie, orthostatische hypotensie, posturaal orthostatisch tachycardiesyndroom, multipele systeematrofie, epilepsie, bipolaire stoornis en andere majeure affectieve stoornissen, leveraandoeningen (waaronder levercirrose, leververvetting en hepatitis), galblaasaandoeningen, hyperglykemie, middelenmisbruik/-afhankelijkheid, stollingsstoornissen, hoekafsluitingsglaucoom, maligne neurolepticasyndroom, SIADH (inclusief nefrogeen syndroom van inadequate antidiurese) en serotoninesyndroom.
@@ -158,6 +171,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Het middel is in Nederland op de markt en er is 1 geldige vergunning van de 1 vergunning bij het CBG-MEB” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Duloxetine Krka 30 mg harde maagsapresistente capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Duloxetine Krka 30 mg harde maagsapresistente capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h116063_smpc.pdf) |
 
 <!-- review:end log -->
 

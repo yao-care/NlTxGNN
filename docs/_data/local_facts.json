@@ -21,14 +21,15 @@
   "items_current": 8533
  },
  "reviews": {
-  "records": 707,
-  "pages": 311,
-  "public_pages_with_records": 310,
+  "records": 1004,
+  "pages": 333,
+  "public_pages_with_records": 332,
   "by_action": {
    "correct": 460,
    "mechanism": 245,
    "rereview": 1,
-   "rereview_result": 1
+   "rereview_result": 1,
+   "section": 297
   }
  },
  "fhir": {
@@ -42,7 +43,7 @@
    "l": "N/A",
    "lt": 279,
    "lv": 278,
-   "r": 0,
+   "r": 1,
    "i": ""
   },
   {
@@ -51,7 +52,7 @@
    "l": "L5",
    "lt": 237,
    "lv": 237,
-   "r": 1,
+   "r": 2,
    "i": "Maligne hypertensieve nierziekte"
   },
   {
@@ -60,7 +61,7 @@
    "l": "L5",
    "lt": 237,
    "lv": 232,
-   "r": 1,
+   "r": 2,
    "i": "Cholesterylester-transfereiwitdeficiëntie"
   },
   {
@@ -69,7 +70,7 @@
    "l": "L5",
    "lt": 217,
    "lv": 213,
-   "r": 1,
+   "r": 2,
    "i": "Hersenstaminfarct"
   },
   {
@@ -78,7 +79,7 @@
    "l": "L2",
    "lt": 213,
    "lv": 208,
-   "r": 1,
+   "r": 2,
    "i": "HIV-infectie"
   },
   {
@@ -87,7 +88,7 @@
    "l": "L5",
    "lt": 177,
    "lv": 174,
-   "r": 2,
+   "r": 3,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },
   {
@@ -96,7 +97,7 @@
    "l": "L5",
    "lt": 167,
    "lv": 162,
-   "r": 1,
+   "r": 2,
    "i": "type Campailla-Martinelli"
   },
   {
@@ -105,7 +106,7 @@
    "l": "L5",
    "lt": 134,
    "lv": 133,
-   "r": 2,
+   "r": 3,
    "i": "pulmonary blastoma"
   }
  ],
@@ -209,8 +210,44 @@
    "l": "L5",
    "lt": 16,
    "lv": 15,
-   "r": 6,
+   "r": 7,
    "i": "polyclonal hyperviscosity syndrome"
+  },
+  {
+   "t": "Bendamustine",
+   "u": "/drugs/bendamustine/",
+   "l": "L1",
+   "lt": 6,
+   "lv": 6,
+   "r": 6,
+   "i": "mantle cell lymphoma"
+  },
+  {
+   "t": "Ciclesonide",
+   "u": "/drugs/ciclesonide/",
+   "l": "L5",
+   "lt": 12,
+   "lv": 11,
+   "r": 6,
+   "i": "atopic eczema"
+  },
+  {
+   "t": "Dalteparin",
+   "u": "/drugs/dalteparin/",
+   "l": "L5",
+   "lt": 17,
+   "lv": 16,
+   "r": 6,
+   "i": "thrombophilia due to protein C deficiency, autosomal recessive"
+  },
+  {
+   "t": "Fexofenadine",
+   "u": "/drugs/fexofenadine/",
+   "l": "L5",
+   "lt": 19,
+   "lv": 18,
+   "r": 6,
+   "i": "rosacea conjunctivitis"
   },
   {
    "t": "Oxytetracycline",
@@ -220,42 +257,6 @@
    "lv": 4,
    "r": 6,
    "i": "chronic rhinosinusitis"
-  },
-  {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 6,
-   "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
-  },
-  {
-   "t": "Arginine",
-   "u": "/drugs/arginine/",
-   "l": "L4",
-   "lt": 54,
-   "lv": 53,
-   "r": 5,
-   "i": "gastroparesis (disease)"
-  },
-  {
-   "t": "Bendamustine",
-   "u": "/drugs/bendamustine/",
-   "l": "L1",
-   "lt": 6,
-   "lv": 6,
-   "r": 5,
-   "i": "mantle cell lymphoma"
-  },
-  {
-   "t": "Ciclesonide",
-   "u": "/drugs/ciclesonide/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 11,
-   "r": 5,
-   "i": "atopic eczema"
   }
  ],
  "example": {
@@ -264,27 +265,161 @@
   "l": "L1",
   "lt": 27,
   "lv": 26,
-  "r": 1,
+  "r": 2,
   "i": "aandachtstekortstoornis met hyperactiviteit"
  },
  "recent_reviews": [
+  {
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cisordinol 2, tabletten 2 mg als citaat…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zonisamide Sandoz 25 mg, harde capsules als…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zolmitriptan",
+   "u": "/drugs/zolmitriptan/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zolmitriptan Aurobindo Disper 2,5 mg…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Retrovir 100 mg capsules, hard als citaat…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Albert Heijn Neusdruppels Xylometazoline…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vincristinesulfaat Teva 1 mg/ml, oplossing…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vinblastinesulfaat 1 mg/ml PCH, oplossing…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Isoptin SR 240, tabletten met gereguleerde…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vecuronium",
+   "u": "/drugs/vecuronium/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vecuronium SUN 10 mg poeder voor oplossing…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vancomycine Sandoz 500 mg, poeder voor…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Valsartan 80 mg tabletten PCH, filmomhulde…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Urofollitropin",
+   "u": "/drugs/urofollitropin/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fostimon Set 75 IE, poeder en oplosmiddel…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tropicamide",
+   "u": "/drugs/tropicamide/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Monofree Tropicamide 0,5%, oogdruppels 5…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Trimethoprim Mylan 100 mg, tabletten als…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tretinoin",
+   "u": "/drugs/tretinoin/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vesanoid, zachte capsules 10 mg als citaat…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trazodone",
+   "u": "/drugs/trazodone/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Trazodon HCl Sandoz 50 mg, tabletten als…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Travoprost CF 40 microgram/ml, oogdruppels…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tranylcypromine",
+   "u": "/drugs/tranylcypromine/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tracydal 20 mg, filmomhulde tabletten als…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tramadol",
+   "u": "/drugs/tramadol/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tramadol HCl Retard Viatris 100 mg…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Topotecan",
+   "u": "/drugs/topotecan/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Topotecan Sandoz 1 mg/ml, concentraat voor…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Topiramate",
+   "u": "/drugs/topiramate/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Topiramaat Accord 25 mg filmomhulde…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tolperisone",
+   "u": "/drugs/tolperisone/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tolpermyo 50 mg filmomhulde tabletten als…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tobramycin",
+   "u": "/drugs/tobramycin/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Obracin 80 mg/2 ml, oplossing voor injectie…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tizanidine",
+   "u": "/drugs/tizanidine/",
+   "s": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Sirdalud 2 mg, tabletten als citaat…",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
   {
    "t": "Benzydamine",
    "u": "/drugs/benzydamine/",
    "s": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de…",
    "d": "2026-12-06"
-  },
-  {
-   "t": "Bendamustine",
-   "u": "/drugs/bendamustine/",
-   "s": "Resultaat herbeoordeling Hodgkin-lymfoom",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vinblastine",
-   "u": "/drugs/vinblastine/",
-   "s": "„De marktstatus is In de handel; de vergunning is geldig” → verwijzing naar overzicht en vergunningstabel",
-   "d": "2026-12-01"
   },
   {
    "t": "Piroxicam",
@@ -293,27 +428,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Metyrapone",
-   "u": "/drugs/metyrapone/",
-   "s": "„momenteel op de markt … 1 van de 1 vergunningen geldig” → verwijzing naar overzicht en vergunningstabel",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ciprofibrate",
-   "u": "/drugs/ciprofibrate/",
-   "s": "„Het product is in de handel in Nederland” → verwijzing naar overzicht en vergunningstabel",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Tiapride",
    "u": "/drugs/tiapride/",
    "s": "“De Nederlandse registratie is doorgehaald en veiligheidsgege” → “De Nederlandse registratie komt niet voor…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pimecrolimus",
-   "u": "/drugs/pimecrolimus/",
-   "s": "“Deze vergunning is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
    "d": "2026-12-01"
   },
   {
@@ -329,33 +446,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Zuclopenthixol",
-   "u": "/drugs/zuclopenthixol/",
-   "s": "“Duidelijkheid over de beschikbaarheid van het middel in Nederland, aangezien de ” → “Duidelijkheid over de…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Verapamil",
-   "u": "/drugs/verapamil/",
-   "s": "“Beoordeling van de regulatoire route, gezien het ontbreken van een geldige Neder” → “Beoordeling van de…",
-   "d": "2026-11-24"
-  },
-  {
    "t": "Tryptophan",
    "u": "/drugs/tryptophan/",
    "s": "“Een beoordeling van de kwaliteit en toedieningsroute van het product, gezien het” → “Een beoordeling van de…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Tramadol",
-   "u": "/drugs/tramadol/",
-   "s": "“Voor deze vergunningen is geen indicatietekst of toedieningsvorm beschikbaar.” → “Voor deze vergunningen is…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Topiramate",
-   "u": "/drugs/topiramate/",
-   "s": "“Opheldering van de vergunningsstatus in Nederland (de enige vergunning is geannu” → “Opheldering van de…",
    "d": "2026-11-24"
   },
   {
@@ -365,102 +458,10 @@
    "d": "2026-11-24"
   },
   {
-   "t": "Terbutaline",
-   "u": "/drugs/terbutaline/",
-   "s": "“Het product is geregistreerd bij het CBG-MEB en de vergunning is geldig.” → “Terbutaline is geregistreerd…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Sertraline",
-   "u": "/drugs/sertraline/",
-   "s": "“Volgens de gegevens van het CBG-MEB is er 1 vergunning, en deze is geldig.” → “Volgens de gegevens van het…",
-   "d": "2026-11-24"
-  },
-  {
    "t": "Selenium",
    "u": "/drugs/selenium/",
    "s": "“Selenium is een spoorelement dat in Nederland als infuusconcentraat (Nutryelt) i” → “Selenium is een…",
    "d": "2026-11-24"
-  },
-  {
-   "t": "Risperidone",
-   "u": "/drugs/risperidone/",
-   "s": "“De lokale gegevens bevatten één registratie, die geldig is.” → “De lokale gegevens bevatten geldige…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Pregabalin",
-   "u": "/drugs/pregabalin/",
-   "s": "“De geregistreerde indicatietekst van deze vergunning is niet beschikbaar in de g” → “De geregistreerde…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Pitavastatin",
-   "u": "/drugs/pitavastatin/",
-   "s": "“Er is één vergunning (CBG-MEB).” → “Er zijn vergunningen bij het CBG-MEB geregistreerd (aantalle”",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Phenylephrine",
-   "u": "/drugs/phenylephrine/",
-   "s": "“Beoordeling van toedieningsroute en formulering (de vergunningen betreffen allee” → “Beoordeling van…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Palonosetron",
-   "u": "/drugs/palonosetron/",
-   "s": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning geannuleerd.”",
-   "d": "2026-11-24"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Benzydamine",
-   "u": "/drugs/benzydamine/",
-   "s": "“Beoordeling van de toedieningsroute: benzydamine is hier geregistreerd als zuigt” → “Beoordeling van de…",
-   "d": "2026-12-06"
-  },
-  {
-   "t": "Vinblastine",
-   "u": "/drugs/vinblastine/",
-   "s": "„De marktstatus is In de handel; de vergunning is geldig” → verwijzing naar overzicht en vergunningstabel",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "s": "„niet meer via deze vergunning beschikbaar” → beschikbaarheid bepaalt mede de toepasbaarheid",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Metyrapone",
-   "u": "/drugs/metyrapone/",
-   "s": "„momenteel op de markt … 1 van de 1 vergunningen geldig” → verwijzing naar overzicht en vergunningstabel",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ciprofibrate",
-   "u": "/drugs/ciprofibrate/",
-   "s": "„Het product is in de handel in Nederland” → verwijzing naar overzicht en vergunningstabel",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tiapride",
-   "u": "/drugs/tiapride/",
-   "s": "“De Nederlandse registratie is doorgehaald en veiligheidsgege” → “De Nederlandse registratie komt niet voor…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pimecrolimus",
-   "u": "/drugs/pimecrolimus/",
-   "s": "“Deze vergunning is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Lubiprostone",
-   "u": "/drugs/lubiprostone/",
-   "s": "“aangezien de vergunning is doorgehaald.” → “aangezien de registratie niet voorkomt in de actuele Geneesm”",
-   "d": "2026-12-01"
   }
  ],
  "files": {

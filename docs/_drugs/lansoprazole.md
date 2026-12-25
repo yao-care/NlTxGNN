@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 198
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lansoprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Lansoprazole: voorspelde nieuwe indicatie Duodenal obstruction (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
@@ -102,6 +102,19 @@ Wel zijn er mogelijk andere lansoprazolproducten op de markt die niet in de same
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-lansoprazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Lansoprazol Aurobindo 15 mg, maagsapresistente capsules (registratienummer RVG 100105), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Behandeling van maag- en darmzweren
+> • Behandeling van brandend maagzuur (reflux oesophagitis)
+
+Bron: [Lansoprazol Aurobindo 15 mg, maagsapresistente capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100105_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100105; SmPC bijgewerkt op 04-DEC-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lansoprazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** In de interactiedatabase zijn in totaal 855 interacties gevonden. Voorbeelden uit de beschikbare lijst:
@@ -146,6 +159,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De enige Nederlandse registratie is doorgehaald en de veiligheidsgegevens uit de productinformatie ontbreken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 114236: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Prevacid (lansoprazole) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71ba78cb-7e46-43eb-9425-fa130f537f84) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lansoprazol Aurobindo 15 mg, maagsapresistente capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Lansoprazol Aurobindo 15 mg, maagsapresistente capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100105_smpc.pdf) |
 
 <!-- review:end log -->
 

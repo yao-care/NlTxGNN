@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Temozolomide"
 predicted_indications: ["cauda equina neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Temozolomide: voorspelde nieuwe indicatie Cauda equina neoplasm (bewijsniveau L5). In Nederland, CBG-vergunningen: 58 (geldig: 58)"
 ---
 
@@ -109,6 +109,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-temozolomide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Ridoca 5 mg harde capsules (registratienummer RVG 106603), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ridoca harde capsules zijn geïndiceerd voor de behandeling van:
+> - volwassen patiënten met onlangs gediagnosticeerd multiform glioblastoom in combinatie met radiotherapie (RT) en daarna als monotherapie
+> - kinderen met een leeftijd vanaf 3 jaar, adolescenten en volwassen patiënten met maligne glioom, zoals multiform glioblastoom of anaplastisch astrocytoom, die recidief of progressie vertonen na standaardtherapie.
+
+Bron: [Ridoca 5 mg harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106603_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106603; SmPC bijgewerkt op 30-MAY-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-temozolomide-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -144,11 +158,12 @@ De voorspelling berust op een computationeel model en één verwante casus (spin
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-20 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ridoca 5 mg harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Ridoca 5 mg harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106603_smpc.pdf) |
 
 <!-- review:end log -->
 

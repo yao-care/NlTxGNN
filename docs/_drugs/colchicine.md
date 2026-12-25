@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 96
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Colchicine: voorspelde nieuwe indicatie Plasmodium falciparum-malaria (bewijsniveau L5). Oorspronkelijke indicatie: Jicht"
 monitor_inn: "Colchicine"
 predicted_indications: ["Plasmodium falciparum malaria", "dermatofibrosarcoma protuberans"]
@@ -113,6 +113,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-colchicine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Colchicine Mylan 0,5 mg, tabletten (registratienummer RVG 103726), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Behandeling van acute jicht waarbij prostaglandinesynthetaseremmers zijn gecontraïndiceerd of door de patiënt niet worden verdragen;
+> • Profylaxe van een jichtaanval, bij het begin van urinezuurverlagende therapie, wanneer prostaglandinesynthetaseremmers gecontraïndiceerd zijn of door de patiënt niet worden verdragen.
+
+Bron: [Colchicine Mylan 0,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103726_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 103726; SmPC bijgewerkt op 14-JUL-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-colchicine-1 -->
+
 ## Cytotoxiciteit
 
 Colchicine is geen antineoplastisch middel in zijn geregistreerde indicaties (jicht, FMF). Dit onderdeel is daarom niet van toepassing op de hoofdvoorspelling.
@@ -176,6 +189,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “(de enige vergunning is ingetrokken)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Colchicine is in Nederland op de markt, met 1 geldige vergunning van 1” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Mitigare (colchicine) prescribing information, Hikma Specialty USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb5f9d85-6b81-49f8-bcd6-17b7bfbc10f2) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Colchicine Mylan 0,5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Colchicine Mylan 0,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103726_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 170
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "gemcitabine"
 predicted_indications: ["rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "endometrial mixed adenocarcinoma", "villoglandular endometrial endometrioid adenocarcinoma", "endometrial mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "mucin-rich endometrial endometrioid adenocarcinoma"]
 description: "Gemcitabine: voorspelde nieuwe indicatie Rectum mucinous adenocarcinoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 22 (geldig: 22)"
@@ -145,6 +145,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-gemcitabine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Gemcitabine SUN 1000 mg poeder voor oplossing voor infusie (registratienummer RVG 100527), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Gemcitabine is in combinatie met cisplatine geïndiceerd voor de behandeling van lokaal gevorderd of gemetastaseerd blaascarcinoom.
+> Gemcitabine is geïndiceerd voor de behandeling van patiënten met lokaal gevorderd of gemetastaseerd adenocarcinoom van de pancreas.
+
+Bron: [Gemcitabine SUN 1000 mg poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100527_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100527; SmPC bijgewerkt op 30-MAY-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-gemcitabine-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -217,6 +230,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Het enige gevonden product is doorgehaald. Dit hoeft niet te betekenen dat gemcitabine in Nederland niet beschikbaar is, maar dat moet worde” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “omdat het enige gevonden product is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-20 | "Gedetailleerde gegevens over het werkingsmechanisme uit DrugBank zijn niet beschikbaar in de data die voor dit rapport zijn samengesteld. De bovenstaande beschrijving komt uit de mechanistische onderbouwing van de voorspelling" replaced with a sourced mechanism-of-action statement | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Gemcitabine SUN 1000 mg poeder voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Gemcitabine SUN 1000 mg poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100527_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 301
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "simvastatin"
 predicted_indications: ["brain stem infarction", "cholesterol-ester transfer protein deficiency", "HIV infectious disease", "ABri amyloidosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Simvastatin: voorspelde nieuwe indicatie Brain stem infarction (bewijsniveau L5). In Nederland, CBG-vergunningen: 76 (geldig: 73)"
@@ -138,6 +138,19 @@ Let op: deze gegevens zijn beperkt en kunnen onvolledig zijn; controleer de actu
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-simvastatin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Simvastatine Accord 10 mg filmomhulde tabletten (registratienummer RVG 100363), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hypercholesterolemie
+> Behandeling van primaire hypercholesterolemie of gemengde dislipidemie, als aanvulling op een dieet wanneer de respons op dieet en andere niet-farmacologische behandelingen (bijv. lichaamsbeweging, afvallen) onvoldoende is.
+
+Bron: [Simvastatine Accord 10 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100363_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100363; SmPC bijgewerkt op 24-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-simvastatin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Aandoeningen met een mogelijke contra-indicatie (volgens de kennisgraaf, niet op basis van bijsluitertekst)**: pancreatitis, leverziekte, galblaasaandoeningen, trombocytopenie, hyperglykemie, maagzweer, myopathie en spierziekten, rabdomyolyse, diabetes mellitus, diabetische ketoacidose, hypotensie, jicht, middelenmisbruik, stollingsstoornissen, acuut coronair syndroom, coronaire hartziekte en myocardinfarct, hemoglobinopathie en hypofosfatemie. Deze lijst is afkomstig uit een kennisgraaf en moet worden getoetst aan de SmPC.
@@ -184,6 +197,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 118547//13194: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 119659//30930: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 120559//30930: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Simvastatine Accord 10 mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Simvastatine Accord 10 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100363_smpc.pdf) |
 
 <!-- review:end log -->
 

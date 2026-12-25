@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 196
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Landiolol: voorspelde nieuwe indicatie Lingual-faciale-buccale dyskinesie (bewijsniveau L5). Oorspronkelijke indicatie: Supraventriculaire tachycardie (boezemfibrilleren/-fladderen)…"
 monitor_inn: "landiolol"
 predicted_indications: ["lingual-facial-buccal dyskinesia", "chronic tic disorder", "psychogenic movement disorders", "extrapyramidal and movement disease", "benign shuddering attacks", "primary orthostatic tremor"]
@@ -112,6 +112,20 @@ De registratie RVG 116684 (Rapibloc 20 mg/2 ml concentraat voor oplossing voor i
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-landiolol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Rapibloc 300 mg poeder voor oplossing voor infusie (registratienummer RVG 116682), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Landiolol is geïndiceerd voor gebruik bij volwassenen voor:
+> • Supraventriculaire tachycardie en voor de snelle controle van de ventrikelfrequentie bij patiënten met atriumfibrillatie of atriumflutter tijdens perioperatieve, postoperatieve of andere omstandigheden waarin kortdurende controle van de ventrikelfrequentie met een kortwerkend middel gewenst is.
+> • Niet-compensatoire sinustachycardie wanneer volgens het oordeel van de arts specifieke interventie bij een snelle hartfrequentie nodig is.
+
+Bron: [Rapibloc 300 mg poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h116682_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 116682; SmPC bijgewerkt op 31-AUG-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-landiolol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Farmacologisch profiel**: Landiolol bindt aan de β1-adrenoceptor (ADRB1) en, in veel mindere mate, aan de β2-adrenoceptor (ADRB2). Er zijn geen specifieke geneesmiddelinteracties met een interactieniveau vastgelegd.
@@ -142,6 +156,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-24 | Verwijderd: “(1 geldige vergunning van 1)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rapibloc 300 mg poeder voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Rapibloc 300 mg poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h116682_smpc.pdf) |
 
 <!-- review:end log -->
 

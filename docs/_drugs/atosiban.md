@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "atosiban"
 predicted_indications: ["primary hereditary glaucoma", "open-angle glaucoma", "congenital hypotrichosis milia", "alopecia", "hypotrichosis simplex of the scalp", "vascular disease", "diffuse alopecia areata", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "visceral calciphylaxis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atosiban: voorspelde nieuwe indicatie Primair erfelijk glaucoom (primary hereditary glaucoma) (bewijsniveau L5). In Nederland, CBG-vergunningen: 8 (geldig: 7)"
 ---
 
@@ -97,6 +97,22 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-atosiban-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Atosiban Accord 37,5 mg/5 ml concentraat voor oplossing voor infusie (registratienummer RVG 115743), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Atosiban Accord is geïndiceerd om een dreigende vroeggeboorte uit te stellen bij zwangere volwassen vrouwen met:
+> - regelmatige baarmoedercontracties met een duur van minimaal 30 seconden en een frequentie van ≥4 per half uur
+> - ontsluiting van 1 tot 3 cm (0-3 voor nullipara’s) en verstrijking van ≥50%
+> - een doorlopen zwangerschap van 24 tot 33 volledige weken
+> - een normale hartslag van de foetus
+
+Bron: [Atosiban Accord 37,5 mg/5 ml concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115743_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115743; SmPC bijgewerkt op 16-MAY-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-atosiban-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Receptorinteracties**: atosiban werkt als ligand op de V1A-, V1B-, V2- en oxytocinereceptor (farmacologische doelwitten, geen meldingen van geneesmiddelinteracties).
@@ -122,11 +138,12 @@ Raadpleeg voor verdere veiligheidsinformatie de SmPC (Samenvatting van de Produc
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL382301 (atosiban): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL382301) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atosiban Accord 37,5 mg/5 ml concentraat voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Atosiban Accord 37,5 mg/5 ml concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115743_smpc.pdf) |
 
 <!-- review:end log -->
 

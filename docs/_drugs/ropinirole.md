@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 297
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ropinirole"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "retinal dystrophy with or without extraocular anomalies", "schizophrenia", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "atypical glycine encephalopathy", "myopia 26, X-linked, female-limited", "Charcot-Marie-Tooth disease, demyelinating, type 1G"]
 description: "Ropinirole: voorspelde nieuwe indicatie Attention deficit-hyperactivity disorder (bewijsniveau L3). In Nederland, CBG-vergunningen: 45 (geldig: 45)"
@@ -122,6 +122,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-ropinirole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Requip-Modutab 2 mg, tabletten met verlengde afgifte (registratienummer RVG 100571), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van de ziekte van Parkinson onder de volgende voorwaarden:
+> • Aanvangsbehandeling als monotherapie teneinde de toepassing van levodopa uit te stellen.
+> • In combinatie met levodopa, tijdens het verloop van de ziekte als het effect van levodopa vermindert of inconsistent wordt en fluctuaties in het therapeutisch effect optreden (“end of dose” of “on-off” type fluctuaties).
+
+Bron: [Requip-Modutab 2 mg, tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100571_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100571; SmPC bijgewerkt op 24-AUG-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ropinirole-1 -->
+
 ## Veiligheidsoverwegingen
 
 De gegevens uit de bijsluiter van het CBG-MEB zijn niet beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor veiligheidsinformatie.
@@ -151,11 +165,12 @@ De gegevens uit de bijsluiter van het CBG-MEB zijn niet beschikbaar. Raadpleeg d
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9ba4108-7095-4771-840e-bf1e08b5f4da) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Requip-Modutab 2 mg, tabletten met verlengde afgifte als citaat toegevoegd | Sectie met bronnen toegevoegd | [Requip-Modutab 2 mg, tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100571_smpc.pdf) |
 
 <!-- review:end log -->
 

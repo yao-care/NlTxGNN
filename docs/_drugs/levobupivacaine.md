@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 203
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "levobupivacaine"
 predicted_indications: ["gastroduodenitis"]
 description: "Levobupivacaine: voorspelde nieuwe indicatie Gastroduodenitis (bewijsniveau L5). In Nederland, CBG-vergunningen: 8 (geldig: 8)"
@@ -105,6 +105,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-levobupivacaine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Levobupivacaïne Fresenius Kabi 0,625 mg/ml, oplossing voor infusie (registratienummer RVG 113445), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Volwassenen
+> Pijnbehandeling
+> Continue epidurale infusie voor de pijnbehandeling van voornamelijk postoperatieve pijn of weeën.
+
+Bron: [Levobupivacaïne Fresenius Kabi 0,625 mg/ml, oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113445_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 113445; SmPC bijgewerkt op 01-JUL-19; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-levobupivacaine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (TxGNN/PrimeKG, geen bijsluitertekst): nierziekte, pyoureter, leverziekte, galblaasziekte, myasthenia gravis (waaronder myasthenia gravis met volwassen onset), aandoeningen van de neuromusculaire overgang, butyrylcholinesterasedeficiëntie, hart- en vaatziekten en hartziekten.
@@ -147,6 +161,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Het CBG-MEB-register vermeldt voor dit middel uitsluitend een doorgehaalde vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “en de enige Nederlandse vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levobupivacaïne Fresenius Kabi 0,625 mg/ml, oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Levobupivacaïne Fresenius Kabi 0,625 mg/ml, oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113445_smpc.pdf) |
 
 <!-- review:end log -->
 

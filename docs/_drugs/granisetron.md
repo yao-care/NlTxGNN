@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 175
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Granisetron: voorspelde nieuwe indicatie Manische bipolaire stoornis (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de samengestelde data (de vergunningstekst is lee…"
 monitor_inn: "granisetron"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "acute contagious conjunctivitis", "angioedema", "allergic urticaria", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "bronchitis", "cold urticaria", "conjunctivitis"]
@@ -125,6 +125,19 @@ Het middel is in Nederland op de markt.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-granisetron-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Granisetron-hameln 1 mg/ml, concentraat voor oplossing voor injectie of infusie (registratienummer RVG 100089), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Granisetron-hameln is geïndiceerd bij volwassenen voor de preventie en behandeling van
+> - acute misselijkheid en braken geassocieerd met chemotherapie en radiotherapie,
+
+Bron: [Granisetron-hameln 1 mg/ml, concentraat voor oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100089_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100089; SmPC bijgewerkt op 09-JUL-20; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-granisetron-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties uit de kennisgraaf** (afgeleid uit geneesmiddel-ziekte-relaties in de TxGNN-kennisgraaf PrimeKG, niet uit de bijsluitertekst):
@@ -192,6 +205,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “(1 geldige vergunning van 1)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56) |
 | 2026-11-24 | “Beoordelen of er een toedieningsroute beschikbaar is die past bij de beoogde ind” → “Beoordelen of er een toedieningsroute beschikbaar is die pas” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Granisetron-hameln 1 mg/ml, concentraat voor oplossing voor injectie of infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Granisetron-hameln 1 mg/ml, concentraat voor oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100089_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 152
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "Finasteride"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly"]
 description: "Finasteride: voorspelde nieuwe indicatie Ambras-type hypertrichosis universalis congenita (Ambras type hypertrichosis universalis congenita) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld…"
@@ -129,6 +129,18 @@ Bij het CBG-MEB zijn geldige vergunningen geregistreerd (actuele aantallen staan
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-finasteride-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Finasteride Accord 1 mg, filmomhulde tabletten (registratienummer RVG 100577), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Finasteride Accord 1 mg is geïndiceerd voor de behandeling van het eerste stadium van haaruitval (alopecia androgenetica) bij mannen. Bij mannen van 18-41 jaar stabiliseert Finasteride Accord 1 mg het proces van alopecia androgenetica. Werkzaamheid bij bitemporale recessie en haarverlies in het eindstadium is niet vastgesteld.
+
+Bron: [Finasteride Accord 1 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100577_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100577; SmPC bijgewerkt op 12-NOV-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-finasteride-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (geen bijsluitertekst): leverziekte en galblaasziekte.
@@ -171,6 +183,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De enige Nederlandse vergunning is bovendien doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 119270//27397: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Finasteride Accord 1 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Finasteride Accord 1 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100577_smpc.pdf) |
 
 <!-- review:end log -->
 

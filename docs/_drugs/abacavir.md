@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Abacavir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 description: "Abacavir: voorspelde nieuwe indicatie Simian immunodeficiency virus-infectie (simian immunodeficiency virus infection) (bewijsniveau L5). In Nederland, CBG-vergunningen: 17 (geldig: 15)"
 ---
 
@@ -100,6 +100,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-abacavir-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Abacavir Accord 300 mg, filmomhulde tabletten (registratienummer RVG 117120), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Abacavir Accord is geïndiceerd bij antiretrovirale combinatietherapie voor de behandeling van Humaan Immunodeficiëntie Virus (hiv-) infecties bij volwassenen, adolescenten en kinderen (zie rubrieken 4.4 en 5.1).
+> De aangetoonde voordelen van Abacavir Accord zijn vooral gebaseerd op resultaten van studies bij naïeve volwassen patiënten, die combinatietherapie op basis van tweemaal daags doseren kregen (zie rubriek 5.1).
+
+Bron: [Abacavir Accord 300 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117120_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 117120; SmPC bijgewerkt op 28-NOV-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-abacavir-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties en waarschuwingen**: In de voor dit rapport verzamelde data zijn geen tekstgegevens uit de bijsluiter of SmPC opgenomen. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) van het CBG-MEB voor volledige veiligheidsinformatie.
@@ -121,11 +134,12 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-12-01; eerdere versie bewaard in het record) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Abacavir Accord 300 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Abacavir Accord 300 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117120_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "fluvastatin"
 predicted_indications: ["HIV infectious disease", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "fibroma of prostate"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Fluvastatin: voorspelde nieuwe indicatie Hiv-infectie (HIV infectious disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 10 (geldig: 9)"
 ---
 
@@ -105,6 +105,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-fluvastatin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fluvastatine Accord 80 mg tabletten met verlengde afgifte (registratienummer RVG 109965), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Dyslipidemie
+> Behandeling van volwassenen met primaire hypercholesterolemie of gemengde dyslipidemie, toegevoegd bij een dieet, wanneer de reactie op een dieet en andere niet farmacologische behandelingen (bv. lichamelijke activiteit, gewichtsvermindering) onvoldoende is.
+
+Bron: [Fluvastatine Accord 80 mg tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109965_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109965; SmPC bijgewerkt op 16-JUN-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fluvastatin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf**: leverziekte, galblaasziekte, myopathie, spierziekte, skeletspierziekte, familiaire periodieke paralyse, hypotensieve aandoening, middelenmisbruik/-afhankelijkheid, rabdomyolyse, nodulaire fasciitis en letsel.
@@ -131,11 +144,12 @@ Er is geen enkele geregistreerde klinische studie en geen studie die aantoont da
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Fluvastatin Sodium Er (fluvastatin sodium) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ab4296c-87c2-4c64-b218-d620eef51310) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluvastatine Accord 80 mg tabletten met verlengde afgifte als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fluvastatine Accord 80 mg tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109965_smpc.pdf) |
 
 <!-- review:end log -->
 

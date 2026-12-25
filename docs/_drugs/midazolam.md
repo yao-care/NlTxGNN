@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 233
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "midazolam"
 predicted_indications: ["insomnia (disease)"]
 description: "Midazolam: voorspelde nieuwe indicatie Slapeloosheid (insomnia (disease)) (bewijsniveau L3). In Nederland, CBG-vergunningen: 37 (geldig: 36)"
@@ -126,6 +126,25 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-midazolam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Midazolam Accord 1 mg/ml, oplossing voor injectie of infusie (registratienummer RVG 100470), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Midazolam is een kortwerkend slaapinducerend geneesmiddel dat is geïndiceerd:
+> Bij volwassenen:
+> • “CONSCIOUS SEDATION” vóór en tijdens diagnostische of therapeutische ingrepen met of zonder lokale anesthesie.
+> • ANESTHESIE
+> – Premedicatie vóór inleiding van anesthesie
+> – Inleiding van anesthesie
+> – Als sedatieve component bij gecombineerde anesthesie
+> • SEDATIE OP DE INTENSIVE CARE
+
+Bron: [Midazolam Accord 1 mg/ml, oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100470_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100470; SmPC bijgewerkt op 26-MAR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-midazolam-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties (uit de kennisgraaf, niet uit de bijsluitertekst):** chronische obstructieve longziekte (COPD, waaronder ernstige vroeg beginnende vorm), levercirrose, geslotenkamerhoekglaucoom, chronische nierziekte, chronisch nierfalen en terminaal nierfalen.
@@ -165,6 +184,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Analyse van de praktische haalbaarheid gezien de ingetrokken registraties en de beschikbare toedieningswegen” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 112883: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Midazolam Accord 1 mg/ml, oplossing voor injectie of infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Midazolam Accord 1 mg/ml, oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100470_smpc.pdf) |
 
 <!-- review:end log -->
 

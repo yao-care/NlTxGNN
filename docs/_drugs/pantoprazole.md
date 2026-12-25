@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 265
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "pantoprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Pantoprazole: voorspelde nieuwe indicatie Duodenal obstruction (bewijsniveau L5). In Nederland, CBG-vergunningen: 51 (geldig: 49)"
@@ -136,6 +136,21 @@ Dit moet worden getoetst aan de feitelijke beschikbaarheid van generieke product
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-pantoprazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Pantoprazol SUN 40 mg, poeder voor oplossing voor injectie (registratienummer RVG 102490), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Pantoprazol SUN is geïndiceerd voor gebruik bij volwassenen voor:
+> - Refluxoesofagitis
+> - Maagzweer en zweer in twaalfvingerige darm
+> - Syndroom van Zollinger-Ellison en andere aandoeningen die gepaard gaan met pathologische hypersecretie.
+
+Bron: [Pantoprazol SUN 40 mg, poeder voor oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102490_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102490; SmPC bijgewerkt op 14-JUL-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-pantoprazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afkomstig uit grafrelaties, niet uit de productinformatie): osteoporose, postmenopauzale osteoporose, botbreuk en pernicieuze anemie. Dit sluit aan bij bekende zorgen over langdurig gebruik van protonpompremmers, zoals verminderde opname van calcium en vitamine B12.
@@ -177,6 +192,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “De Nederlandse vergunningen zijn doorgehaald en veiligheidsgegevens uit de productinformatie ontbreken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 120126//18300: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pantoprazol SUN 40 mg, poeder voor oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Pantoprazol SUN 40 mg, poeder voor oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102490_smpc.pdf) |
 
 <!-- review:end log -->
 

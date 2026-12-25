@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Azathioprine"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "WHIM syndrome", "granulomatous disease, chronic, autosomal recessive, 5", "osteoarthritis", "granulomatous disease with defect in neutrophil chemotaxis", "acromesomelic dysplasia, Hunter-Thompson type"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Azathioprine: voorspelde nieuwe indicatie Colobomateuze microftalmie-rizomele dysplasiesyndroom (colobomatous microphthalmia-rhizomelic dysplasia syndrome) (bewijsniveau L5). Oorspronkelijke indicati…"
 ---
 
@@ -98,6 +98,18 @@ In de voor dit rapport samengestelde gegevens zijn geldige registraties opgenome
 
 <!-- review:end nl-lic-20261124b-azathioprine-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-azathioprine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Azathioprine Teva 50 mg, tabletten (registratienummer RVG 10467), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Azathioprine behoort tot de antimetabolieten en wordt als immunosuppressivum gegeven als monotherapie, maar vaker in combinatie met andere middelen (gewoonlijk corticosteroïden) en methoden die de immuunrespons beïnvloeden. Een therapeutisch effect kan mogelijk pas na weken of maanden aantoonbaar worden. Het kan een steroïdsparend effect omvatten, waarbij de toxiciteit, die gepaard gaat met hoge dosering en langdurig gebruik van corticosteroïden verminderd wordt.
+
+Bron: [Azathioprine Teva 50 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10467_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 10467; SmPC bijgewerkt op 08-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-azathioprine-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -139,6 +151,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-24 | “Bij de voor dit rapport samengestelde gegevens is één registratie opgenomen. De ” → “In de voor dit rapport samengestelde gegevens zijn geldige r” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Azathioprine Teva 50 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Azathioprine Teva 50 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10467_smpc.pdf) |
 
 <!-- review:end log -->
 

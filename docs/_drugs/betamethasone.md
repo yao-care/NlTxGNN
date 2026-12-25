@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 7
 monitor_inn: "betamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Betamethasone: voorspelde nieuwe indicatie Folliculaire mucinose (alopecia mucinosa) (bewijsniveau L4). In Nederland, CBG-vergunningen: 31 (geldig: 30)"
 ---
 
@@ -109,6 +109,25 @@ De registraties in de gegevens omvatten zowel enkelvoudige betamethasonpreparate
 
 <!-- review:end nl-lic-20261124b-betamethasone-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-betamethasone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Betnelan zalf 1 mg/g, zalf (registratienummer RVG 04520), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Betnelan zalf, vloeistof en emulsie bevatten een sterk, werkend lokaal corticosteroïd, geïndiceerd voor volwassenen, ouderen en kinderen vanaf 1 jaar ter verlichting van de ontstekings- en pruritusverschijnselen van steroïdgevoelige dermatosen. Hiertoe behoren:
+> - psoriasis (met uitzondering van uitgebreide “plaque psoriasis”)
+> - gelichenificeerd eczeem
+> - lichen planus
+> - lichen sclerosus et atrophicus
+> - granuloma annulare
+> - lupus erythematosus discoïdes
+> - pustulosis palmaris et plantaris
+
+Bron: [Betnelan zalf 1 mg/g, zalf — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h04520_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 04520; SmPC bijgewerkt op 01-DEC-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-betamethasone-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties**: er zijn in totaal 1883 interacties vastgelegd. Voorbeelden:
@@ -140,6 +159,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-24 | “De dosering in de productnaam (twee werkzame stoffen) wijst mogelijk op een comb” → “De registraties in de gegevens omvatten zowel enkelvoudige b” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Betnelan zalf 1 mg/g, zalf als citaat toegevoegd | Sectie met bronnen toegevoegd | [Betnelan zalf 1 mg/g, zalf — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h04520_smpc.pdf) |
 
 <!-- review:end log -->
 

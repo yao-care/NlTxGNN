@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 210
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "liothyronine"
 predicted_indications: ["renal hypodysplasia/aplasia", "bilateral renal agenesis", "Carney complex", "peripheral dysostosis", "Potter sequence", "acrodysostosis with or without hormone resistance", "angiomyxoma", "myxoma", "hypotrichosis simplex of the scalp"]
 description: "Liothyronine: voorspelde nieuwe indicatie Renale hypodysplasie/aplasie (renal hypodysplasia/aplasia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 5)"
@@ -97,6 +97,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-liothyronine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Cytomel 25 microgram, tabletten (registratienummer RVG 108769), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Cytomel wordt gebruikt bij de behandeling van hypothyreoïdie additioneel aan de behandeling met levothyroxine. Cytomel is geïndiceerd bij niet-toxisch struma.
+
+Bron: [Cytomel 25 microgram, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108769_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 108769; SmPC bijgewerkt op 24-JAN-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-liothyronine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (niet afkomstig van de officiële productinformatie): hypertensie, hypofyse-insufficiëntie (inclusief groeihormoondeficiëntie en hypogonadotroop hypogonadisme), syndroom van Kallmann, syndroom van Sheehan, osteoporose, diabetes mellitus, diabetische ketoacidose, coronaire hartziekte en myocardinfarct.
@@ -135,6 +147,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Bovendien is het enige Nederlandse product doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Cytomel (liothyronine sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cytomel 25 microgram, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Cytomel 25 microgram, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108769_smpc.pdf) |
 
 <!-- review:end log -->
 

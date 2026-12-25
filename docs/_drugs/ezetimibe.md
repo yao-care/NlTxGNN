@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ezetimibe"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ezetimibe: voorspelde nieuwe indicatie Cholesterylester-transfereiwitdeficiëntie (cholesterol-ester transfer protein deficiency) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lokal…"
 ---
 
@@ -106,6 +106,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Indicatieteksten zijn in de lokale gegevens niet vastgelegd.
 
+<!-- review:begin nl-lsmpc-20261225-ezetimibe-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Ezetimibe Viatris 10 mg, tabletten (registratienummer RVG 113553), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Primaire hypercholesterolemie
+> Ezetimibe Viatris, toegediend samen met een HMG-CoA-reductaseremmer (statine), is aangewezen als aanvullende therapie bij dieet voor patiënten met primaire (heterozygote familiaire en niet-familiaire) hypercholesterolemie die niet voldoende onder controle zijn met een statine alleen.
+
+Bron: [Ezetimibe Viatris 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113553_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 113553; SmPC bijgewerkt op 25-APR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ezetimibe-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de data zijn 209 interacties vastgelegd. Matig ernstig zijn onder meer chenodeoxycholzuur, eluxadoline, rosuvastatine en simvastatine. Voor veel andere stoffen (o.a. metformine, omeprazol, pantoprazol, glimepiride, morfine) is het niveau onbekend.
@@ -130,11 +143,12 @@ Raadpleeg voor de overige veiligheidsinformatie (waarschuwingen en contra-indica
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ezetimibe Viatris 10 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Ezetimibe Viatris 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113553_smpc.pdf) |
 
 <!-- review:end log -->
 

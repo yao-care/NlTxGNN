@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Epinephrine"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Epinephrine: voorspelde nieuwe indicatie Obstructieve longziekte (obstructive lung disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 52 (geldig: 51)"
 ---
 
@@ -141,6 +141,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-epinephrine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Jext 150 microgram oplossing voor injectie in een voorgevulde pen (registratienummer RVG 106307), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Jext is geïndiceerd voor gebruik bij de noodbehandeling van ernstige acute allergische reacties (anafylaxie) op insectensteken of -beten, voedsel, geneesmiddelen en andere allergenen evenals idiopathische of inspannings-geïnduceerde anafylaxie.
+
+Bron: [Jext 150 microgram oplossing voor injectie in een voorgevulde pen — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106307_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106307; SmPC bijgewerkt op 02-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-epinephrine-1 -->
+
 ## Veiligheidsoverwegingen
 
 De volgende gegevens zijn beschikbaar:
@@ -183,6 +195,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-11-24 | “Voor dit middel is in de lokale data één vergunning geregistreerd. De vergunning” → “Voor dit middel zijn in de lokale data geldige vergunningen ” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Opheldering van de formulering en het regelgevend traject in Nederland, aangezie” → “Opheldering van de formulering en het regelgevend traject in” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Jext 150 microgram oplossing voor injectie in een voorgevulde pen als citaat toegevoegd | Sectie met bronnen toegevoegd | [Jext 150 microgram oplossing voor injectie in een voorgevulde pen — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106307_smpc.pdf) |
 
 <!-- review:end log -->
 

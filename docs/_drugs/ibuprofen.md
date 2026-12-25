@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 181
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Ibuprofen: voorspelde nieuwe indicatie Acromesomelische dysplasie, type Hunter-Thompson (bewijsniveau L5). Oorspronkelijke indicatie: Reumatoïde artritis, artrose, juveniele idiopathische artritis…"
 monitor_inn: "Ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -101,6 +101,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-ibuprofen-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Albert Heijn Ibuprofen 200 mg, omhulde tabletten (registratienummer RVG 100714), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Symptomatische verlichting van matige tot gemiddelde pijn zoals hoofdpijn, menstruatiepijn, kiespijn, koorts en pijn bij griep en verkoudheid, spierpijn, reumatische pijn en koorts en pijn na vaccinatie.
+
+Bron: [Albert Heijn Ibuprofen 200 mg, omhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100714_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100714; SmPC bijgewerkt op 07-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ibuprofen-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de veiligheid is geen tekst uit de bijsluiter of SmPC verwerkt in de data die voor dit rapport is samengesteld. Raadpleeg daarom de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter via het CBG-MEB.
@@ -164,6 +176,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “De enige Nederlandse registratie is vervallen, en g” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Albert Heijn Ibuprofen 200 mg, omhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Albert Heijn Ibuprofen 200 mg, omhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100714_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 173
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "glucagon"
 predicted_indications: ["irritable bowel syndrome"]
 description: "Glucagon: voorspelde nieuwe indicatie Prikkelbare darmsyndroom (irritable bowel syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 6)"
@@ -121,6 +121,19 @@ Er zijn geldige registraties (aantallen en de status per registratie: zie het sn
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-glucagon-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van GlucaGen HypoKit 1 mg, poeder en oplosmiddel voor oplossing voor injectie (registratienummer RVG 02011), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Therapeutische indicatie
+> GlucaGen is geïndiceerd voor de behandeling van ernstige hypoglykemische reacties, die kunnen optreden tijdens de behandeling met insuline bij kinderen en volwassenen met diabetes mellitus.
+
+Bron: [GlucaGen HypoKit 1 mg, poeder en oplosmiddel voor oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h02011_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 02011; SmPC bijgewerkt op 10-DEC-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-glucagon-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** in de samengestelde data zijn 24 interacties gevonden, allemaal van niveau *Minor*. Het gaat onder meer om warfarine en een reeks bètablokkers (o.a. acebutolol, atenolol, bisoprolol, carvedilol, metoprolol, propranolol, sotalol en timolol).
@@ -153,6 +166,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 120327//02011: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 | 2026-11-24 | “Er is 1 registratie, en die is geldig. Het bijbehorende product is een enkelvoud” → “Er zijn geldige registraties (aantallen en de status per reg” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van GlucaGen HypoKit 1 mg, poeder en oplosmiddel voor oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [GlucaGen HypoKit 1 mg, poeder en oplosmiddel voor oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h02011_smpc.pdf) |
 
 <!-- review:end log -->
 

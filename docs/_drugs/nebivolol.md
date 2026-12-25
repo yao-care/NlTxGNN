@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 243
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nebivolol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
 description: "Nebivolol: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 23)"
@@ -118,6 +118,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-nebivolol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Nebivolol Glenmark 2,5 mg, tabletten (registratienummer RVG 101610), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hypertensie
+> Behandeling van essentiële hypertensie.
+> Chronisch hartfalen (CHF)
+
+Bron: [Nebivolol Glenmark 2,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101610_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101610; SmPC bijgewerkt op 29-MAY-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-nebivolol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf** (niet afkomstig uit de productinformatie): leverfalen, leverziekte, galblaasziekte, diabetes mellitus, diabetische ketoacidose, perifeer vaatlijden (waaronder claudicatio intermittens en perifere arteriële ziekte), hypoglykemie, atrioventriculair blok, bronchiale aandoeningen, sikkelsinussyndroom (sick sinus syndrome) en de familiaire vorm daarvan.
@@ -155,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-10-31 | Verwijderd: “Alleen deze ene, inmiddels ingetrokken vergunning is bekend” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “Opheldering over de status van de ingetrokken registratie en eventuele beschikbare alternatieve producten in Nederland” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nebivolol Glenmark 2,5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Nebivolol Glenmark 2,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101610_smpc.pdf) |
 
 <!-- review:end log -->
 

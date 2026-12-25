@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 311
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Telmisartan"
 predicted_indications: ["Prinzmetal angina", "brain stem infarction", "ABri amyloidosis", "cerebral artery occlusion", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "intracerebral hemorrhage", "Braddock syndrome"]
 description: "Telmisartan: voorspelde nieuwe indicatie Prinzmetal-angina (Prinzmetal angina) (bewijsniveau L5). In Nederland, CBG-vergunningen: 73 (geldig: 72)"
@@ -121,6 +121,19 @@ Controleer bij het CBG-MEB of er andere geldige telmisartanproducten op de Neder
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-telmisartan-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Telmisartan Xiromed 20 mg tabletten (registratienummer RVG 104792), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hypertensie
+> Behandeling van essentiële hypertensie bij volwassenen.
+
+Bron: [Telmisartan Xiromed 20 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104792_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 104792; SmPC bijgewerkt op 09-JUL-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-telmisartan-1 -->
+
 ## Veiligheidsoverwegingen
 
 Gegevens uit de SmPC (waarschuwingen en contra-indicaties) ontbreken in de samengestelde gegevens. Raadpleeg daarom de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL) voor de officiële veiligheidsinformatie.
@@ -179,6 +192,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De enige gevonden vergunning in Nederland is doorgehaald, en officiële veiligheidsgegevens ontbreken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 117646: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Telmisartan Xiromed 20 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Telmisartan Xiromed 20 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104792_smpc.pdf) |
 
 <!-- review:end log -->
 

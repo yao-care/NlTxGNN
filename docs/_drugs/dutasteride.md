@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 125
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dutasteride: voorspelde nieuwe indicatie Ambras-type hypertrichosis universalis congenita (bewijsniveau L5). Oorspronkelijke indicatie: Benigne prostaathyperplasie"
 monitor_inn: "Dutasteride"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "familial isolated trichomegaly"]
@@ -110,6 +110,19 @@ Bij het CBG-MEB zijn geldige vergunningen geregistreerd en het middel is in de h
 
 <!-- review:end nl-lic-20261112-dutasteride-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-dutasteride-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Dutasteride Teva 0,5 mg, zachte capsules (registratienummer RVG 113598), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van matige tot ernstige symptomen van benigne prostaathyperplasie (BPH).
+> Vermindering van het risico op acute urineretentie (AUR) en chirurgie bij patiënten met matige tot ernstige symptomen van BPH.
+
+Bron: [Dutasteride Teva 0,5 mg, zachte capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113598_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 113598; SmPC bijgewerkt op 17-OCT-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-dutasteride-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf** (afkomstig uit de TxGNN-kennisgraaf, niet uit de productinformatie): multipele systeematrofie, posturaal orthostatisch tachycardiesyndroom, orthostatische hypotensie, leverziekte, galblaasaandoening, priapisme en intraoperatief floppy-irissyndroom.
@@ -154,6 +167,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning ingetrokken en ontbreken zowel mechanistische gegevens als officiële veiligheidsinformatie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Toedieningsroute en beschikbaarheid in Nederland nagaan, gezien de ingetrokken vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dutasteride Teva 0,5 mg, zachte capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Dutasteride Teva 0,5 mg, zachte capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113598_smpc.pdf) |
 
 <!-- review:end log -->
 

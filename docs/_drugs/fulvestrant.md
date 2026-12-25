@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 167
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fulvestrant: voorspelde nieuwe indicatie HIV-infectie (bewijsniveau L4). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens (de vergunning bevat geen indicatiete…"
 monitor_inn: "Fulvestrant"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acne (disease)", "brachydactyly-syndactyly syndrome", "hemoglobinopathy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -97,6 +97,22 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-fulvestrant-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fulvestrant Sandoz 50 mg/ml, oplossing voor injectie in een voorgevulde spuit (registratienummer RVG 115994), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Fulvestrant Sandoz wordt gebruikt
+> • als monotherapie voor de behandeling van oestrogeenreceptor positieve, lokaal gevorderde of gemetastaseerde borstkanker bij postmenopauzale vrouwen:
+> - die niet eerder zijn behandeld met endocriene therapie, of
+> - met recidief tijdens of na adjuvante anti-oestrogeenbehandeling, of progressie van de ziekte tijdens een anti-oestrogeenbehandeling.
+> • in combinatie met palbociclib voor de behandeling van hormoonreceptor (HR)-positieve, human epidermal growth factor receptor 2 (HER2)-negatieve, lokaal gevorderde of gemetastaseerde borstkanker bij vrouwen die eerder zijn behandeld met endocriene therapie (zie rubriek 5.1).
+
+Bron: [Fulvestrant Sandoz 50 mg/ml, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115994_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115994; SmPC bijgewerkt op 11-NOV-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fulvestrant-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -151,6 +167,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken de officiële veiligheidsgegevens” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “aangezien er 1 geldige vergunning (van 1) voor dit product is” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fulvestrant Sandoz 50 mg/ml, oplossing voor injectie in een voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fulvestrant Sandoz 50 mg/ml, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115994_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "fosfomycin"
 predicted_indications: ["uterine inflammatory disease", "xanthogranulomatous pyelonephritis", "epiglottitis", "urogenital tuberculosis", "laryngitis", "polyclonal hyperviscosity syndrome", "hyperamylasemia", "pyelitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fosfomycin: voorspelde nieuwe indicatie Ontstekingsziekte van de baarmoeder (uterine inflammatory disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 6)"
 ---
 
@@ -105,6 +105,25 @@ Dit is een eencomponentproduct met fosfomycine, met de status geldig. Raadpleeg 
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-fosfomycin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fomicyt 40 mg/ml poeder voor oplossing voor infusie (registratienummer RVG 115433), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Fomicyt is geïndiceerd in alle leeftijdsgroepen voor de behandeling van de volgende infecties wanneer het niet gepast wordt geacht antibacteriële middelen te gebruiken die gewoonlijk worden aanbevolen voor de initiële behandeling (zie rubriek 4.2, 4.4 en 5.1):
+> − gecompliceerde urineweginfecties
+> − infectieuze endocarditis
+> − bot- en gewrichtsinfecties
+> − in het ziekenhuis opgelopen pneumonie, met inbegrip van longontsteking door mechanische beademing
+> − gecompliceerde infecties van huid en weke delen
+> − bacteriële meningitis
+> − gecompliceerde intra-abdominale infecties
+
+Bron: [Fomicyt 40 mg/ml poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115433_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115433; SmPC bijgewerkt op 11-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fosfomycin-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Relaties in de kennisgraaf (geen tekst uit de SmPC):** de kennisgraaf registreert contra-indicatierelaties met de volgende aandoeningen:
@@ -146,11 +165,12 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC.
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Contepo (fosfomycin disodium) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fomicyt 40 mg/ml poeder voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fomicyt 40 mg/ml poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115433_smpc.pdf) |
 
 <!-- review:end log -->
 

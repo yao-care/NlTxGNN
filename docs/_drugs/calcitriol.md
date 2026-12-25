@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Calcitriol"
 predicted_indications: ["obsolete vitamin D deficiency", "renal tubular acidosis", "acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "hereditary hypophosphatemic rickets"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Calcitriol: voorspelde nieuwe indicatie Verouderde vitamine D-deficiëntie (obsolete vitamin D deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 6)"
 ---
 
@@ -84,6 +84,24 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-calcitriol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Rocaltrol 0,25, capsules 0,25 microgram (registratienummer RVG 08285), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Rocaltrol is geïndiceerd voor de behandeling van:
+> - Preventie en behandeling van renale osteodystrofie bij patiënten met matige tot ernstige nierinsufficiëntie, die al dan niet nierdialyse ondergaan.
+> - Postchirurgische hypoparathyreoïdie.
+> - Idiopathische hypoparathyreoïdie.
+> - Pseudohypoparathyreoïdie.
+> - Vitamine D-afhankelijke rachitis.
+> - Hypofosfatemische vitamine D-resistente rachitis.
+
+Bron: [Rocaltrol 0,25, capsules 0,25 microgram — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08285_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08285; SmPC bijgewerkt op 22-OCT-20; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-calcitriol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties** (uit de interactiedatabase; 100 interacties gevonden, hieronder een selectie):
@@ -109,11 +127,12 @@ Voor overige veiligheidsinformatie (waarschuwingen en contra-indicaties): raadpl
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: calcitriol prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45f78bbe-4bbc-404d-a061-ead3db50908e) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rocaltrol 0,25, capsules 0,25 microgram als citaat toegevoegd | Sectie met bronnen toegevoegd | [Rocaltrol 0,25, capsules 0,25 microgram — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08285_smpc.pdf) |
 
 <!-- review:end log -->
 

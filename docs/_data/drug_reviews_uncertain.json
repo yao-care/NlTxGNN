@@ -1415,6 +1415,712 @@
    ],
    "resolved": "2026-11-24",
    "resolution": "2026-11-24 第二輪逐句對照證據包與快照事實層：原句跟現行 CBG 登記不符，以查核紀錄更正（更正文字不寫死張數）"
+  },
+  {
+   "file": "acarbose.md",
+   "drug": "acarbose",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 119572//12604"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "ambroxol.md",
+   "drug": "ambroxol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 112356"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "ammonia.md",
+   "drug": "ammonia",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/07/436 → https://www.ema.europa.eu/en/documents/product-information/isentress-epar-product-information_nl.pdf (niet-Nederlandstalig document)"
+   ],
+   "reason": "in de gevonden Nederlandse SmPC's staat geen bruikbare rubriek 4.1 Therapeutische indicaties"
+  },
+  {
+   "file": "amylmetacresol.md",
+   "drug": "amylmetacresol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 04174",
+    "CBG-registratienummer: RVG 06556",
+    "CBG-registratienummer: RVG 10987",
+    "CBG-registratienummer: RVG 112654",
+    "CBG-registratienummer: RVG 113894",
+    "CBG-registratienummer: RVG 113895",
+    "CBG-registratienummer: RVG 116225",
+    "CBG-registratienummer: RVG 116226",
+    "CBG-registratienummer: RVG 118243//04174",
+    "CBG-registratienummer: RVG 118436",
+    "CBG-registratienummer: RVG 118439",
+    "CBG-registratienummer: RVG 118467",
+    "CBG-registratienummer: RVG 118468",
+    "CBG-registratienummer: RVG 118469",
+    "CBG-registratienummer: RVG 118470",
+    "CBG-registratienummer: RVG 118471",
+    "CBG-registratienummer: RVG 118472",
+    "CBG-registratienummer: RVG 118473",
+    "CBG-registratienummer: RVG 118474",
+    "CBG-registratienummer: RVG 118475"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 31 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "arginine.md",
+   "drug": "arginine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/19/1381",
+    "CBG-registratienummer: EU/1/25/1955",
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 113026",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 54 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "articaine.md",
+   "drug": "articaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 08182",
+    "CBG-registratienummer: RVG 08183",
+    "CBG-registratienummer: RVG 102889",
+    "CBG-registratienummer: RVG 102892",
+    "CBG-registratienummer: RVG 103658",
+    "CBG-registratienummer: RVG 103660",
+    "CBG-registratienummer: RVG 125660//13675",
+    "CBG-registratienummer: RVG 130042",
+    "CBG-registratienummer: RVG 130043",
+    "CBG-registratienummer: RVG 13674",
+    "CBG-registratienummer: RVG 13675",
+    "CBG-registratienummer: RVG 27863",
+    "CBG-registratienummer: RVG 27864"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 13 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "benzydamine.md",
+   "drug": "benzydamine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 06636",
+    "CBG-registratienummer: RVG 117651"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 2 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "biotin.md",
+   "drug": "biotin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 09077",
+    "CBG-registratienummer: RVG 117795//15333",
+    "CBG-registratienummer: RVG 15333"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 3 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "chlordiazepoxide.md",
+   "drug": "chlordiazepoxide",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 56546"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "cilastatin.md",
+   "drug": "cilastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/19/1420",
+    "CBG-registratienummer: RVG 101614",
+    "CBG-registratienummer: RVG 102982",
+    "CBG-registratienummer: RVG 11089",
+    "CBG-registratienummer: RVG 114780",
+    "CBG-registratienummer: RVG 114781",
+    "CBG-registratienummer: RVG 134699",
+    "CBG-registratienummer: RVG 136075//101614"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 8 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "cyclizine.md",
+   "drug": "cyclizine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 103711"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "didanosine.md",
+   "drug": "didanosine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 101436//25452"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "emtricitabine.md",
+   "drug": "emtricitabine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/03/261 → https://www.ema.europa.eu/en/documents/product-information/emtriva-epar-product-information_nl.pdf (niet-Nederlandstalig document)"
+   ],
+   "reason": "in de gevonden Nederlandse SmPC's staat geen bruikbare rubriek 4.1 Therapeutische indicaties"
+  },
+  {
+   "file": "ethanol.md",
+   "drug": "ethanol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 117750",
+    "CBG-registratienummer: RVG 117752",
+    "CBG-registratienummer: RVG 120279",
+    "CBG-registratienummer: RVG 123416"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 4 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "histidine.md",
+   "drug": "histidine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/25/1955",
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 10914",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263",
+    "CBG-registratienummer: RVG 113264"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 57 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "isoleucine.md",
+   "drug": "isoleucine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105074",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 10914",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263",
+    "CBG-registratienummer: RVG 113264"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 54 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "levodopa.md",
+   "drug": "levodopa",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/19/1390 → https://www.ema.europa.eu/en/documents/product-information/inbrija-epar-product-information_nl.pdf (niet-Nederlandstalig document)"
+   ],
+   "reason": "in de gevonden Nederlandse SmPC's staat geen bruikbare rubriek 4.1 Therapeutische indicaties"
+  },
+  {
+   "file": "lopinavir.md",
+   "drug": "lopinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/01/172",
+    "CBG-registratienummer: EU/1/15/1067",
+    "CBG-registratienummer: RVG 114962",
+    "CBG-registratienummer: RVG 115086"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 4 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "lubiprostone.md",
+   "drug": "lubiprostone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 115891"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "methionine.md",
+   "drug": "methionine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/16/1157",
+    "CBG-registratienummer: EU/1/25/1955",
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 10914",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 55 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "norgestimate.md",
+   "drug": "norgestimate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 119603//12846",
+    "CBG-registratienummer: RVG 121703"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 2 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "oxytetracycline.md",
+   "drug": "oxytetracycline",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 03542",
+    "CBG-registratienummer: RVG 03543",
+    "CBG-registratienummer: RVG 113295//03543",
+    "CBG-registratienummer: RVG 118022//03542",
+    "CBG-registratienummer: RVG 124167//03542",
+    "CBG-registratienummer: RVG 14873"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 6 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "piroxicam.md",
+   "drug": "piroxicam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 57449"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "polymyxin_b.md",
+   "drug": "polymyxin_b",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 03542",
+    "CBG-registratienummer: RVG 03543",
+    "CBG-registratienummer: RVG 06585",
+    "CBG-registratienummer: RVG 09044",
+    "CBG-registratienummer: RVG 113295//03543",
+    "CBG-registratienummer: RVG 118022//03542",
+    "CBG-registratienummer: RVG 124167//03542",
+    "CBG-registratienummer: RVG 14873"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 8 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "ranitidine.md",
+   "drug": "ranitidine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 101659",
+    "CBG-registratienummer: RVG 101660",
+    "CBG-registratienummer: RVG 113857//13064",
+    "CBG-registratienummer: RVG 25004",
+    "CBG-registratienummer: RVG 25005"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 5 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "ribavirin.md",
+   "drug": "ribavirin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 108116",
+    "CBG-registratienummer: RVG 108119",
+    "CBG-registratienummer: RVG 110605"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 3 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "selenium.md",
+   "drug": "selenium",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263",
+    "CBG-registratienummer: RVG 113264",
+    "CBG-registratienummer: RVG 113265",
+    "CBG-registratienummer: RVG 117396",
+    "CBG-registratienummer: RVG 118027",
+    "CBG-registratienummer: RVG 129368",
+    "CBG-registratienummer: RVG 133394",
+    "CBG-registratienummer: RVG 16517"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 10 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "sorbitol.md",
+   "drug": "sorbitol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 05069",
+    "CBG-registratienummer: RVG 107703//05069",
+    "CBG-registratienummer: RVG 120337//05069",
+    "CBG-registratienummer: RVG 136668//05069"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 4 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "tazobactam.md",
+   "drug": "tazobactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/15/1032",
+    "CBG-registratienummer: RVG 100288",
+    "CBG-registratienummer: RVG 100289",
+    "CBG-registratienummer: RVG 102348",
+    "CBG-registratienummer: RVG 102350",
+    "CBG-registratienummer: RVG 114973",
+    "CBG-registratienummer: RVG 127163",
+    "CBG-registratienummer: RVG 127164",
+    "CBG-registratienummer: RVG 127862",
+    "CBG-registratienummer: RVG 127865",
+    "CBG-registratienummer: RVG 129130",
+    "CBG-registratienummer: RVG 129131",
+    "CBG-registratienummer: RVG 130176",
+    "CBG-registratienummer: RVG 131844",
+    "CBG-registratienummer: RVG 134300",
+    "CBG-registratienummer: RVG 34034",
+    "CBG-registratienummer: RVG 34045",
+    "CBG-registratienummer: RVG 34088",
+    "CBG-registratienummer: RVG 34089",
+    "CBG-registratienummer: RVG 34090"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 23 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "tenofovir.md",
+   "drug": "tenofovir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/13/830",
+    "CBG-registratienummer: EU/1/16/1151",
+    "CBG-registratienummer: EU/1/17/1182",
+    "CBG-registratienummer: RVG 117135",
+    "CBG-registratienummer: RVG 119677",
+    "CBG-registratienummer: RVG 122434",
+    "CBG-registratienummer: RVG 122437",
+    "CBG-registratienummer: RVG 123624",
+    "CBG-registratienummer: RVG 125537"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 9 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "thiopental.md",
+   "drug": "thiopental",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 117928//11772",
+    "CBG-registratienummer: RVG 126683//11772",
+    "CBG-registratienummer: RVG 127206//11772",
+    "CBG-registratienummer: RVG 127443//11772"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 4 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "threonine.md",
+   "drug": "threonine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/25/1955",
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 10914",
+    "CBG-registratienummer: RVG 110858",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 56 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "thymol.md",
+   "drug": "thymol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 03088",
+    "CBG-registratienummer: RVG 120425//03088",
+    "CBG-registratienummer: RVG 129750//03088"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 3 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "tiapride.md",
+   "drug": "tiapride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 116818//07613"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 1 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "tryptophan.md",
+   "drug": "tryptophan",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/25/1955",
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105073",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 10914",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 58 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "tyrosine.md",
+   "drug": "tyrosine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: EU/1/25/1955",
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263",
+    "CBG-registratienummer: RVG 113264",
+    "CBG-registratienummer: RVG 113265"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 45 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
+  },
+  {
+   "file": "valine.md",
+   "drug": "valine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Geen Nederlandse SmPC-rubriek 4.1 te vinden voor deze pagina",
+   "searched": [
+    "CBG-registratienummer: RVG 09570",
+    "CBG-registratienummer: RVG 101688",
+    "CBG-registratienummer: RVG 101722",
+    "CBG-registratienummer: RVG 10289",
+    "CBG-registratienummer: RVG 103099",
+    "CBG-registratienummer: RVG 105698",
+    "CBG-registratienummer: RVG 105705",
+    "CBG-registratienummer: RVG 105711",
+    "CBG-registratienummer: RVG 105713",
+    "CBG-registratienummer: RVG 105717",
+    "CBG-registratienummer: RVG 105718",
+    "CBG-registratienummer: RVG 106436",
+    "CBG-registratienummer: RVG 106437",
+    "CBG-registratienummer: RVG 10914",
+    "CBG-registratienummer: RVG 113028",
+    "CBG-registratienummer: RVG 113147",
+    "CBG-registratienummer: RVG 113152",
+    "CBG-registratienummer: RVG 113263",
+    "CBG-registratienummer: RVG 113264",
+    "CBG-registratienummer: RVG 113265"
+   ],
+   "reason": "geen Nederlandstalige SmPC met één werkzame stof bij de 53 CBG-registratienummers van dit geneesmiddel (combinatiepreparaten en Engelstalige SmPC's worden niet gebruikt)"
   }
  ]
 }

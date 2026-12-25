@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 239
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "montelukast"
 predicted_indications: ["bronchitis", "atopic eczema"]
 description: "Montelukast: voorspelde nieuwe indicatie Bronchitis (bewijsniveau L2). In Nederland, CBG-vergunningen: 34 (geldig: 33)"
@@ -143,6 +143,19 @@ De regionale beschikbaarheid moet worden bevestigd.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-montelukast-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Montelukast 10 mg Teva, filmomhulde tabletten (registratienummer RVG 100911), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Montelukast is geïndiceerd voor de behandeling van astma als combinatietherapie bij patiënten van 15 jaar of ouder met licht tot matig persisterend astma die onvoldoende onder controle is met inhalatiecorticosteroïden en bij wie kortwerkende ß-agonisten, indien nodig gebruikt, onvoldoende klinische controle van de astma geven.
+> Bij astmapatiënten bij wie montelukast voor astma geïndiceerd is, kan montelukast ook symptomatische verlichting van seizoensgebonden allergische rhinitis geven.
+
+Bron: [Montelukast 10 mg Teva, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100911_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100911; SmPC bijgewerkt op 08-DEC-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-montelukast-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Neuropsychiatrische bijwerkingen (uit de literatuur)**: systematische reviews en cohortstudies beschrijven neuropsychiatrische gebeurtenissen bij montelukast (PMID 37758273, PMID 36948487, PMID 39836401). De Amerikaanse FDA heeft in 2020 een boxed warning toegevoegd. Voorlichting en monitoring zijn nodig, met name bij kinderen.
@@ -178,6 +191,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Er is één vergunning, en die is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 119166//23164: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Montelukast 10 mg Teva, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Montelukast 10 mg Teva, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100911_smpc.pdf) |
 
 <!-- review:end log -->
 

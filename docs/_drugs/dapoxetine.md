@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 104
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dapoxetine: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L5). Oorspronkelijke indicatie: Voortijdige zaadlozing (premature ejaculatie)"
 monitor_inn: "dapoxetine"
 predicted_indications: ["migraine disorder", "dysthymic disorder", "migraine with brainstem aura"]
@@ -106,6 +106,20 @@ De vergunning RVG 108200 (Priligy 60 mg filmomhulde tabletten) is geldig; het mi
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-dapoxetine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Priligy 30 mg filmomhulde tabletten (registratienummer RVG 108199), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Priligy is geïndiceerd voor de behandeling van premature ejaculatie (PE) bij volwassen mannen van 18 tot en met 64 jaar.
+> Priligy dient alleen te worden voorgeschreven aan patiënten die aan al de volgende criteria voldoen:
+> ● intravaginale ejaculatielatentietijd (intravaginal ejaculatory latency time, IELT) korter dan twee minuten; en
+
+Bron: [Priligy 30 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108199_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 108199; SmPC bijgewerkt op 02-MAY-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-dapoxetine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de verzamelde data is één farmacologische interactie vermeld: dapoxetine bindt aan de serotonintransporter (SERT, SLC6A4). Dit is het beoogde doelwit en geen klassieke geneesmiddel-geneesmiddelinteractie. Als SSRI geldt een theoretisch risico op serotonerge effecten bij combinatie met andere serotonerge middelen (zoals triptanen, vaak gebruikt bij migraine); dit moet aan de hand van de SmPC worden beoordeeld.
@@ -144,6 +158,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “De Nederlandse vergunning is bovendien doorgehaald, en h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | Verwijderd: “(1 geldige vergunning van 1)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Priligy 30 mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Priligy 30 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108199_smpc.pdf) |
 
 <!-- review:end log -->
 

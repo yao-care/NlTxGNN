@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "fluoxetine"
 predicted_indications: ["schizotypal personality disorder", "schizoid personality disorder", "paranoid personality disorder", "histrionic personality disorder (disease)", "benign paroxysmal torticollis of infancy", "manic bipolar affective disorder", "phobic disorder", "Ohdo syndrome and variants"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fluoxetine: voorspelde nieuwe indicatie Schizotypal personality disorder (bewijsniveau L3). In Nederland, CBG-vergunningen: 10 (geldig: 9)"
 ---
 
@@ -113,6 +113,21 @@ De gegevens voor dit rapport bevatten geen goedgekeurde indicatietekst voor deze
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-fluoxetine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fluoxetine Aurobindo 20 mg, harde capsules (registratienummer RVG 117874), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Volwassenen:
+> • Depressieve episodes
+> • Obsessief-compulsieve stoornis (OCS)
+> • Boulimia nervosa: Fluoxetine Aurobindo is geïndiceerd als aanvulling op psychotherapie, om vraatzucht en laxeren te verminderen
+
+Bron: [Fluoxetine Aurobindo 20 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117874_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 117874; SmPC bijgewerkt op 11-MAR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fluoxetine-1 -->
+
 ## Veiligheidsaspecten
 
 **Contra-indicaties volgens de kennisgraaf**
@@ -161,11 +176,12 @@ Er zijn geen geregistreerde klinische studies, en het directe bewijs bestaat uit
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Prozac (fluoxetine hydrochloride) prescribing information, Dista Products Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluoxetine Aurobindo 20 mg, harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fluoxetine Aurobindo 20 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117874_smpc.pdf) |
 
 <!-- review:end log -->
 

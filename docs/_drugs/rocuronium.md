@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 296
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 description: "Rocuronium: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens van het CBG-MEB (rocuronium wordt van…"
 monitor_inn: "rocuronium"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "atrophoderma vermiculata", "ulerythema ophryogenesis", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "sciatic neuropathy", "headache disorder"]
@@ -115,6 +115,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-rocuronium-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Rocuroniumbromide-hameln 10 mg/ml, oplossing voor injectie/infusie (registratienummer RVG 100151), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Rocuroniumbromide is geïndiceerd voor volwassen en pediatrische patiënten (van neonaten tot jongeren (0 tot &lt; 18 jaar)) als adjuvans bij algemene anesthesie ter vergemakkelijking van de tracheale intubatie gedurende routineinductie en voor het verkrijgen van spierverslapping tijdens chirurgische ingrepen. Bij volwassenen is Rocuroniumbromide tevens geïndiceerd ter vergemakkelijking van de tracheale intubatie tijdens spoedinductie en als adjuvans in de Intensive Care (bijvoorbeeld ter vergemakkelijking van intubatie) voor kortdurend gebruik.
+
+Bron: [Rocuroniumbromide-hameln 10 mg/ml, oplossing voor injectie/infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100151_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100151; SmPC bijgewerkt op 08-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-rocuronium-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In totaal zijn 114 interacties geregistreerd. Voorbeelden van de belangrijkste (ernstig/"Major"):
@@ -158,6 +170,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-24 | “Het middel is in Nederland op de markt; de enige Nederlandse registratie is geld” → “Het middel is in Nederland op de markt.” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 113094: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: rocuronium bromide prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a18fce42-0f3d-4354-845e-57c37ac3a147) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rocuroniumbromide-hameln 10 mg/ml, oplossing voor injectie/infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Rocuroniumbromide-hameln 10 mg/ml, oplossing voor injectie/infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100151_smpc.pdf) |
 
 <!-- review:end log -->
 

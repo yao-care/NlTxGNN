@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 292
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "riluzole"
 predicted_indications: ["bilateral parasagittal parieto-occipital polymicrogyria", "axial spondylometaphyseal dysplasia", "lower motor neuron syndrome with late-adult onset", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "lethal arthrogryposis-anterior horn cell disease syndrome", "monomelic amyotrophy", "Mills syndrome", "autosomal dominant mitochondrial myopathy with exercise intolerance"]
 description: "Riluzole: voorspelde nieuwe indicatie Bilaterale parasagittale pariëto-occipitale polymicrogyrie (bilateral parasagittal parieto-occipital polymicrogyria) (bewijsniveau L5)."
@@ -101,6 +101,19 @@ Raadpleeg voor de officiële indicatietekst de SmPC (Samenvatting van de Product
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-riluzole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Riluzol Sandoz 50 mg, filmomhulde tabletten (registratienummer RVG 106635), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Riluzol Sandoz wordt toegepast om de duur van het leven of de tijd tot mechanische beademing te verlengen bij patiënten met amyotrofische lateraalsclerose (ALS).
+> Klinische onderzoeken hebben aangetoond dat Riluzol Sandoz bij patiënten met ALS de overlevingsduur verlengt (zie rubriek 5.1). Onder overleving wordt verstaan: patiënten die in leven zijn, niet geïntubeerd voor mechanische beademing en zonder tracheotomie.
+
+Bron: [Riluzol Sandoz 50 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106635_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106635; SmPC bijgewerkt op 25-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-riluzole-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** Er zijn 35 interacties geregistreerd. De belangrijkste met niveau "matig" zijn:
@@ -140,11 +153,12 @@ Voor waarschuwingen en contra-indicaties uit de productinformatie moet de SmPC w
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-12-01; eerdere versie bewaard in het record) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Riluzol Sandoz 50 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Riluzol Sandoz 50 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106635_smpc.pdf) |
 
 <!-- review:end log -->
 

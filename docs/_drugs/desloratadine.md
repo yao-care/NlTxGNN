@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Desloratadine"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic", "rosacea conjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Desloratadine: voorspelde nieuwe indicatie Aandoening van de neusholte (nasal cavity disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 22 (geldig: 21)"
 ---
 
@@ -106,6 +106,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Volgens de lokale gegevens van het CBG-MEB is desloratadine in Nederland **in de handel**. De productgegevens (vergunningsnummer, vorm en goedgekeurde indicatie) staan in de officiële registratiegegevens. Raadpleeg voor de volledige productinformatie de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter.
 
+<!-- review:begin nl-lsmpc-20261225-desloratadine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Desloratadine Glenmark 5mg tabletten (registratienummer RVG 109194), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Desloratadine Glenmark 5mg tabletten is geïndiceerd voor gebruik bij volwassenen en adolescenten van 12 jaar en ouder, voor de verlichting van symptomen geassocieerd met:
+> - allergische rhinitis (zie rubriek 5.1)
+> - urticaria (zie rubriek 5.1).
+
+Bron: [Desloratadine Glenmark 5mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109194_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109194; SmPC bijgewerkt op 16-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-desloratadine-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** Er zijn 100 mogelijke interacties vastgelegd. Voor alle vermelde interacties is de ernst niet geclassificeerd. Voorbeelden van betrokken middelen zijn calcitriol, fentermine, pantoprazol, doxycycline, clotrimazol, morfine, metformine, omeprazol, cimetidine en simvastatine. De klinische relevantie moet worden nagegaan in de SmPC en de interactiedatabases.
@@ -125,6 +139,19 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC.
 - Gegevens over het werkingsmechanisme.
 - Een volledige beoordeling van waarschuwingen en contra-indicaties op basis van de actuele SmPC van het CBG-MEB.
 - Beoordeling van de relevantie van de gemelde geneesmiddelinteracties.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Desloratadine Glenmark 5mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Desloratadine Glenmark 5mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109194_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

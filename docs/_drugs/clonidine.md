@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "clonidine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "Tourette syndrome", "obesity disorder", "hypervitaminosis", "proximal 16p11.2 microdeletion syndrome", "migraine disorder", "manic bipolar affective disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clonidine: voorspelde nieuwe indicatie Faciodigitogenitaal syndroom (faciodigitogenital syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
 ---
 
@@ -91,6 +91,18 @@ De gegevens bevatten geldige vergunningen (aantallen en de status per registrati
 
 <!-- review:end nl-lic-20261124b-clonidine-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-clonidine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Catapresan, oplossing voor injectie 0,150 mg/ml (registratienummer RVG 06055), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Catapresan ampullen zijn bestemd voor de voor de behandeling van zeer ernstige vormen van verhoogde bloeddruk, waar orale therapie onmogelijk is of ontoereikend wordt geacht.
+
+Bron: [Catapresan, oplossing voor injectie 0,150 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06055_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06055; SmPC bijgewerkt op 18-SEP-20; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-clonidine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor veiligheidsinformatie wordt verwezen naar de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL). De voor dit rapport verzamelde gegevens bevatten geen vastgelegde waarschuwingen of contra-indicaties uit de productinformatie.
@@ -119,6 +131,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd) |
 | 2026-11-24 | “De gegevens bevatten 1 vergunning; deze is volgens de lokale gegevens geschrapt.” → “De gegevens bevatten geldige vergunningen (aantallen en de s” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Catapresan, oplossing voor injectie 0,150 mg/ml als citaat toegevoegd | Sectie met bronnen toegevoegd | [Catapresan, oplossing voor injectie 0,150 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06055_smpc.pdf) |
 
 <!-- review:end log -->
 

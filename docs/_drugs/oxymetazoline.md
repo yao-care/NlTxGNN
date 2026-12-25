@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 261
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oxymetazoline"
 predicted_indications: ["nasal cavity disease", "headache disorder"]
 description: "Oxymetazoline: voorspelde nieuwe indicatie Aandoening van de neusholte (nasal cavity disease) (bewijsniveau L4). In Nederland, CBG-vergunningen: 10 (geldig: 9)"
@@ -95,6 +95,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-oxymetazoline-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Vicks Sinex met doseerpomp 0,5 mg/ml, neusspray, oplossing (registratienummer RVG 05859), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Bij zwelling van het neusslijmvlies en afscheiding van neusvocht door verkoudheid.
+> Vicks Sinex met doseerpomp is geïndiceerd voor gebruik bij volwassenen en kinderen ouder dan 6 jaar.
+
+Bron: [Vicks Sinex met doseerpomp 0,5 mg/ml, neusspray, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h05859_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 05859; SmPC bijgewerkt op 21-APR-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-oxymetazoline-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (niet afkomstig van de bijsluiter): hypertensie, diabetes mellitus, diabetische ketoacidose, benigne prostaathyperplasie, hartziekten, hart- en vaatziekten, coronaire hartziekte, nauwehoekglaucoom, hyperthyreoïdie, ziekte van Graves, thyreotoxicose, oogontstekingen (waaronder conjunctivitis), arteriosclerose, atherosclerose, visusstoornissen en blindheid.
@@ -138,6 +151,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Het enige Nederlandse product is doorgehaald, en de ontbrekende bijsluiterinformatie vormt een blokkerend hiaat voor de veiligheidsscreening” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 120414//25847: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Rhofade (oxymetazoline hydrochloride) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34298db6-647d-480d-88a8-dc53258a5164) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vicks Sinex met doseerpomp 0,5 mg/ml, neusspray, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Vicks Sinex met doseerpomp 0,5 mg/ml, neusspray, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h05859_smpc.pdf) |
 
 <!-- review:end log -->
 

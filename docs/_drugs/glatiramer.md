@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 171
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Glatiramer: voorspelde nieuwe indicatie Hemoglobinopathie (bewijsniveau L5). Oorspronkelijke indicatie: Niet vastgelegd in de vergunningsgegevens (volgens algemene kennis: m…"
 monitor_inn: "glatiramer"
 predicted_indications: ["hemoglobinopathy"]
@@ -102,6 +102,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-glatiramer-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Copaxone 40 mg/ml, oplossing voor injectie in een voorgevulde spuit (registratienummer RVG 113849), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Copaxone 40 mg/ml is geïndiceerd voor de behandeling van relapsing vormen van multipele sclerose (MS) (zie rubriek 5.1 voor belangrijke informatie over de populatie waarbij de werkzaamheid is vastgesteld).
+> Copaxone is niet geïndiceerd bij patiënten met de primair of secundair progressieve MS.
+
+Bron: [Copaxone 40 mg/ml, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113849_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 113849; SmPC bijgewerkt op 16-DEC-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-glatiramer-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: één interactie gevonden in de DDInter-database: **natalizumab** (niveau: *Major*, ernstig).
@@ -147,6 +160,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse vergunning ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “aangezien het middel op de markt is en 1 van de 1 vergunningen geldig is” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Glatopa (glatiramer acetate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0679689e-8930-4d6a-b922-5125082b2716) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Copaxone 40 mg/ml, oplossing voor injectie in een voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Copaxone 40 mg/ml, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113849_smpc.pdf) |
 
 <!-- review:end log -->
 

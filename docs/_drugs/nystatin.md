@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 249
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "nystatin"
 predicted_indications: ["disease of orbital region", "disease of orbital part of eye adnexa", "cystic teratoma", "spinal cord dermoid cyst", "postmenopausal atrophic vaginitis", "biotin metabolic disease", "vulvitis", "commissural lip fistula", "osteoradionecrosis of the mandible"]
 description: "Nystatin: voorspelde nieuwe indicatie Aandoening van de orbitale regio (disease of orbital region) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
@@ -92,6 +92,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-nystatin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Nystatine Labaz, suspensie voor oraal gebruik 100.000 E/ml (registratienummer RVG 06771), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Nystatine is een antimycoticum bestemd voor:
+> - Behandeling en profylaxe van spruw (Candida-infecties in mond/keelholte) bij pasgeborenen.
+> - Behandeling van oppervlakkige infecties in mond/keelholte en maagdarmkanaal veroorzaakt door Candida albicans.
+
+Bron: [Nystatine Labaz, suspensie voor oraal gebruik 100.000 E/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06771_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06771; SmPC bijgewerkt op 16-JUN-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-nystatin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de verzamelde gegevens staan 807 mogelijke interacties, onder meer met ciclosporine, fluconazol, erytromycine, azitromycine, tramadol en lorazepam. Voor al deze interacties is de ernst niet geclassificeerd.
@@ -122,6 +136,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Voor dit middel is bij het CBG-MEB één geldige vergunning geregistreerd” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Nystatin Oral Suspension (nystatin) prescribing information, Xttrium Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4a670371-d373-1ba6-e063-6394a90a13b6) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nystatine Labaz, suspensie voor oraal gebruik 100.000 E/ml als citaat toegevoegd | Sectie met bronnen toegevoegd | [Nystatine Labaz, suspensie voor oraal gebruik 100.000 E/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06771_smpc.pdf) |
 
 <!-- review:end log -->
 

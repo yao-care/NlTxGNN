@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 282
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Propofol"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Prinzmetal angina", "nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
 description: "Propofol: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L2). In Nederland, CBG-vergunningen: 16 (geldig: 15)"
@@ -126,6 +126,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-propofol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Propofol Spiva 10 mg/ml, emulsie voor injectie of infusie (registratienummer RVG 106061), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Propofol Spiva is een kortwerkend intraveneus anestheticum voor de:
+> - de inductie en onderhoud van anesthesie bij volwassenen en kinderen vanaf 1 maand;
+> - sedatie van geventileerde patiënten ouder dan 16 jaar op intensive care-afdelingen;
+> - sedatie van volwassenen of kinderen vanaf 1 maand voor chirurgische en diagnostische ingrepen, alleen of in combinatie met lokale of regionale anesthesie.
+
+Bron: [Propofol Spiva 10 mg/ml, emulsie voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106061_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106061; SmPC bijgewerkt op 19-NOV-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-propofol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Mogelijke contra-indicaties volgens de kennisgraaf** (TxGNN/PrimeKG, geen bijsluitertekst): epilepsie, hypotensie, ademhalingsfalen, intracraniële arteriosclerose, erfelijke vetstofwisselingsstoornis en familiaire hyperlipidemie.
@@ -177,6 +192,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De enige Nederlandse vergunning is ingetrokken en de veiligheidsgegevens uit de bijsluiter ontbreken, wat een blokkerende datalacune is voor” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Een plan voor beperking tot gemonitorde klinische settings en beoordeling van de regelgevende route (off-label gebruik van een actuele vergu” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 114211: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Propofol Spiva 10 mg/ml, emulsie voor injectie of infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Propofol Spiva 10 mg/ml, emulsie voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106061_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 208
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "Levonorgestrel"
 predicted_indications: ["acne (disease)", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "apocrine adenosis of breast", "blunt duct adenosis of breast"]
 description: "Levonorgestrel: voorspelde nieuwe indicatie Acne (acne (disease)) (bewijsniveau L2). In Nederland, CBG-vergunningen: 47 (geldig: 45)"
@@ -127,6 +127,18 @@ De marktstatus is "In de handel". De lokale gegevens bevatten geldige vergunning
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-levonorgestrel-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Levonorgestrel Teva 1,5 mg, tabletten (registratienummer RVG 111790), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Noodanticonceptie binnen 72 uur na een onbeschermde geslachtsgemeenschap of in het geval van falen van een anticonceptiemethode.
+
+Bron: [Levonorgestrel Teva 1,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111790_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 111790; SmPC bijgewerkt op 13-APR-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-levonorgestrel-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: voor levonorgestrel zijn 100 interacties vastgelegd. De eerste 20 zijn van matig niveau. Het gaat vooral om bloedglucoseverlagende middelen (acarbose, canagliflozine, dapagliflozine, ertugliflozine, exenatide, liraglutide, linagliptine, nateglinide en diverse insulines), aprepitant, clotrimazol, glycerolfenylbutyraat en linaclotide.
@@ -160,6 +172,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 119957//16681: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-11-24 | “De lokale gegevens bevatten één vergunning, en die is geldig.” → “De lokale gegevens bevatten geldige vergunningen (aantallen ” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levonorgestrel Teva 1,5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Levonorgestrel Teva 1,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111790_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Allopurinol"
 predicted_indications: ["hepatic porphyria", "hepatopulmonary syndrome", "primitive portal vein thrombosis", "idiopathic copper-associated cirrhosis", "early-onset familial noncirrhotic portal hypertension", "hepatoportal sclerosis", "disorder of phenylalanine metabolism", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "idiopathic eosinophilic myositis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Allopurinol: voorspelde nieuwe indicatie Hepatische porfyrie (hepatic porphyria) (bewijsniveau L5). In Nederland, CBG-vergunningen: 24 (geldig: 23)"
 ---
 
@@ -122,6 +122,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-allopurinol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Zyloric 100, tabletten 100 mg (registratienummer RVG 05431), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Volwassenen
+> - Alle vormen van hyperurikemie die niet met een dieet onder controle te brengen zijn, inclusief secundaire hyperurikemie van diverse oorsprong en bij klinische complicaties van hyperurikemische toestanden, in het bijzonder manifeste jicht, uraatnefropathie en voor het oplossen en de preventie van urinezuurkristallen (nierstenen)
+
+Bron: [Zyloric 100, tabletten 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h05431_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 05431; SmPC bijgewerkt op 18-DEC-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-allopurinol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de beschikbare gegevens zijn 100 interacties vastgelegd. Voorbeelden van matige interacties zijn aluminiumhydroxide, attapulgiet, kaolien, magaldraat en sucralfaat. Amoxicilline en chloorpropamide zijn als gering aangemerkt.
@@ -154,6 +167,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-11-24 | “Allopurinol is een xanthine-oxidaseremmer die in Nederland als tablet is geregis” → “Allopurinol is een xanthine-oxidaseremmer die in Nederland o” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zyloric 100, tabletten 100 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Zyloric 100, tabletten 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h05431_smpc.pdf) |
 
 <!-- review:end log -->
 

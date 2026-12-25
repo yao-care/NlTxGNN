@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 46
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "atomoxetine"
 predicted_indications: ["specific developmental disorder", "faciodigitogenital syndrome", "chondromyxoid fibroma", "trichotillomania", "restless legs syndrome", "manic bipolar affective disorder", "Tourette syndrome", "transient tic disorder", "cerebellar ataxia", "autosomal dominant cerebellar ataxia"]
 description: "Atomoxetine: voorspelde nieuwe indicatie Specifieke ontwikkelingsstoornis (specific developmental disorder) (bewijsniveau L5). In Nederland, CBG-vergunningen: 43 (geldig: 42)"
@@ -129,6 +129,18 @@ Er zijn geldige vergunningen (aantallen en de status per registratie: zie het sn
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-atomoxetine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Atomoxetine Teva 10 mg, harde capsules (registratienummer RVG 121221), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Atomoxetine Teva is geïndiceerd voor de behandeling van aandachtstekortstoornis met hyperactiviteit (Attention-Deficit/Hyperactivity Disorder, ADHD) bij kinderen van 6 jaar en ouder, bij jongeren tot 18 jaar en bij volwassenen als onderdeel van een breed behandelprogramma. De behandeling moet worden gestart door een medisch specialist in de behandeling van ADHD, zoals een kinderarts, kinder- en jeugdpsychiater of psychiater. De diagnose behoort te worden gesteld in overeenstemming met de actuele criteria van de DSM of richtlijnen van de ICD.
+
+Bron: [Atomoxetine Teva 10 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h121221_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 121221; SmPC bijgewerkt op 16-DEC-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-atomoxetine-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** De interactiecontrole is afgerond en vond 222 interacties. Hieronder staan de belangrijkste uit de verzamelde data.
@@ -165,6 +177,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 116879//100389: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Strattera (atomoxetine hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309de576-c318-404a-bc15-660c2b1876fb) |
 | 2026-11-24 | “Deze vergunning is geldig. De registratie valt onder het CBG-MEB.” → “Er zijn geldige vergunningen (aantallen en de status per reg” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atomoxetine Teva 10 mg, harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Atomoxetine Teva 10 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h121221_smpc.pdf) |
 
 <!-- review:end log -->
 

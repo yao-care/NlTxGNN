@@ -3,7 +3,7 @@ layout: default
 title: Olodaterol
 parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 254
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "olodaterol"
 description: "Olodaterol: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
@@ -80,6 +80,18 @@ Aantallen en de status per registratie staan in het snelle overzicht en in de ve
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-olodaterol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Striverdi Respimat 2,5 microgram, inhalatieoplossing (registratienummer RVG 112058), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Striverdi Respimat is geïndiceerd als bronchusverwijdende onderhoudsbehandeling voor patiënten met chronische obstructieve longziekte (COPD).
+
+Bron: [Striverdi Respimat 2,5 microgram, inhalatieoplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112058_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 112058; SmPC bijgewerkt op 10-DEC-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-olodaterol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in totaal zijn 434 interacties geregistreerd. De getoonde voorbeelden zijn allemaal van gemiddeld (matig) niveau, onder andere met:
@@ -105,6 +117,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “(3 van 3 vergunningen geldig)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Alle drie de vergunningen hebben de status "geldig".” → “Aantallen en de status per registratie staan in het snelle o” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Striverdi Respimat 2,5 microgram, inhalatieoplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Striverdi Respimat 2,5 microgram, inhalatieoplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112058_smpc.pdf) |
 
 <!-- review:end log -->
 

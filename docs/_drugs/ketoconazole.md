@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 191
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ketoconazole"
 predicted_indications: ["acne (disease)"]
 description: "Ketoconazole: voorspelde nieuwe indicatie Acne (acne (disease)) (bewijsniveau L4). In Nederland, CBG-vergunningen: 9 (geldig: 8)"
@@ -113,6 +113,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-ketoconazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Nizoral 20 mg/g, creme (registratienummer RVG 10470), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Infecties van de huid door Trichophyton-, Epidermophyton-, Pityrosporum-, Candida- en Microsporum-soorten bij volwassenen.
+> Seborroïsche dermatitis bij volwassenen.
+
+Bron: [Nizoral 20 mg/g, creme — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10470_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 10470; SmPC bijgewerkt op 02-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ketoconazole-1 -->
+
 ## Cytotoxiciteit
 
 Ketoconazol is geen antineoplastisch middel; dit onderdeel is daarom niet van toepassing.
@@ -156,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 119912//10470: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nizoral 20 mg/g, creme als citaat toegevoegd | Sectie met bronnen toegevoegd | [Nizoral 20 mg/g, creme — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10470_smpc.pdf) |
 
 <!-- review:end log -->
 

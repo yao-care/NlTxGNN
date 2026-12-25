@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 257
 evidence_level: L2
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oxaliplatin"
 predicted_indications: ["malignant pleural mesothelioma", "malignant epithelioid mesothelioma", "sarcomatoid mesothelioma", "malignant visceral pleura tumor"]
 description: "Oxaliplatin: voorspelde nieuwe indicatie Maligne pleuraal mesothelioom (malignant pleural mesothelioma) (bewijsniveau L2). In Nederland, CBG-vergunningen: 6 (geldig: 5)"
@@ -114,6 +114,20 @@ Voor actuele informatie over beschikbare producten (bijvoorbeeld via de gecentra
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-oxaliplatin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Oxaliplatine Fresenius Kabi 5 mg/ml concentraat voor oplossing voor infusie (registratienummer RVG 100834), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Oxaliplatine in combinatie met 5-fluorouracil (5-FU) en folinezuur (FA) is geïndiceerd voor:
+> • Adjuvante behandeling van stadium III (Duke’s C) coloncarcinoom na volledige resectie van de primaire tumor
+> • Behandeling van gemetastaseerd colorectaal carcinoom.
+
+Bron: [Oxaliplatine Fresenius Kabi 5 mg/ml concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100834_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100834; SmPC bijgewerkt op 07-APR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-oxaliplatin-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -171,6 +185,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Daarbovenop is het middel in Nederland op de markt met 1 geldige vergunning (van 1), maar ontbreken de officiële veiligheidsgegevens uit de ” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 110045: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxaliplatine Fresenius Kabi 5 mg/ml concentraat voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Oxaliplatine Fresenius Kabi 5 mg/ml concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100834_smpc.pdf) |
 
 <!-- review:end log -->
 

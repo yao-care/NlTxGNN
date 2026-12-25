@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 162
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "flupentixol"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "hydranencephaly (disease)", "myopia X-linked", "syndromic myopia", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
 description: "Flupentixol: voorspelde nieuwe indicatie Retinale dystrofie met of zonder extraoculaire afwijkingen (retinal dystrophy with or without extraocular anomalies) (bewijsniveau L5). Oorspronkelijke indica…"
@@ -85,6 +85,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-flupentixol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fluanxol 0,5 mg, filmomhulde tablet (registratienummer RVG 108182), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Fluanxol is bestemd voor de behandeling van psychosen en manieën.
+
+Bron: [Fluanxol 0,5 mg, filmomhulde tablet — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108182_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 108182; SmPC bijgewerkt op 24-JUL-20; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-flupentixol-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** In de gegevens zijn geen interacties met andere geneesmiddelen op klinisch niveau vastgelegd. De 4 vermelde items betreffen farmacologische doelwitten (dopaminereceptoren D1, D2, D3 en D5), geen geneesmiddelinteracties.
@@ -130,6 +142,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Daarnaast is de enige Nederlandse registratie vervallen en ontbreken veiligheidsgegevens uit de bijsluitertekst” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Een beoordeling van de haalbaarheid van toediening, gezien de vervallen registratie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 118742//108184: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluanxol 0,5 mg, filmomhulde tablet als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fluanxol 0,5 mg, filmomhulde tablet — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108182_smpc.pdf) |
 
 <!-- review:end log -->
 

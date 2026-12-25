@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "flecainide"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "ABri amyloidosis", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "duodenal obstruction", "cerebrovascular disorder", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Flecainide: voorspelde nieuwe indicatie Beroerte (stroke disorder) (bewijsniveau L5). In Nederland, CBG-vergunningen: 33 (geldig: 32)"
 ---
 
@@ -113,6 +113,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-flecainide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Tambocor 100, tabletten 100 mg (registratienummer RVG 10098), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van
+> 1. Re-entry tachycardie, uitgaande van de AV-knoop, Aritmieën geassocieerd met Wolff-Parkinson-White syndroom en gelijksoortige condities met bijbehorende geleiding.
+
+Bron: [Tambocor 100, tabletten 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10098_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 10098; SmPC bijgewerkt op 31-AUG-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-flecainide-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de data zijn 234 interacties geregistreerd. Belangrijke (ernstige) interacties betreffen onder meer dolasetron en eliglustat. Matige interacties zijn onder meer cimetidine, clarithromycine, levofloxacine, bupropion en famotidine.
@@ -137,11 +150,12 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tambocor 100, tabletten 100 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Tambocor 100, tabletten 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10098_smpc.pdf) |
 
 <!-- review:end log -->
 

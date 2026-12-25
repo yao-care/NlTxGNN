@@ -5,7 +5,7 @@ parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 61
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Brinzolamide: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 ---
@@ -103,11 +103,37 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-brinzolamide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Brinzolamide Sandoz 10 mg/ml, oogdruppels, suspensie (registratienummer RVG 113375), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Brinzolamide Sandoz 10 mg/ml is geïndiceerd om verhoogde intra-oculaire druk te verlagen bij:
+> • oculaire hypertensie
+> • open-hoek glaucoom als monotherapie bij volwassen patiënten die niet reageren op bètablokkers of bij volwassen patiënten bij wie bètablokkers gecontra-indiceerd zijn, of als ondersteunende therapie bij bètablokkers of prostaglandine-analogen (zie ook rubriek 5.1).
+
+Bron: [Brinzolamide Sandoz 10 mg/ml, oogdruppels, suspensie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113375_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 113375; SmPC bijgewerkt op 09-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-brinzolamide-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: Er zijn 32 mogelijke interacties gevonden in de DDInter-database, maar bij geen enkele is het ernstniveau bekend. De in de data vermelde interactiepartners zijn onder andere pantoprazol, omeprazol, lansoprazol, triamcinolon, prednison, prednisolon, dexamethason, simvastatine, rosuvastatine, kaliumchloride, ranitidine, famotidine, pioglitazon, lactulose, metoclopramide, warfarine, clopidogrel, cetirizine, fexofenadine en salbutamol. De klinische relevantie moet worden beoordeeld aan de hand van de SmPC.
 
 Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter van het CBG-MEB.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Brinzolamide Sandoz 10 mg/ml, oogdruppels, suspensie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Brinzolamide Sandoz 10 mg/ml, oogdruppels, suspensie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113375_smpc.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

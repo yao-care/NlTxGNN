@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Ebastine"
 predicted_indications: ["coronary artery disease", "myocardial ischemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ebastine: voorspelde nieuwe indicatie Coronaire hartziekte (coronary artery disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 9 (geldig: 8)"
 ---
 
@@ -90,6 +90,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Bij de Nederlandse registratiegegevens (CBG-MEB) is de marktstatus "In de handel".
 
+<!-- review:begin nl-lsmpc-20261225-ebastine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Ebastine Teva smelt 10 mg, orodispergeerbare tabletten (registratienummer RVG 107003), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Symptomatische behandeling van seizoensgebonden en niet-seizoensgebonden allergische rhinitis of rhinoconjunctivitis.
+> Urticaria.
+
+Bron: [Ebastine Teva smelt 10 mg, orodispergeerbare tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107003_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 107003; SmPC bijgewerkt op 23-APR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ebastine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie. In de voor dit rapport verzamelde gegevens zijn geen waarschuwingen, contra-indicaties of geneesmiddeleninteracties vastgelegd.
@@ -115,11 +128,12 @@ Bij een eventuele toepassing in een cardiovasculaire populatie moeten de bekende
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL305660 (ebastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL305660) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ebastine Teva smelt 10 mg, orodispergeerbare tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Ebastine Teva smelt 10 mg, orodispergeerbare tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107003_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "dipyridamole"
 predicted_indications: ["sick sinus syndrome 2, autosomal dominant", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "lateral sinus thrombosis", "cavernous sinus thrombosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dipyridamole: voorspelde nieuwe indicatie Sick sinus syndrome 2, autosomal dominant (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 4)"
 ---
 
@@ -95,6 +95,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-dipyridamole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Dipyridamol Sandoz retard 200 mg, capsules met gereguleerde afgifte, hard (registratienummer RVG 113461), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> - Secundaire preventie van ischemische beroerte en transient ischaemic attacks (TIA).
+> De behandeling dient te worden gecombineerd met acetylsalicylzuur. Dipyridamol Sandoz retard 200 mg kan worden gebruikt als monotherapie bij patiënten bij wie het gebruik van acetylsalicylzuur is gecontra-indiceerd.
+
+Bron: [Dipyridamol Sandoz retard 200 mg, capsules met gereguleerde afgifte, hard — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113461_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 113461; SmPC bijgewerkt op 08-NOV-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-dipyridamole-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de interactiegegevens staan in totaal 451 interacties. De gegevens zijn volledig doorzocht. Als matig ingedeeld zijn onder meer dexfenfluramine, sibutramine en fenfluramine. Daarnaast zijn interacties zonder ingedeeld niveau vermeld, onder meer met acetylsalicylzuur, cimetidine, omeprazol, pantoprazol, metformine, morfine en simvastatine.
@@ -115,6 +128,18 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de 
 - Preklinisch of mechanistisch onderzoek dat een verband met HCN4-gerelateerde sinusknoopdisfunctie aannemelijk maakt.
 - De waarschuwingen en contra-indicaties uit de SmPC van het CBG-MEB, om een veiligheidsbeoordeling mogelijk te maken, met name gericht op bradyaritmie.
 - Eventuele klinische studies of publicaties die deze aandoening rechtstreeks onderzoeken.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dipyridamol Sandoz retard 200 mg, capsules met gereguleerde afgifte, hard als citaat toegevoegd | Sectie met bronnen toegevoegd | [Dipyridamol Sandoz retard 200 mg, capsules met gereguleerde afgifte, hard — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h113461_smpc.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

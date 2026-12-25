@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 260
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "oxybutynin"
 predicted_indications: ["restless legs syndrome", "gastroduodenitis", "peptic ulcer disease"]
 description: "Oxybutynin: voorspelde nieuwe indicatie Rustelozebenensyndroom (restless legs syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 17 (geldig: 17)"
@@ -126,6 +126,18 @@ Het middel is in Nederland op de markt.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-oxybutynin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Oxybutynine HCl 2,5 mg ICC, tabletten (registratienummer RVG 104979), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Oxybutyninehydrochloride is geïndiceerd voor urine-incontinentie, drang en frequentie bij instabiele blaascondities, hetzij als gevolg van idiopathische detrusorinstabiliteit of neurogene blaasstoornissen (detrusorhyperreflexie).
+
+Bron: [Oxybutynine HCl 2,5 mg ICC, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104979_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 104979; SmPC bijgewerkt op 23-JUN-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-oxybutynin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties (afkomstig uit de kennisgraaf, niet uit de officiële productinformatie):** hypertensie, nierziekte, pyouereter, leverziekte, galblaasziekte, benigne prostaathyperplasie, coronaire hartziekte, plotselinge hartstilstand, geleidingsstoornissen van het hart, gesloten-kamerhoekglaucoom, myasthenia gravis (waaronder die met volwassen aanvang) en andere aandoeningen van de neuromusculaire overgang, colitis ulcerosa, inflammatoire darmziekte, hyperthyreoïdie (ziekte van Graves, thyreotoxicose), hiatushernia, congenitale hernia diaphragmatica, paralytische ileus, darmobstructie, familiaire viscerale myopathie, obstructie van de blaashals, toxisch megacolon, gastro-oesofageale reflux en oesofagitis.
@@ -171,6 +183,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Er is 1 geldige vergunning (van 1 in totaal) voor oxybutynine in de data van het CBG-MEB” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Het middel is in Nederland wel op de markt, met 1 geldige vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5653b7e-1e3b-4da3-b3a2-33318f448c67) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxybutynine HCl 2,5 mg ICC, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Oxybutynine HCl 2,5 mg ICC, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104979_smpc.pdf) |
 
 <!-- review:end log -->
 

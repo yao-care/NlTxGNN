@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 138
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Estriol: voorspelde nieuwe indicatie Amenorroe (bewijsniveau L3). Oorspronkelijke indicatie: Niet beschikbaar in de samengestelde gegevens (de enige vergunning be…"
 monitor_inn: "Estriol"
 predicted_indications: ["amenorrhea (disease)"]
@@ -96,6 +96,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-estriol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Synapause-E3 1 mg/g, crème voor vaginaal gebruik (registratienummer RVG 08977), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van vaginale symptomen van oestrogeendeficiëntie:
+> • Behandeling van symptomen van vaginale atrofie als gevolg van oestrogeendeficiëntie bij postmenopauzale vrouwen.
+> • Als pre- en postoperatieve therapie bij postmenopauzale vrouwen die een vaginale operatie moeten ondergaan.
+> • Als diagnostische hulp in geval van een verdachte cervixuitstrijk (Pap klasse IIIa) bij vrouwen in de menopauze indien afwijkende cellen worden aangetroffen wijzend op epitheelatrofie.
+
+Bron: [Synapause-E3 1 mg/g, crème voor vaginaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08977_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08977; SmPC bijgewerkt op 27-FEB-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-estriol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Er zijn in de samengestelde gegevens geen waarschuwingen of contra-indicaties vastgelegd. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie.
@@ -133,6 +148,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken veiligheidsgegevens uit de officiële productinformatie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 120453//08977: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Synapause-E3 1 mg/g, crème voor vaginaal gebruik als citaat toegevoegd | Sectie met bronnen toegevoegd | [Synapause-E3 1 mg/g, crème voor vaginaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08977_smpc.pdf) |
 
 <!-- review:end log -->
 

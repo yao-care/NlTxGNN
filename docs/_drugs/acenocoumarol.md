@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Acenocoumarol"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Acenocoumarol: voorspelde nieuwe indicatie Heparinecofactor II-deficiëntie (heparin cofactor 2 deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 3 (geldig: 2)"
 ---
 
@@ -82,6 +82,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-acenocoumarol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Acenocoumarol Aurobindo 1 mg, tabletten (registratienummer RVG 128376), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling en preventie van trombo-embolische ziekten.
+
+Bron: [Acenocoumarol Aurobindo 1 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h128376_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 128376; SmPC bijgewerkt op 24-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-acenocoumarol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de voor dit rapport verzamelde gegevens zijn 100 mogelijke interacties vastgelegd, zonder gradatie van ernst. Voorbeelden: acetylsalicylzuur, metronidazol, prednison, dexamethason, omeprazol, pantoprazol, simvastatine en metformine. Deze moeten worden beoordeeld aan de hand van de SmPC.
@@ -101,6 +113,19 @@ Voor waarschuwingen en contra-indicaties: raadpleeg de SmPC (Samenvatting van de
 - Gedetailleerde gegevens over het werkingsmechanisme
 - Beoordeling van de relevantie van de geneesmiddelinteracties, inclusief ernstgradaties
 - Een veiligheids- en INR-monitoringsplan voor de beoogde patiëntengroep
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Acenocoumarol Aurobindo 1 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Acenocoumarol Aurobindo 1 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h128376_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

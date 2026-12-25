@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "desmopressin"
 predicted_indications: ["congenital prothrombin deficiency", "inherited thrombophilia", "Glanzmann thrombasthenia", "primary release disorder of platelets", "Scott syndrome", "flood factor deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Desmopressin: voorspelde nieuwe indicatie Congenitale protrombinedeficiëntie (congenital prothrombin deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 41 (geldig: 40)"
 ---
 
@@ -115,6 +115,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-desmopressin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Minrin 4 microgram/ml oplossing voor injectie (registratienummer RVG 08868), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Minrin oplossing voor injectie is bestemd voor de diagnose en behandeling van centrale vasopressinegevoelige diabetes insipidus bij die patiënten, bij wie nasale of -in geval van behandeling diabetes insipidus- orale of nasale toediening niet mogelijk is; voor de behandeling van poly-urie en polydipsie als gevolg van hypofysectomie of voor de vaststelling van het renale concentreringsvermogen.
+> Minrin oplossing voor injectie, kan ook worden toegepast bij patiënten met lichte vormen van hemofilie A of de ziekte van Von Willebrand type I voorafgaande aan kleinere chirurgische ingrepen en voor het verminderen van niet-levensbedreigende bloedingen.
+
+Bron: [Minrin 4 microgram/ml oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08868_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08868; SmPC bijgewerkt op 20-JUL-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-desmopressin-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor warnings en contra-indicaties uit de productinformatie zijn in de samengestelde gegevens geen waarden beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor volledige veiligheidsinformatie.
@@ -151,11 +164,12 @@ Voorbeelden van **matige** interacties: epinefrine, loperamide, morfine, opium e
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minrin 4 microgram/ml oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Minrin 4 microgram/ml oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08868_smpc.pdf) |
 
 <!-- review:end log -->
 

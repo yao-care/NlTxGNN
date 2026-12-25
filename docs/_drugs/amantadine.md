@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "amantadine"
 predicted_indications: ["Rasmussen subacute encephalitis", "transaldolase deficiency", "myelitis", "PLA2G6-associated neurodegeneration"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amantadine: voorspelde nieuwe indicatie Rasmussen-encefalitis (Rasmussen subacute encephalitis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 5)"
 ---
 
@@ -90,6 +90,19 @@ De gegevens bevatten vergunningen voor monopreparaten (aantallen en de status pe
 
 <!-- review:end nl-lic-20261124b-amantadine-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-amantadine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Symmetrel 100 mg capsules (registratienummer RVG 05352), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Symptomatische behandeling van de ziekte van Parkinson
+> Amantadine kan als monotherapie worden gegeven bij aanvang van de behandeling van de ziekte van Parkinson of in combinatie met levodopa.
+
+Bron: [Symmetrel 100 mg capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h05352_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 05352; SmPC bijgewerkt op 23-JUN-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-amantadine-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties** (117 interacties gevonden; hieronder een selectie):
@@ -121,6 +134,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Gocovri (amantadine) prescribing information, Adamas Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82ff865f-78f3-4c94-b6a9-727a54944b28) |
 | 2026-11-24 | “De gegevens bevatten één vergunning voor een monopreparaat.” → “De gegevens bevatten vergunningen voor monopreparaten (aanta” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Symmetrel 100 mg capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Symmetrel 100 mg capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h05352_smpc.pdf) |
 
 <!-- review:end log -->
 

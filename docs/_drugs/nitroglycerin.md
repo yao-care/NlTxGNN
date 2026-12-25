@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 245
 evidence_level: L3
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nitroglycerin: voorspelde nieuwe indicatie Pulmonale hypertensie (bewijsniveau L3). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens van de Nederlandse vergunning (CBG-ME…"
 monitor_inn: "nitroglycerin"
 predicted_indications: ["pulmonary hypertension", "kyphoscoliotic heart disease", "primary hereditary glaucoma", "congenital hypotrichosis milia"]
@@ -110,6 +110,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-nitroglycerin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Transiderm-Nitro 5, pleister voor transdermaal gebruik 5 mg/24 uur (registratienummer RVG 09672), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ter vermijding van aanvallen van angina pectoris, hetzij als monotherapie of in combinatie met een bètablokker.
+> Alléén voor Transiderm-Nitro 5
+
+Bron: [Transiderm-Nitro 5, pleister voor transdermaal gebruik 5 mg/24 uur — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09672_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 09672; SmPC bijgewerkt op 18-DEC-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-nitroglycerin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf** (afgeleid uit relaties in de TxGNN-kennisgraaf PrimeKG, niet uit de officiële productinformatie): hypotensie, hypertrofische cardiomyopathie, methemoglobinemie, sulfhemoglobinemie, anemie (waaronder macrocytaire anemie), intracerebrale bloeding, constrictieve pericarditis, restrictieve cardiomyopathie en harttamponade.
@@ -156,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De enige Nederlandse vergunning is doorgehaald en de officiële veiligheidsinformatie ontbreekt; dit blokkeert de veiligheidsscreening” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 119350//15864: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Nitroglycerin Lingual (nitroglycerin) prescribing information, Allegis Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fadd07b7-189b-4678-ad0f-bf1e4d3d1300) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Transiderm-Nitro 5, pleister voor transdermaal gebruik 5 mg/24 uur als citaat toegevoegd | Sectie met bronnen toegevoegd | [Transiderm-Nitro 5, pleister voor transdermaal gebruik 5 mg/24 uur — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09672_smpc.pdf) |
 
 <!-- review:end log -->
 

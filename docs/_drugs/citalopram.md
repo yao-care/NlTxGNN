@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 5
 monitor_inn: "citalopram"
 predicted_indications: ["obsessive-compulsive disorder", "paranoid personality disorder", "schizoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Citalopram: voorspelde nieuwe indicatie Obsessieve-compulsieve stoornis (obsessive-compulsive disorder) (bewijsniveau L2). In Nederland, CBG-vergunningen: 40 (geldig: 39)"
 ---
 
@@ -131,6 +131,19 @@ De marktstatus is volgens de lokale gegevens "In de handel". Het CBG-MEB-registe
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-citalopram-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Citalopram Aurobindo 10 mg filmomhulde tabletten (registratienummer RVG 119686), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Citalopram Aurobindo 10, 20, 30, 40 mg filmomhulde tabletten
+> Module 1 Administrative information and prescribing information
+
+Bron: [Citalopram Aurobindo 10 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h119686_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 119686; SmPC bijgewerkt op 04-APR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-citalopram-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddeleninteracties**: In de bestaande interactiedatabase zijn 473 interacties vastgelegd. Voorbeelden van ernstige (Major) interacties zijn bupropion, omeprazol, lorcaserine, cimetidine, cisapride, claritromycine, dexfenfluramine, diethylpropion en dolasetron. Matige interacties zijn onder meer famotidine, loperamide, morfine en acetylsalicylzuur.
@@ -156,11 +169,12 @@ Voor overige waarschuwingen en contra-indicaties: raadpleeg de SmPC (Samenvattin
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Citalopram Aurobindo 10 mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Citalopram Aurobindo 10 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h119686_smpc.pdf) |
 
 <!-- review:end log -->
 

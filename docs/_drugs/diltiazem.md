@@ -3,7 +3,7 @@ layout: default
 title: Diltiazem
 parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 115
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Diltiazem: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 indication_count: 0
@@ -94,6 +94,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-diltiazem-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Diltiazem HCl Retard SMB 200 mg, capsules met gereguleerde afgifte (registratienummer RVG 100833), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Stabiele angina pectoris
+> Licht tot matig verhoogde bloeddruk.
+
+Bron: [Diltiazem HCl Retard SMB 200 mg, capsules met gereguleerde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100833_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100833; SmPC bijgewerkt op 18-DEC-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-diltiazem-1 -->
+
 ## Veiligheidsoverwegingen
 
 Uit de kennisgraaf (geen bijsluitertekst) komen de volgende aandoeningen naar voren als contra-indicaties of aandachtspunten:
@@ -110,6 +123,18 @@ Uit de kennisgraaf (geen bijsluitertekst) komen de volgende aandoeningen naar vo
 Raadpleeg voor volledige veiligheidsinformatie de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter. De bijsluiterteksten van het CBG-MEB zijn niet in de gegevens opgenomen.
 
 ---
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Diltiazem HCl Retard SMB 200 mg, capsules met gereguleerde afgifte als citaat toegevoegd | Sectie met bronnen toegevoegd | [Diltiazem HCl Retard SMB 200 mg, capsules met gereguleerde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100833_smpc.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 256
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Orlistat"
 predicted_indications: ["hypervitaminosis"]
 description: "Orlistat: voorspelde nieuwe indicatie Hypervitaminose (hypervitaminosis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 3 (geldig: 3)"
@@ -100,6 +100,19 @@ Eventuele toepassing zou daarom ook een nieuwe registratiestap vereisen.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-orlistat-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Orlistat Sandoz 120 mg, harde capsules (registratienummer RVG 105761), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Orlistat Sandoz 120 mg wordt in combinatie met een licht hypocalorisch dieet toegepast bij de behandeling van patiënten met obesitas met een body mass index (BMI) groter dan of gelijk aan 30 kg/m² en van patiënten met overgewicht (BMI ≥28 kg/m²) en met extra risicofactoren.
+> De behandeling met orlistat dient na 12 weken gestopt te worden als patiënten niet ten minste 5% van hun lichaamsgewicht, gemeten bij het begin van de behandeling, hebben verloren.
+
+Bron: [Orlistat Sandoz 120 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h105761_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 105761; SmPC bijgewerkt op 25-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-orlistat-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf (geen productinformatietekst):** In de kennisgraaf (PrimeKG) zijn contra-indicaties aangemerkt voor: leverfalen, primaire hyperoxalurie, anorexia nervosa, boulimia nervosa, vitaminedeficiëntie, cholestase, benigne recidiverende intrahepatische cholestase, familiaire intrahepatische cholestase en geneesmiddelgeïnduceerd leverletsel. Deze zijn niet geverifieerd aan de hand van de officiële SmPC.
@@ -138,6 +151,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Verduidelijking van de regulatoire route, gezien de ingetrokken vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Orlistat Sandoz 120 mg, harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Orlistat Sandoz 120 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h105761_smpc.pdf) |
 
 <!-- review:end log -->
 

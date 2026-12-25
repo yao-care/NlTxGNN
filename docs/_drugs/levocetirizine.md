@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 205
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "levocetirizine"
 predicted_indications: ["rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
 description: "Levocetirizine: voorspelde nieuwe indicatie Reumatoïde artritis (rheumatoid arthritis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 14 (geldig: 13)"
@@ -115,6 +115,19 @@ Het registratienummer RVG 120202//33414 (Levocetirizine dihydrochloride Fisher 0
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-levocetirizine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Levocetirizine diHCl Viatris 5 mg tabletten (registratienummer RVG 101132), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Symptomatische behandeling van allergische rinitis (met in begrip van persisterende allergische rinitis) en urticaria bij volwassen en kinderen van 6 jaar of ouder.
+> Een formulering van levocetirizine speciaal voor kinderen wordt aanbevolen voor kinderen van 2 - 5 jaar.
+
+Bron: [Levocetirizine diHCl Viatris 5 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101132_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101132; SmPC bijgewerkt op 12-MAY-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-levocetirizine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf** (afgeleid uit relaties in de TxGNN-kennisgraaf, niet uit de officiële productinformatie): nierziekte, pyoureter (pus in de urineleider), chronische nierziekte, chronisch nierfalen en terminaal nierfalen.
@@ -157,6 +170,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Beoordeling van de beschikbare toedieningsroutes en formuleringen, gezien de doorgehaalde registratie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Deze registratie is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Xyzal (levocetirizine dihydrochloride) prescribing information, Chattem, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levocetirizine diHCl Viatris 5 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Levocetirizine diHCl Viatris 5 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101132_smpc.pdf) |
 
 <!-- review:end log -->
 

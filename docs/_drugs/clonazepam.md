@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 3
 monitor_inn: "Clonazepam"
 predicted_indications: ["restless legs syndrome", "insomnia (disease)", "trigeminal nerve neoplasm"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Clonazepam: voorspelde nieuwe indicatie Restless legs syndroom (restless legs syndrome) (bewijsniveau L2). In Nederland, CBG-vergunningen: 9 (geldig: 8)"
 ---
 
@@ -114,6 +114,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Bij langdurig gebruik zijn afhankelijkheid, tolerantie en sedatie relevante risico's, vooral bij ouderen. Voor volledige veiligheidsinformatie verwijzen wij naar de SmPC en de bijsluiter (PIL).
 
+<!-- review:begin nl-lsmpc-20261225-clonazepam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Rivotril tabletten 0,5 mg, tabletten (registratienummer RVG 06870), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Rivotril is geïndiceerd als aanvullende behandeling of als monotherapie bij therapieresistentie, voor de behandeling van de meeste vormen van epilepsie, in het bijzonder absences waaronder atypische absences en tonisch-clonische aanvallen.
+> Intraveneuze toedieningsvorm: alle verschijningsvormen van status epilepticus.
+
+Bron: [Rivotril tabletten 0,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06870_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06870; SmPC bijgewerkt op 13-DEC-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-clonazepam-1 -->
+
 ## Conclusie en vervolgstappen
 
 **Besluit: Proceed with Guardrails (doorgaan met waarborgen)**
@@ -138,6 +151,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “De status is "In de handel": de gegevens van het CBG-MEB vermelden één geldige vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Klonopin (clonazepam) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rivotril tabletten 0,5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Rivotril tabletten 0,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06870_smpc.pdf) |
 
 <!-- review:end log -->
 

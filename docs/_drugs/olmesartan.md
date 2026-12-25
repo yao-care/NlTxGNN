@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 253
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Olmesartan: voorspelde nieuwe indicatie Prinzmetal-angina (vasospastische angina) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de beschikbare vergunningsgegevens"
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
@@ -119,6 +119,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-olmesartan-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Olmesartan medoxomil Glenmark 10 mg filmomhulde tabletten (registratienummer RVG 115135), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van essentiële hypertensie bij volwassenen.
+> Behandeling van hypertensie bij kinderen en adolescenten van 6 tot 18 jaar.
+
+Bron: [Olmesartan medoxomil Glenmark 10 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115135_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115135; SmPC bijgewerkt op 21-FEB-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-olmesartan-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In totaal zijn 121 interacties gevonden. Genoemd worden onder meer:
@@ -164,6 +177,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Alle 11 vergunningen zijn geldig; h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Olmesartan medoxomil Glenmark 10 mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Olmesartan medoxomil Glenmark 10 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115135_smpc.pdf) |
 
 <!-- review:end log -->
 

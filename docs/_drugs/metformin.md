@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 223
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "metformin"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy"]
 description: "Metformin: voorspelde nieuwe indicatie Focal stiff limb syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 123 (geldig: 110)"
@@ -126,6 +126,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-metformin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Metformine HCl Sandoz 500 mg, filmomhulde tabletten (registratienummer RVG 100915), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van type-2-diabetes mellitus, met name bij patiënten met overgewicht, wanneer de bloedglucosespiegel met alleen dieet en lichaamsbeweging onvoldoende kan worden gereguleerd.
+> • Bij volwassenen kan Metformine HCl Sandoz 500 mg/ 850 mg gebruikt worden als monotherapie of in combinatie met andere orale antidiabetica of met insuline.
+
+Bron: [Metformine HCl Sandoz 500 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100915_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100915; SmPC bijgewerkt op 07-APR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-metformin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid uit de TxGNN-kennisgraaf, niet uit de officiële productinformatie): onder meer leverfalen, nierziekte, pancreatitis, leverziekte, galblaasaandoening, congestief hartfalen, hypofyse-insufficiëntie (diverse vormen, waaronder hypopituïtarisme en het syndroom van Sheehan), hypogonadotroop hypogonadisme (waaronder Kallmann-syndroom), thymusaandoeningen en bijnierschorsinsufficiëntie.
@@ -161,6 +174,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Het middel is in Nederland op de markt: 3 van de 3 vergunningen zijn geldig” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Metformine HCl Sandoz 500 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Metformine HCl Sandoz 500 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100915_smpc.pdf) |
 
 <!-- review:end log -->
 

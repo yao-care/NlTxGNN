@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 221
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Memantine: voorspelde nieuwe indicatie Pulmonale hypertensie (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de vergunningsgegevens (algemeen bekend: matige tot e…"
 monitor_inn: "memantine"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
@@ -116,6 +116,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-memantine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Memantine Chanelle 10 mg/ml drank (registratienummer RVG 112072), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van volwassen patiënten met een matige tot ernstige vorm van de ziekte van Alzheimer.
+
+Bron: [Memantine Chanelle 10 mg/ml drank — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112072_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 112072; SmPC bijgewerkt op 18-JUL-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-memantine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Aandoeningen met een mogelijke contra-indicatie (uit kennisgraaf)**: leverziekte, galblaasziekte en verminderde nierfunctie. Deze komen uit de TxGNN-kennisgraaf (PrimeKG) en niet uit de officiële productinformatie.
@@ -172,6 +184,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Een beoordeling van de regulatoire route, gezien de ingetrokken vergunning en de ontbrekende vergunde indicatie in de data” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 114719: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “De productinformatie van het CBG-MEB voor deze vergunning was niet beschikbaar.” → “De productinformatie van het CBG-MEB voor de vergunningen in” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Memantine Chanelle 10 mg/ml drank als citaat toegevoegd | Sectie met bronnen toegevoegd | [Memantine Chanelle 10 mg/ml drank — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h112072_smpc.pdf) |
 
 <!-- review:end log -->
 

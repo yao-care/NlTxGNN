@@ -3,7 +3,7 @@ layout: default
 title: Flunarizine
 parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 157
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Flunarizine: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 indication_count: 0
@@ -81,6 +81,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-flunarizine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Flunarizine CF 5 mg, capsules (registratienummer RVG 56977), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Volwassenen:
+> − Profylaxe van migraine bij patiënten met frequente en ernstige aanvallen, die niet voldoende op een andere behandeling hebben gereageerd of bij wie een andere therapie aanleiding gaf tot niet aanvaardbare bijwerkingen.
+> − Symptomatische behandeling van vestibulaire vertigo ten gevolge van een vastgestelde functiestoornis van het vestibulaire systeem.
+
+Bron: [Flunarizine CF 5 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h56977_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 56977; SmPC bijgewerkt op 29-JUL-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-flunarizine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Bekende bijwerkingen (uit externe farmacologische kennis):** sedatie, gewichtstoename, depressie en extrapiramidale verschijnselen/parkinsonisme. Voorzichtigheid is vooral geboden bij ouderen en bij mensen met een depressieve stoornis.
@@ -89,6 +103,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 Raadpleeg voor de volledige waarschuwingen en contra-indicaties de SmPC (Samenvatting van de Productkenmerken), aangezien de bijsluitertekst van het CBG-MEB niet beschikbaar was.
 
 ---
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Flunarizine CF 5 mg, capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Flunarizine CF 5 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h56977_smpc.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

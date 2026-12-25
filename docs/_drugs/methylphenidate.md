@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 227
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "methylphenidate"
 predicted_indications: ["faciodigitogenital syndrome", "chondromyxoid fibroma", "specific developmental disorder", "dysthymic disorder"]
 description: "Methylphenidate: voorspelde nieuwe indicatie Faciodigitogenitaal syndroom (faciodigitogenital syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 105 (geldig: 104)"
@@ -126,6 +126,19 @@ Het middel is in Nederland op de markt. De gegevens kunnen onvolledig zijn en di
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-methylphenidate-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Ritalin, tabletten 10 mg (registratienummer RVG 03957), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Narcolepsie
+> ADHD (aandachtstekortstoornis met hyperactiviteit)
+
+Bron: [Ritalin, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h03957_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 03957; SmPC bijgewerkt op 24-SEP-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-methylphenidate-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de volgende onderdelen zijn gegevens beschikbaar.
@@ -171,6 +184,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Voor methylfenidaat is in de voor dit rapport verzamelde gegevens 1 geldige vergunning gevonden (van 1 vermelde vergunning), en h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 118526//33227: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ritalin, tabletten 10 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Ritalin, tabletten 10 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h03957_smpc.pdf) |
 
 <!-- review:end log -->
 

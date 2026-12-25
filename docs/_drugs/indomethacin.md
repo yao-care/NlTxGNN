@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 183
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "indomethacin"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "WHIM syndrome", "brachyolmia-amelogenesis imperfecta syndrome", "brachyolmia", "myosclerosis", "juvenile idiopathic arthritis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis"]
 description: "Indomethacin: voorspelde nieuwe indicatie Brachydactyly-syndactyly syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 6 (geldig: 5)"
@@ -124,6 +124,23 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-indomethacin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Indometacine Aurobindo 25 mg, capsules (registratienummer RVG 21813), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Indometacine Aurobindo 25 mg en 50 mg is bedoeld voor de behandeling van actieve stadia van:
+> - reumatoïde artritis,
+> - artrosis deformans, waaronder coxartrose,
+> - artritis urica (acute jichtaanval),
+> - matige tot ernstige juveniele reumatoïde artritis,
+> - spondylosis ankylopoiëtica.
+
+Bron: [Indometacine Aurobindo 25 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h21813_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 21813; SmPC bijgewerkt op 23-DEC-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-indomethacin-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de bijsluitertekst (CBG-MEB) zijn geen waarschuwingen of contra-indicaties beschikbaar in de samengestelde data. Raadpleeg de SmPC voor de officiële veiligheidsinformatie.
@@ -184,6 +201,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Er zijn geen geregistreerde klinische studies, het bewijs is oud en indirect, en de Nederlandse vergunning is ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 57631: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Indometacine Aurobindo 25 mg, capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Indometacine Aurobindo 25 mg, capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h21813_smpc.pdf) |
 
 <!-- review:end log -->
 

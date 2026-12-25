@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 201
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "letrozole"
 predicted_indications: ["nipple carcinoma", "Ehrlich tumor carcinoma", "breast fibrocystic disease", "benign mammary dysplasia"]
 description: "Letrozole: voorspelde nieuwe indicatie Tepelcarcinoom (nipple carcinoma) (bewijsniveau L5). In Nederland, CBG-vergunningen: 20 (geldig: 19)"
@@ -128,6 +128,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-letrozole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Letrozol Synthon 2,5 mg, filmomhulde tabletten (registratienummer RVG 100787), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Adjuvante behandeling van postmenopauzale vrouwen met hormoon-receptor positieve invasieve borstkanker in een vroeg stadium.
+> • Voortgezette adjuvante behandeling van hormoon-afhankelijke invasieve borstkanker bij postmenopauzale vrouwen die eerder standaard adjuvante tamoxifen therapie gedurende 5 jaar hebben gehad.
+
+Bron: [Letrozol Synthon 2,5 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100787_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100787; SmPC bijgewerkt op 17-MAR-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-letrozole-1 -->
+
 ## Cytotoxiciteit
 
 Letrozol is een hormonale kankertherapie en geen conventioneel cytotoxisch middel.
@@ -188,6 +201,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Er is één geldige registratie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 114435: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Letrozol Synthon 2,5 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Letrozol Synthon 2,5 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100787_smpc.pdf) |
 
 <!-- review:end log -->
 

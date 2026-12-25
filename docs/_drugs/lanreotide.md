@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 197
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "lanreotide"
 predicted_indications: ["hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita"]
 description: "Lanreotide: voorspelde nieuwe indicatie Hypertrichose (hypertrichosis (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 18)"
@@ -130,6 +130,19 @@ Het registratienummer RVG 120433//26303 (Somatuline AutoSolution 120 mg, oplossi
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-lanreotide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Somatuline AutoSolution 120 mg, oplossing voor injectie in een voorgevulde spuit (registratienummer RVG 119879//26303), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Somatuline AutoSolution is geïndiceerd voor:
+> De behandeling van acromegalie.
+
+Bron: [Somatuline AutoSolution 120 mg, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h26303_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 119879//26303; SmPC bijgewerkt op 17-JAN-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lanreotide-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties/waarschuwingen uit de kennisgraaf** (afgeleid uit relaties tussen geneesmiddel en ziekte, niet uit de bijsluitertekst): hypertensieve aandoeningen/hypertensie, leverziekte, galblaasaandoeningen, hyperglykemie, hypoglykemie, hypothyreoïdie (incl. myxoedeem en congenitale hypothyreoïdie), verminderde nierfunctie, cholelithiase, cholecystolithiase en choledocholithiase.
@@ -170,6 +183,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Bovendien is de enige Nederlandse vergunning ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Deze vergunning is ingetrokken.” → “Dit registratienummer komt niet voor in de actuele Geneesmid” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Somatuline Depot (lanreotide acetate) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e4a41fd-a753-4362-87ee-8cc56ed3660d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Somatuline AutoSolution 120 mg, oplossing voor injectie in een voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Somatuline AutoSolution 120 mg, oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h26303_smpc.pdf) |
 
 <!-- review:end log -->
 

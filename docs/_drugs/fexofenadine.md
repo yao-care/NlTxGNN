@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 151
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fexofenadine: voorspelde nieuwe indicatie Rosacea-conjunctivitis (bewijsniveau L5). Oorspronkelijke indicatie: Allergische rinitis, vasomotore rinitis…"
 monitor_inn: "fexofenadine"
 predicted_indications: ["rosacea conjunctivitis"]
@@ -116,6 +116,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-fexofenadine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fexofenadine HCl Mylan 120 mg, filmomhulde tabletten (registratienummer RVG 100529), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Symptomatische verlichting van seizoengebonden allergische rinitis.
+
+Bron: [Fexofenadine HCl Mylan 120 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100529_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100529; SmPC bijgewerkt op 13-NOV-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fexofenadine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid uit relaties tussen geneesmiddel en ziekte, niet uit de officiële productinformatie): hypertensie, nierziekte, pyureter, diabetes mellitus, diabetische ketoacidose, benigne prostaathyperplasie, coronairlijden en atherosclerose, arteriosclerose, geslotenhoekglaucoom, hyperthyreoïdie, ziekte van Graves en thyreotoxicose. Deze lijst moet worden getoetst aan de SmPC, omdat zij niet afkomstig is uit de productinformatie.
@@ -163,6 +175,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 118299: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-15 | Verwijderd: “De ingetrokken marktstatus kan bovendien de praktische haalbaarheid beïnvloeden.” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-12-01 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fexofenadine HCl Mylan 120 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fexofenadine HCl Mylan 120 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100529_smpc.pdf) |
 
 <!-- review:end log -->
 

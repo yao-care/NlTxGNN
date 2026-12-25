@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 160
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fluorouracil: voorspelde nieuwe indicatie Botryoïd embryonaal rhabdomyosarcoom van de vagina (bewijsniveau L5). Oorspronkelijke indicatie: Oppervlakkig multifocaal basaalcelcarcinoom…"
 monitor_inn: "Fluorouracil"
 predicted_indications: ["botryoid-type embryonal rhabdomyosarcoma of the vagina", "rhabdomyosarcoma (disease)", "parameningeal embryonal rhabdomyosarcoma", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "liver sarcoma", "sickle cell-hemoglobin d disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-beta-thalassemia disease syndrome"]
@@ -118,6 +118,20 @@ Het middel is op de markt. Voor systemische toepassing is raadpleging van de act
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-fluorouracil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Efudix, creme 50 mg/g (registratienummer RVG 06292), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Efudix is bestemd voor de lokale behandeling van:
+> - oppervlakkige pre-neoplastische aandoeningen zoals keratosen door zonbestraling en seniele keratosen, morbus Bowen
+> - neoplastische huidveranderingen waaronder afzonderlijke en multipele oppervlakkige basaliomen
+
+Bron: [Efudix, creme 50 mg/g — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06292_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06292; SmPC bijgewerkt op 14-JAN-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fluorouracil-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -175,6 +189,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De Nederlandse vergunning is bovendien ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 118637//06292: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Favlyxa (fluorouracil) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Efudix, creme 50 mg/g als citaat toegevoegd | Sectie met bronnen toegevoegd | [Efudix, creme 50 mg/g — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06292_smpc.pdf) |
 
 <!-- review:end log -->
 

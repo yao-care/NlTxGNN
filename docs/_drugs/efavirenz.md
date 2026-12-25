@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Efavirenz"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Efavirenz: voorspelde nieuwe indicatie Simian immunodeficiëntievirus-infectie (simian immunodeficiency virus infection) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lokale gegeven"
 ---
 
@@ -120,6 +120,19 @@ Volgens de actuele registratiegegevens van het CBG zijn er voor efavirenz meerde
 
 <!-- review:end nl-lic-20261115-efavirenz-2 -->
 
+<!-- review:begin nl-lsmpc-20261225-efavirenz-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Efavirenz Viatris 600 mg, filmomhulde tabletten (registratienummer RVG 109766), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Efavirenz Viatris is aangewezen bij antivirale combinatiebehandelingen van met humaan immunodeficiëntievirus (hiv-1) geïnfecteerde volwassenen, adolescenten en kinderen van 3 maanden en ouder en met een gewicht van ten minste 3,5 kg.
+> Efavirenz Viatris is niet voldoende bestudeerd bij patiënten met gevorderde hiv-ziekte, dat wil zeggen bij patiënten met een CD4-celtelling &lt; 50 cellen/mm3, of na een falende proteaseremmer (PI)- bevattende behandeling.
+
+Bron: [Efavirenz Viatris 600 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109766_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109766; SmPC bijgewerkt op 01-AUG-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-efavirenz-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Interacties met andere geneesmiddelen**: in totaal 100 interacties geregistreerd. Voorbeelden: dolasetron (ernstig); matig onder meer acarbose, famotidine, rabeprazole, hydrocortison, pioglitazon, loperamide, bupropion, aprepitant, dexamethason, clarithromycine en minocycline.
@@ -149,6 +162,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-15 | “De voor dit rapport samengestelde data bevatten één vergunni” → “Volgens de actuele registratiegegevens van het CBG zijn er v” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-15 | Verwijderd: “De lijst kan niet worden aangevuld met andere vergunningen.” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Efavirenz Viatris 600 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Efavirenz Viatris 600 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109766_smpc.pdf) |
 
 <!-- review:end log -->
 

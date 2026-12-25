@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 304
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Spironolactone: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (bewijsniveau L5). Oorspronkelijke indicatie: Hypertensie, congestief hartfalen…"
 monitor_inn: "spironolactone"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
@@ -108,6 +108,23 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-spironolactone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Spironolacton Prolepha 12,5 mg, filmomhulde tabletten (registratienummer RVG 126228), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van volwassenen en kinderen met:
+> • Congestief hartfalen met oedeem
+> • Ernstig hartfalen (NYHA III-IV)
+> • Levercirrose met ascites en oedeem
+> • Nefrotisch syndroom
+> • Diagnose en behandeling van primair aldosteronisme.
+
+Bron: [Spironolacton Prolepha 12,5 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h126228_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 126228; SmPC bijgewerkt op 19-MAR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-spironolactone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (niet afkomstig uit de productinformatie van het CBG-MEB): nierziekte, anurie, pyoureter, pancreatitis, systemische lupus erythematodes (inclusief pediatrisch), kaliumtekort, diabetes mellitus, diabetische ketoacidose, hyperurikemie, hyperparathyreoïdie, osteïtis fibrosa, hepatische coma en encefalopathie, neonatale icterus, jicht, hypercalciëmie, nefrocalcinose en fosformetabolismestoornissen.
@@ -151,6 +168,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Bovendien is het enige Nederlandse product doorgehaald en ontbreekt de veiligheidsinformatie uit de officiële productinformatie, wat een blo” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 55973: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Spironolacton Prolepha 12,5 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Spironolacton Prolepha 12,5 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h126228_smpc.pdf) |
 
 <!-- review:end log -->
 

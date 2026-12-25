@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 8
 monitor_inn: "Everolimus"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "prostate embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Everolimus: voorspelde nieuwe indicatie Liposarcoom (liposarcoma) (bewijsniveau L2). In Nederland, CBG-vergunningen: 60 (geldig: 59)"
 ---
 
@@ -124,6 +124,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-everolimus-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Everolimus Teva 2,5 mg, tabletten (registratienummer RVG 119153), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hormoonreceptor-positieve gevorderde borstkanker
+> Everolimus Teva is geïndiceerd voor de behandeling van hormoonreceptor-positieve, HER2/neu- negatieve gevorderde borstkanker, in combinatie met exemestaan, bij postmenopauzale vrouwen zonder symptomatische viscerale ziekte na recidief of progressie volgend op een niet-steroïde
+
+Bron: [Everolimus Teva 2,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h119153_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 119153; SmPC bijgewerkt op 04-OCT-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-everolimus-1 -->
+
 ## Cytotoxiciteit
 
 Everolimus is een antineoplastisch middel (gerichte therapie, mTOR-remmer), geen klassiek cytotoxisch middel.
@@ -169,6 +182,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Het CBG-MEB registreert 1 geldige vergunning voor een product met alleen everolimus als werkzame stof” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Everolimus Teva 2,5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Everolimus Teva 2,5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h119153_smpc.pdf) |
 
 <!-- review:end log -->
 

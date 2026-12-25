@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 9
 monitor_inn: "Clozapine"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "schizophreniform disorder", "bipolar disorder", "major affective disorder", "attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "Malan overgrowth syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clozapine: voorspelde nieuwe indicatie Manische bipolaire stoornis (manic bipolar affective disorder) (bewijsniveau L2). In Nederland, CBG-vergunningen: 47 (geldig: 46)"
 ---
 
@@ -119,6 +119,19 @@ Clozapine is geregistreerd bij het CBG-MEB (aantallen en de status per registrat
 
 <!-- review:end nl-lic-20261124b-clozapine-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-clozapine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Clozapine Leyden Delta 25 mg, tabletten (registratienummer RVG 103903), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Therapieresistente schizofrenie
+> Clozapine is geïndiceerd bij therapieresistente schizofreniepatiënten en bij schizofreniepatiënten die ernstige, onbehandelbare neurologische bijwerkingen vertonen op andere antipsychotica, waaronder atypische antipsychotica.
+
+Bron: [Clozapine Leyden Delta 25 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103903_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 103903; SmPC bijgewerkt op 17-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-clozapine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Uit de voor dit rapport samengestelde gegevens komen de volgende punten naar voren. Voor waarschuwingen en contra-indicaties uit de SmPC zijn geen gegevens opgenomen; raadpleeg daarvoor de SmPC.
@@ -152,6 +165,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Versacloz (clozapine) prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2592c9a8-fd74-4e0d-a895-b07b014cf355) |
 | 2026-11-24 | “Het product is geregistreerd bij het CBG-MEB en de vergunning is geldig.” → “Clozapine is geregistreerd bij het CBG-MEB (aantallen en de ” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Clozapine Leyden Delta 25 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Clozapine Leyden Delta 25 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103903_smpc.pdf) |
 
 <!-- review:end log -->
 

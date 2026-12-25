@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 10
 monitor_inn: "bupropion"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "benign paroxysmal torticollis of infancy", "trigeminal nerve neoplasm", "obsolete hypertelorism (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bupropion: voorspelde nieuwe indicatie aandachtstekortstoornis met hyperactiviteit (attention deficit-hyperactivity disorder) (bewijsniveau L1). Oorspronkelijke indicatie: Niet vermeld in de lokale g…"
 ---
 
@@ -129,6 +129,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-bupropion-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Bupropion HCl Sandoz retard 150 mg, tabletten met gereguleerde afgifte (registratienummer RVG 114387), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Bupropion HCl Sandoz is geïndiceerd voor de behandeling van ernstige depressieve episodes (episodes van depressie in engere zin).
+
+Bron: [Bupropion HCl Sandoz retard 150 mg, tabletten met gereguleerde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114387_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 114387; SmPC bijgewerkt op 14-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-bupropion-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de samengestelde data staan 890 interacties. Belangrijke (ernstige) interacties zijn onder meer met fentanyl, lidocaïne, dihydrocodeïne, codeïne, tramadol, methylfenidaat, hydrocortison, aldesleukine, alfentanil en amantadine. Bupropion remt bovendien CYP2D6, wat de blootstelling aan andere geneesmiddelen kan verhogen.
@@ -155,11 +167,12 @@ Raadpleeg voor volledige informatie over waarschuwingen en contra-indicaties de 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfb45438-1116-48f2-9bfe-776ebbf1e119) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bupropion HCl Sandoz retard 150 mg, tabletten met gereguleerde afgifte als citaat toegevoegd | Sectie met bronnen toegevoegd | [Bupropion HCl Sandoz retard 150 mg, tabletten met gereguleerde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114387_smpc.pdf) |
 
 <!-- review:end log -->
 

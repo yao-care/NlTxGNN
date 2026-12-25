@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "domperidone"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Domperidone: voorspelde nieuwe indicatie Nefrogeen syndroom van inadequate antidiurese (nephrogenic syndrome of inappropriate antidiuresis) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld …"
 ---
 
@@ -88,6 +88,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-domperidone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Domperidon Medipha Sante 10 mg, orodispergeerbare tabletten (registratienummer RVG 135237), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Domperidon Medipha Sante 10 mg is geïndiceerd bij volwassenen en adolescenten van 12 jaar en ouder met een lichaamsgewicht van 35 kg of meer voor de verlichting van de symptomen van misselijkheid en braken.
+
+Bron: [Domperidon Medipha Sante 10 mg, orodispergeerbare tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h135237_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 135237; SmPC bijgewerkt op 23-SEP-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-domperidone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de interactiegegevens zijn alleen farmacologische doelwitten van domperidon vermeld (dopamine-D2-receptor en dopamine-D3-receptor); er zijn geen interacties met andere geneesmiddelen beschreven.
@@ -111,11 +123,12 @@ Raadpleeg voor verdere veiligheidsinformatie, waaronder waarschuwingen en contra
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL219916 (domperidone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL219916) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Domperidon Medipha Sante 10 mg, orodispergeerbare tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Domperidon Medipha Sante 10 mg, orodispergeerbare tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h135237_smpc.pdf) |
 
 <!-- review:end log -->
 

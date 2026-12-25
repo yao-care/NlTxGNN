@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 176
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Haloperidol"
 predicted_indications: ["congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "syndromic myopia", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "atypical glycine encephalopathy"]
 description: "Haloperidol: voorspelde nieuwe indicatie Congenitale glycosylatiestoornis met defecte fucosylering (congenital disorder of glycosylation with defective fucosylation) (bewijsniveau L5)."
@@ -111,6 +111,23 @@ Voor dit middel zijn geldige vergunningen geregistreerd bij het CBG-MEB (aantall
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-haloperidol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Haldol oplossing voor injectie 5 mg/ml, oplossing voor injectie (registratienummer RVG 03185), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> HALDOL oplossing voor injectie is geïndiceerd bij volwassen patiënten voor:
+> • Het snel onder controle krijgen van ernstige acute psychomotorische agitatie geassocieerd met een psychotische stoornis of manische episoden van een bipolaire stoornis type I, wanneer orale therapie niet geschikt is.
+> • Acute behandeling van delirium wanneer niet-farmacologische behandelingen hebben gefaald.
+> • Behandeling van milde tot matige chorea bij de ziekte van Huntington, wanneer andere geneesmiddelen niet werkzaam zijn of niet worden verdragen, en orale therapie niet geschikt is.
+> • Profylactische monotherapie of gecombineerde profylactische therapie bij patiënten met een matig tot hoog risico op postoperatieve nausea en braken wanneer andere geneesmiddelen niet werkzaam zijn of niet worden verdragen.
+> • Gecombineerde behandeling van postoperatieve nausea en braken, wanneer andere geneesmiddelen niet werkzaam zijn of niet worden verdragen.
+
+Bron: [Haldol oplossing voor injectie 5 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h03185_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 03185; SmPC bijgewerkt op 04-SEP-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-haloperidol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de compilatie zijn 100 interacties gevonden. Voorbeelden van interacties met het niveau "Major" zijn bupropion, morfine, claritromycine en dolasetron. Interacties van niveau "Moderate" zijn onder andere famotidine, epinefrine, hydrocortison, amfotericine B, atropine, loperamide en aprepitant.
@@ -142,6 +159,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-11-24 | “Voor dit product is een geldige vergunning geregistreerd bij het CBG-MEB.” → “Voor dit middel zijn geldige vergunningen geregistreerd bij ” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Haldol oplossing voor injectie 5 mg/ml, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Haldol oplossing voor injectie 5 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h03185_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 224
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Methadone: voorspelde nieuwe indicatie Tourette-syndroom (bewijsniveau L4). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens over de Nederlandse vergunning"
 monitor_inn: "methadone"
 predicted_indications: ["Tourette syndrome", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "headache disorder", "manic bipolar affective disorder", "trigeminal autonomic cephalalgia", "common cold"]
@@ -104,6 +104,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-methadone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Methadon HCl Tiofarma 10 mg, tabletten (registratienummer RVG 104280), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Matige, hevige en zeer hevige pijnen, waarbij op korte termijn geen causale behandeling mogelijk is;
+> • Behandeling van ontwenningsverschijnselen van heroïne/opiaten gericht op ontgifting;
+
+Bron: [Methadon HCl Tiofarma 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104280_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 104280; SmPC bijgewerkt op 09-JUN-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-methadone-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties volgens de kennisgraaf** (afkomstig uit de TxGNN-kennisgraaf PrimeKG, dus niet uit de tekst van de bijsluiter): onder meer lang-QT-syndroom, torsades de pointes, plotselinge hartstilstand, hartgeleidingsstoornissen, epilepsie, nier- en leverziekte, galblaasziekte, hypothyreoïdie, inflammatoire darmziekte, paralytische ileus, darmobstructie, ademhalingsfalen, astma, hypotensie, verhoogde intracraniële druk, benigne prostaathyperplasie, urethrastrictuur, middelenmisbruik en -afhankelijkheid.
@@ -163,6 +176,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en zijn de veiligheidsgegevens uit de bijsluiter niet beschikbaar” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Methadon HCl Tiofarma 10 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Methadon HCl Tiofarma 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104280_smpc.pdf) |
 
 <!-- review:end log -->
 

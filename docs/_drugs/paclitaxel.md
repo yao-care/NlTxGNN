@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 263
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "Paclitaxel"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Paclitaxel: voorspelde nieuwe indicatie Parameningeal embryonal rhabdomyosarcoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 12 (geldig: 12)"
@@ -127,6 +127,19 @@ Of er andere paclitaxelproducten op de Nederlandse markt zijn (bijvoorbeeld via 
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-paclitaxel-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Paclitaxel Fresenius Kabi 6 mg/ml concentraat voor oplossing voor infusie (registratienummer RVG 101863), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ovariumcarcinoom: in de eerstelijnschemotherapie van ovariumkanker is Paclitaxel
+> Fresenius Kabi 6 mg/ml 6 mg/ml geïndiceerd voor het behandelen van patiënten met gevorderd ovariumcarcinoom of met residuale tumor ( > 1 cm) na aanvankelijke laparotomie, in combinatie met cisplatine.
+
+Bron: [Paclitaxel Fresenius Kabi 6 mg/ml concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101863_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101863; SmPC bijgewerkt op 06-OCT-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-paclitaxel-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -173,11 +186,12 @@ De officiële waarschuwingen en contra-indicaties uit de bijsluiter ontbreken in
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Paclitaxel Fresenius Kabi 6 mg/ml concentraat voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Paclitaxel Fresenius Kabi 6 mg/ml concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101863_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "digoxin"
 predicted_indications: ["Prinzmetal angina", "duodenal obstruction", "duodenal ulcer (disease)", "duodenogastric reflux", "hypoalphalipoproteinemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Digoxin: voorspelde nieuwe indicatie Prinzmetal-angina (Prinzmetal angina) (bewijsniveau L5). In Nederland, CBG-vergunningen: 8 (geldig: 7)"
 ---
 
@@ -89,6 +89,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Volgens de lokale registratiegegevens (CBG-MEB) is de marktstatus "In de handel".
 
+<!-- review:begin nl-lsmpc-20261225-digoxin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Lanoxin 250, tabletten 0,25 mg (registratienummer RVG 01363), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hartfalen
+> Digoxine is geïndiceerd voor de behandeling van chronisch hartfalen waarbij het dominante probleem systolische disfunctie is. Het therapeutische voordeel van dit middel is het grootst bij patiënten met ventriculaire dilatatie.
+
+Bron: [Lanoxin 250, tabletten 0,25 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01363_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 01363; SmPC bijgewerkt op 04-NOV-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-digoxin-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de beoordeling van veiligheid zijn in de verzamelde gegevens geen productteksten (waarschuwingen of contra-indicaties) beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter.
@@ -106,6 +119,19 @@ Voor de beoordeling van veiligheid zijn in de verzamelde gegevens geen productte
 - Preklinisch of klinisch bewijs dat digoxine bij coronaire vasospasme effectief en veilig is
 - Gegevens over het werkingsmechanisme en een geloofwaardige mechanistische verklaring
 - Een volledige veiligheidsbeoordeling op basis van de actuele SmPC, inclusief contra-indicaties en interacties
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lanoxin 250, tabletten 0,25 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Lanoxin 250, tabletten 0,25 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01363_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

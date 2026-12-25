@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "cyclophosphamide"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cyclophosphamide: voorspelde nieuwe indicatie Wervelafwijkingen met variabele endocriene en T-celdysfunctie (vertebral anomalies and variable endocrine and T-cell dysfunction) (bewijsniveau L5)."
 ---
 
@@ -115,6 +115,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-cyclophosphamide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Endoxan omhulde tablet, omhulde tabletten 50 mg (registratienummer RVG 01155), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> a.
+>  Chronische lymfatische leukemie.
+>  Acute lymfatische leukemie (ALL), als onderdeel van consolidatietherapie. Bij de subtypes rijpe B- ALL en T-ALL kan cyclofosfamide ook bij de remissie-inductiebehandeling worden toegepast.
+
+Bron: [Endoxan omhulde tablet, omhulde tabletten 50 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01155_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 01155; SmPC bijgewerkt op 23-MAR-15; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cyclophosphamide-1 -->
+
 ## Cytotoxiciteit
 
 Onderstaande gegevens volgen uit de geneesmiddelklasse. Raadpleeg ook de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL).
@@ -164,6 +178,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
 | 2026-11-24 | “Het CBG-MEB registreert voor dit geneesmiddel één vergunning, die geldig is.” → “Het CBG-MEB registreert voor dit geneesmiddel geldige vergun” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Endoxan omhulde tablet, omhulde tabletten 50 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Endoxan omhulde tablet, omhulde tabletten 50 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01155_smpc.pdf) |
 
 <!-- review:end log -->
 

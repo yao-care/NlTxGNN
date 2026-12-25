@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Amlodipine"
 predicted_indications: ["brain stem infarction", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Amlodipine: voorspelde nieuwe indicatie Hersenstaminfarct (brain stem infarction) (bewijsniveau L5). In Nederland, CBG-vergunningen: 217 (geldig: 213)"
 ---
 
@@ -99,6 +99,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-amlodipine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Amlodipine (als besilaat) 5 mg PCH, tabletten (registratienummer RVG 101557), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hypertensie.
+> Chronisch stabiele angina pectoris
+> Vasospastische (Prinzmetal’s) angina pectoris.
+
+Bron: [Amlodipine (als besilaat) 5 mg PCH, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101557_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101557; SmPC bijgewerkt op 07-OCT-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-amlodipine-1 -->
+
 ## Veiligheidsoverwegingen
 
 De voor dit rapport samengestelde gegevens bevatten geen tekst uit de bijsluiter of SmPC over waarschuwingen en contra-indicaties. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) van het CBG-MEB voor volledige veiligheidsinformatie.
@@ -122,11 +136,12 @@ De voor dit rapport samengestelde gegevens bevatten geen tekst uit de bijsluiter
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Amlodipine (als besilaat) 5 mg PCH, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Amlodipine (als besilaat) 5 mg PCH, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101557_smpc.pdf) |
 
 <!-- review:end log -->
 

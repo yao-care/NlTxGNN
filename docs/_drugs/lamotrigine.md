@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 195
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lamotrigine: voorspelde nieuwe indicatie Trigeminuszenuwneoplasma (hoogst gerangschikte voorspelling met klinische… (bewijsniveau L2). Oorspronkelijke indicatie: Epilepsie (o.a. partiële epilepsie, Lennox…"
 monitor_inn: "Lamotrigine"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
@@ -141,6 +141,20 @@ Bij het CBG-MEB zijn geldige vergunningen geregistreerd (actuele aantallen staan
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-lamotrigine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Lamictal 25 mg, tabletten (registratienummer RVG 103363), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Epilepsie
+> Volwassenen en adolescenten van 13 jaar en ouder:
+> - adjuvante of monotherapie behandeling van partiële epilepsie en gegeneraliseerde epilepsie, waaronder tonisch-clonische epilepsie
+
+Bron: [Lamictal 25 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103363_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 103363; SmPC bijgewerkt op 07-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lamotrigine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf (geen bijsluitertekst):** Volgens de kennisgraaf zijn er verbanden met onder meer leverziekte, galblaasziekte, trombocytopenie, neutropenie, agranulocytose, anemie (waaronder macrocytaire, aplastische en idiopathische aplastische anemie), pancytopenie, niet-infectieuze meningitis, angststoornis, neurotische stoornis en dysthyme stoornis. Dit zijn signalen uit de kennisgraaf en moeten aan de officiële SmPC worden getoetst.
@@ -181,6 +195,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-24 | Verwijderd: “(1 geldige vergunning van 1)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Bevestiging van de actuele registratiestatus in Nederland, aangezien de enige gevonden vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lamictal 25 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Lamictal 25 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103363_smpc.pdf) |
 
 <!-- review:end log -->
 

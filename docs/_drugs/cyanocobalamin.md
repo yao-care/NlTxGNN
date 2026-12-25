@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "cyanocobalamin"
 predicted_indications: ["biotin metabolic disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cyanocobalamin: voorspelde nieuwe indicatie biotinemetabole ziekte (biotin metabolic disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 3)"
 ---
 
@@ -99,6 +99,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-cyanocobalamin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Cyanocobalamine CF 1 mg/ml, injectievloeistof (registratienummer RVG 50822), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Cyanocobalamine CF 1 mg/ml, injectievloeistof wordt gebruikt tijdens de Schillingtest om de bindingsplaats voor vitamine B12 te verzadigen. De Schillingtest wordt gebruikt om de gastro-intestinale absorptie van vitamine B12 te bepalen.
+
+Bron: [Cyanocobalamine CF 1 mg/ml, injectievloeistof — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h50822_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 50822; SmPC bijgewerkt op 02-AUG-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cyanocobalamin-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties**: in de verzamelde gegevens zijn 470 interacties vastgelegd. Voorbeelden van interacties van minder ernstig niveau ("Minor") zijn famotidine, ranitidine, cimetidine, omeprazol, esomeprazol, pantoprazol, lansoprazol, rabeprazol, nizatidine en kaliumchloride. Voor glimepiride, mesalazine, doxycycline, acarbose, morfine, metformine, sucralfaat en rosiglitazon is het interactieniveau onbekend.
@@ -124,11 +136,12 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: cyanocobalamin prescribing information, SOLA Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e559c6c8-2973-77fb-e053-2995a90af43d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cyanocobalamine CF 1 mg/ml, injectievloeistof als citaat toegevoegd | Sectie met bronnen toegevoegd | [Cyanocobalamine CF 1 mg/ml, injectievloeistof — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h50822_smpc.pdf) |
 
 <!-- review:end log -->
 

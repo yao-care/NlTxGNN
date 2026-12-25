@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "atorvastatin"
 predicted_indications: ["HIV infectious disease", "brain stem infarction", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Atorvastatin: voorspelde nieuwe indicatie HIV-infectie (HIV infectious disease) (bewijsniveau L2). In Nederland, CBG-vergunningen: 213 (geldig: 208)"
 ---
 
@@ -126,6 +126,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-atorvastatin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Atorvastatine Sandoz 10 mg, filmomhulde tabletten (registratienummer RVG 102140), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Hypercholesterolemie
+> Atorvastatine Sandoz is geïndiceerd als adjuvans bij dieet ter verlaging van verhoogd totaal cholesterol (totaal-C), LDL-cholesterol (LDL-C), apolipoproteïne B en triglyceriden bij volwassenen, adolescenten en kinderen van 10 jaar of ouder met primaire hypercholesterolemie waaronder familiaire
+
+Bron: [Atorvastatine Sandoz 10 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102140_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102140; SmPC bijgewerkt op 06-AUG-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-atorvastatin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de samengestelde gegevens zijn 350 interacties vastgelegd. Belangrijkste voorbeelden:
@@ -155,11 +168,12 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atorvastatine Sandoz 10 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Atorvastatine Sandoz 10 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102140_smpc.pdf) |
 
 <!-- review:end log -->
 

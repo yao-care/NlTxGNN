@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 258
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Oxazepam"
 predicted_indications: ["insomnia (disease)"]
 description: "Oxazepam: voorspelde nieuwe indicatie Slapeloosheid (insomnia (disease)) (bewijsniveau L3). In Nederland, CBG-vergunningen: 10 (geldig: 10)"
@@ -110,6 +110,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-oxazepam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Oxazepam Auro 10 mg, tabletten (registratienummer RVG 131119), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Oxazepam Auro is geïndiceerd voor gebruik bij volwassenen.
+> Het is bedoeld:
+> • Voor symptomatische behandeling van ernstige en/of invaliderende angst.
+> • Ter voorkoming en behandeling van alcoholonthoudingsdelier en andere alcoholontwenningsverschijnselen.
+
+Bron: [Oxazepam Auro 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h131119_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 131119; SmPC bijgewerkt op 12-MAY-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-oxazepam-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor waarschuwingen en contra-indicaties uit de bijsluiter van het CBG-MEB zijn geen gegevens beschikbaar. Raadpleeg de SmPC voor volledige veiligheidsinformatie.
@@ -162,6 +177,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “e enige Nederlandse vergunning (RVG 55969) is doorgehaald en d” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL568 (oxazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL568) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxazepam Auro 10 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Oxazepam Auro 10 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h131119_smpc.pdf) |
 
 <!-- review:end log -->
 

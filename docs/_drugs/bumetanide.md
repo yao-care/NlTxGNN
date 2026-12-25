@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 63
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Bumetanide"
 predicted_indications: ["acute pulmonary heart disease"]
 description: "Bumetanide: voorspelde nieuwe indicatie Acute pulmonale hartziekte (acute pulmonary heart disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 14 (geldig: 13)"
@@ -119,6 +119,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-bumetanide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Burinex 1 mg, tabletten (registratienummer RVG 06785), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Oedeem ten gevolge van decompensatio cordis, levercirrose, nefrotisch syndroom en geneesmiddelen bij volwassenen. Diuretische therapie bij chronische nierinsufficiëntie bij volwassenen.
+
+Bron: [Burinex 1 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06785_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 06785; SmPC bijgewerkt op 29-OCT-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-bumetanide-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de productspecifieke waarschuwingen en contra-indicaties raadpleegt u de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter.
@@ -157,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-24 | Verwijderd: “Het CBG-MEB-register vermeldt 1 geldige vergunning. De lijst is volledig.” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 115707//12412: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Enbumyst (bumetanide) prescribing information, Corstasis USA LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6f752c5-d2bd-4f77-9611-ca2110066d1f) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Burinex 1 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Burinex 1 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h06785_smpc.pdf) |
 
 <!-- review:end log -->
 

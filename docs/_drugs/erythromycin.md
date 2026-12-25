@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "erythromycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "lymphogranuloma venereum", "necrotizing ulcerative gingivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Erythromycin: voorspelde nieuwe indicatie Punctate epitheliale keratoconjunctivitis (punctate epithelial keratoconjunctivitis) (bewijsniveau L5)."
 ---
 
@@ -93,6 +93,19 @@ Het CBG-MEB registreert voor erythromycine geldige vergunningen (aantallen en de
 
 <!-- review:end nl-lic-20261124b-erythromycin-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-erythromycin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Erythrocine 250 mg tabletten (registratienummer RVG 01799), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Erythrocine is bedoeld voor de behandeling van onderstaande infecties wanneer deze veroorzaakt worden door erythromycine-gevoelige micro-organismen (zie rubriek 4.4 en 5.1).
+> Farynchitis
+
+Bron: [Erythrocine 250 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01799_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 01799; SmPC bijgewerkt op 07-OCT-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-erythromycin-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** in de voor dit rapport samengestelde gegevens zijn 1119 interacties vastgelegd. Voorbeelden van interacties met ernstig niveau (Major):
@@ -126,6 +139,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Ery-Tab (erythromycin) prescribing information, Arbor Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda44eb6-7901-4b80-ba0b-216f6cacf3fd) |
 | 2026-11-24 | “Het CBG-MEB registreert voor erythromycine 1 vergunning, die geldig is.” → “Het CBG-MEB registreert voor erythromycine geldige vergunnin” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Erythrocine 250 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Erythrocine 250 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01799_smpc.pdf) |
 
 <!-- review:end log -->
 

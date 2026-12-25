@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Budesonide"
 predicted_indications: ["atopic eczema", "bronchitis", "dermatitis, atopic", "polyp of vocal cord", "polyp of middle ear", "epulis", "fibroepithelial polyp", "uterine polyp", "polyp of frontal sinus", "polyp of external auditory canal"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Budesonide: voorspelde nieuwe indicatie Eczeem (atopic eczema) (bewijsniveau L5). In Nederland, CBG-vergunningen: 68 (geldig: 67)"
 ---
 
@@ -112,6 +112,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-budesonide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Budenofalk Schuim 2 mg, schuim voor rectaal gebruik (registratienummer RVG 102383), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van actieve colitis ulcerosa, waarbij het rectum en/of sigmoïd is aangedaan.
+
+Bron: [Budenofalk Schuim 2 mg, schuim voor rectaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102383_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102383; SmPC bijgewerkt op 23-DEC-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-budesonide-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor budesonide zijn in de samengestelde gegevens geen waarschuwingen of contra-indicaties uit de productinformatie beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) van het CBG-MEB voor volledige veiligheidsinformatie.
@@ -139,11 +151,12 @@ De literatuur wijst bovendien op een risico op contactallergie voor corticostero
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Budenofalk Schuim 2 mg, schuim voor rectaal gebruik als citaat toegevoegd | Sectie met bronnen toegevoegd | [Budenofalk Schuim 2 mg, schuim voor rectaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102383_smpc.pdf) |
 
 <!-- review:end log -->
 

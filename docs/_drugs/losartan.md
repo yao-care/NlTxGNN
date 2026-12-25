@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 215
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "losartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "Prinzmetal angina", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies"]
 description: "Losartan: voorspelde nieuwe indicatie Malignant hypertensive renal disease (bewijsniveau L4). In Nederland, CBG-vergunningen: 67 (geldig: 64)"
@@ -116,6 +116,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-losartan-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Losartankalium Accord 25 mg, filmomhulde tabletten (registratienummer RVG 100041), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> • Behandeling van essentiële hypertensie bij volwassenen en bij kinderen en adolescenten van 6-18 jaar.
+> • Behandeling van nierziekte bij volwassen patiënten met hypertensie en type 2- diabetes mellitus met proteïnurie ≥ 0,5 g/dag als onderdeel van een antihypertensie behandeling (zie rubrieken 4.3, 4.4, 4.5 en 5.1).
+
+Bron: [Losartankalium Accord 25 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100041_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100041; SmPC bijgewerkt op 22-JUL-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-losartan-1 -->
+
 ## Veiligheidsoverwegingen
 
 De SmPC-gegevens (waarschuwingen en contra-indicaties) zijn niet beschikbaar in de voor dit rapport verzamelde gegevens. Raadpleeg de SmPC voor volledige veiligheidsinformatie.
@@ -155,6 +168,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 118350//23597: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 111604: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Losartan Potassium 50 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498f26a1-5030-4f9b-9599-07d50e912d41) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Losartankalium Accord 25 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Losartankalium Accord 25 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100041_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 219
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mebendazole"
 predicted_indications: ["acne (disease)"]
 description: "Mebendazole: voorspelde nieuwe indicatie Acne (acne (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 13 (geldig: 13)"
@@ -104,6 +104,22 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-mebendazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Mebendazol SAM 100 mg wormkuurtabletten, tabletten (registratienummer RVG 100258), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Mebendazol SAM 100 mg wormkuurtabletten kunnen worden toegepast voor de behandeling van infecties veroorzaakt door nematoden (rondwormen):
+> • Enterobius vermicularis (aarsmade),
+> • Ascaris lumbricoides (spoelworm),
+> • Trichuris trichiura (zweepworm),
+> • Ancylostoma duodenale, Necator americanus (mijnwormen).
+
+Bron: [Mebendazol SAM 100 mg wormkuurtabletten, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100258_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100258; SmPC bijgewerkt op 20-MAY-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-mebendazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (geen productteksten): leveraandoeningen en galblaasaandoeningen.
@@ -145,6 +161,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “De enige Nederlandse vergunning is bovendien doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Vermox (mebendazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a720c424-517a-461b-8e13-6c37caf8aa3f) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mebendazol SAM 100 mg wormkuurtabletten, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Mebendazol SAM 100 mg wormkuurtabletten, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100258_smpc.pdf) |
 
 <!-- review:end log -->
 

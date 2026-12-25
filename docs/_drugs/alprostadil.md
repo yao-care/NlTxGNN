@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 29
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Alprostadil"
 predicted_indications: ["aortic malformation", "congenital tricuspid stenosis", "congenital valvular dysplasia", "straddling or overriding tricuspid valve", "tricuspid valve prolapse (disease)", "anomaly of the tricuspid subvalvular apparatus", "double outlet right ventricle with atrioventricular septal defect, pulmonary stenosis, heterotaxy", "heart septal defect", "endemic goiter"]
 description: "Alprostadil: voorspelde nieuwe indicatie Aortamisvorming (aortic malformation) (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 7)"
@@ -107,6 +107,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-alprostadil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Prostin VR 0,5 mg/ml, concentraat voor oplossing voor infusie (registratienummer RVG 10041), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Prostin VR kan worden toegepast als palliatieve, niet-definitieve behandeling om de ductus arteriosus tijdelijk open te houden bij neonaten met congenitale hartafwijkingen. De tijdelijke verbetering in de klinische toestand van het kind opent de mogelijkheid tot het doen van diagnostiek en het plannen van eventuele heelkundige ingrepen. Tot deze aangeboren hartafwijkingen behoren pulmonalisatresie/stenose, tricuspidalisatresie, tetralogie van Fallot, onderbreking van de aortaboog, coarctatie van de aorta, mitralisatresie of transpositie van de grote vaten met of zonder andere afwijkingen.
+
+Bron: [Prostin VR 0,5 mg/ml, concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10041_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 10041; SmPC bijgewerkt op 08-JUL-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-alprostadil-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de volledige veiligheidsinformatie wordt verwezen naar de SmPC (Samenvatting van de Productkenmerken) van het CBG-MEB.
@@ -134,11 +146,12 @@ Voor de volledige veiligheidsinformatie wordt verwezen naar de SmPC (Samenvattin
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Caverject (alprostadil) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a295fc1e-d82c-4f44-bc2d-a552bf594c98) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Prostin VR 0,5 mg/ml, concentraat voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Prostin VR 0,5 mg/ml, concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10041_smpc.pdf) |
 
 <!-- review:end log -->
 

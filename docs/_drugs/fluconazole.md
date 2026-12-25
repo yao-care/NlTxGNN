@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "fluconazole"
 predicted_indications: ["punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fluconazole: voorspelde nieuwe indicatie Punctate epitheliale keratoconjunctivitis (punctate epithelial keratoconjunctivitis) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lokale g…"
 ---
 
@@ -99,6 +99,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-fluconazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fluconazol Aurobindo 50 mg capsules, hard (registratienummer RVG 101649), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Fluconazol Aurobindo is geïndiceerd voor de behandeling van de volgende schimmelinfecties (zie rubriek 5.1).
+> Fluconazol Aurobindo is geïndiceerd bij volwassenen voor de behandeling van:
+> • Cryptokokkenmeningitis (zie rubriek 4.4).
+> • Coccidioïdomycose (zie rubriek 4.4)
+
+Bron: [Fluconazol Aurobindo 50 mg capsules, hard — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101649_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101649; SmPC bijgewerkt op 09-APR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fluconazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de beschikbare gegevens over waarschuwingen en contra-indicaties geldt dat er geen productteksten zijn opgenomen.
@@ -122,6 +137,19 @@ Raadpleeg voor volledige veiligheidsinformatie de SmPC (Samenvatting van de Prod
 - Gegevens over het werkingsmechanisme en een onderbouwde hypothese voor deze aandoening.
 - Beoordeling van de toedieningsroute (bijvoorbeeld oogdruppels), aangezien de beschikbare gegevens geen geschikte oculaire toedieningsvorm tonen.
 - Volledige veiligheidsgegevens uit de SmPC van het CBG-MEB, met aandacht voor QT-verlenging en lever- en nierfunctie.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluconazol Aurobindo 50 mg capsules, hard als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fluconazol Aurobindo 50 mg capsules, hard — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101649_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

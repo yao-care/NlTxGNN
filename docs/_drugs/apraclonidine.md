@@ -3,7 +3,7 @@ layout: default
 title: Apraclonidine
 parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 40
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Apraclonidine: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 indication_count: 0
@@ -84,6 +84,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-apraclonidine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Iopidine 5 mg/ml, oogdruppels, oplossing (registratienummer RVG 119048//16925), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Iopidine is geïndiceerd als ondersteunende therapie op korte termijn voor chronisch glaucoom bij patiënten die een maximaal getolereerde medische therapie volgen en bij wie een bijkomende daling van de intraoculaire oogdruk (IOD) vereist is zodat een laserbehandeling of glaucoomoperatie uitgesteld kan worden.
+> Bij de meeste patiënten vermindert de IOD-verlagende werking van Iopidine na verloop van tijd.
+
+Bron: [Iopidine 5 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h16925_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 119048//16925; SmPC bijgewerkt op 22-JUL-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-apraclonidine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In totaal zijn 65 interacties gevonden. De belangrijkste:
@@ -92,6 +105,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 - **Contra-indicaties uit de kennisgraaf (geen productteksten)**: In de TxGNN-kennisgraaf zijn contra-indicatieverbanden gevonden met onder meer hypertensie, trombocytopenie, aplastische anemie (waaronder Diamond-Blackfan-anemie), neutropenie, agranulocytose, stollingsstoornissen, hyperlipidemie, cholestase, actieve maagzweer, intracerebrale bloeding, leukemie en scheurbuik. Deze gegevens zijn modelmatig en moeten worden geverifieerd aan de hand van de officiële productinformatie.
 
 Waarschuwingen en contra-indicaties uit de officiële productinformatie waren niet beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL) via het CBG-MEB.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Iopidine 5 mg/ml, oogdruppels, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Iopidine 5 mg/ml, oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h16925_smpc.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

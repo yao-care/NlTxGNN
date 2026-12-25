@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 291
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "rifaximin"
 predicted_indications: ["oral candidiasis", "commissural lip fistula", "osteoradionecrosis of the mandible", "oral leukoedema", "burning mouth syndrome", "candidiasis"]
 description: "Rifaximin: voorspelde nieuwe indicatie Oral candidiasis (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
@@ -98,6 +98,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-rifaximin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van XIFAXAN 550 mg filmomhulde tabletten (registratienummer RVG 110659), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Xifaxan is geïndiceerd voor de vermindering van recidiverende episodes van manifeste hepatische encefalopathie bij patiënten ≥ 18 jaar (zie rubriek 5.1).
+> Er dient rekening te worden gehouden met de officiële richtlijnen betreffende het juiste gebruik van antibacteriële middelen.
+
+Bron: [XIFAXAN 550 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110659_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 110659; SmPC bijgewerkt op 11-MAY-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-rifaximin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (geen productinformatietekst): *Clostridium difficile*-colitis en perinatale necrotiserende enterocolitis.
@@ -135,6 +148,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 117454//110659: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van XIFAXAN 550 mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [XIFAXAN 550 mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110659_smpc.pdf) |
 
 <!-- review:end log -->
 

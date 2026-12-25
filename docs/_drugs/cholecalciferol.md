@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Cholecalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Cholecalciferol: voorspelde nieuwe indicatie acromesomele dysplasie, type Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) (bewijsniveau L5). Oorspronkelijke indicatie: Niet …"
 ---
 
@@ -105,6 +105,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-cholecalciferol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Devaron 400 IE, tabletten (registratienummer RVG 09766), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Voor vitamine D suppletie:
+> - Profylaxe van vitamine D deficiëntie indien onvoldoende toevoer via dieet of blootstelling aan zonlicht plaatsvindt.
+> - Alle personen bij wie osteoporose is vastgesteld, als onderdeel van de behandeling.
+
+Bron: [Devaron 400 IE, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09766_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 09766; SmPC bijgewerkt op 22-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cholecalciferol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor waarschuwingen en contra-indicaties zijn in de samengestelde gegevens geen productteksten beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie.
@@ -144,6 +158,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Volgens de CBG-MEB-gegevens is er één geldige vergunning voor een monopreparaat” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Devaron 400 IE, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Devaron 400 IE, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h09766_smpc.pdf) |
 
 <!-- review:end log -->
 

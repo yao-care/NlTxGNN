@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 333
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Tropicamide: voorspelde nieuwe indicatie Caudaequinasyndroom (bewijsniveau L5). Oorspronkelijke indicatie: Cycloplegie"
 monitor_inn: "Tropicamide"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome"]
@@ -122,6 +122,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-tropicamide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Monofree Tropicamide 0,5%, oogdruppels 5 mg/ml (registratienummer RVG 01777), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Mydriasis bij oogfundus-onderzoek.
+
+Bron: [Monofree Tropicamide 0,5%, oogdruppels 5 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01777_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 01777; SmPC bijgewerkt op 06-SEP-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-tropicamide-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf (geen productteksten):** hypertensie, openhoekglaucoom, hoekafsluitingsglaucoom (gesloten kamerhoek), oculaire hypertensie, diabetes mellitus, diabetische ketoacidose, plotselinge hartstilstand, geleidingsstoornissen van het hart, hyperthyreoïdie (inclusief ziekte van Graves en thyreotoxicose), myocardischemie en coronaire hartziekte. Deze koppelingen zijn afkomstig uit een kennisgraaf en moeten aan de officiële SmPC worden getoetst.
@@ -163,6 +175,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Antimuscarinica worden klassegewijs gebruikt tegen krampen, maar systemische anticholinerge bijwerkingen en de ingetrokken registratie pleit” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “Deze registratie is **ingetrokken**; er is geen actieve vergunning in Nederland (CBG-MEB)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “en de enige Nederlandse registratie is ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Monofree Tropicamide 0,5%, oogdruppels 5 mg/ml als citaat toegevoegd | Sectie met bronnen toegevoegd | [Monofree Tropicamide 0,5%, oogdruppels 5 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h01777_smpc.pdf) |
 
 <!-- review:end log -->
 

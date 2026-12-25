@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 339
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "vancomycin"
 predicted_indications: ["diffuse scleroderma", "paratyphoid fever", "salmonellosis", "congenital analbuminemia", "polyclonal hyperviscosity syndrome", "hyperamylasemia", "typhoid fever", "blood group incompatibility", "streptococcal pneumonia", "premalignant hematological system disease"]
 description: "Vancomycin: voorspelde nieuwe indicatie Diffuse sclerodermie (diffuse scleroderma) (bewijsniveau L5). In Nederland, CBG-vergunningen: 19 (geldig: 18)"
@@ -118,6 +118,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-vancomycin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Vancomycine Sandoz 500 mg, poeder voor oplossing voor infusie (registratienummer RVG 101505), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Intraveneus toegepast is vancomycine-oplossing geïndiceerd voor de behandeling van ernstige, potentieel levensbedreigende infecties veroorzaakt door gevoelige, Gram-positieve micro-organismen die niet kunnen worden behandeld met of niet reageren op andere effectieve, minder toxische antimicrobiële geneesmiddelen, zoals penicillines en cefalosporines.
+> Vancomycine is geïndiceerd bij volwassenen en kinderen vanaf de geboorte.
+
+Bron: [Vancomycine Sandoz 500 mg, poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101505_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 101505; SmPC bijgewerkt op 09-JUN-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-vancomycin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Aandoeningen met mogelijke contra-indicatie (afgeleid uit de kennisgraaf, niet uit de productinformatie):** nierziekte, pyoureter, neutropenie, agranulocytose, gehoorstoornis en aandoeningen van het gehoorsysteem.
@@ -151,6 +164,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “De enige registratie is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 116655: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vancomycine Sandoz 500 mg, poeder voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Vancomycine Sandoz 500 mg, poeder voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h101505_smpc.pdf) |
 
 <!-- review:end log -->
 

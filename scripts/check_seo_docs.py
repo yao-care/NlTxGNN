@@ -829,6 +829,12 @@ _so = _msso.problems()
 if _so:
     errors.append(f"搜尋索引的原適應症跟頁面不一致 {len(_so)} 個，請跑 python3 scripts/sync_search_index_originals.py：{'；'.join(_so[:5])}")  # 2026-12-01
 
+# 24) 在地仿單（SmPC）區塊（2026-12-25；說明見 scripts/build_local_smpc_reviews.py，共用程式在 tools/txgnn/.claude/local_smpc_lib.py）：
+#     鍵（CBG 登記號）對不到不准靜默寫進頁面、區塊＝依紀錄的 url＋段落重新切出來的原文、
+#     公開頁沒有區塊也沒列待查就擋、同頁兩個同名標題就擋。
+from build_local_smpc_reviews import gate_errors as _lsmpc_errors  # noqa: E402
+errors += _lsmpc_errors()
+
 # 新聞關鍵字的藥物連結（2026-12-02；說明見 scripts/news_links.py）：預測與原適應症分開、通用關鍵字不誤連，
 # keywords.json 要等於依現行 search-index.json／drugs.json 重算的結果
 from news_links import check as _news_links_errors  # noqa: E402

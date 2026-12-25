@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "amoxicillin"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amoxicillin: voorspelde nieuwe indicatie Hyperamylasemie (hyperamylasemia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 98 (geldig: 97)"
 ---
 
@@ -103,6 +103,25 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 De overige vergunningen in de lokale gegevens betreffen combinatieproducten (amoxicilline/clavulaanzuur) en worden hier niet gebruikt om de registratie van amoxicilline als enkelvoudig middel te beschrijven.
 
+<!-- review:begin nl-lsmpc-20261225-amoxicillin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Amoxicilline Eugia 250 mg, poeder voor oplossing voor injectie of infusie (registratienummer RVG 106883), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Amoxicilline is geïndiceerd voor de behandeling van de volgende infecties bij volwassenen en kinderen (zie rubriek 4.2, 4.4 en 5.1):
+> • Ernstige infecties van het oor, de neus en de keel (zoals mastoïditis, peritonsillaire infecties, epiglottitis en sinusitis indien gepaard gaande met ernstige systemische tekenen en symptomen)
+> • Acute exacerbaties van chronische bronchitis
+> • Community acquired pneumonie
+> • Acute cystitis
+> • Acute pyelonefritis
+> • Ernstig tandabces met zich uitbreidende cellulitis
+> • Prothetische gewrichtsinfecties
+
+Bron: [Amoxicilline Eugia 250 mg, poeder voor oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106883_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106883; SmPC bijgewerkt op 19-JUL-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-amoxicillin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in totaal zijn 374 interacties gevonden. Voorbeelden van ernstige (major) interacties: methotrexaat en de levende choleravaccin-stam (Vibrio cholerae CVD 103-HgR). Matige interacties zijn onder meer doxycycline, minocycline, ethinylestradiol, estradiol, mycofenolaatmofetil en entecavir.
@@ -125,11 +144,12 @@ Raadpleeg voor de overige veiligheidsinformatie de SmPC (Samenvatting van de Pro
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Amoxicilline Eugia 250 mg, poeder voor oplossing voor injectie of infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Amoxicilline Eugia 250 mg, poeder voor oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106883_smpc.pdf) |
 
 <!-- review:end log -->
 

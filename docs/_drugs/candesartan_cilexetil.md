@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "candesartan cilexetil"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 description: "Candesartan Cilexetil: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lokale gege…"
 ---
 
@@ -103,6 +103,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Volgens de gegevens van het CBG-MEB is het middel in Nederland **in de handel**, met geldige handelsvergunningen. Voor de goedgekeurde indicaties en productinformatie wordt verwezen naar de SmPC en de bijsluiter (PIL) van de betreffende producten.
 
+<!-- review:begin nl-lsmpc-20261225-candesartan_cilexetil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Candesartan cilexetil Sandoz 4 mg, tabletten (registratienummer RVG 100133), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Candesartan cilexetil Sandoz is geïndiceerd voor de:
+> • Behandeling van essentiële hypertensie bij volwassenen.
+> • Behandeling van hypertensie bij kinderen en jongeren van 6 tot 18 jaar oud.
+> • Behandeling van volwassen patiënten met hartfalen en een verminderde systolische linkerventrikelfunctie (linkerventrikelejectiefractie ≤ 40%) wanneer angiotensineconverterend enzym (ACE)-remmers niet verdragen worden of als toegevoegde medicatie bij ACE-remmers bij patiënten met symptomatisch hartfalen, ondanks een optimale behandeling, wanneer mineralocorticoïdreceptorantagonisten niet verdragen worden (zie rubrieken 4.2, 4.4, 4.5 en 5.1).
+
+Bron: [Candesartan cilexetil Sandoz 4 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100133_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100133; SmPC bijgewerkt op 06-MAR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-candesartan_cilexetil-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor het voorspelde gebruik zijn in de verzamelde gegevens geen bruikbare waarschuwingen, contra-indicaties of geneesmiddelinteracties vastgelegd. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor veiligheidsinformatie.
@@ -127,11 +142,12 @@ Bij een acuut en hoogrisicobeeld als maligne hypertensie met nierbetrokkenheid i
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Candesartan cilexetil Sandoz 4 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Candesartan cilexetil Sandoz 4 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100133_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 269
 evidence_level: L2
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Pimecrolimus"
 predicted_indications: ["seborrheic dermatitis", "exanthem (disease)", "acrodermatitis chronica atrophicans"]
 description: "Pimecrolimus: voorspelde nieuwe indicatie Seborrheic dermatitis (bewijsniveau L2). In Nederland, CBG-vergunningen: 2 (geldig: 1)"
@@ -116,6 +116,21 @@ Aantallen en de status per registratie, ook van RVG 118923//28742 (Elidel 10 mg/
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-pimecrolimus-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Elidel 10 mg/g, crème (registratienummer RVG 28742), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van patiënten vanaf 3 maanden met milde tot matige atopische dermatitis bij wie behandeling met lokale corticosteroïden wordt afgeraden of niet mogelijk is. Dit kan het geval zijn:
+> • Bij intolerantie voor lokale corticosteroïden
+> • Bij gebrek aan werkzaamheid van lokale corticosteroïden
+> • Bij toepassing in het gezicht en op de hals wanneer langdurige intermitterende behandeling met lokale corticosteroïden niet geschikt is.
+
+Bron: [Elidel 10 mg/g, crème — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h28742_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 28742; SmPC bijgewerkt op 21-JAN-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-pimecrolimus-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf (geen productteksten):** de kennisgraaf van TxGNN koppelt pimecrolimus aan de volgende aandoeningen, waarbij voorzichtigheid of vermijding geldt: veelvoorkomende wratten, epidermodysplasia verruciformis, anogenitale HPV-infectie, herpes simplex, ziekte van het lymfatisch systeem, infectieuze mononucleosis, chronisch Epstein-Barr-virussyndroom, herpes zoster, waterpokken, herpetische dermatitis (eczema herpeticum), Netherton-syndroom en ichthyosis linearis circumflexa.
@@ -172,6 +187,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Bepalen of een nieuwe vergunning of een alternatieve route (bijvoorbeeld via de EMA) nodig is, gezien de doorgehaalde Nederlandse vergunning” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-12-01 | “Deze vergunning is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid” | Gecorrigeerd (herzien op 2026-12-01; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: pimecrolimus prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6601e43e-ce7d-446a-8568-8e7b24b86f06) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Elidel 10 mg/g, crème als citaat toegevoegd | Sectie met bronnen toegevoegd | [Elidel 10 mg/g, crème — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h28742_smpc.pdf) |
 
 <!-- review:end log -->
 

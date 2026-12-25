@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "alitretinoin"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)", "atypical coarctation of aorta", "pregnancy associated osteoporosis", "aortic malformation", "postmenopausal osteoporosis", "autosomal dominant neovascular inflammatory vitreoretinopathy", "breast fibrocystic disease", "benign mammary dysplasia", "Worth syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alitretinoin: voorspelde nieuwe indicatie Amenorroe (amenorrhea) (bewijsniveau L5). In Nederland, CBG-vergunningen: 11 (geldig: 10)"
 ---
 
@@ -88,6 +88,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-alitretinoin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Toctino 10 mg, capsules, zacht (registratienummer RVG 100957), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Toctino is geïndiceerd voor gebruik bij volwassenen met ernstig chronisch handeczeem dat niet verbetert bij een behandeling met sterke topische corticosteroïden.
+> Patiënten bij wie het eczeem vooral hyperkeratotische verschijnselen vertoont, hebben een grotere kans op deze behandeling te reageren dan de patiënten bij wie het eczeem zich vooral presenteert als pompholyx (zie rubriek 5.1).
+
+Bron: [Toctino 10 mg, capsules, zacht — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100957_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100957; SmPC bijgewerkt op 22-APR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-alitretinoin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties/farmacologie**: de gegevens vermelden interacties op farmacologisch niveau met de retinoïdezuurreceptoren RAR-α, RAR-β en RAR-γ, de retinoïde-X-receptoren RXR-α, RXR-β en RXR-γ, en met vitamine K-epoxidereductasecomplex subunit 1 (VKORC1). Dit zijn doelwiteiwitten en geen geclassificeerde geneesmiddelinteracties met een ernstniveau.
@@ -112,11 +125,12 @@ Raadpleeg voor volledige veiligheidsinformatie (waarschuwingen en contra-indicat
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Panretin (alitretinoin) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49c16717-7d86-4257-80c9-baa1417e5555) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Toctino 10 mg, capsules, zacht als citaat toegevoegd | Sectie met bronnen toegevoegd | [Toctino 10 mg, capsules, zacht — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100957_smpc.pdf) |
 
 <!-- review:end log -->
 

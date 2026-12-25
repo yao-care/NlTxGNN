@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "chlorambucil"
 predicted_indications: ["ALK-positive large B-cell lymphoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "pulmonary blastoma", "small cell lung carcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Chlorambucil: voorspelde nieuwe indicatie ALK-positive large B-cell lymphoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 2 (geldig: 1)"
 ---
 
@@ -91,6 +91,22 @@ In de gegevens zijn registraties met verschillende status opgenomen (aantallen e
 
 <!-- review:end nl-lic-20261124b-chlorambucil-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-chlorambucil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Leukeran 2 mg, filmomhulde tabletten (registratienummer RVG 00256), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Leukeran is geïndiceerd voor gebruik bij:
+> - ziekte van Hodgkin, in combinatietherapie
+> - bepaalde vormen van non-Hodgkin-lymfoom in enkelvoudige of in combinatietherapie
+> - chronische lymfatische leukemie
+> - ziekte van Waldenström
+
+Bron: [Leukeran 2 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00256_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 00256; SmPC bijgewerkt op 29-NOV-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-chlorambucil-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -136,6 +152,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213) |
 | 2026-11-24 | “Er is 1 registratie in de gegevens opgenomen; de registratiestatus van deze verg” → “In de gegevens zijn registraties met verschillende status op” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Leukeran 2 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Leukeran 2 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00256_smpc.pdf) |
 
 <!-- review:end log -->
 

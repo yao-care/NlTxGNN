@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 279
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "prilocaine"
 predicted_indications: ["papillary conjunctivitis", "manic bipolar affective disorder", "bronchitis", "migraine disorder", "neuralgia", "migraine with brainstem aura", "atopic eczema", "allergic asthma", "rhinitis", "rosacea conjunctivitis"]
 description: "Prilocaine: voorspelde nieuwe indicatie Papillary conjunctivitis (bewijsniveau L5). In Nederland, CBG-vergunningen: 12 (geldig: 11)"
@@ -119,6 +119,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-prilocaine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Citanest 10 mg/ml, oplossing voor injectie (registratienummer RVG 07820), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Citanest oplossing voor injectie is geïndiceerd voor gebruik bij volwassenen en kinderen in de leeftijd vanaf 6 maanden voor:
+> − infiltratie-anesthesie;
+> − intraveneuze regionale anesthesie;
+> − geleidingsanesthesie.
+
+Bron: [Citanest 10 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07820_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 07820; SmPC bijgewerkt op 28-DEC-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-prilocaine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit rapport zijn geen waarschuwingen of contra-indicaties uit de officiële productinformatie beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor volledige veiligheidsinformatie.
@@ -159,6 +174,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 115964//11015: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Citanest 10 mg/ml, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Citanest 10 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07820_smpc.pdf) |
 
 <!-- review:end log -->
 

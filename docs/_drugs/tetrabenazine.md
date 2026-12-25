@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 316
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tetrabenazine: voorspelde nieuwe indicatie Polycysteuze nierziekte 3 met of zonder polycysteuze leverziekte (bewijsniveau L5). Oorspronkelijke indicatie: Ziekte van Huntington (en aanverwante syndrom…"
 monitor_inn: "Tetrabenazine"
 predicted_indications: ["polycystic kidney disease 3 with or without polycystic liver disease", "renal-hepatic-pancreatic dysplasia", "Joubert syndrome with renal defect", "karyomegalic interstitial nephritis", "thoracic malformation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "acute intermittent porphyria", "adult familial nephronophthisis-spastic quadriparesia syndrome", "atypical glycine encephalopathy", "congenital disorder of glycosylation with defective fucosylation"]
@@ -104,6 +104,18 @@ Tetrabenazine is momenteel op de Nederlandse markt.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-tetrabenazine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Tetmodis 25 mg, tabletten (registratienummer RVG 102458), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Tetmodis is aangewezen voor gebruik bij hyperkinetische bewegingsstoornissen bij de ziekte van Huntington.
+
+Bron: [Tetmodis 25 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102458_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102458; SmPC bijgewerkt op 27-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-tetrabenazine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid uit relaties tussen geneesmiddel en ziekte in de TxGNN-kennisgraaf, niet uit de officiële productinformatie): multipele systeematrofie, posturaal orthostatisch tachycardiesyndroom, orthostatische hypotensie, lange-QT-syndroom (ook familiair), torsades de pointes, angststoornis, neurotische stoornis, dysthyme stoornis, leverziekte, galblaasziekte, hypotensieve stoornissen, tardieve dyskinesie, linguo-faciaal-buccale dyskinesie, parkinsonisme en de ziekte van Parkinson, door geneesmiddelen veroorzaakte acathisie, en hyperprolactinemie (inclusief familiaire en verworven vormen en prolactine-producerende hypofysetumoren).
@@ -146,6 +158,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Er is 1 geldige vergunning van 1 bij het CBG-MEB; t” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tetmodis 25 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Tetmodis 25 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102458_smpc.pdf) |
 
 <!-- review:end log -->
 

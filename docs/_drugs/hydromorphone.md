@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 180
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "hydromorphone"
 predicted_indications: ["pharyngitis", "allergic urticaria", "nasal cavity disease", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia"]
 description: "Hydromorphone: voorspelde nieuwe indicatie Pharyngitis (bewijsniveau L5). In Nederland, CBG-vergunningen: 16 (geldig: 15)"
@@ -128,6 +128,19 @@ Het CBG-MEB is de bevoegde Nederlandse autoriteit.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-hydromorphone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Palladon injectie 2 mg/ml, oplossing voor injectie of infusie (registratienummer RVG 104833), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Voor de behandeling van ernstige pijn bij kankerpatiënten en ernstige postoperatieve pijn.
+> Versie oktober 2025 Pagina 1 van 18
+
+Bron: [Palladon injectie 2 mg/ml, oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104833_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 104833; SmPC bijgewerkt op 24-NOV-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-hydromorphone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afkomstig uit de kennisgraaf, niet uit de officiële productinformatie): onder meer leverfalen en leverziekte, nierziekte, epilepsie, ademhalingsfalen, hypotensie, hartstilstand en geleidingsstoornissen, ziekte van Addison en andere vormen van bijnierinsufficiëntie, hypothyreoïdie/myxoedeem, inflammatoire darmziekten (waaronder colitis ulcerosa), goedaardige prostaathyperplasie, galblaasaandoeningen, verstopping, middelenafhankelijkheid en misbruik, en butyrylcholinesterasedeficiëntie.
@@ -168,6 +181,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 118401//22165: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Palladon injectie 2 mg/ml, oplossing voor injectie of infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Palladon injectie 2 mg/ml, oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h104833_smpc.pdf) |
 
 <!-- review:end log -->
 

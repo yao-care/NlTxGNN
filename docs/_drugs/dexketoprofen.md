@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "dexketoprofen"
 predicted_indications: ["tendinitis", "fibromyalgia", "myositis fibrosa", "idiopathic granulomatous myositis", "rheumatoid arthritis", "migraine disorder", "headache disorder", "migraine with brainstem aura", "exostosis", "congenital hypotrichosis milia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dexketoprofen: voorspelde nieuwe indicatie Peesontsteking (tendinitis) (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 6)"
 ---
 
@@ -96,6 +96,18 @@ Volgens de gegevens van het CBG-MEB is dexketoprofen in Nederland in de handel.
 
 <!-- review:end nl-lic-20261124b-dexketoprofen-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-dexketoprofen-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Stadium 25 mg granulaat voor drank (registratienummer RVG 108128), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Kortdurende symptomatische behandeling van acute pijn van lichte tot matige intensiteit, zoals acute skeletspierstelselpijn, dysmenorroe en tandpijn.
+
+Bron: [Stadium 25 mg granulaat voor drank — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108128_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 108128; SmPC bijgewerkt op 23-NOV-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-dexketoprofen-1 -->
+
 ## Veiligheidsoverwegingen
 
 Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie. In de samengestelde data zijn geen bruikbare gegevens over waarschuwingen, contra-indicaties of geneesmiddelinteracties gevonden. Dat betekent niet dat er geen risico's zijn. Voor NSAID's gelden over het algemeen onder meer maagdarm-, nier- en cardiovasculaire waarschuwingen. Deze moeten aan de hand van de SmPC worden getoetst.
@@ -122,6 +134,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-24 | Verwijderd: “De vergunningentabel wordt door het programma toegevoegd.” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Stadium 25 mg granulaat voor drank als citaat toegevoegd | Sectie met bronnen toegevoegd | [Stadium 25 mg granulaat voor drank — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h108128_smpc.pdf) |
 
 <!-- review:end log -->
 

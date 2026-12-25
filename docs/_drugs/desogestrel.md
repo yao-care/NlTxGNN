@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 107
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Desogestrel: voorspelde nieuwe indicatie Amenorroe (bewijsniveau L5). Oorspronkelijke indicatie: Niet vastgelegd in de vergunningsgegevens (de vergunningstekst is lee…"
 monitor_inn: "Desogestrel"
 predicted_indications: ["amenorrhea (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast", "acne (disease)", "fat necrosis of breast", "breast abscess", "lactation disease", "breast adenosis", "primary ovarian failure", "symptomatic form of fragile X syndrome in female carrier"]
@@ -135,6 +135,18 @@ Er zijn bij het CBG-MEB geldige vergunningen bekend (actuele aantallen staan in 
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-desogestrel-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Desogestrel Eugia 0,075 mg, filmomhulde tabletten (registratienummer RVG 106016), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Orale anticonceptie.
+
+Bron: [Desogestrel Eugia 0,075 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106016_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106016; SmPC bijgewerkt op 16-DEC-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-desogestrel-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties uit de kennisgraaf (geen productteksten):** de TxGNN-kennisgraaf (PrimeKG) koppelt desogestrel aan de volgende aandoeningen als mogelijke contra-indicatie. Dit zijn modelgegevens en geen bijsluitertekst:
@@ -192,6 +204,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-24 | Verwijderd: “(1 geldige vergunning van 1)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “In Nederland is het middel op de markt, met 1 geldige vergunning van 1; d” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Desogestrel Eugia 0,075 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Desogestrel Eugia 0,075 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106016_smpc.pdf) |
 
 <!-- review:end log -->
 

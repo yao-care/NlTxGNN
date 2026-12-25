@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "dexamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dexamethasone: voorspelde nieuwe indicatie Folliculaire mucinose (alopecia mucinosa) (bewijsniveau L5). In Nederland, CBG-vergunningen: 40 (geldig: 37)"
 ---
 
@@ -121,6 +121,19 @@ Drie van de vier producten zijn oogpreparaten. Zij zeggen niets over de systemis
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-dexamethasone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Dexamethason CF 4 mg/ml, oplossing voor injectie (registratienummer RVG 107717), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Voor systemische therapie.
+> Injecteerbare glucocorticoïden zijn geïndiceerd in de volgende gevallen, vooral indien orale therapie onmogelijk of ongewenst is.
+
+Bron: [Dexamethason CF 4 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107717_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 107717; SmPC bijgewerkt op 13-DEC-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-dexamethasone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: Er zijn 3.859 interacties vastgelegd. Als ernstig (Major) zijn aangemerkt:
@@ -157,6 +170,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | “Volgens de gegevens van het CBG-MEB zijn alle 4 vergunningen geldig.” → “Volgens de gegevens van het CBG-MEB zijn er geldige vergunni” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dexamethason CF 4 mg/ml, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Dexamethason CF 4 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h107717_smpc.pdf) |
 
 <!-- review:end log -->
 

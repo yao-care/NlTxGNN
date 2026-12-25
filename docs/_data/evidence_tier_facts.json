@@ -18,8 +18,8 @@
     "i": "mantle cell lymphoma",
     "lt": 6,
     "lv": 6,
-    "r": 5,
-    "rs": "Resultaat herbeoordeling Hodgkin-lymfoom",
+    "r": 6,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bendamustine HCl medac 2,5 mg/ml, poeder…",
     "x": 0
    },
    {
@@ -29,8 +29,8 @@
     "i": "aandachtstekortstoornis met hyperactiviteit",
     "lt": 27,
     "lv": 26,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bupropion HCl Sandoz retard 150 mg…",
     "x": 0
    },
    {
@@ -51,8 +51,8 @@
     "i": "trombotische aandoening",
     "lt": 53,
     "lv": 48,
-    "r": 2,
-    "rs": "“Het CBG-MEB heeft in de lokale gegevens één vergunning vastgelegd. Deze is geldi” → “Het CBG-MEB heeft in de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluimucil 200 mg bruistabletten als citaat…",
     "x": 0
    },
    {
@@ -62,8 +62,8 @@
     "i": "HIV-infectie",
     "lt": 213,
     "lv": 208,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atorvastatine Sandoz 10 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -73,8 +73,8 @@
     "i": "Obsessieve-compulsieve stoornis",
     "lt": 40,
     "lv": 39,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Citalopram Aurobindo 10 mg filmomhulde…",
     "x": 0
    },
    {
@@ -84,8 +84,8 @@
     "i": "Restless legs syndroom",
     "lt": 9,
     "lv": 8,
-    "r": 2,
-    "rs": "Verwijderd: “De status is \"In de handel\": de gegevens van het CBG-MEB vermelden één geldige vergunning”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rivotril tabletten 0,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -95,8 +95,8 @@
     "i": "Manische bipolaire stoornis",
     "lt": 47,
     "lv": 46,
-    "r": 2,
-    "rs": "“Het product is geregistreerd bij het CBG-MEB en de vergunning is geldig.” → “Clozapine is geregistreerd bij…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Clozapine Leyden Delta 25 mg, tabletten als…",
     "x": 0
    },
    {
@@ -106,8 +106,8 @@
     "i": "Slapeloosheid",
     "lt": 28,
     "lv": 28,
-    "r": 2,
-    "rs": "“Volgens de lokale gegevens van het CBG-MEB is de vergunning geldig en is het pro” → “Volgens de lokale…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Stesolid 5 mg/2,5 ml rektiolen, oplossing…",
     "x": 0
    },
    {
@@ -117,8 +117,8 @@
     "i": "Ewing-sarcoom",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Doxorubicine hydrochloride 2 mg/ml PCH…",
     "x": 0
    },
    {
@@ -128,8 +128,8 @@
     "i": "Liposarcoom",
     "lt": 60,
     "lv": 59,
-    "r": 2,
-    "rs": "Verwijderd: “Het CBG-MEB registreert 1 geldige vergunning voor een product met alleen everolimus als werkzame…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Everolimus Teva 2,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -139,8 +139,8 @@
     "i": "plasma cell myeloma",
     "lt": 5,
     "lv": 5,
-    "r": 3,
-    "rs": "Verwijderd: “aangezien de enige vergunning in de gegevens is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fludarabinefosfaat Accord 25 mg/ml…",
     "x": 0
    },
    {
@@ -150,8 +150,8 @@
     "i": "alopecia areata",
     "lt": 66,
     "lv": 64,
-    "r": 4,
-    "rs": "Verwijderd: “Beide vergunningen zijn geldig (CBG-MEB)”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Solu-Cortef, poeder voor injectievloeistof…",
     "x": 0
    },
    {
@@ -161,8 +161,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 44,
     "lv": 43,
-    "r": 3,
-    "rs": "Verwijderd: “(1 geldige vergunning van 1)”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lamictal 25 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -172,8 +172,8 @@
     "i": "Acne",
     "lt": 47,
     "lv": 45,
-    "r": 3,
-    "rs": "“De lokale gegevens bevatten één vergunning, en die is geldig.” → “De lokale gegevens bevatten geldige…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levonorgestrel Teva 1,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -183,8 +183,8 @@
     "i": "bronchitis",
     "lt": 34,
     "lv": 33,
-    "r": 3,
-    "rs": "Verwijderd: “Er is één vergunning, en die is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Montelukast 10 mg Teva, filmomhulde…",
     "x": 0
    },
    {
@@ -194,8 +194,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 21,
     "lv": 18,
-    "r": 2,
-    "rs": "Verwijderd: “nortriptyline is momenteel op de markt met 1 geldige vergunning van de 1 in de samengestelde…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nortrilen 10 mg, filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -205,8 +205,8 @@
     "i": "Maligne pleuraal mesothelioom",
     "lt": 6,
     "lv": 5,
-    "r": 3,
-    "rs": "Verwijderd: “Daarbovenop is het middel in Nederland op de markt met 1 geldige vergunning (van 1), maar…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxaliplatine Fresenius Kabi 5 mg/ml…",
     "x": 0
    },
    {
@@ -216,8 +216,8 @@
     "i": "seborrheic dermatitis",
     "lt": 2,
     "lv": 1,
-    "r": 4,
-    "rs": "“Deze vergunning is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Elidel 10 mg/g, crème als citaat toegevoegd",
     "x": 0
    },
    {
@@ -227,8 +227,8 @@
     "i": "alopecia areata",
     "lt": 21,
     "lv": 21,
-    "r": 3,
-    "rs": "Verwijderd: “1 van de 1 vergunningen is geldig”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Di-Adreson-F Aquosum 25 mg, poeder voor…",
     "x": 0
    },
    {
@@ -238,8 +238,8 @@
     "i": "Migraine",
     "lt": 16,
     "lv": 15,
-    "r": 3,
-    "rs": "Verwijderd: “Een plan voor beperking tot gemonitorde klinische settings en beoordeling van de regelgevende…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Propofol Spiva 10 mg/ml, emulsie voor…",
     "x": 0
    },
    {
@@ -260,8 +260,8 @@
     "i": "Migraine",
     "lt": 17,
     "lv": 16,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Sirdalud 2 mg, tabletten als citaat…",
     "x": 0
    }
   ],
@@ -298,8 +298,8 @@
     "i": "acne (disease)",
     "lt": 8,
     "lv": 7,
-    "r": 3,
-    "rs": "Verwijderd: “De enige Nederlandse vergunning is bovendien ingetrokken”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Acitretine IFC 10 mg, capsules als citaat…",
     "x": 0
    },
    {
@@ -309,8 +309,8 @@
     "i": "Slapeloosheid",
     "lt": 24,
     "lv": 23,
-    "r": 2,
-    "rs": "Verwijderd: “Volgens de gegevens van het CBG-MEB is er 1 geldige vergunning voor een product met alprazolam…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alprazolam Aurobindo 0,25 mg tabletten als…",
     "x": 0
    },
    {
@@ -320,8 +320,8 @@
     "i": "seborrheic keratosis",
     "lt": 18,
     "lv": 17,
-    "r": 3,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken gegevens over de officiële…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Calcipotriol Sandoz lotion 0,05 mg/ml…",
     "x": 0
    },
    {
@@ -342,8 +342,8 @@
     "i": "Kleincellig longcarcinoom",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "“Het CBG-MEB registreert 1 vergunning, die geldig is.” → “Het CBG-MEB registreert geldige vergunningen…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cytarabine Fresenius Kabi 100 mg/ml…",
     "x": 0
    },
    {
@@ -353,8 +353,8 @@
     "i": "amenorrhea (disease)",
     "lt": 8,
     "lv": 7,
-    "r": 2,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken veiligheidsgegevens uit de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Synapause-E3 1 mg/g, crème voor vaginaal…",
     "x": 0
    },
    {
@@ -364,8 +364,8 @@
     "i": "schizotypal personality disorder",
     "lt": 10,
     "lv": 9,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluoxetine Aurobindo 20 mg, harde capsules…",
     "x": 0
    },
    {
@@ -375,8 +375,8 @@
     "i": "Slapeloosheid",
     "lt": 37,
     "lv": 36,
-    "r": 3,
-    "rs": "Verwijderd: “Analyse van de praktische haalbaarheid gezien de ingetrokken registraties en de beschikbare…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Midazolam Accord 1 mg/ml, oplossing voor…",
     "x": 0
    },
    {
@@ -386,8 +386,8 @@
     "i": "pulmonary hypertension",
     "lt": 18,
     "lv": 17,
-    "r": 3,
-    "rs": "Verwijderd: “De enige Nederlandse vergunning is doorgehaald en de officiële veiligheidsinformatie ontbreekt…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Transiderm-Nitro 5, pleister voor…",
     "x": 0
    },
    {
@@ -397,8 +397,8 @@
     "i": "Slapeloosheid",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Verwijderd: “e enige Nederlandse vergunning (RVG 55969) is doorgehaald en d”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxazepam Auro 10 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -408,8 +408,8 @@
     "i": "Trichotillomanie",
     "lt": 7,
     "lv": 6,
-    "r": 3,
-    "rs": "Verwijderd: “Er zijn geen geregistreerde studies, de Nederlandse vergunning is doorgehaald en de…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Orap tabletten 1 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -419,8 +419,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 45,
     "lv": 45,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Requip-Modutab 2 mg, tabletten met…",
     "x": 0
    },
    {
@@ -430,8 +430,8 @@
     "i": "Obsessief-compulsieve stoornis",
     "lt": 11,
     "lv": 10,
-    "r": 3,
-    "rs": "Verwijderd: “De enige bekende vergunning is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Trazodon HCl Sandoz 50 mg, tabletten als…",
     "x": 0
    },
    {
@@ -452,8 +452,8 @@
     "i": "Neusholteaandoening",
     "lt": 100,
     "lv": 98,
-    "r": 4,
-    "rs": "Verwijderd: “Beide registraties bij het CBG-MEB zijn geldig; h”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Albert Heijn Neusdruppels Xylometazoline…",
     "x": 0
    },
    {
@@ -474,8 +474,8 @@
     "i": "Folliculaire mucinose",
     "lt": 31,
     "lv": 30,
-    "r": 1,
-    "rs": "“De dosering in de productnaam (twee werkzame stoffen) wijst mogelijk op een comb” → “De registraties in de…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Betnelan zalf 1 mg/g, zalf als citaat…",
     "x": 0
    },
    {
@@ -485,8 +485,8 @@
     "i": "hypertrichose",
     "lt": 14,
     "lv": 13,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bicalutamide Accord 50mg filmomhulde…",
     "x": 0
    },
    {
@@ -496,8 +496,8 @@
     "i": "HIV infectious disease",
     "lt": 15,
     "lv": 15,
-    "r": 3,
-    "rs": "Verwijderd: “aangezien er 1 geldige vergunning (van 1) voor dit product is”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fulvestrant Sandoz 50 mg/ml, oplossing voor…",
     "x": 0
    },
    {
@@ -507,8 +507,8 @@
     "i": "Acne",
     "lt": 9,
     "lv": 8,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nizoral 20 mg/g, creme als citaat toegevoegd",
     "x": 0
    },
    {
@@ -518,8 +518,8 @@
     "i": "Simian immunodeficiëntievirus-infectie",
     "lt": 31,
     "lv": 29,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse registratie is doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lamivudine Aurobindo 150 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -540,8 +540,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 67,
     "lv": 64,
-    "r": 4,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Losartankalium Accord 25 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -551,8 +551,8 @@
     "i": "Migraine",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "“Lynestrenol is een progestageen (voorloper van norethisteron) dat in Nederland i” → “Lynestrenol is een…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Orgametril, 5 mg tabletten als citaat…",
     "x": 0
    },
    {
@@ -562,8 +562,8 @@
     "i": "Tourette syndrome",
     "lt": 29,
     "lv": 29,
-    "r": 2,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en zijn de veiligheidsgegevens uit de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Methadon HCl Tiofarma 10 mg, tabletten als…",
     "x": 0
    },
    {
@@ -573,8 +573,8 @@
     "i": "acne",
     "lt": 20,
     "lv": 19,
-    "r": 2,
-    "rs": "“Er is 1 vergunning geregistreerd, en deze is geldig.” → “Er zijn geldige vergunningen geregistreerd…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Daktarin creme 20 mg/g, creme als citaat…",
     "x": 0
    },
    {
@@ -584,8 +584,8 @@
     "i": "Hypotrichosis simplex van de hoofdhuid",
     "lt": 14,
     "lv": 13,
-    "r": 4,
-    "rs": "Verwijderd: “De Nederlandse registratie is doorgehaald en de veiligheidsgegevens zijn onvolledig, waardoor de…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lonnoten, tabletten 10 mg als citaat…",
     "x": 0
    },
    {
@@ -595,8 +595,8 @@
     "i": "restless legs syndrome",
     "lt": 25,
     "lv": 24,
-    "r": 2,
-    "rs": "\"Gedetailleerde gegevens over het werkingsmechanisme ontbreken in de voor dit rapport samengestelde data.…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxcarbazepine Sandoz 300 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -606,8 +606,8 @@
     "i": "Aandoening van de neusholte",
     "lt": 10,
     "lv": 9,
-    "r": 3,
-    "rs": "Verwijderd: “Het enige Nederlandse product is doorgehaald, en de ontbrekende bijsluiterinformatie vormt een…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vicks Sinex met doseerpomp 0,5 mg/ml…",
     "x": 0
    },
    {
@@ -617,8 +617,8 @@
     "i": "Migraineaandoening",
     "lt": 5,
     "lv": 5,
-    "r": 4,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning geannuleerd.”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Palonosetron Fresenius Kabi 250 microgram…",
     "x": 0
    },
    {
@@ -628,8 +628,8 @@
     "i": "Aandoening van de neusholte",
     "lt": 16,
     "lv": 15,
-    "r": 4,
-    "rs": "“Beoordeling van toedieningsroute en formulering (de vergunningen betreffen allee” → “Beoordeling van…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minims Fenylefrinehydrochloride 100 mg/ml…",
     "x": 0
    },
    {
@@ -650,8 +650,8 @@
     "i": "HIV infectious disease",
     "lt": 34,
     "lv": 34,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pravastatinenatrium Viatris 10 mg…",
     "x": 0
    },
    {
@@ -661,8 +661,8 @@
     "i": "Fibrocystische borstziekte",
     "lt": 18,
     "lv": 17,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lutinus 100 mg, tabletten voor vaginaal…",
     "x": 0
    },
    {
@@ -683,8 +683,8 @@
     "i": "conjunctivitis",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Verwijderd: “Dit is de enige vergunning in Nederland en die is ingetrokken”",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rifampicine Sandoz 150, capsules 150 mg als…",
     "x": 0
    },
    {
@@ -705,8 +705,8 @@
     "i": "Blootstellingskeratitis",
     "lt": 20,
     "lv": 16,
-    "r": 5,
-    "rs": "Verwijderd: “Alle vijf vergunningen zijn geldig; h”",
+    "r": 6,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Obracin 80 mg/2 ml, oplossing voor injectie…",
     "x": 0
    },
    {
@@ -727,8 +727,8 @@
     "i": "Rhabdomyosarcoom",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„De marktstatus is In de handel; de vergunning is geldig” → verwijzing naar overzicht en vergunningstabel",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vinblastinesulfaat 1 mg/ml PCH, oplossing…",
     "x": 0
    }
   ],
@@ -755,7 +755,7 @@
   "with_current": 251,
   "none_current": 8,
   "without_data": 0,
-  "with_reviews": 245,
+  "with_reviews": 258,
   "rows": [
    {
     "t": "Valsartan",
@@ -764,8 +764,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 237,
     "lv": 237,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Valsartan 80 mg tabletten PCH, filmomhulde…",
     "x": 0
    },
    {
@@ -775,8 +775,8 @@
     "i": "Cholesterylester-transfereiwitdeficiëntie",
     "lt": 237,
     "lv": 232,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ezetimibe Viatris 10 mg, tabletten als…",
     "x": 0
    },
    {
@@ -786,8 +786,8 @@
     "i": "Hersenstaminfarct",
     "lt": 217,
     "lv": 213,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Amlodipine (als besilaat) 5 mg PCH…",
     "x": 0
    },
    {
@@ -797,8 +797,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 177,
     "lv": 174,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse registratie is vervallen, en g”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Albert Heijn Ibuprofen 200 mg, omhulde…",
     "x": 0
    },
    {
@@ -808,8 +808,8 @@
     "i": "type Campailla-Martinelli",
     "lt": 167,
     "lv": 162,
-    "r": 1,
-    "rs": "Verwijderd: “Volgens de CBG-MEB-gegevens is er één geldige vergunning voor een monopreparaat”",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Devaron 400 IE, tabletten als citaat…",
     "x": 0
    },
    {
@@ -819,8 +819,8 @@
     "i": "pulmonary blastoma",
     "lt": 134,
     "lv": 133,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse registratie is doorgehaald en veiligheidsinformatie uit de bijsluiter…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Emthexate PF 2,5 mg/ml, oplossing voor…",
     "x": 0
    },
    {
@@ -830,8 +830,8 @@
     "i": "Prinzmetal angina",
     "lt": 126,
     "lv": 119,
-    "r": 2,
-    "rs": "Verwijderd: “Alle 11 vergunningen zijn geldig; h”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Olmesartan medoxomil Glenmark 10 mg…",
     "x": 0
    },
    {
@@ -841,8 +841,8 @@
     "i": "focal stiff limb syndrome",
     "lt": 123,
     "lv": 110,
-    "r": 1,
-    "rs": "Verwijderd: “Het middel is in Nederland op de markt: 3 van de 3 vergunningen zijn geldig”",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Metformine HCl Sandoz 500 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -852,8 +852,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 124,
     "lv": 110,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Perindopril tert-butylamine Teva 8 mg…",
     "x": 0
    },
    {
@@ -863,8 +863,8 @@
     "i": "tendinitis",
     "lt": 110,
     "lv": 110,
-    "r": 3,
-    "rs": "“De geregistreerde indicatietekst van deze vergunning is niet beschikbaar in de g” → “De geregistreerde…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pregabaline Amarox 25 mg, harde capsules…",
     "x": 0
    },
    {
@@ -874,8 +874,8 @@
     "i": "Retinale dystrofie met of zonder extraoculaire afwijkingen",
     "lt": 112,
     "lv": 110,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Quetiapine 25 mg Teva, filmomhulde…",
     "x": 0
    },
    {
@@ -885,8 +885,8 @@
     "i": "Faciodigitogenitaal syndroom",
     "lt": 105,
     "lv": 104,
-    "r": 2,
-    "rs": "Verwijderd: “Voor methylfenidaat is in de voor dit rapport verzamelde gegevens 1 geldige vergunning gevonden…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ritalin, tabletten 10 mg als citaat…",
     "x": 0
    },
    {
@@ -896,8 +896,8 @@
     "i": "zinc, elevated plasma",
     "lt": 111,
     "lv": 102,
-    "r": 3,
-    "rs": "Verwijderd: “Het middel is in Nederland in de handel, met 11 geldige vergunningen van 11”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Acelyn 0,05 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -907,8 +907,8 @@
     "i": "Hyperamylasemie",
     "lt": 98,
     "lv": 97,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Amoxicilline Eugia 250 mg, poeder voor…",
     "x": 0
    },
    {
@@ -918,8 +918,8 @@
     "i": "Punctate epitheliale keratoconjunctivitis",
     "lt": 95,
     "lv": 91,
-    "r": 1,
-    "rs": "“Er zijn 4 vergunningen voor lidocaïne als enkelvoudig middel.” → “Er zijn vergunningen voor lidocaïne als…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Otalgan 5 mg/g, oordruppels als citaat…",
     "x": 0
    },
    {
@@ -929,8 +929,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 91,
     "lv": 89,
-    "r": 3,
-    "rs": "Verwijderd: “De enige Nederlandse vergunning (RVG 118514) is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van ZENAVIL 5 mg, filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -951,8 +951,8 @@
     "i": "duodenal obstruction",
     "lt": 84,
     "lv": 83,
-    "r": 2,
-    "rs": "Verwijderd: “Beide Nederlandse registraties zijn doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Omeprazol CF 10 mg, maagsapresistente…",
     "x": 0
    },
    {
@@ -962,8 +962,8 @@
     "i": "congenital hypotrichosis with juvenile macular dystrophy",
     "lt": 82,
     "lv": 81,
-    "r": 2,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken veiligheidsgegevens uit de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Salofalk 1,5g Granu-Stix, granulaat met…",
     "x": 0
    },
    {
@@ -973,8 +973,8 @@
     "i": "brain stem infarction",
     "lt": 76,
     "lv": 73,
-    "r": 3,
-    "rs": "",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Simvastatine Accord 10 mg filmomhulde…",
     "x": 0
    },
    {
@@ -984,8 +984,8 @@
     "i": "Prinzmetal-angina",
     "lt": 73,
     "lv": 72,
-    "r": 4,
-    "rs": "Verwijderd: “De enige gevonden vergunning in Nederland is doorgehaald, en officiële veiligheidsgegevens…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Telmisartan Xiromed 20 mg tabletten als…",
     "x": 0
    },
    {
@@ -995,8 +995,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 75,
     "lv": 71,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van TRUND 100mg/ml, drank als citaat toegevoegd",
     "x": 0
    },
    {
@@ -1006,8 +1006,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 71,
     "lv": 70,
-    "r": 4,
-    "rs": "Verwijderd: “Verduidelijking van de vergunningsstatus in Nederland, aangezien de enige vergunning is…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Artibesan 75 mg tabletten, tabletten als…",
     "x": 0
    },
    {
@@ -1017,8 +1017,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 73,
     "lv": 69,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Candesartan cilexetil Sandoz 4 mg…",
     "x": 0
    },
    {
@@ -1028,8 +1028,8 @@
     "i": "Duodenale obstructie",
     "lt": 69,
     "lv": 69,
-    "r": 2,
-    "rs": "“De status van de vergunningen is in de lokale gegevens niet eenduidig vastgelegd” → “Aantallen en de status…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nexium 10 mg, granulaat voor…",
     "x": 0
    },
    {
@@ -1039,8 +1039,8 @@
     "i": "Familiaire horizontale blikparese met progressieve scoliose",
     "lt": 69,
     "lv": 68,
-    "r": 1,
-    "rs": "Verwijderd: “Er is één geldige vergunning (CBG-MEB)”",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aripiprazol Amarox 5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -1050,8 +1050,8 @@
     "i": "Benigne paroxismale torticollis van de kindertijd",
     "lt": 69,
     "lv": 68,
-    "r": 4,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Olanzapine SUN 5 mg orodispergeerbare…",
     "x": 0
    },
    {
@@ -1061,8 +1061,8 @@
     "i": "Eczeem",
     "lt": 68,
     "lv": 67,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Budenofalk Schuim 2 mg, schuim voor rectaal…",
     "x": 0
    },
    {
@@ -1072,8 +1072,8 @@
     "i": "Hypotrichosis simplex van de hoofdhuid",
     "lt": 69,
     "lv": 66,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Voltaren Emulgel 1.16 %, gel 11.6 mg/g als…",
     "x": 0
    },
    {
@@ -1083,8 +1083,8 @@
     "i": "Acute intermitterende porfyrie",
     "lt": 62,
     "lv": 61,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Temgesic 0,3 mg/ml oplossing voor injectie…",
     "x": 0
    },
    {
@@ -1094,8 +1094,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 63,
     "lv": 58,
-    "r": 2,
-    "rs": "“Voor bisoprolol zijn in de lokale gegevens 6 vergunningen opgenomen. De lijst hi” → “Voor bisoprolol zijn in…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bisoprololfumaraat Aurobindo 5 mg…",
     "x": 0
    },
    {
@@ -1105,8 +1105,8 @@
     "i": "cauda equina neoplasm",
     "lt": 58,
     "lv": 58,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ridoca 5 mg harde capsules als citaat…",
     "x": 0
    },
    {
@@ -1138,8 +1138,8 @@
     "i": "Familiale horizontale blikparese met progressieve scoliose",
     "lt": 56,
     "lv": 55,
-    "r": 2,
-    "rs": "“De lokale gegevens bevatten één registratie, die geldig is.” → “De lokale gegevens bevatten geldige…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Risperidon Accord 0,5 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1160,8 +1160,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 58,
     "lv": 54,
-    "r": 4,
-    "rs": "“Alle vijf vergunningen zijn geldig. Vergunningsteksten met indicatie, doseringsv” → “Vergunningsteksten met…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tamsulosine HCl Sandoz retard tablet 0,4…",
     "x": 0
    },
    {
@@ -1182,8 +1182,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 54,
     "lv": 52,
-    "r": 3,
-    "rs": "“Voor deze vergunningen is geen indicatietekst of toedieningsvorm beschikbaar.” → “Voor deze vergunningen is…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tramadol HCl Retard Viatris 100 mg…",
     "x": 0
    },
    {
@@ -1193,8 +1193,8 @@
     "i": "Obstructieve longziekte",
     "lt": 52,
     "lv": 51,
-    "r": 3,
-    "rs": "“Opheldering van de formulering en het regelgevend traject in Nederland, aangezie” → “Opheldering van de…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Jext 150 microgram oplossing voor injectie…",
     "x": 0
    },
    {
@@ -1204,8 +1204,8 @@
     "i": "Brachydactylie-syndactylie-syndroom",
     "lt": 49,
     "lv": 49,
-    "r": 3,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken de veiligheidsgegevens uit…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aleve Feminax bij menstruatiepijn 275…",
     "x": 0
    },
    {
@@ -1215,8 +1215,8 @@
     "i": "duodenal obstruction",
     "lt": 51,
     "lv": 49,
-    "r": 4,
-    "rs": "Verwijderd: “De Nederlandse vergunningen zijn doorgehaald en veiligheidsgegevens uit de productinformatie…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pantoprazol SUN 40 mg, poeder voor…",
     "x": 0
    },
    {
@@ -1226,8 +1226,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 50,
     "lv": 47,
-    "r": 2,
-    "rs": "Verwijderd: “Alle vijf vergunningen zijn geldig en h”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ivabradine Synthon 2,5 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1237,8 +1237,8 @@
     "i": "Migraine",
     "lt": 47,
     "lv": 46,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Etoricoxib Sandoz 30 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1259,8 +1259,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 48,
     "lv": 44,
-    "r": 2,
-    "rs": "Verwijderd: “Het middel is in Nederland op de markt en er is 1 geldige vergunning van de 1 vergunning bij het…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Duloxetine Krka 30 mg harde…",
     "x": 0
    },
    {
@@ -1270,8 +1270,8 @@
     "i": "Punctate epitheliale keratoconjunctivitis",
     "lt": 46,
     "lv": 42,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zovirax Infuus, poeder voor oplossing voor…",
     "x": 0
    },
    {
@@ -1281,8 +1281,8 @@
     "i": "Specifieke ontwikkelingsstoornis",
     "lt": 43,
     "lv": 42,
-    "r": 3,
-    "rs": "“Deze vergunning is geldig. De registratie valt onder het CBG-MEB.” → “Er zijn geldige vergunningen…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atomoxetine Teva 10 mg, harde capsules als…",
     "x": 0
    },
    {
@@ -1303,8 +1303,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 42,
     "lv": 40,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bimatoprost CF 0,1 mg/ml, oogdruppels…",
     "x": 0
    },
    {
@@ -1314,8 +1314,8 @@
     "i": "Congenitale protrombinedeficiëntie",
     "lt": 41,
     "lv": 40,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minrin 4 microgram/ml oplossing voor…",
     "x": 0
    },
    {
@@ -1325,8 +1325,8 @@
     "i": "Punctate epitheliale keratoconjunctivitis",
     "lt": 40,
     "lv": 39,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluconazol Aurobindo 50 mg capsules, hard…",
     "x": 0
    },
    {
@@ -1336,8 +1336,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 40,
     "lv": 39,
-    "r": 4,
-    "rs": "“Opheldering van de vergunningsstatus in Nederland (de enige vergunning is geannu” → “Opheldering van de…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Topiramaat Accord 25 mg filmomhulde…",
     "x": 0
    },
    {
@@ -1347,8 +1347,8 @@
     "i": "PLA2G6-geassocieerde neurodegeneratie",
     "lt": 38,
     "lv": 38,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Entacapone Viatris 200 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1358,8 +1358,8 @@
     "i": "Trigeminuszenuwneoplasma",
     "lt": 38,
     "lv": 38,
-    "r": 3,
-    "rs": "“Het CBG-MEB-register toont voor lorazepam alleen deze ene doorgehaalde vergunnin” → “Er zijn actueel…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Xilmac, oplossing voor injectie 4 mg/ml als…",
     "x": 0
    },
    {
@@ -1369,8 +1369,8 @@
     "i": "glaucoma",
     "lt": 38,
     "lv": 38,
-    "r": 4,
-    "rs": "Verwijderd: “Beoordelen of een geschikte oculaire formulering mogelijk is en hoe de ingetrokken vergunning…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rivastigmine Viatris 1,5 mg, harde capsule…",
     "x": 0
    },
    {
@@ -1380,8 +1380,8 @@
     "i": "Folliculaire mucinose",
     "lt": 40,
     "lv": 37,
-    "r": 2,
-    "rs": "“Volgens de gegevens van het CBG-MEB zijn alle 4 vergunningen geldig.” → “Volgens de gegevens van het CBG-MEB…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dexamethason CF 4 mg/ml, oplossing voor…",
     "x": 0
    },
    {
@@ -1391,8 +1391,8 @@
     "i": "visceral calciphylaxis",
     "lt": 35,
     "lv": 35,
-    "r": 2,
-    "rs": "Verwijderd: “aangezien de enige vermelde vergunning is doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Latanoprost Auro 50 microgram/ml…",
     "x": 0
    },
    {
@@ -1402,8 +1402,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 34,
     "lv": 34,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Carvedilol Aurobindo 3,125 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1413,8 +1413,8 @@
     "i": "Papillaire conjunctivitis",
     "lt": 34,
     "lv": 33,
-    "r": 2,
-    "rs": "Verwijderd: “Alle drie de vergunningen zijn geldig”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ventolin 5 mg/ml verneveloplossing als…",
     "x": 0
    },
    {
@@ -1424,8 +1424,8 @@
     "i": "Schizoïde persoonlijkheidsstoornis",
     "lt": 34,
     "lv": 33,
-    "r": 2,
-    "rs": "“Volgens de gegevens van het CBG-MEB is er 1 vergunning, en deze is geldig.” → “Volgens de gegevens van het…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zoloft 25, filmomhulde tabletten 25 mg als…",
     "x": 0
    },
    {
@@ -1435,8 +1435,8 @@
     "i": "Beroerte",
     "lt": 33,
     "lv": 32,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tambocor 100, tabletten 100 mg als citaat…",
     "x": 0
    },
    {
@@ -1446,8 +1446,8 @@
     "i": "acute contagious conjunctivitis",
     "lt": 34,
     "lv": 31,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Imodium 2 mg harde capsules als citaat…",
     "x": 0
    },
    {
@@ -1457,8 +1457,8 @@
     "i": "pulmonary hypertension",
     "lt": 32,
     "lv": 31,
-    "r": 4,
-    "rs": "“De productinformatie van het CBG-MEB voor deze vergunning was niet beschikbaar.” → “De productinformatie van…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Memantine Chanelle 10 mg/ml drank als…",
     "x": 0
    },
    {
@@ -1468,8 +1468,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 31,
     "lv": 30,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse vergunning is doorgehaald, en de veiligheidsgegevens uit de bijsluiter…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fentanyl Sandoz matrixpleister 12 µg/uur…",
     "x": 0
    },
    {
@@ -1479,8 +1479,8 @@
     "i": "pulmonary hypertension with unclear multifactorial mechanism",
     "lt": 30,
     "lv": 30,
-    "r": 2,
-    "rs": "Verwijderd: “Bovendien is de Nederlandse vergunning voor ramipril doorgehaald en ontbreken gegevens over…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ramipril Aurobindo 5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -1490,8 +1490,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 28,
     "lv": 28,
-    "r": 3,
-    "rs": "Verwijderd: “Beoordelen of er een route van toediening en een beschikbaar product in Nederland is, gezien de…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zolmitriptan Aurobindo Disper 2,5 mg…",
     "x": 0
    },
    {
@@ -1512,8 +1512,8 @@
     "i": "Vulvaire inverted follicular keratosis",
     "lt": 27,
     "lv": 27,
-    "r": 3,
-    "rs": "Verwijderd: “Daarbij is de voorspelde indicatie goedaardig met effectieve lokale behandelingen, is er een…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Siroctid 0,05 mg/ml oplossing voor injectie…",
     "x": 0
    },
    {
@@ -1523,8 +1523,8 @@
     "i": "Neusholteaandoening",
     "lt": 26,
     "lv": 26,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cetirizine diHCl Triangle Pharma 10 mg…",
     "x": 0
    },
    {
@@ -1534,8 +1534,8 @@
     "i": "Migraine met hersenstamaura",
     "lt": 26,
     "lv": 26,
-    "r": 2,
-    "rs": "“De voor dit rapport samengestelde data bevatten één vergunning, die door het pro” → “De voor dit rapport…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Clopidogrel (als hydrochloride) Sandoz 75…",
     "x": 0
    },
    {
@@ -1545,8 +1545,8 @@
     "i": "focal stiff limb syndrome",
     "lt": 26,
     "lv": 26,
-    "r": 3,
-    "rs": "“De enige Nederlandse registratie is geldig; er is momenteel een geldige vergunni” → “Er zijn geldige…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Glimepiride Accord 1 mg tabletten als…",
     "x": 0
    },
    {
@@ -1556,8 +1556,8 @@
     "i": "Migraine",
     "lt": 26,
     "lv": 26,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse registratie is doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Palexia 50 mg, filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -1567,8 +1567,8 @@
     "i": "acne",
     "lt": 25,
     "lv": 24,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Canesten skin, creme 10 mg/g als citaat…",
     "x": 0
    },
    {
@@ -1578,8 +1578,8 @@
     "i": "pulmonale hypertensie door longziekte en/of hypoxie",
     "lt": 25,
     "lv": 24,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Eplerenon Mylan 25 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1589,8 +1589,8 @@
     "i": "Hepatische porfyrie",
     "lt": 24,
     "lv": 23,
-    "r": 2,
-    "rs": "“Allopurinol is een xanthine-oxidaseremmer die in Nederland als tablet is geregis” → “Allopurinol is een…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zyloric 100, tabletten 100 mg als citaat…",
     "x": 0
    },
    {
@@ -1600,8 +1600,8 @@
     "i": "pericoronitis",
     "lt": 24,
     "lv": 23,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Benzathinebenzylpenicilline Sandoz 600.000…",
     "x": 0
    },
    {
@@ -1611,8 +1611,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 23,
     "lv": 23,
-    "r": 2,
-    "rs": "Verwijderd: “Opheldering over de status van de ingetrokken registratie en eventuele beschikbare alternatieve…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nebivolol Glenmark 2,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -1622,8 +1622,8 @@
     "i": "amenorrhea (disease)",
     "lt": 22,
     "lv": 22,
-    "r": 3,
-    "rs": "Verwijderd: “(1 geldige vergunning van 1)”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Desogestrel Eugia 0,075 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1633,8 +1633,8 @@
     "i": "rectum mucinous adenocarcinoma",
     "lt": 22,
     "lv": 22,
-    "r": 3,
-    "rs": "Verwijderd: “omdat het enige gevonden product is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Gemcitabine SUN 1000 mg poeder voor…",
     "x": 0
    },
    {
@@ -1644,8 +1644,8 @@
     "i": "Amenorroe",
     "lt": 23,
     "lv": 22,
-    "r": 1,
-    "rs": "“Het CBG-MEB-register vermeldt één vergunning, die geldig is.” → “Het CBG-MEB-register vermeldt geldige…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zoladex-10,8, implantatiestaafje 10,8 mg…",
     "x": 0
    },
    {
@@ -1655,8 +1655,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 21,
     "lv": 21,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atenolol Aurobindo 25 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1666,8 +1666,8 @@
     "i": "Aandoening van de neusholte",
     "lt": 22,
     "lv": 21,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Desloratadine Glenmark 5mg tabletten als…",
     "x": 0
    },
    {
@@ -1677,8 +1677,8 @@
     "i": "Puntvormige epitheliale keratoconjunctivitis",
     "lt": 21,
     "lv": 21,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levofloxacine Sandoz 250 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1688,8 +1688,8 @@
     "i": "visceral calciphylaxis",
     "lt": 21,
     "lv": 21,
-    "r": 2,
-    "rs": "Verwijderd: “Het enige Nederlandse product is doorgehaald en lokale oogtoediening geeft nauwelijks…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Travoprost CF 40 microgram/ml, oogdruppels…",
     "x": 0
    },
    {
@@ -1699,8 +1699,8 @@
     "i": "Hyperamylasemie",
     "lt": 20,
     "lv": 20,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aprokam 50 mg poeder voor oplossing voor…",
     "x": 0
    },
    {
@@ -1710,8 +1710,8 @@
     "i": "acromesomele dysplasie type Hunter-Thompson",
     "lt": 20,
     "lv": 20,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Celecoxib Viatris 100 mg harde capsules als…",
     "x": 0
    },
    {
@@ -1721,8 +1721,8 @@
     "i": "amenorrhea (disease)",
     "lt": 20,
     "lv": 20,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Visanne 2 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -1732,8 +1732,8 @@
     "i": "craniofaciale conodysplasie",
     "lt": 20,
     "lv": 19,
-    "r": 2,
-    "rs": "Verwijderd: “Er is één geldige vergunning voor een monopreparaat (CBG-MEB); d”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Etalpha 1 microgram zachte capsules als…",
     "x": 0
    },
    {
@@ -1743,8 +1743,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 19,
     "lv": 19,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atazanavir Teva 200 mg, harde capsules als…",
     "x": 0
    },
    {
@@ -1754,8 +1754,8 @@
     "i": "Polyklonaal hyperviscositeitssyndroom",
     "lt": 20,
     "lv": 19,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Claritromycine Aurobindo 250 mg…",
     "x": 0
    },
    {
@@ -1765,8 +1765,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 20,
     "lv": 19,
-    "r": 2,
-    "rs": "“Er is één registratie (parallelimport/handelsvergunning) in de lokale gegevens o” → “In de lokale gegevens…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Enoxaparine Becat 10.000 IE (100 mg)/1 ml…",
     "x": 0
    },
    {
@@ -1776,8 +1776,8 @@
     "i": "Tepelcarcinoom",
     "lt": 20,
     "lv": 19,
-    "r": 4,
-    "rs": "Verwijderd: “Er is één geldige registratie”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Letrozol Synthon 2,5 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1787,8 +1787,8 @@
     "i": "obsolete bundle branch block",
     "lt": 20,
     "lv": 19,
-    "r": 2,
-    "rs": "“Beoordeling van de regulatoire route, gezien het ontbreken van een geldige Neder” → “Beoordeling van de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Isoptin SR 240, tabletten met gereguleerde…",
     "x": 0
    },
    {
@@ -1798,8 +1798,8 @@
     "i": "ADHD",
     "lt": 18,
     "lv": 18,
-    "r": 3,
-    "rs": "Verwijderd: “Er is 1 geldige vergunning (van 1 vergunning in totaal); h”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lioresal 10, tabletten 10 mg als citaat…",
     "x": 0
    },
    {
@@ -1809,8 +1809,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 19,
     "lv": 18,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Capecitabine CF 150 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1820,8 +1820,8 @@
     "i": "Hypotrichosis simplex van de hoofdhuid",
     "lt": 23,
     "lv": 18,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dorzolamide Viatris 20 mg/ml, oogdruppels…",
     "x": 0
    },
    {
@@ -1831,8 +1831,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 19,
     "lv": 18,
-    "r": 5,
-    "rs": "Verwijderd: “De ingetrokken marktstatus kan bovendien de praktische haalbaarheid beïnvloeden.”",
+    "r": 6,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fexofenadine HCl Mylan 120 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1842,8 +1842,8 @@
     "i": "Hypertrichose",
     "lt": 23,
     "lv": 18,
-    "r": 3,
-    "rs": "“Deze vergunning is ingetrokken.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Somatuline AutoSolution 120 mg, oplossing…",
     "x": 0
    },
    {
@@ -1853,8 +1853,8 @@
     "i": "Diffuse sclerodermie",
     "lt": 19,
     "lv": 18,
-    "r": 3,
-    "rs": "Verwijderd: “De enige registratie is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vancomycine Sandoz 500 mg, poeder voor…",
     "x": 0
    },
    {
@@ -1864,8 +1864,8 @@
     "i": "Plasmodium falciparum malaria",
     "lt": 17,
     "lv": 17,
-    "r": 3,
-    "rs": "Verwijderd: “Colchicine is in Nederland op de markt, met 1 geldige vergunning van 1”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Colchicine Mylan 0,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -1875,8 +1875,8 @@
     "i": "Wervelafwijkingen met variabele endocriene en T-celdysfunctie",
     "lt": 18,
     "lv": 17,
-    "r": 2,
-    "rs": "“Het CBG-MEB registreert voor dit geneesmiddel één vergunning, die geldig is.” → “Het CBG-MEB registreert…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Endoxan omhulde tablet, omhulde tabletten…",
     "x": 0
    },
    {
@@ -1886,8 +1886,8 @@
     "i": "Vulvovaginale candidiasis",
     "lt": 17,
     "lv": 17,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse vergunning is bovendien doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Soolantra 10 mg/g crème als citaat…",
     "x": 0
    },
    {
@@ -1897,8 +1897,8 @@
     "i": "Rustelozebenensyndroom",
     "lt": 17,
     "lv": 17,
-    "r": 3,
-    "rs": "Verwijderd: “Het middel is in Nederland wel op de markt, met 1 geldige vergunning”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxybutynine HCl 2,5 mg ICC, tabletten als…",
     "x": 0
    },
    {
@@ -1908,8 +1908,8 @@
     "i": "autosomaal recessief",
     "lt": 17,
     "lv": 16,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Sandimmune, concentraat voor oplossing voor…",
     "x": 0
    },
    {
@@ -1919,8 +1919,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 17,
     "lv": 16,
-    "r": 5,
-    "rs": "Verwijderd: “Het middel is op de markt: 1 van de 1 vergunningen is geldig”",
+    "r": 6,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fragmin 2.500 IE/0,2 ml, oplossing voor…",
     "x": 0
    },
    {
@@ -1930,8 +1930,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 17,
     "lv": 16,
-    "r": 4,
-    "rs": "Verwijderd: “er is momenteel 1 geldige vergunning (van 1) in de samengestelde data”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dutasteride Teva 0,5 mg, zachte capsules…",
     "x": 0
    },
    {
@@ -1941,8 +1941,8 @@
     "i": "Pneumocystose",
     "lt": 17,
     "lv": 16,
-    "r": 3,
-    "rs": "Verwijderd: “Het middel is op de markt: 1 van de 1 vergunningen is geldig”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Flagyl, ovula 500 mg als citaat toegevoegd",
     "x": 0
    },
    {
@@ -1952,8 +1952,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 17,
     "lv": 16,
-    "r": 3,
-    "rs": "Verwijderd: “Bovendien is het enige Nederlandse product doorgehaald en ontbreekt de veiligheidsinformatie uit…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Spironolacton Prolepha 12,5 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1963,8 +1963,8 @@
     "i": "Simian immunodeficiency virus-infectie",
     "lt": 17,
     "lv": 15,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Abacavir Accord 300 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1974,8 +1974,8 @@
     "i": "Primair erfelijk glaucoom",
     "lt": 18,
     "lv": 15,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Chloortalidon 12,5 mg Focus Care, tabletten…",
     "x": 0
    },
    {
@@ -1985,8 +1985,8 @@
     "i": "psychogenic movement disorders",
     "lt": 16,
     "lv": 15,
-    "r": 3,
-    "rs": "Verwijderd: “De registratie in Nederland is bovendien ingetrokken”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Galantamine Sandoz retard 8 mg harde…",
     "x": 0
    },
    {
@@ -1996,8 +1996,8 @@
     "i": "pharyngitis",
     "lt": 16,
     "lv": 15,
-    "r": 2,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Palladon injectie 2 mg/ml, oplossing voor…",
     "x": 0
    },
    {
@@ -2007,8 +2007,8 @@
     "i": "Brachydactylie-syndactylie-syndroom",
     "lt": 15,
     "lv": 15,
-    "r": 4,
-    "rs": "Verwijderd: “Er is in Nederland (CBG-MEB) 1 geldige vergunning van 1 vergunning, en h”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Leflunomide CF 10 mg, filmomhulde tabletten…",
     "x": 0
    },
    {
@@ -2018,8 +2018,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 16,
     "lv": 15,
-    "r": 6,
-    "rs": "“Beoordeling van de beschikbaarheid van een geschikte toedieningsvorm (de enige v” → “Beoordeling van de…",
+    "r": 7,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ofloxacine Eberth 3 mg/ml oogdruppels…",
     "x": 0
    },
    {
@@ -2029,8 +2029,8 @@
     "i": "agorafobie",
     "lt": 15,
     "lv": 14,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Esketiv 5 mg/ml, oplossing voor injectie…",
     "x": 0
    },
    {
@@ -2040,8 +2040,8 @@
     "i": "Amenorroe",
     "lt": 15,
     "lv": 14,
-    "r": 4,
-    "rs": "Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van MisoOne 400 microgram, tablet als citaat…",
     "x": 0
    },
    {
@@ -2051,8 +2051,8 @@
     "i": "type Tateyama",
     "lt": 15,
     "lv": 14,
-    "r": 4,
-    "rs": "Verwijderd: “Bevestiging van de marktstatus in Nederland: het middel is in de handel, met 1 geldige…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Propranolol HCl Teva 10 mg, tabletten als…",
     "x": 0
    },
    {
@@ -2062,8 +2062,8 @@
     "i": "Migraine",
     "lt": 15,
     "lv": 14,
-    "r": 3,
-    "rs": "“Het middel is in Nederland op de markt; de enige Nederlandse registratie is geld” → “Het middel is in…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rocuroniumbromide-hameln 10 mg/ml…",
     "x": 0
    },
    {
@@ -2084,8 +2084,8 @@
     "i": "Acute pulmonale hartziekte",
     "lt": 14,
     "lv": 13,
-    "r": 3,
-    "rs": "Verwijderd: “Het CBG-MEB-register vermeldt 1 geldige vergunning. De lijst is volledig.”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Burinex 1 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -2095,8 +2095,8 @@
     "i": "Simian immunodeficiëntievirus-infectie",
     "lt": 14,
     "lv": 13,
-    "r": 3,
-    "rs": "Verwijderd: “De lijst kan niet worden aangevuld met andere vergunningen.”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Efavirenz Viatris 600 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -2106,8 +2106,8 @@
     "i": "Ambras-type hypertrichosis universalis congenita",
     "lt": 15,
     "lv": 13,
-    "r": 4,
-    "rs": "Verwijderd: “er is momenteel 1 geldige vergunning van 1 in de data die voor dit report zijn samengesteld”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Finasteride Accord 1 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -2117,8 +2117,8 @@
     "i": "Congenitale glycosylatiestoornis met defecte fucosylering",
     "lt": 14,
     "lv": 13,
-    "r": 2,
-    "rs": "“Voor dit product is een geldige vergunning geregistreerd bij het CBG-MEB.” → “Voor dit middel zijn geldige…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Haldol oplossing voor injectie 5 mg/ml…",
     "x": 0
    },
    {
@@ -2128,8 +2128,8 @@
     "i": "Reumatoïde artritis",
     "lt": 14,
     "lv": 13,
-    "r": 3,
-    "rs": "“Deze registratie is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levocetirizine diHCl Viatris 5 mg tabletten…",
     "x": 0
    },
    {
@@ -2139,8 +2139,8 @@
     "i": "Acne",
     "lt": 13,
     "lv": 13,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse vergunning is bovendien doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mebendazol SAM 100 mg wormkuurtabletten…",
     "x": 0
    },
    {
@@ -2150,8 +2150,8 @@
     "i": "neuroblastoom",
     "lt": 13,
     "lv": 12,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Anastrozol Devatis 1 mg filmomhulde…",
     "x": 0
    },
    {
@@ -2161,8 +2161,8 @@
     "i": "Colobomateuze microftalmie-rizomele dysplasiesyndroom",
     "lt": 13,
     "lv": 12,
-    "r": 1,
-    "rs": "“Bij de voor dit rapport samengestelde gegevens is één registratie opgenomen. De ” → “In de voor dit rapport…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Azathioprine Teva 50 mg, tabletten als…",
     "x": 0
    },
    {
@@ -2172,8 +2172,8 @@
     "i": "amenorrhea (disease)",
     "lt": 13,
     "lv": 12,
-    "r": 3,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Implanon NXT, 68 mg implantaat voor…",
     "x": 0
    },
    {
@@ -2183,8 +2183,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 12,
     "lv": 12,
-    "r": 4,
-    "rs": "“Beoordelen of er een toedieningsroute beschikbaar is die past bij de beoogde ind” → “Beoordelen of er een…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Granisetron-hameln 1 mg/ml, concentraat…",
     "x": 0
    },
    {
@@ -2194,8 +2194,8 @@
     "i": "parameningeal embryonal rhabdomyosarcoma",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Paclitaxel Fresenius Kabi 6 mg/ml…",
     "x": 0
    },
    {
@@ -2205,8 +2205,8 @@
     "i": "Opsismodysplasie",
     "lt": 12,
     "lv": 12,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pioglitazon Aurobindo 30 mg tabletten als…",
     "x": 0
    },
    {
@@ -2216,8 +2216,8 @@
     "i": "Punctate epitheliale keratoconjunctivitis",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Trimethoprim Mylan 100 mg, tabletten als…",
     "x": 0
    },
    {
@@ -2227,8 +2227,8 @@
     "i": "atopic eczema",
     "lt": 12,
     "lv": 11,
-    "r": 5,
-    "rs": "“Het enige Nederlandse product is gevestigd met een geldige vergunning (1 van 1 g” → “Er zijn geldige…",
+    "r": 6,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alvesco Inhalator 160 microgram/dosis…",
     "x": 0
    },
    {
@@ -2238,8 +2238,8 @@
     "i": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Verwijderd: “e enige Nederlandse vergunning is ingetrokken en d”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levocarnitine, drank 1 g/10 ml als citaat…",
     "x": 0
    },
    {
@@ -2249,8 +2249,8 @@
     "i": "Folliculaire mucinose",
     "lt": 12,
     "lv": 11,
-    "r": 2,
-    "rs": "Verwijderd: “Het CBG-MEB registreert één geldige vergunning voor dit enkelvoudige product”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Depo-Medrol 40 mg/ml, suspensie voor…",
     "x": 0
    },
    {
@@ -2260,8 +2260,8 @@
     "i": "papillary conjunctivitis",
     "lt": 12,
     "lv": 11,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Citanest 10 mg/ml, oplossing voor injectie…",
     "x": 0
    },
    {
@@ -2271,8 +2271,8 @@
     "i": "Benigne paroxismale torticollis van de kindertijd",
     "lt": 12,
     "lv": 11,
-    "r": 3,
-    "rs": "Verwijderd: “De enige Nederlandse registratie is bovendien doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tracydal 20 mg, filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -2282,8 +2282,8 @@
     "i": "cauda equina syndrome",
     "lt": 11,
     "lv": 11,
-    "r": 3,
-    "rs": "Verwijderd: “en de enige Nederlandse registratie is ingetrokken”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Monofree Tropicamide 0,5%, oogdruppels 5…",
     "x": 0
    },
    {
@@ -2293,8 +2293,8 @@
     "i": "amenorrhea (disease)",
     "lt": 11,
     "lv": 10,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Toctino 10 mg, capsules, zacht als citaat…",
     "x": 0
    },
    {
@@ -2304,8 +2304,8 @@
     "i": "type Hunter-Thompson",
     "lt": 11,
     "lv": 10,
-    "r": 2,
-    "rs": "Verwijderd: “Het CBG-MEB registreert voor dit middel één geldige vergunning”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Strepfen Citroen & Honing 8,75 mg…",
     "x": 0
    },
    {
@@ -2315,8 +2315,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 10,
     "lv": 10,
-    "r": 3,
-    "rs": "Verwijderd: “Dit is de enige vergunning bij het CBG-MEB, en die is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vigamox 5 mg/ml oogdruppels, oplossing als…",
     "x": 0
    },
    {
@@ -2326,8 +2326,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 10,
     "lv": 10,
-    "r": 3,
-    "rs": "“Duidelijkheid over de beschikbaarheid van het middel in Nederland, aangezien de ” → “Duidelijkheid over de…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cisordinol 2, tabletten 2 mg als citaat…",
     "x": 0
    },
    {
@@ -2337,8 +2337,8 @@
     "i": "Febrile infection-related epilepsy syndroom",
     "lt": 11,
     "lv": 9,
-    "r": 2,
-    "rs": "Verwijderd: “De lokale gegevens bevatten één registratie, die als ingetrokken staat vermeld”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Frisium 10, tabletten 10 mg als citaat…",
     "x": 0
    },
    {
@@ -2348,8 +2348,8 @@
     "i": "Atrofoderma vermiculata",
     "lt": 10,
     "lv": 9,
-    "r": 2,
-    "rs": "“Volgens de lokale CBG-MEB-gegevens is eletriptan in Nederland in de handel (prod” → “Volgens de lokale…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Eletriptan Viatris 20 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -2359,8 +2359,8 @@
     "i": "Hiv-infectie",
     "lt": 10,
     "lv": 9,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluvastatine Accord 80 mg tabletten met…",
     "x": 0
    },
    {
@@ -2370,8 +2370,8 @@
     "i": "hemoglobinopathy",
     "lt": 9,
     "lv": 9,
-    "r": 3,
-    "rs": "Verwijderd: “aangezien het middel op de markt is en 1 van de 1 vergunningen geldig is”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Copaxone 40 mg/ml, oplossing voor injectie…",
     "x": 0
    },
    {
@@ -2381,8 +2381,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Verwijderd: “De enige Nederlandse registratie is doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Sotalol HCl Hyloris 40 mg/4 ml, oplossing…",
     "x": 0
    },
    {
@@ -2392,8 +2392,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 9,
     "lv": 8,
-    "r": 3,
-    "rs": "Verwijderd: “Daarnaast is het product in Nederland alleen nog als doorgehaalde registratie aanwezig, en…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alfuzosine HCl Aurobindo 2,5 mg…",
     "x": 0
    },
    {
@@ -2403,8 +2403,8 @@
     "i": "Coronaire hartziekte",
     "lt": 9,
     "lv": 8,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ebastine Teva smelt 10 mg…",
     "x": 0
    },
    {
@@ -2414,8 +2414,8 @@
     "i": "Goed gedifferentieerd foetaal adenocarcinoom van de long",
     "lt": 10,
     "lv": 8,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vepesid 100 mg, capsules, zacht als citaat…",
     "x": 0
    },
    {
@@ -2425,8 +2425,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 8,
     "lv": 8,
-    "r": 3,
-    "rs": "Verwijderd: “Een beoordeling van de regelgevende en commerciële haalbaarheid, gezien de doorgehaalde…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fosinoprilnatrium Aurobindo 10 mg…",
     "x": 0
    },
    {
@@ -2436,8 +2436,8 @@
     "i": "insomnia (disease)",
     "lt": 9,
     "lv": 8,
-    "r": 3,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald, en ontbreken de veiligheidsgegevens…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Omnipaque 240 mg I/ml, injectievloeistof…",
     "x": 0
    },
    {
@@ -2447,8 +2447,8 @@
     "i": "gastroduodenitis",
     "lt": 8,
     "lv": 8,
-    "r": 3,
-    "rs": "Verwijderd: “en de enige Nederlandse vergunning is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levobupivacaïne Fresenius Kabi 0,625 mg/ml…",
     "x": 0
    },
    {
@@ -2458,8 +2458,8 @@
     "i": "Variabel proteasegevoelige prionopathie",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Verwijderd: “Het CBG-MEB registreert voor midodrine in totaal 1 vergunning, die geldig is”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Gutron 5 mg, tabletten als citaat toegevoegd",
     "x": 0
    },
    {
@@ -2469,8 +2469,8 @@
     "i": "Solide pseudopapillair pancreascarcinoom",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Verwijderd: “De vergunninghouder (CBG-MEB) registreert één geldige vergunning voor dit enkelvoudige product”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mitomycine Substipharm 20 mg, Poeder voor…",
     "x": 0
    },
    {
@@ -2480,8 +2480,8 @@
     "i": "Bilaterale parasagittale pariëto-occipitale polymicrogyrie",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Riluzol Sandoz 50 mg, filmomhulde tabletten…",
     "x": 0
    },
    {
@@ -2491,8 +2491,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ritonavir Accord 100 mg filmomhulde…",
     "x": 0
    },
    {
@@ -2513,8 +2513,8 @@
     "i": "Tourette-syndroom",
     "lt": 9,
     "lv": 8,
-    "r": 3,
-    "rs": "“Deze registratie is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zonisamide Sandoz 25 mg, harde capsules als…",
     "x": 0
    },
    {
@@ -2524,8 +2524,8 @@
     "i": "Aortamisvorming",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Prostin VR 0,5 mg/ml, concentraat voor…",
     "x": 0
    },
    {
@@ -2535,8 +2535,8 @@
     "i": "Heparinecofactor-2-deficiëntie",
     "lt": 8,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Actilyse 20 mg, poeder en oplosmiddel voor…",
     "x": 0
    },
    {
@@ -2546,8 +2546,8 @@
     "i": "Catecholaminerge polymorfe ventrikeltachycardie",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "“Er is 1 vergunning in de lokale gegevens opgenomen en deze is geldig.” → “Er zijn geldige vergunningen in de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Amiodaron HCl Aurobindo 200 mg, tabletten…",
     "x": 0
    },
    {
@@ -2557,8 +2557,8 @@
     "i": "Primair erfelijk glaucoom",
     "lt": 8,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atosiban Accord 37,5 mg/5 ml concentraat…",
     "x": 0
    },
    {
@@ -2568,8 +2568,8 @@
     "i": "Prinzmetal-angina",
     "lt": 8,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lanoxin 250, tabletten 0,25 mg als citaat…",
     "x": 0
    },
    {
@@ -2579,8 +2579,8 @@
     "i": "Nefrogeen syndroom van inadequate antidiurese",
     "lt": 9,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Domperidon Medipha Sante 10 mg…",
     "x": 0
    },
    {
@@ -2590,8 +2590,8 @@
     "i": "Gilles-de-la-Tourettesyndroom",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dehydrobenzperidol 0,5 mg/ml oplossing voor…",
     "x": 0
    },
    {
@@ -2601,8 +2601,8 @@
     "i": "pulmonary hypertension with unclear multifactorial mechanism",
     "lt": 8,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Plendil 2,5, tabletten met verlengde…",
     "x": 0
    },
    {
@@ -2612,8 +2612,8 @@
     "i": "Hypotrichosis simplex van de hoofdhuid",
     "lt": 8,
     "lv": 7,
-    "r": 3,
-    "rs": "Verwijderd: “Het werkingsmechanisme is niet gedocumenteerd en de enige Nederlandse vergunning is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Iloprost Waymade 20 microgram/ml…",
     "x": 0
    },
    {
@@ -2623,8 +2623,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "“Het product is in Nederland bovendien niet meer geldig geregistreerd, en de veil” → “De veiligheidsgegevens…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Trandate Injectie, oplossing voor injectie…",
     "x": 0
    },
    {
@@ -2634,8 +2634,8 @@
     "i": "acute urate nephropathy",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Verwijderd: “Opheldering over de vergunningsstatus in Nederland (alleen een doorgehaalde vergunning)”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Duphalac, stroop 667 mg/ml als citaat…",
     "x": 0
    },
    {
@@ -2645,8 +2645,8 @@
     "i": "Slapeloosheid",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Modafinil Emona 100 mg tabletten als citaat…",
     "x": 0
    },
    {
@@ -2656,8 +2656,8 @@
     "i": "polycystic kidney disease 3 with or without polycystic liver disease",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Verwijderd: “Er is 1 geldige vergunning van 1 bij het CBG-MEB; t”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tetmodis 25 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -2667,8 +2667,8 @@
     "i": "Mammacarcinoom",
     "lt": 8,
     "lv": 7,
-    "r": 2,
-    "rs": "“Deze vergunning is doorgehaald. Bij een eventuele vervolgsta” → “Dit registratienummer komt niet voor in de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Topotecan Sandoz 1 mg/ml, concentraat voor…",
     "x": 0
    },
    {
@@ -2678,8 +2678,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 11,
     "lv": 7,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Retrovir 100 mg capsules, hard als citaat…",
     "x": 0
    },
    {
@@ -2689,8 +2689,8 @@
     "i": "Verouderde vitamine D-deficiëntie",
     "lt": 7,
     "lv": 6,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rocaltrol 0,25, capsules 0,25 microgram als…",
     "x": 0
    },
    {
@@ -2700,8 +2700,8 @@
     "i": "infectious otitis media",
     "lt": 7,
     "lv": 6,
-    "r": 4,
-    "rs": "Verwijderd: “Beoordeling van de praktische toepasbaarheid, gezien de uitsluitend parenterale toediening en de…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Kefzol, poeder voor oplossing voor injectie…",
     "x": 0
    },
    {
@@ -2711,8 +2711,8 @@
     "i": "Peesontsteking",
     "lt": 7,
     "lv": 6,
-    "r": 1,
-    "rs": "Verwijderd: “De vergunningentabel wordt door het programma toegevoegd.”",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Stadium 25 mg granulaat voor drank als…",
     "x": 0
    },
    {
@@ -2722,8 +2722,8 @@
     "i": "Trigeminuszenuwneoplasma",
     "lt": 6,
     "lv": 6,
-    "r": 4,
-    "rs": "“Er is een geldige vergunning bij het CBG-MEB (1 van 1 vergunning).” → “Er zijn geldige vergunningen bij het…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Taloxa-TABS 600 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -2733,8 +2733,8 @@
     "i": "Ontstekingsziekte van de baarmoeder",
     "lt": 7,
     "lv": 6,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fomicyt 40 mg/ml poeder voor oplossing voor…",
     "x": 0
    },
    {
@@ -2744,8 +2744,8 @@
     "i": "Prikkelbare darmsyndroom",
     "lt": 7,
     "lv": 6,
-    "r": 3,
-    "rs": "“Er is 1 registratie, en die is geldig. Het bijbehorende product is een enkelvoud” → “Er zijn geldige…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van GlucaGen HypoKit 1 mg, poeder en…",
     "x": 0
    },
    {
@@ -2755,8 +2755,8 @@
     "i": "Pneumocystose",
     "lt": 6,
     "lv": 6,
-    "r": 3,
-    "rs": "Verwijderd: “aangezien de enige vergunning is doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Itraconazol Aurobindo 100 mg, capsules…",
     "x": 0
    },
    {
@@ -2766,8 +2766,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 7,
     "lv": 6,
-    "r": 3,
-    "rs": "“Opmerking: de tweede vergunning in de gegevens (RVG 108589) betreft een venlafax” → “Opmerking: RVG 108589…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mannitol 15 %, oplossing voor infusie 150…",
     "x": 0
    },
    {
@@ -2777,8 +2777,8 @@
     "i": "Cholesterylester-transfereiwitdeficiëntie",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "“Er is één vergunning (CBG-MEB).” → “Er zijn vergunningen bij het CBG-MEB geregistreerd (aantalle”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Livazo 2 mg filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -2788,8 +2788,8 @@
     "i": "Reumatoïde nodulose",
     "lt": 7,
     "lv": 6,
-    "r": 3,
-    "rs": "“De geneesmiddelregistraties in Nederland zijn bovendien door” → “De veiligheidsgegevens uit de officiële…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vesanoid, zachte capsules 10 mg als citaat…",
     "x": 0
    },
    {
@@ -2799,8 +2799,8 @@
     "i": "Migraine",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Verwijderd: “aangezien er 1 geldige vergunning is (van 1)”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fostimon Set 75 IE, poeder en oplosmiddel…",
     "x": 0
    },
    {
@@ -2810,8 +2810,8 @@
     "i": "Verouderde bundeltakblok",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Adenosine Fresenius Kabi 3 mg/ml, oplossing…",
     "x": 0
    },
    {
@@ -2821,8 +2821,8 @@
     "i": "Rasmussen-encefalitis",
     "lt": 5,
     "lv": 5,
-    "r": 2,
-    "rs": "“De gegevens bevatten één vergunning voor een monopreparaat.” → “De gegevens bevatten vergunningen voor…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Symmetrel 100 mg capsules als citaat…",
     "x": 0
    },
    {
@@ -2832,8 +2832,8 @@
     "i": "Progeria-kleine gestalte-gepigmenteerde naevi-syndroom",
     "lt": 6,
     "lv": 5,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cabergoline Aurobindo 0,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -2843,8 +2843,8 @@
     "i": "Maligne hypertensieve nierziekte",
     "lt": 6,
     "lv": 5,
-    "r": 2,
-    "rs": "“De vergunningstabel wordt door het programma toegevoegd. De enige in de lokale g” → “De registraties in de…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Captopril Accord 12,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -2854,8 +2854,8 @@
     "i": "Psychogene bewegingsstoornissen",
     "lt": 6,
     "lv": 5,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Donepezilhydrochloride Ipca 5mg filmomhulde…",
     "x": 0
    },
    {
@@ -2865,8 +2865,8 @@
     "i": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
     "lt": 6,
     "lv": 5,
-    "r": 4,
-    "rs": "Verwijderd: “De Nederlandse vergunning is bovendien ingetrokken”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Efudix, creme 50 mg/g als citaat toegevoegd",
     "x": 0
    },
    {
@@ -2876,8 +2876,8 @@
     "i": "Retinale dystrofie met of zonder extraoculaire afwijkingen",
     "lt": 6,
     "lv": 5,
-    "r": 3,
-    "rs": "Verwijderd: “Een beoordeling van de haalbaarheid van toediening, gezien de vervallen registratie”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fluanxol 0,5 mg, filmomhulde tablet als…",
     "x": 0
    },
    {
@@ -2887,8 +2887,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 5,
     "lv": 5,
-    "r": 4,
-    "rs": "“Vaststellen of de geschrapte vergunning (RVG 111978) een commerciële of een veil” → “Vaststellen welke…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fyremadel, 0,25 mg/0,5 ml oplossing voor…",
     "x": 0
    },
    {
@@ -2898,8 +2898,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 6,
     "lv": 5,
-    "r": 4,
-    "rs": "Verwijderd: “Er zijn geen geregistreerde klinische studies, het bewijs is oud en indirect, en de Nederlandse…",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Indometacine Aurobindo 25 mg, capsules als…",
     "x": 0
    },
    {
@@ -2909,8 +2909,8 @@
     "i": "Renale hypodysplasie/aplasie",
     "lt": 5,
     "lv": 5,
-    "r": 2,
-    "rs": "Verwijderd: “Bovendien is het enige Nederlandse product doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cytomel 25 microgram, tabletten als citaat…",
     "x": 0
    },
    {
@@ -2920,8 +2920,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 6,
     "lv": 5,
-    "r": 3,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse registratie doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Naratriptan HCl 2,5 mg Teva, filmomhulde…",
     "x": 0
    },
    {
@@ -2931,8 +2931,8 @@
     "i": "Coenurose",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "“Er is 1 vergunning, en die is geldig.” → “Er zijn geldige vergunningen (aantallen en de status per reg”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Eskazole 400 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -2942,8 +2942,8 @@
     "i": "Mucineus adenocarcinoom van het rectum",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Carboplatin Accord 10 mg/ml, concentraat…",
     "x": 0
    },
    {
@@ -2953,8 +2953,8 @@
     "i": "Maagzweerperforatie",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cimetidine Accord 200 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -2964,8 +2964,8 @@
     "i": "Faciodigitogenitaal syndroom",
     "lt": 5,
     "lv": 4,
-    "r": 2,
-    "rs": "“De gegevens bevatten 1 vergunning; deze is volgens de lokale gegevens geschrapt.” → “De gegevens bevatten…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Catapresan, oplossing voor injectie 0,150…",
     "x": 0
    },
    {
@@ -2975,8 +2975,8 @@
     "i": "Cauda equina-syndroom",
     "lt": 5,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van CYCLOGYL 1% oogdruppels, oplossing als…",
     "x": 0
    },
    {
@@ -2986,8 +2986,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dipyridamol Sandoz retard 200 mg, capsules…",
     "x": 0
    },
    {
@@ -3008,8 +3008,8 @@
     "i": "post-infectious neuralgia",
     "lt": 5,
     "lv": 4,
-    "r": 4,
-    "rs": "Verwijderd: “Beoordeling van de beschikbaarheid in Nederland, gezien de ingetrokken registratie”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Famciclovir Sandoz 500 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -3019,8 +3019,8 @@
     "i": "migraine disorder",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Verwijderd: “e Nederlandse vergunning is doorgehaald en d”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Flunitrazepam 1 mg Teva, tabletten als…",
     "x": 0
    },
    {
@@ -3030,8 +3030,8 @@
     "i": "duodenal obstruction",
     "lt": 5,
     "lv": 4,
-    "r": 3,
-    "rs": "Verwijderd: “De enige Nederlandse registratie is doorgehaald en de veiligheidsgegevens uit de…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lansoprazol Aurobindo 15 mg…",
     "x": 0
    },
    {
@@ -3041,8 +3041,8 @@
     "i": "Alcoholontwenningsdelirium",
     "lt": 5,
     "lv": 4,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lormetazepam Prolepha 1 mg, tabletten als…",
     "x": 0
    },
    {
@@ -3052,8 +3052,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Verwijderd: “e enige Nederlandse vergunning is doorgehaald en d”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Meloxicam Unichem 7,5 mg tabletten als…",
     "x": 0
    },
    {
@@ -3063,8 +3063,8 @@
     "i": "Aandoening van de orbitale regio",
     "lt": 5,
     "lv": 4,
-    "r": 2,
-    "rs": "Verwijderd: “Voor dit middel is bij het CBG-MEB één geldige vergunning geregistreerd”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nystatine Labaz, suspensie voor oraal…",
     "x": 0
    },
    {
@@ -3085,8 +3085,8 @@
     "i": "oral candidiasis",
     "lt": 5,
     "lv": 4,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van XIFAXAN 550 mg filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -3096,8 +3096,8 @@
     "i": "Brachydactylie-syndactylie-syndroom",
     "lt": 5,
     "lv": 4,
-    "r": 2,
-    "rs": "Verwijderd: “Een afweging van de marktstatus, omdat de enige Nederlandse registratie is ingetrokken”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Salazopyrine zetpil, zetpillen 500 mg als…",
     "x": 0
    },
    {
@@ -3107,8 +3107,8 @@
     "i": "Retinale dystrofie met of zonder extraoculaire afwijkingen",
     "lt": 5,
     "lv": 4,
-    "r": 2,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dogmatil 50, capsules 50 mg als citaat…",
     "x": 0
    },
    {
@@ -3118,8 +3118,8 @@
     "i": "acrodermatitis chronica atrophicans",
     "lt": 4,
     "lv": 4,
-    "r": 3,
-    "rs": "Verwijderd: “(1 van de 1 vergunningen is geldig)”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minims Tetracainehydrochloride 5 mg/ml…",
     "x": 0
    },
    {
@@ -3140,8 +3140,8 @@
     "i": "Laubry-Pezzi syndrome",
     "lt": 5,
     "lv": 4,
-    "r": 2,
-    "rs": "Verwijderd: “Opheldering van de regulatoire status, aangezien de enige Nederlandse vergunning is doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tolpermyo 50 mg filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -3151,8 +3151,8 @@
     "i": "Caudaequinaneoplasma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bleomedac, poeder voor oplossing voor…",
     "x": 0
    },
    {
@@ -3162,8 +3162,8 @@
     "i": "Diffuse sclerodermie",
     "lt": 4,
     "lv": 3,
-    "r": 2,
-    "rs": "“Deze vergunning is geldig. Het gaat om een oogzalf; voor systemisch gebruik is i” → “De geldige vergunningen…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minims Chlooramfenicol 5 mg/ml oogdruppels…",
     "x": 0
    },
    {
@@ -3173,8 +3173,8 @@
     "i": "biotinemetabole ziekte",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cyanocobalamine CF 1 mg/ml…",
     "x": 0
    },
    {
@@ -3184,8 +3184,8 @@
     "i": "Migraine",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Verwijderd: “(1 geldige vergunning van 1)”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Priligy 30 mg filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -3195,8 +3195,8 @@
     "i": "alopecia",
     "lt": 4,
     "lv": 3,
-    "r": 3,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald”",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dobutamine CF 12,5 mg/ml, concentraat voor…",
     "x": 0
    },
    {
@@ -3206,8 +3206,8 @@
     "i": "Primair pulmonaal lymfoom",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Epirubicinehydrochloride Accord 2 mg/ml…",
     "x": 0
    },
    {
@@ -3217,8 +3217,8 @@
     "i": "Punctate epitheliale keratoconjunctivitis",
     "lt": 4,
     "lv": 3,
-    "r": 2,
-    "rs": "“Het CBG-MEB registreert voor erythromycine 1 vergunning, die geldig is.” → “Het CBG-MEB registreert voor…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Erythrocine 250 mg tabletten als citaat…",
     "x": 0
    },
    {
@@ -3228,8 +3228,8 @@
     "i": "epiglottitis",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Verwijderd: “Er is momenteel 1 geldige vergunning van de 1 vergunning voor ethambutol als enkelvoudig middel…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Myambutol, tabletten 400 mg als citaat…",
     "x": 0
    },
    {
@@ -3239,8 +3239,8 @@
     "i": "conjunctivitis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse registratie ingetrokken”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Isoniazide Costero 200 mg, tabletten als…",
     "x": 0
    },
    {
@@ -3250,8 +3250,8 @@
     "i": "lingual-facial-buccal dyskinesia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Verwijderd: “(1 geldige vergunning van 1)”",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rapibloc 300 mg poeder voor oplossing voor…",
     "x": 0
    },
    {
@@ -3261,8 +3261,8 @@
     "i": "Hypervitaminose",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Verwijderd: “Verduidelijking van de regulatoire route, gezien de ingetrokken vergunning”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Orlistat Sandoz 120 mg, harde capsules als…",
     "x": 0
    },
    {
@@ -3272,8 +3272,8 @@
     "i": "congenital ichthyosiform erythroderma",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Verwijderd: “Er is 1 geldige vergunning van de 1 vergunning bij het CBG-MEB in de data die voor dit rapport…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van PROTAGENS 2%, oogdruppels oplossing als…",
     "x": 0
    },
    {
@@ -3283,8 +3283,8 @@
     "i": "Trigeminuszenuwneoplasma",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "Verwijderd: “Beoordeling van de regelgevende status: het middel is in Nederland in de handel met 1 geldige…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mysoline, tabletten 250 mg als citaat…",
     "x": 0
    },
    {
@@ -3294,8 +3294,8 @@
     "i": "autoimmune disease of peripheral nervous system",
     "lt": 4,
     "lv": 3,
-    "r": 4,
-    "rs": "Verwijderd: “Bevestiging van de beschikbaarheid in Nederland, gezien de ingetrokken registratie”",
+    "r": 5,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mestinon 10, tabletten 10 mg als citaat…",
     "x": 0
    },
    {
@@ -3316,8 +3316,8 @@
     "i": "vertebral anomalies and variable endocrine and T-cell dysfunction",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vincristinesulfaat Teva 1 mg/ml, oplossing…",
     "x": 0
    },
    {
@@ -3327,8 +3327,8 @@
     "i": "Brachyolmie-amelogenesis-imperfecta-syndroom",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aceclofenac Double-E Pharma 100 mg…",
     "x": 0
    },
    {
@@ -3338,8 +3338,8 @@
     "i": "Heparinecofactor II-deficiëntie",
     "lt": 3,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Acenocoumarol Aurobindo 1 mg, tabletten als…",
     "x": 0
    },
    {
@@ -3371,8 +3371,8 @@
     "i": "Auto-immuunziekte van het perifere zenuwstelsel",
     "lt": 3,
     "lv": 2,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ubretid, tabletten 5 mg als citaat…",
     "x": 0
    },
    {
@@ -3382,8 +3382,8 @@
     "i": "Benigne paroxismale torticollis van de kinderleeftijd",
     "lt": 3,
     "lv": 2,
-    "r": 2,
-    "rs": "“Het mechanistische verband is speculatief, het gebruik bij zuigelingen is zorgwe” → “Het mechanistische…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tolvon, tabletten 10 mg als citaat…",
     "x": 0
    },
    {
@@ -3393,8 +3393,8 @@
     "i": "Respiratoire malformatie",
     "lt": 3,
     "lv": 2,
-    "r": 2,
-    "rs": "“Het product is geregistreerd bij het CBG-MEB en de vergunning is geldig.” → “Terbutaline is geregistreerd…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bricanyl 500 Turbuhaler, inhalatiepoeder…",
     "x": 0
    },
    {
@@ -3415,8 +3415,8 @@
     "i": "ALK-positive large B-cell lymphoma",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "“Er is 1 registratie in de gegevens opgenomen; de registratiestatus van deze verg” → “In de gegevens zijn…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Leukeran 2 mg, filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -3426,8 +3426,8 @@
     "i": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van A-CQ 100 Chloroquine 100 mg, tabletten als…",
     "x": 0
    },
    {
@@ -3437,8 +3437,8 @@
     "i": "Cholesterylester-transfereiwitdeficiëntie",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "„Het product is in de handel in Nederland” → verwijzing naar overzicht en vergunningstabel",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Modalim, tabletten 100 mg als citaat…",
     "x": 0
    },
    {
@@ -3448,8 +3448,8 @@
     "i": "attention deficit hyperactivity disorder, inattentive type",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Urispas, omhulde tabletten 200 mg als…",
     "x": 0
    },
    {
@@ -3459,8 +3459,8 @@
     "i": "Postinfectieuze vasculitis",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van FML Liquifilm 0,1%, oogdruppels, suspensie…",
     "x": 0
    },
    {
@@ -3470,8 +3470,8 @@
     "i": "esotropia",
     "lt": 2,
     "lv": 1,
-    "r": 3,
-    "rs": "Verwijderd: “Het enige product is in Nederland doorgehaald, en de essentiële registratie- en…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Hyason 150 I.E., poeder voor…",
     "x": 0
    },
    {
@@ -3481,8 +3481,8 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "„momenteel op de markt … 1 van de 1 vergunningen geldig” → verwijzing naar overzicht en vergunningstabel",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Metopirone 250 mg capsules, zacht als…",
     "x": 0
    },
    {
@@ -3492,8 +3492,8 @@
     "i": "Wernicke-Korsakoff syndrome",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "“Daarnaast is de enige Nederlandse vergunning geschrapt en ontbreken veiligheidsg” → “Daarnaast ontbreken…",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nitrazepam Auro 5 mg, tabletten als citaat…",
     "x": 0
    },
    {
@@ -3514,8 +3514,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald”",
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vecuronium SUN 10 mg poeder voor oplossing…",
     "x": 0
    },
    {

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "flavoxate"
 predicted_indications: ["attention deficit hyperactivity disorder, inattentive type", "irritable bowel syndrome", "specific developmental disorder", "attention deficit-hyperactivity disorder", "cauda equina syndrome", "obsolete neurogenic bladder (disease)", "gastroduodenitis", "peptic ulcer disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Flavoxate: voorspelde nieuwe indicatie Aandachtstekortstoornis met hyperactiviteit, overwegend onoplettend type (attention deficit hyperactivity disorder… (bewijsniveau L5). Oorspronkelijke indicatie…"
 ---
 
@@ -93,6 +93,19 @@ De lijst met vergunningen is door het programma samengesteld op basis van de CBG
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-flavoxate-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Urispas, omhulde tabletten 200 mg (registratienummer RVG 08322), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ter verlichting van klachten zoals pollakisurie, nycturie, loze aandrang, en incontinentie bij mictiedrang voor zover deze het gevolg zijn van onstabiele, niet geïnhibeerde blaascontracties zowel van urologische als van neurologische oorsprong.
+> Symptomatische behandeling van loze aandrang, nycturie, strangurie, pollakisurie en urine-incontinentie als gevolg van onstabiliteit van de detrusorspier bij cystitis, prostatitis en urethritis.
+
+Bron: [Urispas, omhulde tabletten 200 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08322_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08322; SmPC bijgewerkt op 12-APR-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-flavoxate-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de verzamelde gegevens zijn 86 interacties vastgelegd. Voorbeelden:
@@ -120,11 +133,12 @@ Voor waarschuwingen en contra-indicaties zijn geen gegevens uit de productinform
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: flavoxate hydrochloride prescribing information, PuraCap Laboratories LLC dba Blu Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6a06eda-2480-4c0d-8d1e-9e3e89d3ee88) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Urispas, omhulde tabletten 200 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Urispas, omhulde tabletten 200 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08322_smpc.pdf) |
 
 <!-- review:end log -->
 

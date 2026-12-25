@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 347
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Zonisamide"
 predicted_indications: ["Tourette syndrome", "trichotillomania", "methemoglobinemia, alpha type", "methemoglobinemia", "Prinzmetal angina", "methemoglobin reductase deficiency", "manic bipolar affective disorder", "fibromyalgia", "conjunctivitis"]
 description: "Zonisamide: voorspelde nieuwe indicatie Tourette-syndroom (Tourette syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 9 (geldig: 8)"
@@ -94,6 +94,20 @@ Het registratienummer RVG 117887 (Zonisamide Aristo 100 mg harde capsules) komt 
 
 <!-- review:end nl-lic-20261115-zonisamide-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-zonisamide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Zonisamide Sandoz 25 mg, harde capsules (registratienummer RVG 117188), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Zonisamide Sandoz is geïndiceerd als:
+> • monotherapie bij de behandeling van partiële aanvallen, met of zonder secundaire generalisatie, bij volwassenen met recent gediagnosticeerde epilepsie (zie rubriek 5.1);
+> • adjuvante therapie bij de behandeling van partiële aanvallen, met of zonder secundaire generalisatie, bij volwassenen, adolescenten en kinderen van 6 jaar en ouder.
+
+Bron: [Zonisamide Sandoz 25 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117188_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 117188; SmPC bijgewerkt op 18-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-zonisamide-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicatiesignalen uit de kennisgraaf** (afgeleid van relaties in het TxGNN-model, geen tekst uit de bijsluiter): psychische aandoeningen (waaronder angststoornissen, psychotische stoornissen, schizoaffectieve stoornis en dysthyme stoornis), nier- en leveraandoeningen, galblaasaandoeningen, nierstenen, metabole acidose, en agranulocytose en neutropenie (inclusief aangeboren vormen). Deze signalen moeten worden getoetst aan de officiële productinformatie.
@@ -136,6 +150,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Daarnaast is de enige Nederlandse registratie doorgehaald en ontbreken de officiële veiligheidsgegevens” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Deze registratie is doorgehaald.” → “Dit registratienummer komt niet voor in de actuele Geneesmid” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Zonegran (zonisamide) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zonisamide Sandoz 25 mg, harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Zonisamide Sandoz 25 mg, harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117188_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "diclofenac"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Diclofenac: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L5). In Nederland, CBG-vergunningen: 69 (geldig: 66)"
 ---
 
@@ -101,6 +101,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Opmerking: de combinatieproducten met misoprostol (RVG 113367 en RVG 113370) zeggen niets over de registratie van diclofenac als enkelvoudig middel.
 
+<!-- review:begin nl-lsmpc-20261225-diclofenac-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Voltaren Emulgel 1.16 %, gel 11.6 mg/g (registratienummer RVG 102612//31377), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ter lokale verlichting van milde tot matige gewrichtspijn, veroorzaakt door exacerbatie van osteoartrose van de knie en van de vingers.
+> Het effect van Voltaren Emulgel wordt gedurende de eerste week van de behandeling geleidelijk opgebouwd.
+
+Bron: [Voltaren Emulgel 1.16 %, gel 11.6 mg/g — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h31377_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102612//31377; SmPC bijgewerkt op 10-NOV-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-diclofenac-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de samengestelde gegevens zijn 936 interacties vastgelegd. Voorbeelden van matige interacties zijn hydrocortison, metformine, aprepitant, mesalazine, triamcinolon, acetylsalicylzuur, dexamethason, betamethason, budesonide en diverse sulfonylureumderivaten (onder andere glimepiride, glipizide en chloorpropamide). Famotidine, ranitidine en cimetidine zijn als licht ingedeeld.
@@ -124,11 +137,12 @@ Raadpleeg voor volledige en actuele veiligheidsinformatie de SmPC (Samenvatting 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc99e6af-7050-4653-a681-5b252305a970) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Voltaren Emulgel 1.16 %, gel 11.6 mg/g als citaat toegevoegd | Sectie met bronnen toegevoegd | [Voltaren Emulgel 1.16 %, gel 11.6 mg/g — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h31377_smpc.pdf) |
 
 <!-- review:end log -->
 

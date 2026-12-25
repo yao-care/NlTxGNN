@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 222
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "Mesalazine"
 predicted_indications: ["congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "rheumatoid arthritis", "seborrheic keratosis", "vulvar inverted follicular keratosis", "pseudoachondroplasia"]
 description: "Mesalazine: voorspelde nieuwe indicatie Congenital hypotrichosis with juvenile macular dystrophy (bewijsniveau L5). In Nederland, CBG-vergunningen: 82 (geldig: 81)"
@@ -124,6 +124,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-mesalazine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Salofalk 1,5g Granu-Stix, granulaat met verlengde afgifte (registratienummer RVG 100059), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Voor de behandeling van lichte tot matige colitis ulcerosa, zowel in de acute fase als ter voorkoming van recidieven hiervan.
+
+Bron: [Salofalk 1,5g Granu-Stix, granulaat met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100059_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100059; SmPC bijgewerkt op 08-DEC-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-mesalazine-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afkomstig uit de TxGNN-kennisgraaf, niet uit de bijsluitertekst): nierziekte, pyoureter, leverziekte, galblaasziekte, neutropenie, agranulocytose, anemie, macrocytaire anemie, pylorusstenose, lipoïde nefrose en interstitiële nefritis.
@@ -177,6 +189,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning doorgehaald en ontbreken veiligheidsgegevens uit de SmPC, wat een blokkerend datagat is” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Lialda (mesalamine) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Salofalk 1,5g Granu-Stix, granulaat met verlengde afgifte als citaat toegevoegd | Sectie met bronnen toegevoegd | [Salofalk 1,5g Granu-Stix, granulaat met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100059_smpc.pdf) |
 
 <!-- review:end log -->
 

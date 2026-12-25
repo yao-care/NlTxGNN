@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 237
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "mitomycin"
 predicted_indications: ["solid pseudopapillary carcinoma of pancreas", "osteoclastic giant cell tumor of pancreas", "pancreatic carcinoma with mixed differentiation", "mixed ductal-endocrine carcinoma of pancreas", "undifferentiated pancreatic carcinoma", "pancreatic intraductal papillary-mucinous neoplasm", "pancreatic acinar cell cystadenocarcinoma"]
 description: "Mitomycin: voorspelde nieuwe indicatie Solide pseudopapillair pancreascarcinoom (solid pseudopapillary carcinoma of pancreas) (bewijsniveau L5)."
@@ -91,6 +91,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-mitomycin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Mitomycine Substipharm 20 mg, Poeder voor oplossing voor injectie of infusie en voor intravesicaal gebruik (registratienummer RVG 109336), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Mitomycine wordt gebruikt bij palliatieve tumorbehandeling.
+> Mitomycine wordt intraveneus toegediend als monochemotherapie of bij gecombineerde cytostatische chemotherapie in het geval van:
+> • metastatisch maagcarninoom in een gevorderd stadium
+> • en/of metastatische borstkanker in een gevorderd stadium
+
+Bron: [Mitomycine Substipharm 20 mg, Poeder voor oplossing voor injectie of infusie en voor intravesicaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109336_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109336; SmPC bijgewerkt op 27-NOV-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-mitomycin-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -130,6 +145,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “De vergunninghouder (CBG-MEB) registreert één geldige vergunning voor dit enkelvoudige product” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Mutamycin (mitomycin) prescribing information, Accord BioPharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbf0f6ba-3a53-4791-9a85-5c6b271eeb8e) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mitomycine Substipharm 20 mg, Poeder voor oplossing voor injectie of infusie en voor intravesicaal gebruik als citaat toegevoegd | Sectie met bronnen toegevoegd | [Mitomycine Substipharm 20 mg, Poeder voor oplossing voor injectie of infusie en voor intravesicaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109336_smpc.pdf) |
 
 <!-- review:end log -->
 

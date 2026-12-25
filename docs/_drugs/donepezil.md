@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "donepezil"
 predicted_indications: ["psychogenic movement disorders", "chronic tic disorder", "primary orthostatic tremor", "extrapyramidal and movement disease", "benign shuddering attacks", "tremor-nystagmus-duodenal ulcer syndrome", "benign paroxysmal tonic upgaze of childhood with ataxia", "lingual-facial-buccal dyskinesia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Donepezil: voorspelde nieuwe indicatie Psychogene bewegingsstoornissen (psychogenic movement disorders) (bewijsniveau L5). In Nederland, CBG-vergunningen: 6 (geldig: 5)"
 ---
 
@@ -95,6 +95,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-donepezil-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Donepezilhydrochloride Ipca 5mg filmomhulde tabletten (registratienummer RVG 111596), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Donepezilhydrochloride Ipca is geïndiceerd voor de symptomatische behandeling van lichte tot matig- ernstige vormen van de ziekte van Alzheimer.
+
+Bron: [Donepezilhydrochloride Ipca 5mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111596_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 111596; SmPC bijgewerkt op 14-JUL-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-donepezil-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de interacties zijn in de samengestelde gegevens 295 mogelijke geneesmiddelinteracties vastgelegd. Voorbeelden:
@@ -123,11 +135,12 @@ Voor waarschuwingen en contra-indicaties uit de productinformatie zijn geen gege
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Donepezilhydrochloride Ipca 5mg filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Donepezilhydrochloride Ipca 5mg filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111596_smpc.pdf) |
 
 <!-- review:end log -->
 

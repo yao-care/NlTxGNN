@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 179
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "hydrocortisone"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
 description: "Hydrocortisone: voorspelde nieuwe indicatie Alopecia areata (bewijsniveau L2). In Nederland, CBG-vergunningen: 66 (geldig: 64)"
@@ -133,6 +133,18 @@ Voor vergunningsvoorwaarden en indicaties wordt verwezen naar de SmPC en de bijs
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-hydrocortisone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Solu-Cortef, poeder voor injectievloeistof 100 mg (registratienummer RVG 00608), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> 1. Substitutie bij primaire bijnierschors-insufficiëntie (ziekte van Addison en adrenogenitaal syndroom) en secundaire (als gevolg van (pan)hypopituïtarisme) bijnierschors- insufficiëntie. In het eerste geval dient het te worden gecombineerd met een mineralocorticoïd.
+
+Bron: [Solu-Cortef, poeder voor injectievloeistof 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00608_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 00608; SmPC bijgewerkt op 27-NOV-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-hydrocortisone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddeleninteracties**: in totaal zijn 3037 interacties geregistreerd. Voorbeelden zijn adalimumab (ernstig), en matige interacties met onder meer ibuprofen, ketorolac, nifedipine, isotretinoïne, acetazolamide, acarbose en ethinylestradiol. Bij combinatie met vaccins en antidiabetica is extra aandacht nodig.
@@ -166,6 +178,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 118022//03542: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Tabelregel RVG 113295//03543: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Solu-Cortef, poeder voor injectievloeistof 100 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Solu-Cortef, poeder voor injectievloeistof 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00608_smpc.pdf) |
 
 <!-- review:end log -->
 

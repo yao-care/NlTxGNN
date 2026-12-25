@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "clopidogrel"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clopidogrel: voorspelde nieuwe indicatie Migraine met hersenstamaura (migraine with brainstem aura) (bewijsniveau L5). In Nederland, CBG-vergunningen: 26 (geldig: 26)"
 ---
 
@@ -136,6 +136,23 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-clopidogrel-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Clopidogrel (als hydrochloride) Sandoz 75 mg, filmomhulde tabletten (registratienummer RVG 103071), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Secundaire preventie van atherotrombotische complicaties
+> Clopidogrel is geïndiceerd bij:
+> • Volwassen patiënten na een doorgemaakt myocardinfarct (van enkele dagen tot minder dan 35 dagen), na een doorgemaakt ischemisch cerebrovasculair accident (van 7 dagen tot minder dan 6 maanden) of die lijden aan een vastgestelde perifere arteriële aandoening.
+> • Volwassen patiënten die lijden aan een acuut coronair syndroom:
+> - acuut coronair syndroom zonder ST-segmentstijging (instabiele angina of myocardinfarct zonder Q-golf), met inbegrip van patiënten die een plaatsing van een stent ondergaan na een percutane coronaire interventie, in combinatie met acetylsalicylzuur (ASA).
+> - acuut myocardinfarct met ST-segmentstijging in combinatie met ASA bij patiënten die percutane coronaire interventie ondergaan (inclusief patiënten die een stentplaatsing ondergaan) of in medisch behandelde patiënten die geschikt zijn voor trombolytische/fibrinolytische therapie.
+
+Bron: [Clopidogrel (als hydrochloride) Sandoz 75 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103071_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 103071; SmPC bijgewerkt op 10-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-clopidogrel-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de data zijn 888 interacties vastgelegd. Belangrijke (ernstige) interacties betreffen onder meer omeprazol, esomeprazol, rabeprazol, pioglitazon, loperamide en repaglinide. Matige interacties betreffen onder meer acetylsalicylzuur, morfine, bupropion, cimetidine en claritromycine.
@@ -168,6 +185,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-11-24 | “De voor dit rapport samengestelde data bevatten één vergunning, die door het pro” → “De voor dit rapport samengestelde data bevatten de registrat” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Clopidogrel (als hydrochloride) Sandoz 75 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Clopidogrel (als hydrochloride) Sandoz 75 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h103071_smpc.pdf) |
 
 <!-- review:end log -->
 

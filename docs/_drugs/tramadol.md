@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 327
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tramadol: voorspelde nieuwe indicatie Acromesomele dysplasie, type Hunter-Thompson (bewijsniveau L5). Oorspronkelijke indicatie: Artrose, artrose-gevoeligheid en artropathie"
 monitor_inn: "tramadol"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "juvenile idiopathic arthritis", "juvenile arthritis due to defect in LACC1", "rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"]
@@ -118,6 +118,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-tramadol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Tramadol HCl Retard Viatris 100 mg, tabletten met verlengde afgifte (registratienummer RVG 109064), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van pijn, van matige tot ernstige aard.
+
+Bron: [Tramadol HCl Retard Viatris 100 mg, tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109064_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109064; SmPC bijgewerkt op 23-DEC-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-tramadol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de bijsluiterteksten van het CBG-MEB (waarschuwingen en contra-indicaties) zijn in de samengestelde gegevens geen gegevens beschikbaar. Raadpleeg de SmPC voor de officiële veiligheidsinformatie.
@@ -157,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Alle drie de vergunningen zijn geldig en h” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Beoordeling van de herregistratiestatus, aangezien alle drie de vergunningen gel” → “Beoordeling van de herregistratiestatus” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Voor deze vergunningen is geen indicatietekst of toedieningsvorm beschikbaar.” → “Voor deze vergunningen is geen indicatietekst beschikbaar; d” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Tramadol HCl Retard Viatris 100 mg, tabletten met verlengde afgifte als citaat toegevoegd | Sectie met bronnen toegevoegd | [Tramadol HCl Retard Viatris 100 mg, tabletten met verlengde afgifte — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109064_smpc.pdf) |
 
 <!-- review:end log -->
 

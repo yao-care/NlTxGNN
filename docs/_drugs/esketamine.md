@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "esketamine"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Esketamine: voorspelde nieuwe indicatie agorafobie (agoraphobia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 15 (geldig: 14)"
 ---
 
@@ -94,6 +94,21 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Let op: de status van de vergunningen in de lokale gegevens is niet eenduidig; raadpleeg het CBG-MEB voor de actuele situatie.
 
+<!-- review:begin nl-lsmpc-20261225-esketamine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Esketiv 5 mg/ml, oplossing voor injectie (registratienummer RVG 121113), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Esketiv is geïndiceerd voor gebruik bij kinderen en volwassenen.
+> Esketiv is een anestheticum en wordt gebruikt:
+> - voor de inductie en onderhoud van algemene anesthesie als aanvulling op andere anesthetica.
+> - bij kortdurende diagnostische procedures en kleine chirurgische ingrepen die geen ontspanning van de spieren vereisen.
+
+Bron: [Esketiv 5 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h121113_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 121113; SmPC bijgewerkt op 16-MAR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-esketamine-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties:** in totaal zijn 90 interacties geregistreerd. Voorbeelden van interacties met de classificatie *ernstig* (Major) zijn:
@@ -124,11 +139,12 @@ Voor waarschuwingen en contra-indicaties: raadpleeg de SmPC (Samenvatting van de
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Esketiv 5 mg/ml, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Esketiv 5 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h121113_smpc.pdf) |
 
 <!-- review:end log -->
 

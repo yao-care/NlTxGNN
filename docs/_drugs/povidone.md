@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 275
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Povidone: voorspelde nieuwe indicatie Congenitale ichthyosiforme erytrodermie (bewijsniveau L5). Oorspronkelijke indicatie: Droog-oogsyndroom, xeroftalmie"
 monitor_inn: "povidone"
 predicted_indications: ["congenital ichthyosiform erythroderma"]
@@ -100,6 +100,19 @@ Povidon is in de handel.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-povidone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van PROTAGENS 2%, oogdruppels oplossing (registratienummer RVG 10513), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ter bescherming en symptomatische behandeling van uitdrogingsverschijnselen van de ogen veroorzaakt door (dreigende) keratoconjunctivitis sicca (droge ogen syndroom) in het kader van het syndroom van Sjögren.
+> Bij (dreigende) uitdroging van het hoornvlies door (traumatische) beschadiging van de oogleden of perifere zenuwverlammingen, ten gevolge waarvan het oog niet gesloten kan worden.
+
+Bron: [PROTAGENS 2%, oogdruppels oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10513_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 10513; SmPC bijgewerkt op 07-AUG-19; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-povidone-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid uit de TxGNN-kennisgraaf, niet uit de productinformatie): epilepsie, leverziekte, galblaasziekte, respiratoir falen, atrioventriculaire dissociatie, atrioventriculair blok en hartblok (verouderde term). Deze koppelingen zijn niet geverifieerd aan de hand van de officiële productinformatie en moeten voorzichtig worden geïnterpreteerd.
@@ -145,6 +158,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “d, de Nederlandse registratie is doorgehaal” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “Het regulatoire kader verduidelijken, gezien de doorgehaalde registratie” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Er is 1 geldige vergunning van de 1 vergunning bij het CBG-MEB in de data die voor dit rapport is samengesteld” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van PROTAGENS 2%, oogdruppels oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [PROTAGENS 2%, oogdruppels oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10513_smpc.pdf) |
 
 <!-- review:end log -->
 

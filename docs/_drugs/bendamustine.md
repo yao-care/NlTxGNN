@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 51
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Bendamustine: voorspelde nieuwe indicatie Mantelcellymfoom (bewijsniveau L1). Oorspronkelijke indicatie: Folliculair lymfoom"
 monitor_inn: "bendamustine"
 predicted_indications: ["mantle cell lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Hodgkins lymphoma", "small intestinal Burkitt lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "MALT lymphoma", "relapsing-remitting multiple sclerosis"]
@@ -127,6 +127,19 @@ Dit is relevant voor de beschikbaarheid in Nederland.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-bendamustine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Bendamustine HCl medac 2,5 mg/ml, poeder voor concentraat voor oplossing voor infusie (registratienummer RVG 117807), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Eerstelijnsbehandeling van chronische lymfatische leukemie (Binet stadium B of C) bij patiënten voor wie combinatiechemotherapie met fludarabine niet geschikt is.
+> Indolente non-hodgkinlymfomen, als monotherapie bij patiënten die progressie vertonen tijdens of binnen 6 maanden na behandeling met rituximab of een schema dat rituximab bevat.
+
+Bron: [Bendamustine HCl medac 2,5 mg/ml, poeder voor concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117807_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 117807; SmPC bijgewerkt op 30-OCT-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-bendamustine-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -203,6 +216,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Vivimusta (bendamustine hydrochloride) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bf0e08b3-50ab-48e0-a52b-89c04787a75f) |
 | 2026-12-01 | Hodgkin-lymfoom gemarkeerd voor herbeoordeling | Gemarkeerd voor herbeoordeling → herbeoordeeld (zie het resultaat van de herbeoordeling) | [NlTxGNN – Methodologie: bewijsniveaus L1–L5](https://nltxgnn.yao.care/methodology/) |
 | 2026-12-01 | Resultaat herbeoordeling Hodgkin-lymfoom | Herbeoordeling: Verhoogd, bewijsniveau L3 → L2; Bewijsniveau: “Hodgkin-lymfoom / L3 / Onderzoeksvraag” → “Hodgkin-lymfoom / L2 / Doorgaan met waarborgen (gerandomiseerde fase 3-studie NCT07450508 en meerdere fase 2-studies)” | [ClinicalTrials.gov NCT07450508: Study of Bendamustine, Gemcitabine and Vinorelbine Regimen in Relapsed/Refractory Classical Hodgkin Lymphoma (fase 3, gerandomiseerd, n=88, afgerond)](https://clinicaltrials.gov/study/NCT07450508); [PubMed: Phase II study of bendamustine in relapsed and refractory Hodgkin lymphoma (J Clin Oncol 2013)](https://pubmed.ncbi.nlm.nih.gov/23248254/); [PubMed: Brentuximab vedotin plus bendamustine in relapsed or refractory Hodgkin's lymphoma: an international, multicentre, single-arm, phase 1-2 trial (2018)](https://pubmed.ncbi.nlm.nih.gov/29276022/); [PubMed: First salvage treatment with bendamustine and brentuximab vedotin in Hodgkin lymphoma: a phase 2 study of the Fondazione Italiana Linfomi (2019)](https://pubmed.ncbi.nlm.nih.gov/31827067/); [PubMed: Bendamustine in combination with gemcitabine and vinorelbine as induction chemotherapy before autologous stem-cell transplantation (fase 2, 2016)](https://pubmed.ncbi.nlm.nih.gov/27382096/); [PubMed: The phase 2 LYSA study of prednisone, vinblastine, doxorubicin, and bendamustine for untreated Hodgkin lymphoma in older patients (2024)](https://pubmed.ncbi.nlm.nih.gov/37979133/); [NlTxGNN – Methodologie: bewijsniveaus L1–L5](https://nltxgnn.yao.care/methodology/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bendamustine HCl medac 2,5 mg/ml, poeder voor concentraat voor oplossing voor infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Bendamustine HCl medac 2,5 mg/ml, poeder voor concentraat voor oplossing voor infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117807_smpc.pdf) |
 
 <!-- review:end log -->
 

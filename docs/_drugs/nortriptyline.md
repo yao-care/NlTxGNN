@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 248
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Nortriptyline: voorspelde nieuwe indicatie Aandachtstekortstoornis met hyperactiviteit (ADHD) (bewijsniveau L2). Oorspronkelijke indicatie: Angststoornis, neurotische stoornis, dysthyme stoornis"
 monitor_inn: "nortriptyline"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type"]
@@ -135,6 +135,18 @@ Bij het CBG-MEB zijn geldige vergunningen geregistreerd (actuele aantallen staan
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-nortriptyline-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Nortrilen 10 mg, filmomhulde tabletten (registratienummer RVG 03285), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Nortrilen is geïndiceerd voor gebruik bij volwassenen voor de behandeling van episoden van depressieve stoornis.
+
+Bron: [Nortrilen 10 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h03285_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 03285; SmPC bijgewerkt op 05-APR-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-nortriptyline-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgraaf** (afgeleid uit relaties tussen geneesmiddel en ziekte, geen bijsluitertekst): lange-QT-syndroom (ook familiair), torsades de pointes, plotselinge hartstilstand, hartgeleidingsstoornissen, myocardinfarct en coronaire trombose, beroerte/cerebrovasculaire aandoeningen/herseninfarct, leverfalen, nierfalen/uremie, epilepsie, manische bipolaire stoornis, glaucoom (waaronder openkamerhoekglaucoom), benigne prostaathyperplasie, middelenmisbruik/-afhankelijkheid, hemoglobinopathie, hyperthyreoïdie (inclusief ziekte van Graves en thyreotoxicose).
@@ -176,6 +188,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-24 | Verwijderd: “nortriptyline is momenteel op de markt met 1 geldige vergunning van de 1 in de samengestelde gegevens” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Bovendien is de Nederlandse vergunning doorgehaald, ontbreken de officiële veiligheidsgegevens en is er een aanzienlijk cardiaal en interact” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nortrilen 10 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Nortrilen 10 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h03285_smpc.pdf) |
 
 <!-- review:end log -->
 

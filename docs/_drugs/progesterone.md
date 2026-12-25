@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 281
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "progesterone"
 predicted_indications: ["breast fibrocystic disease", "benign mammary dysplasia", "renal hypoplasia, bilateral", "renal hypoplasia (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast"]
 description: "Progesterone: voorspelde nieuwe indicatie Fibrocystische borstziekte (breast fibrocystic disease) (bewijsniveau L4). In Nederland, CBG-vergunningen: 18 (geldig: 17)"
@@ -110,6 +110,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-progesterone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Lutinus 100 mg, tabletten voor vaginaal gebruik (registratienummer RVG 102442), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Lutinus wordt toegepast voor ondersteuning van de luteale fase als onderdeel van de behandeling met kunstmatige voortplantingstechnieken bij vrouwen met verminderde vruchtbaarheid.
+
+Bron: [Lutinus 100 mg, tabletten voor vaginaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102442_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102442; SmPC bijgewerkt op 11-NOV-15; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-progesterone-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de veiligheidsinformatie wordt verwezen naar de SmPC (Samenvatting van de Productkenmerken) van het product bij het CBG-MEB.
@@ -139,6 +151,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 119743//114730: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lutinus 100 mg, tabletten voor vaginaal gebruik als citaat toegevoegd | Sectie met bronnen toegevoegd | [Lutinus 100 mg, tabletten voor vaginaal gebruik — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102442_smpc.pdf) |
 
 <!-- review:end log -->
 

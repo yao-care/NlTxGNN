@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 277
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "prednisolone"
 predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia antibody deficiency", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "prolapse of lacrimal gland"]
 description: "Prednisolone: voorspelde nieuwe indicatie Alopecia areata (bewijsniveau L2). In Nederland, CBG-vergunningen: 21 (geldig: 21)"
@@ -134,6 +134,19 @@ Het middel wordt op de markt gebracht.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-prednisolone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Di-Adreson-F Aquosum 25 mg, poeder voor injectievloeistof (registratienummer RVG 00093), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Voor intrathecale therapie:
+> Behandeling van Acute Lymfatische Leukemie in kinderen en adolescenten, met als doel voorkoming van recidieven in het centraal zenuwstelsel.
+
+Bron: [Di-Adreson-F Aquosum 25 mg, poeder voor injectievloeistof — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00093_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 00093; SmPC bijgewerkt op 16-JUL-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-prednisolone-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties volgens de kennisgraaf (geen productteksten, dus indicatief):** onder meer hypertensie, epilepsie, congestief hartfalen, hyperglykemie, porfyrie, herpes-simplex-keratitis, mazelen en verschillende vormen van hypofysaire insufficiëntie en hypogonadotrope hypogonadisme.
@@ -193,6 +206,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “omdat de enige Nederlandse vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “1 van de 1 vergunningen is geldig” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Di-Adreson-F Aquosum 25 mg, poeder voor injectievloeistof als citaat toegevoegd | Sectie met bronnen toegevoegd | [Di-Adreson-F Aquosum 25 mg, poeder voor injectievloeistof — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00093_smpc.pdf) |
 
 <!-- review:end log -->
 

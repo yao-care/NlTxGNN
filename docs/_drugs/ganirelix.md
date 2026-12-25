@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 169
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ganirelix: voorspelde nieuwe indicatie Hypertrichose (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de verzamelde gegevens (vergunningstekst ontbreekt)"
 monitor_inn: "ganirelix"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial male-limited precocious puberty", "persistent fetal circulation syndrome", "aromatase excess syndrome", "centra precocious puberty 1", "familial isolated trichomegaly"]
@@ -107,6 +107,19 @@ De vergunning RVG 111978 (Fyremadel, 0,25 mg/0,5 ml oplossing voor injectie in v
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-ganirelix-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fyremadel, 0,25 mg/0,5 ml oplossing voor injectie in voorgevulde spuit (registratienummer RVG 111978), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Ganirelix is geïndiceerd ter voorkoming van een voortijdige piek van het luteïniserend hormoon (LH) bij vrouwen die gecontroleerde ovariële hyperstimulatie (COH) ondergaan ten behoeve van kunstmatige voortplantingstechnieken (ART).
+> In klinische studies is ganirelix gebruikt in combinatie met recombinant humaan follikelstimulerend hormoon (FSH) of corifollitropine alfa, de duurzame follikelstimulans.
+
+Bron: [Fyremadel, 0,25 mg/0,5 ml oplossing voor injectie in voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111978_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 111978; SmPC bijgewerkt op 15-APR-20; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ganirelix-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Geneesmiddelinteracties** (8 interacties gevonden, allemaal van matig niveau):
@@ -161,6 +174,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Fyremadel (ganirelix acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f0908b5-3551-47fd-95f7-3669b0dff7f1) |
 | 2026-11-24 | Verwijderd: “De enige Nederlandse vergunning is geschrapt, waardoor een veiligheidsbeoordeling op basis van de officiële pr” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Vaststellen of de geschrapte vergunning (RVG 111978) een commerciële of een veil” → “Vaststellen welke ganirelix-producten momenteel in Nederland” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fyremadel, 0,25 mg/0,5 ml oplossing voor injectie in voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fyremadel, 0,25 mg/0,5 ml oplossing voor injectie in voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h111978_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -3,7 +3,7 @@ layout: default
 title: Rabeprazole
 parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 286
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Rabeprazole: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 indication_count: 0
@@ -101,6 +101,25 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-rabeprazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Rabeprazolnatrium 10 mg Teva, maagsapresistente tabletten (registratienummer RVG 102611), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Rabeprazolnatrium Teva tabletten zijn geïndiceerd voor de behandeling van:
+> - actief ulcus duodeni
+> - actief benigne ulcus ventriculi
+> - symptomatisch eroderende of ulceratieve gastro-oesofageale reflux (GORZ)
+> - langdurige behandeling van gastro-oesofageale reflux (onderhoudsdosis t.b.v. GORZ)
+> - symptomatische behandeling van matige tot zeer ernstige gastro-oesofageale reflux (symptomatische GORZ)
+> - Zollinger-Ellison syndroom
+> - eradicatie van Helicobacter pylori (H. pylori) in combinatie met geschikte antibacteriële therapie bij patiënten met peptische ulcera (zie rubriek 4.2)
+
+Bron: [Rabeprazolnatrium 10 mg Teva, maagsapresistente tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102611_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102611; SmPC bijgewerkt op 07-APR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-rabeprazole-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (afgeleid uit relaties in de kennisgraaf, niet uit de officiële productinformatie): leverziekte, galblaasziekte, osteoporose, postmenopauzale osteoporose en botbreuken.
@@ -109,6 +128,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 De waarschuwingen en contra-indicaties uit de officiële productinformatie van het CBG-MEB zijn niet beschikbaar. Raadpleeg de SmPC en de bijsluiter voor volledige veiligheidsinformatie.
 
 ---
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rabeprazolnatrium 10 mg Teva, maagsapresistente tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Rabeprazolnatrium 10 mg Teva, maagsapresistente tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102611_smpc.pdf) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

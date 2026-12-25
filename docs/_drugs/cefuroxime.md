@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "cefuroxime"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "Peptostreptococcus infectious disease", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cefuroxime: voorspelde nieuwe indicatie Hyperamylasemie (hyperamylasemia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 20 (geldig: 20)"
 ---
 
@@ -111,6 +111,19 @@ De lijst met vergunningen is gebaseerd op de lokale CBG-MEB-gegevens.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-cefuroxime-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Aprokam 50 mg poeder voor oplossing voor injectie (registratienummer RVG 109659), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Antibiotica profylaxe van postoperatieve endophthalmitis na cataractchirurgie (zie rubriek 5.1).
+> De officiële richtlijnen over het juiste gebruik van antibacteriële middelen moeten in acht worden genomen, inclusief de richtlijnen over antibiotica profylaxe bij oogchirurgie.
+
+Bron: [Aprokam 50 mg poeder voor oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109659_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109659; SmPC bijgewerkt op 13-AUG-19; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cefuroxime-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In totaal zijn 190 interacties geregistreerd. Voorbeelden van interacties van matig niveau zijn: famotidine, ranitidine, omeprazol, rabeprazol, esomeprazol, pantoprazol, lansoprazol, cimetidine, aluminiumhydroxide, calciumcarbonaat, magnesiumhydroxide, kanamycine en neomycine.
@@ -135,11 +148,12 @@ Raadpleeg voor waarschuwingen en contra-indicaties de SmPC (Samenvatting van de 
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: cefuroxime sodium prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aprokam 50 mg poeder voor oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Aprokam 50 mg poeder voor oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109659_smpc.pdf) |
 
 <!-- review:end log -->
 

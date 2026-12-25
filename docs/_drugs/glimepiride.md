@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 172
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Glimepiride: voorspelde nieuwe indicatie Focal stiff limb syndrome (bewijsniveau L5). Oorspronkelijke indicatie: Type 2-diabetes mellitus"
 monitor_inn: "Glimepiride"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
@@ -141,6 +141,18 @@ Er zijn geldige Nederlandse registraties voor glimepiridepreparaten (aantallen e
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-glimepiride-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Glimepiride Accord 1 mg tabletten (registratienummer RVG 102007), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Glimepiride is geïndiceerd voor de behandeling van diabetes mellitus type 2, waar met dieet, lichaamsbeweging of gewichtsafname alleen niet voldoende resultaat wordt verkregen.
+
+Bron: [Glimepiride Accord 1 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102007_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102007; SmPC bijgewerkt op 09-AUG-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-glimepiride-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties uit de kennisgrafiek** (afkomstig uit de TxGNN-kennisgrafiek, niet uit de SmPC-tekst): nieraandoeningen, leveraandoeningen, galblaasaandoeningen, congestief hartfalen, hypofyse-insufficiëntie en verwante vormen (waaronder groeihormoondeficiëntie, hypogonadotroop hypogonadisme, Kallmann-syndroom en Sheehan-syndroom), aandoeningen van de thymus, osteoporose (waaronder postmenopauzale osteoporose) en infectieziekten.
@@ -183,6 +195,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “De Nederlandse registratie is bovendien ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
 | 2026-11-24 | “De enige Nederlandse registratie is geldig; er is momenteel een geldige vergunni” → “Er zijn geldige Nederlandse registraties voor glimepiridepre” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Glimepiride Accord 1 mg tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Glimepiride Accord 1 mg tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102007_smpc.pdf) |
 
 <!-- review:end log -->
 

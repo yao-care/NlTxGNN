@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 259
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Oxcarbazepine"
 predicted_indications: ["restless legs syndrome"]
 description: "Oxcarbazepine: voorspelde nieuwe indicatie Restless legs syndrome (bewijsniveau L4). In Nederland, CBG-vergunningen: 25 (geldig: 24)"
@@ -123,6 +123,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-oxcarbazepine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Oxcarbazepine Sandoz 300 mg, filmomhulde tabletten (registratienummer RVG 106160), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Oxcarbazepine Sandoz geïndiceerd voor de behandeling van partiële aanvallen, met of zonder secundair gegeneraliseerde tonisch-clonische aanvallen.
+> Oxcarbazepine Sandoz is geïndiceerd als monotherapie of adjuvante behandeling bij zowel volwassenen, adolescenten als kinderen van 6 jaar en ouder.
+
+Bron: [Oxcarbazepine Sandoz 300 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106160_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 106160; SmPC bijgewerkt op 22-DEC-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-oxcarbazepine-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de volgende punten zijn gegevens beschikbaar:
@@ -175,6 +188,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 118970//24751: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-20 | "Gedetailleerde gegevens over het werkingsmechanisme ontbreken in de voor dit rapport samengestelde data. Deze beschrijving is gebaseerd op algemene farmacologische kennis en op de analyse van de voorspelling" replaced with a sourced mechanism-of-action statement | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [DailyMed: Trileptal (oxcarbazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c5c86c8-ab7f-4fcf-bc1b-5a0b1fd0691b) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxcarbazepine Sandoz 300 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Oxcarbazepine Sandoz 300 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h106160_smpc.pdf) |
 
 <!-- review:end log -->
 

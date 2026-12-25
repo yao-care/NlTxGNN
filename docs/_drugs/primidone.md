@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 280
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 monitor_inn: "primidone"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
 description: "Primidone: voorspelde nieuwe indicatie Trigeminuszenuwneoplasma (trigeminal nerve neoplasm) (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 3)"
@@ -98,6 +98,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-primidone-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Mysoline, tabletten 250 mg (registratienummer RVG 00379), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Alle vormen van epilepsie, in het bijzonder gegeneraliseerde tonisch-clonische aanvallen en partiële epilepsie, met uitzondering van absences.
+
+Bron: [Mysoline, tabletten 250 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00379_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 00379; SmPC bijgewerkt op 09-FEB-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-primidone-1 -->
+
 ## Veiligheidsoverwegingen
 
 De SmPC-waarschuwingen en contra-indicaties van het CBG-MEB zijn niet in de gegevens opgenomen. Raadpleeg daarvoor de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter.
@@ -141,6 +153,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Beoordeling van de regelgevende status: het middel is in Nederland in de handel met 1 geldige vergunning van 1” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mysoline, tabletten 250 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Mysoline, tabletten 250 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h00379_smpc.pdf) |
 
 <!-- review:end log -->
 

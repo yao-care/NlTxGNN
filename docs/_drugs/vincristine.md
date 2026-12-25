@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "vincristine"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vincristine: voorspelde nieuwe indicatie Vertebral anomalies and variable endocrine and T-cell dysfunction (bewijsniveau L5). In Nederland, CBG-vergunningen: 3 (geldig: 3)"
 ---
 
@@ -82,6 +82,24 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 Het register (CBG-MEB) bevat in de data voor dit rapport geen indicatietekst voor dit product. Raadpleeg daarvoor de SmPC.
 
+<!-- review:begin nl-lsmpc-20261225-vincristine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Vincristinesulfaat Teva 1 mg/ml, oplossing voor injectie (registratienummer RVG 100081), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Vincristinesulfaat Teva 1 mg/ml wordt gebruikt als monotherapie of samen met andere oncolytica voor de behandeling van:
+> 1. Acute lymfatische leukemie.
+> 2. Maligne lymfomen, inclusief de ziekte van Hodgkin en non-Hodgkinlymfomen.
+> 3. Multipele myeloom.
+> 4. Vaste tumoren, inclusief (metastatisch) mammacarcinoom, kleincellig longcarcinoom.
+> 5. Ewing-sarcoom, embryonaal rhabdomyosarcoom, primitieve neuro-ectodermale tumoren (zoals medulloblastoom en neuroblastoom), Wilms-tumor en retinoblastoom.
+> 6. Idiopathische trombocytopenische purpura. Patiënten met echte ITP die niet verbeterden na splenectomie en een kortdurende behandeling met adrenocorticosteroïden reageren mogelijk wel op vincristine, maar het geneesmiddel wordt bij deze aandoening niet aanbevolen als primaire behandeling. Aanbevolen wekelijkse doses vincristine gedurende 3 tot 4 weken veroorzaakten bij sommige patiënten een blijvende remissie. Als patiënten na 3 tot 6 doses nog niet reageren is het onwaarschijnlijk dat ze baat zullen hebben bij toediening van nog meer doses.
+
+Bron: [Vincristinesulfaat Teva 1 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100081_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 100081; SmPC bijgewerkt op 26-SEP-24; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-vincristine-1 -->
+
 ## Cytotoxiciteit
 
 | Onderdeel | Inhoud |
@@ -113,6 +131,19 @@ Er is geen enkele klinische studie of publicatie voor deze voorspelde indicatie,
 - Een afweging van baten en risico's voor een zeer zeldzame, niet-maligne aandoening
 
 **Aanvullende opmerking:** het tweede voorspelde gebied in de data, *retroperitoneale neoplasie* (score 0,9923), heeft wel indirecte literatuur. Dit zijn voornamelijk casuïstiek en kleine series over tumoren die doorgaans met vincristinebevattende schema's worden behandeld. Omdat "retroperitoneale neoplasie" een anatomische categorie is en geen afzonderlijke ziekte, blijft ook dat bewijs indirect en dient het hooguit als onderzoeksvraag.
+
+<!-- review:begin log -->
+
+## Controlelogboek
+
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+
+| Controledatum | Onderdeel | Actie | Bron |
+|------|------|------|------|
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vincristinesulfaat Teva 1 mg/ml, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Vincristinesulfaat Teva 1 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h100081_smpc.pdf) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 Deze inhoud is uitsluitend bedoeld voor onderzoeksdoeleinden en vormt geen medisch advies.

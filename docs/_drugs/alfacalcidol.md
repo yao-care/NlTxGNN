@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Alfacalcidol"
 predicted_indications: ["craniofacial conodysplasia", "acromesomelic dysplasia, Campailla Martinelli type", "renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alfacalcidol: voorspelde nieuwe indicatie craniofaciale conodysplasie (craniofacial conodysplasia) (bewijsniveau L5). In Nederland, CBG-vergunningen: 20 (geldig: 19)"
 ---
 
@@ -107,6 +107,18 @@ De marktstatus is «In de handel».
 
 <!-- review:end nl-lic-20261112-alfacalcidol-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-alfacalcidol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Etalpha 1 microgram zachte capsules (registratienummer RVG 07603), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Etalpha capsules zijn geïndiceerd voor de preventie en behandeling van renale osteodystrofie en behandeling van secundaire hyperparathyroïdie bij patiënten met chronische nierziekte stadium 3 - 5.
+
+Bron: [Etalpha 1 microgram zachte capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07603_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 07603; SmPC bijgewerkt op 11-JUN-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-alfacalcidol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor veiligheidsinformatie. Voor interacties zijn in de verzamelde gegevens geen resultaten gevonden.
@@ -134,6 +146,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Er is één geldige vergunning voor een monopreparaat (CBG-MEB); d” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Etalpha 1 microgram zachte capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Etalpha 1 microgram zachte capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07603_smpc.pdf) |
 
 <!-- review:end log -->
 

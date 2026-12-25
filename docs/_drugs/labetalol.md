@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 192
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "labetalol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism"]
 description: "Labetalol: voorspelde nieuwe indicatie Malignant hypertensive renal disease (bewijsniveau L5). In Nederland, CBG-vergunningen: 7 (geldig: 7)"
@@ -105,6 +105,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-labetalol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Trandate Injectie, oplossing voor injectie 5 mg/ml (registratienummer RVG 07879), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> - Ernstige hypertensie, inclusief ernstige zwangerschapshypertensie, wanneer snel onder controle brengen van de bloeddruk essentieel is.
+> - Kan gebruikt worden om gecontroleerde hypotensie te bereiken tijdens anesthesie.
+
+Bron: [Trandate Injectie, oplossing voor injectie 5 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07879_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 07879; SmPC bijgewerkt op 03-MAR-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-labetalol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor de veiligheidsinformatie uit de bijsluiter (SmPC) van het CBG-MEB zijn in de compilatie geen gegevens beschikbaar. Raadpleeg de SmPC voor waarschuwingen en contra-indicaties.
@@ -145,6 +158,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Labetalol Hcl In Dextrose (labetalol hydrochloride) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99a715a0-4579-410c-b102-7ef6fab8db55) |
 | 2026-11-24 | “Het product is in Nederland bovendien niet meer geldig geregistreerd, en de veil” → “De veiligheidsgegevens uit de SmPC ontbreken bovendien.” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Trandate Injectie, oplossing voor injectie 5 mg/ml als citaat toegevoegd | Sectie met bronnen toegevoegd | [Trandate Injectie, oplossing voor injectie 5 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h07879_smpc.pdf) |
 
 <!-- review:end log -->
 

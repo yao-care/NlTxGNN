@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 226
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "methotrexate"
 predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "Hodgkins lymphoma", "rhabdomyosarcoma (disease)", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Methotrexate: voorspelde nieuwe indicatie Pulmonary blastoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 134 (geldig: 133)"
@@ -113,6 +113,21 @@ Raadpleeg het CBG-MEB voor de actuele status van andere methotrexaatproducten.
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-methotrexate-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Emthexate PF 2,5 mg/ml, oplossing voor injectie (registratienummer RVG 08434), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Methotrexaat is bestemd voor de behandeling van choriocarcinoom, chorioadenoma destruens en mola hydatidosa:
+> - bij mola hydatidosa is evacuatie van de uterus de primaire behandeling en is profylactische behandeling met methotrexaat mogelijk
+> - bij trofoblasttumoren met laag risico wordt methotrexaat als monotherapie gebruikt
+> - bij trofoblasttumoren met hoog risico wordt methotrexaat in combinatietherapie gebruikt
+
+Bron: [Emthexate PF 2,5 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08434_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08434; SmPC bijgewerkt op 09-OCT-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-methotrexate-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -167,6 +182,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “De enige Nederlandse registratie is doorgehaald en veiligheidsinformatie uit de bijsluiter ontbreekt, wat een blokkerend gegevenstekort is” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-15 | “RVG 117707 (doorgehaald)” → “RVG 117707 (niet geregistreerd)” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Emthexate PF 2,5 mg/ml, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Emthexate PF 2,5 mg/ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08434_smpc.pdf) |
 
 <!-- review:end log -->
 

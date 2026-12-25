@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Alteplase"
 predicted_indications: ["heparin cofactor 2 deficiency", "congenital coronary artery anomaly", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "coronary stenosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alteplase: voorspelde nieuwe indicatie Heparinecofactor-2-deficiëntie (heparin cofactor 2 deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 8 (geldig: 7)"
 ---
 
@@ -85,6 +85,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-alteplase-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Actilyse 20 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie (registratienummer RVG 12247), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Trombolytische behandeling bij acuut myocardinfarct (AMI)
+> • 90 minuten (versneld) doseringsschema (zie rubriek 4.2): voor patiënten bij wie de behandeling binnen 6 uur na het optreden van de symptomen kan beginnen.
+
+Bron: [Actilyse 20 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12247_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 12247; SmPC bijgewerkt op 24-AUG-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-alteplase-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in de samengestelde gegevens zijn 100 interacties geregistreerd. Belangrijke (ernstige) interacties betreffen onder meer abciximab, acalabrutinib, apixaban, fondaparinux, anisindion, deferasirox, ibritumomab tiuxetan en tositumomab. Matige interacties betreffen onder meer acetylsalicylzuur, ibuprofen, ketorolac, fluvoxamine, fosinopril, aminocaprinezuur en aprotinine. Dit zijn voornamelijk middelen die het bloedingsrisico verhogen of de stolling beïnvloeden.
@@ -108,11 +121,12 @@ Voor overige veiligheidsinformatie (waarschuwingen en contra-indicaties) wordt v
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Cathflo Activase (alteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91ecdef2-95ff-42dd-a31c-c8a09cab3ad9) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Actilyse 20 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Actilyse 20 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h12247_smpc.pdf) |
 
 <!-- review:end log -->
 

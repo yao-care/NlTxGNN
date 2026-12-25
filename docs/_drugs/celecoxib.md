@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Celecoxib"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "hypermobility of coccyx", "brachyolmia", "rheumatoid nodulosis", "WHIM syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Celecoxib: voorspelde nieuwe indicatie acromesomele dysplasie type Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lok…"
 ---
 
@@ -97,6 +97,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-celecoxib-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Celecoxib Viatris 100 mg harde capsules (registratienummer RVG 109120), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Celecoxib Viatris is geïndiceerd voor de symptomatische behandeling van artrose, reumatoïde artritis en spondylitis ankylopoetica bij volwassenen.
+> De beslissing om een selectieve cyclo-oxygenase-2 (COX-2)-remmer voor te schrijven dient gebaseerd te zijn op een beoordeling van het totale risico van de individuele patiënt (zie rubrieken 4.3 en 4.4).
+
+Bron: [Celecoxib Viatris 100 mg harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109120_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109120; SmPC bijgewerkt op 05-NOV-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-celecoxib-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit geneesmiddel zijn in de verzamelde data geen waarschuwingen of contra-indicaties uit de productinformatie beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) voor de volledige veiligheidsinformatie.
@@ -127,11 +140,12 @@ Voor dit geneesmiddel zijn in de verzamelde data geen waarschuwingen of contra-i
 
 ## Controlelogboek
 
-Hieronder het controlelog van deze pagina. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling); modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven.
+Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan de hand van de registratiegegevens van het CBG (College ter Beoordeling van Geneesmiddelen). Correcties betreffen alleen feitelijke basisgegevens; modelvoorspellingen, bewijsniveaus en conclusies zijn niet herschreven. De zin dat gegevens over het werkingsmechanisme niet beschikbaar waren, is vervangen door een uittreksel uit de aangehaalde officiële productinformatie of database (met niet-officiële vertaling).
 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Vyscoxa (celecoxib) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5094d47e-f791-4190-9397-b7500143a74d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Celecoxib Viatris 100 mg harde capsules als citaat toegevoegd | Sectie met bronnen toegevoegd | [Celecoxib Viatris 100 mg harde capsules — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109120_smpc.pdf) |
 
 <!-- review:end log -->
 

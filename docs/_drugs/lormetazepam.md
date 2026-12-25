@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 214
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Lormetazepam"
 predicted_indications: ["alcohol withdrawal delirium", "antidepressant type abuse", "hallucinogen abuse", "barbiturate abuse", "anxiety", "cauda equina syndrome", "anxiety disorder", "benign paroxysmal torticollis of infancy"]
 description: "Lormetazepam: voorspelde nieuwe indicatie Alcoholontwenningsdelirium (alcohol withdrawal delirium) (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
@@ -84,6 +84,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 De goedgekeurde indicatie is niet vastgelegd in de lokale gegevens van het CBG-MEB die voor dit rapport zijn gebruikt.
 
+<!-- review:begin nl-lsmpc-20261225-lormetazepam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Lormetazepam  Prolepha 1 mg, tabletten (registratienummer RVG 23458), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Slaapstoornissen.
+
+Bron: [Lormetazepam  Prolepha 1 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h23458_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 23458; SmPC bijgewerkt op 19-JUL-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lormetazepam-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor deze vergunning zijn geen gegevens over waarschuwingen, contra-indicaties of geneesmiddelinteracties beschikbaar in de samengestelde gegevens. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor veiligheidsinformatie.
@@ -113,6 +125,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Tabelregel RVG 118528//08606: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Lormetazepam  Prolepha 1 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Lormetazepam  Prolepha 1 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h23458_smpc.pdf) |
 
 <!-- review:end log -->
 

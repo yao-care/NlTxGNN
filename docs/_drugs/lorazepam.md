@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 213
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Lorazepam"
 predicted_indications: ["trigeminal nerve neoplasm"]
 description: "Lorazepam: voorspelde nieuwe indicatie Trigeminuszenuwneoplasma (trigeminal nerve neoplasm) (bewijsniveau L5). In Nederland, CBG-vergunningen: 38 (geldig: 38)"
@@ -119,6 +119,21 @@ Er zijn actueel geregistreerde producten in de gegevens (aantallen en de status 
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-lorazepam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Xilmac, oplossing voor injectie 4 mg/ml (registratienummer RVG 08192), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Xilmac oplossing voor injectie is geïndiceerd:
+> - Als premedicatie.
+> - Als symptomatische behandeling van pathologische angst en spanning bij patiënten die om wat voor reden niet in staat zijn oraal medicatie tot zich nemen.
+> - Voor het onder controle brengen van status epilepticus bij volwassenen, adolescenten, kinderen en zuigelingen vanaf de leeftijd van 1 maand.
+
+Bron: [Xilmac, oplossing voor injectie 4 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08192_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 08192; SmPC bijgewerkt op 08-FEB-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-lorazepam-1 -->
+
 ## Veiligheidsoverwegingen
 
 Uit de kennisgraaf (geen bijsluitertekst) komen de volgende aandoeningen naar voren waarbij lorazepam als contra-indicatie of met voorzichtigheid wordt aangemerkt:
@@ -173,6 +188,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-24 | “Het CBG-MEB-register toont voor lorazepam alleen deze ene doorgehaalde vergunnin” → “Er zijn actueel geregistreerde producten in de gegevens (aan” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-12 | Verwijderd: “Lorazepam is in Nederland wel op de markt, met 1 geldige vergunning van 1” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Loreev Xr (lorazepam) prescribing information, Almatica Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=227734c1-bf01-9607-73ea-5a1f38a89bd9) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Xilmac, oplossing voor injectie 4 mg/ml als citaat toegevoegd | Sectie met bronnen toegevoegd | [Xilmac, oplossing voor injectie 4 mg/ml — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h08192_smpc.pdf) |
 
 <!-- review:end log -->
 

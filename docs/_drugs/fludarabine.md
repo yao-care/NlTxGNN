@@ -5,7 +5,7 @@ parent: Sterk bewijs (L1-L2)
 nav_order: 156
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fludarabine: voorspelde nieuwe indicatie Plasmacelmyeloom (bewijsniveau L2). Oorspronkelijke indicatie: Niet beschikbaar (de enige vergunning bevat geen indicatietekst)"
 monitor_inn: "fludarabine"
 predicted_indications: ["plasma cell myeloma", "hyperthyroidism", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "indolent plasma cell myeloma", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "brain small vessel disease 1 with or without ocular anomalies", "myelodysplastic syndrome", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "diabetic nephropathy"]
@@ -110,6 +110,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-fludarabine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Fludarabinefosfaat Accord 25 mg/ml, concentraat voor oplossing voor injectie of infusie (registratienummer RVG 114133), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van chronische lymfatische leukemie (CLL) van de B-cellen bij volwassen patiënten met voldoende beenmergreserve.
+> De eerstelijnsbehandeling met Fludarabinefosfaat Accord mag alleen gestart worden bij volwassen patiënten bij wie de ziekte geavanceerd is, Rai stadia III/IV (Binet stadium C), of Rai stadia I/II (Binet stadium A/B) waarbij de patiënt ziektegerelateerde symptomen heeft of als er aanwijzingen zijn van progressie van de ziekte.
+
+Bron: [Fludarabinefosfaat Accord 25 mg/ml, concentraat voor oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114133_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 114133; SmPC bijgewerkt op 23-JUN-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-fludarabine-1 -->
+
 ## Cytotoxiciteit
 
 | Onderdeel | Inhoud |
@@ -167,6 +180,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse vergunning doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-06 | Verwijderd: “aangezien de enige vergunning in de gegevens is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fludarabinefosfaat Accord 25 mg/ml, concentraat voor oplossing voor injectie of infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Fludarabinefosfaat Accord 25 mg/ml, concentraat voor oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h114133_smpc.pdf) |
 
 <!-- review:end log -->
 

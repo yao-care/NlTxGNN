@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 199
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "Latanoprost"
 predicted_indications: ["visceral calciphylaxis", "hypotrichosis simplex of the scalp", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "congenital hypotrichosis milia", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis"]
 description: "Latanoprost: voorspelde nieuwe indicatie Visceral calciphylaxis (bewijsniveau L5). In Nederland, CBG-vergunningen: 35 (geldig: 35)"
@@ -111,6 +111,19 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-latanoprost-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Latanoprost Auro 50 microgram/ml oogdruppels, oplossing (registratienummer RVG 102633), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Verlaging van de verhoogde intra-oculaire druk (IOD) bij patiënten met openkamerhoek-glaucoom en oculaire hypertensie bij volwassenen (inclusief ouderen).
+> Verlaging van de verhoogde IOD bij pediatrische patiënten met een verhoogde IOD en glaucoom bij pediatrische patiënten.
+
+Bron: [Latanoprost Auro 50 microgram/ml oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102633_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 102633; SmPC bijgewerkt op 11-AUG-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-latanoprost-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf** (niet gebaseerd op de bijsluitertekst): uveïtis, irisaandoeningen, aandoeningen van het corpus ciliare, panuveïtis, macula-oedeem van het netvlies, cystoïd macula-oedeem, iritis en conjunctivitis (waaronder acute besmettelijke conjunctivitis).
@@ -167,6 +180,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “aangezien de enige vermelde vergunning is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Xelpros (latanoprost) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34ad5cf6-4df0-4104-bddd-4c7631133ded) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Latanoprost Auro 50 microgram/ml oogdruppels, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Latanoprost Auro 50 microgram/ml oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h102633_smpc.pdf) |
 
 <!-- review:end log -->
 

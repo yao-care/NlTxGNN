@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 244
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Nitrazepam"
 predicted_indications: ["Wernicke-Korsakoff syndrome"]
 description: "Nitrazepam: voorspelde nieuwe indicatie Wernicke-Korsakoff syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 2 (geldig: 1)"
@@ -117,6 +117,19 @@ Aantallen en de status per registratie staan in het snelle overzicht en in de ve
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-nitrazepam-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Nitrazepam Auro 5 mg, tabletten (registratienummer RVG 50283), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Slaapstoornissen; de symptomatische behandeling van slaapstoornissen.
+> Nitrazepam dient slechts gebruikt te worden als de aandoening ernstig en invaliderend is of indien de patiënt als gevolg van de stoornis extreem lijdt.
+
+Bron: [Nitrazepam Auro 5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h50283_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 50283; SmPC bijgewerkt op 26-SEP-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-nitrazepam-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: In de voor dit rapport samengestelde data zijn 55 mogelijke interacties gevonden. Het ernstniveau is bij alle vermelde interacties onbekend. Voorbeelden zijn morfine, metformine, lansoprazol, omeprazol, pantoprazol, famotidine, hydrocortison, dexamethason, budesonide, loperamide, metronidazol, acetylsalicylzuur, bupropion, metoclopramide, kanamycine, vancomycine, sucralfaat, lactulose, nizatidine en calcitriol.
@@ -156,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-24 | “De enige bekende registratie is geschrapt.” → “Aantallen en de status per registratie staan in het snelle o” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Daarnaast is de enige Nederlandse vergunning geschrapt en ontbreken veiligheidsg” → “Daarnaast ontbreken veiligheidsgegevens uit de officiële pro” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Nitrazepam Auro 5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Nitrazepam Auro 5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h50283_smpc.pdf) |
 
 <!-- review:end log -->
 

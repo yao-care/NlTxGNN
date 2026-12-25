@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 9
 monitor_inn: "Cytarabine"
 predicted_indications: ["small cell lung carcinoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "pulmonary blastoma", "upper aerodigestive tract neoplasm", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "neuroblastoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cytarabine: voorspelde nieuwe indicatie Kleincellig longcarcinoom (small cell lung carcinoma) (bewijsniveau L3). In Nederland, CBG-vergunningen: 6 (geldig: 6)"
 ---
 
@@ -113,6 +113,18 @@ Het CBG-MEB registreert geldige vergunningen (aantallen en de status per registr
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-cytarabine-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Cytarabine Fresenius Kabi 100 mg/ml oplossing voor injectie of infusie (registratienummer RVG 109248), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Cytotoxisch. Voor inductie van remissie bij acute myeloïde leukemie bij volwassenen en voor andere leukemiën bij volwassenen en kinderen.
+
+Bron: [Cytarabine Fresenius Kabi 100 mg/ml oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109248_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109248; SmPC bijgewerkt op 08-MAY-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-cytarabine-1 -->
+
 ## Cytotoxiciteit
 
 | Item | Inhoud |
@@ -158,6 +170,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3a8c0e9-19ed-49b7-8464-11e8806f47fd) |
 | 2026-11-24 | “Het CBG-MEB registreert 1 vergunning, die geldig is.” → “Het CBG-MEB registreert geldige vergunningen (aantallen en d” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cytarabine Fresenius Kabi 100 mg/ml oplossing voor injectie of infusie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Cytarabine Fresenius Kabi 100 mg/ml oplossing voor injectie of infusie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h109248_smpc.pdf) |
 
 <!-- review:end log -->
 

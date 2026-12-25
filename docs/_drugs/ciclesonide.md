@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 84
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ciclesonide: voorspelde nieuwe indicatie Atopisch eczeem (bewijsniveau L5). Oorspronkelijke indicatie: Astma, allergische astma, allergische rinitis, vasomotore rinitis"
 monitor_inn: "Ciclesonide"
 predicted_indications: ["atopic eczema", "2-hydroxyethyl methacrylate sensitization", "dermatitis, atopic", "bronchitis", "contact dermatitis"]
@@ -127,6 +127,18 @@ Er zijn geldige Nederlandse vergunningen (aantallen en de status per registratie
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-ciclesonide-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Alvesco Inhalator 160 microgram/dosis, aërosol, oplossing (registratienummer RVG 109558//31633), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Alvesco is geïndiceerd voor de behandeling om persisterend astma bij volwassenen en adolescenten (12 jaar en ouder) onder controle te houden.
+
+Bron: [Alvesco Inhalator 160 microgram/dosis, aërosol, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h31633_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 109558//31633; SmPC bijgewerkt op 16-SEP-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ciclesonide-1 -->
+
 ## Veiligheidsoverwegingen
 
 **Contra-indicaties uit de kennisgraaf** (afgeleid uit relaties in de TxGNN-kennisgraaf, niet uit de productinformatie):
@@ -191,6 +203,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Tabelregel RVG 119131//31633: “geldig” → “niet geregistreerd” | Vervangen door de door het programma gegenereerde vergunningstabel (eerder: Gecorrigeerd) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Alvesco (ciclesonide) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f6112fb-78ef-43cf-8ae3-36370eb45468) |
 | 2026-11-24 | “Het enige Nederlandse product is gevestigd met een geldige vergunning (1 van 1 g” → “Er zijn geldige Nederlandse vergunningen (aantallen en de st” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alvesco Inhalator 160 microgram/dosis, aërosol, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Alvesco Inhalator 160 microgram/dosis, aërosol, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h31633_smpc.pdf) |
 
 <!-- review:end log -->
 

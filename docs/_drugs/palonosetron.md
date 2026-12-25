@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 264
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Palonosetron: voorspelde nieuwe indicatie Migraineaandoening (migraine disorder) (bewijsniveau L4). Oorspronkelijke indicatie: Niet beschikbaar in de samengestelde gegevens"
 monitor_inn: "palonosetron"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis"]
@@ -108,6 +108,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-palonosetron-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Palonosetron Fresenius Kabi 250 microgram, oplossing voor injectie (registratienummer RVG 117366), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Palonosetron Fresenius Kabi is geïndiceerd voor gebruik bij volwassenen voor:
+> • het voorkomen van acute misselijkheid en braken in verband met zeer emetogene kankerchemotherapie,
+> • het voorkomen van misselijkheid en braken in verband met matige emetogene kankerchemotherapie.
+
+Bron: [Palonosetron Fresenius Kabi 250 microgram, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117366_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 117366; SmPC bijgewerkt op 09-JUL-21; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-palonosetron-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: er zijn 552 mogelijke interacties gevonden. Voorbeelden van interacties met niveau **Majeur**: fentanyl, dextromethorfan, tramadol, alfentanil, almotriptan, sumatriptan, amiodaron, amisulpride, amitriptyline en anagrelide. Voorbeelden met niveau **Matig**: abirateron, dihydrocodeïne, codeïne, famotidine, formoterol, adenosine, salbutamol, alfuzosine, propofol en loperamide.
@@ -155,6 +169,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | 2026-11-12 | Verwijderd: “Bevestiging van de marktstatus: het middel is in Nederland op de markt, met 1 geldige vergunning van 1” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Posfrea (palonosetron) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13a201ba-c86d-48c5-a0e1-a3e0b4e6a2a7) |
 | 2026-11-24 | Verwijderd: “Daarnaast is de enige Nederlandse vergunning geannuleerd.” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Palonosetron Fresenius Kabi 250 microgram, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Palonosetron Fresenius Kabi 250 microgram, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117366_smpc.pdf) |
 
 <!-- review:end log -->
 

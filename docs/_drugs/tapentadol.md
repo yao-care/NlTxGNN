@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 309
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tapentadol: voorspelde nieuwe indicatie Migraine (migraine disorder) (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de samengestelde data"
 monitor_inn: "tapentadol"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
@@ -106,6 +106,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 <!-- licenses:end -->
 
+<!-- review:begin nl-lsmpc-20261225-tapentadol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Palexia 50 mg, filmomhulde tabletten (registratienummer RVG 110721), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> PALEXIA is geïndiceerd voor de behandeling van matige tot ernstige acute pijn bij volwassenen, die alleen met opioïde analgetica adequaat behandeld kan worden.
+
+Bron: [Palexia 50 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110721_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 110721; SmPC bijgewerkt op 02-FEB-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-tapentadol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties:** In totaal zijn 136 interacties gevonden. Voorbeelden van **ernstige (Major)** interacties zijn bupropion, morfine, lorcaserine, diethylpropion, dolasetron, palonosetron en fentermine. Voorbeelden van **matige (Moderate)** interacties zijn epinefrine, hyoscyamine, atropine, glycopyrronium, naloxon, dronabinol, eluxadoline, trospium en nabilon.
@@ -143,6 +155,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “De enige Nederlandse registratie is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Nucynta (tapentadol hydrochloride) prescribing information, Collegium Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80938c30-9fe3-4c7d-9d9c-5476638cfb2d) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Palexia 50 mg, filmomhulde tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Palexia 50 mg, filmomhulde tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h110721_smpc.pdf) |
 
 <!-- review:end log -->
 

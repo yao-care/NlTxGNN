@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "chloramphenicol"
 predicted_indications: ["diffuse scleroderma", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Chloramphenicol: voorspelde nieuwe indicatie Diffuse sclerodermie (diffuse scleroderma) (bewijsniveau L5). In Nederland, CBG-vergunningen: 4 (geldig: 3)"
 ---
 
@@ -110,6 +110,18 @@ De geldige vergunningen betreffen oogpreparaten (oogdruppels en oogzalf); voor s
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-chloramphenicol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Minims Chlooramfenicol 5 mg/ml oogdruppels, oplossing (registratienummer RVG 10164), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Oppervlakkige infecties van het oog en de oogleden veroorzaakt door micro-organismen alleen gevoelig voor chlooramfenicol of bij overgevoeligheid voor aminoglycosiden bij volwassenen en kinderen.
+
+Bron: [Minims Chlooramfenicol 5 mg/ml oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10164_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 10164; SmPC bijgewerkt op 11-APR-22; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-chloramphenicol-1 -->
+
 ## Veiligheidsoverwegingen
 
 Voor dit rapport zijn geen gegevens uit de bijsluiter of SmPC beschikbaar. Raadpleeg de SmPC (Samenvatting van de Productkenmerken) van het CBG-MEB voor volledige veiligheidsinformatie.
@@ -155,6 +167,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-24 | “Een afweging van de risico's van systemische blootstelling, aangezien de enige N” → “Een afweging van de risico's van systemische blootstelling, ” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-24 | “Deze vergunning is geldig. Het gaat om een oogzalf; voor systemisch gebruik is i” → “De geldige vergunningen betreffen oogpreparaten (oogdruppels” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minims Chlooramfenicol 5 mg/ml oogdruppels, oplossing als citaat toegevoegd | Sectie met bronnen toegevoegd | [Minims Chlooramfenicol 5 mg/ml oogdruppels, oplossing — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h10164_smpc.pdf) |
 
 <!-- review:end log -->
 

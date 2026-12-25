@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "aripiprazole"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aripiprazole: voorspelde nieuwe indicatie Familiaire horizontale blikparese met progressieve scoliose (gaze palsy, familial horizontal, with progressive scoliosis) (bewijsniveau L5)."
 ---
 
@@ -119,6 +119,18 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-aripiprazole-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Aripiprazol Amarox 5 mg, tabletten (registratienummer RVG 115594), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Aripiprazol Amarox is geïndiceerd voor de behandeling van schizofrenie bij volwassenen en jongeren met een leeftijd van 15 jaar en ouder.
+
+Bron: [Aripiprazol Amarox 5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115594_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 115594; SmPC bijgewerkt op 09-JUL-26; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-aripiprazole-1 -->
+
 ## Veiligheidsaspecten
 
 Voor waarschuwingen en contra-indicaties: raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter (PIL) van het betreffende product.
@@ -161,6 +173,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 | Controledatum | Onderdeel | Actie | Bron |
 |------|------|------|------|
 | 2026-11-12 | Verwijderd: “Er is één geldige vergunning (CBG-MEB)” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aripiprazol Amarox 5 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Aripiprazol Amarox 5 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h115594_smpc.pdf) |
 
 <!-- review:end log -->
 

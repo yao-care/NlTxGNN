@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 303
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "sotalol"
 predicted_indications: ["sick sinus syndrome 2, autosomal dominant", "Wildervanck syndrome", "sarcoglycanopathy", "stroke disorder", "manic bipolar affective disorder", "macrocephaly, dysmorphic facies, and psychomotor retardation"]
 description: "Sotalol: voorspelde nieuwe indicatie Sick sinus syndrome 2, autosomal dominant (bewijsniveau L5). In Nederland, CBG-vergunningen: 9 (geldig: 9)"
@@ -121,6 +121,20 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-sotalol-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Sotalol HCl Hyloris 40 mg/4 ml, oplossing voor injectie (registratienummer RVG 117148), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Intraveneuze toediening van Sotalol HCl Hyloris 40 mg/4 ml oplossing voor injectie is bestemd voor:
+> - Beëindiging van acute ventriculaire aritmieën, waaronder levensbedreigende ventriculaire tachyaritmieën, symptomatische niet-aanhoudende ventriculaire tachyaritmieën.
+> - Tijdelijke substitutie bij patiënten die niet in staat zijn het geneesmiddel via orale weg in te nemen.
+
+Bron: [Sotalol HCl Hyloris 40 mg/4 ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117148_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 117148; SmPC bijgewerkt op 05-MAR-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-sotalol-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties (uit de kennisgraaf, niet uit de bijsluitertekst)**: lang-QT-syndroom (ook familiair), torsades de pointes, astma (intrinsiek en allergisch), bronchiale aandoeningen, kaliumtekort, diabetes mellitus, diabetische ketoacidose, hypotensie, nierfunctiestoornis, atrioventriculair blok, sicksinussyndroom (ook familiair) en anafylaxie.
@@ -161,6 +175,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “De enige Nederlandse registratie is doorgehaald” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Betapace (sotalol hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6a7702f-36c9-45db-b640-453dc324baee) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Sotalol HCl Hyloris 40 mg/4 ml, oplossing voor injectie als citaat toegevoegd | Sectie met bronnen toegevoegd | [Sotalol HCl Hyloris 40 mg/4 ml, oplossing voor injectie — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h117148_smpc.pdf) |
 
 <!-- review:end log -->
 

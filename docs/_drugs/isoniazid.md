@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 187
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Isoniazid: voorspelde nieuwe indicatie Conjunctivitis (bewijsniveau L5). Oorspronkelijke indicatie: Pulmonale tuberculose"
 monitor_inn: "isoniazid"
 predicted_indications: ["conjunctivitis"]
@@ -106,6 +106,23 @@ Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werk
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-isoniazid-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Isoniazide Costero 200 mg, tabletten (registratienummer RVG 52072), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Behandeling van tuberculose in combinatie met andere tuberculostatica.
+> Profylaxe van tuberculose als monotherapie bij personen bij wie zich een der volgende situaties voordoet:
+> - grote kans op infectie is aanwezig maar een dergelijke infectie is (nog) niet aantoonbaar
+> - besmetting heeft aantoonbaar plaatsgevonden maar manifeste ziektesymptomen zijn nog niet aanwezig
+> - inadequate medicamenteuze behandeling van tuberculose in de anamnese
+> - toevallig gevonden longafwijkingen en positieve tuberculinereactie die wijzen op een vroeger doorgemaakte tuberculose.
+
+Bron: [Isoniazide Costero 200 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h52072_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 52072; SmPC bijgewerkt op 08-OCT-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-isoniazid-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Contra-indicaties volgens de kennisgraaf (geen productteksten):** de kennisgraaf koppelt isoniazide aan de volgende aandoeningen: leverfalen (waaronder acuut), hepatitis, leveraandoeningen, galblaasaandoeningen, porfyrie (waaronder erfelijke porfyrie en stoornissen van het porfyrinemetabolisme), diabetes mellitus, diabetische ketoacidose, jicht, perifere zenuwaandoeningen en perifere neuropathie, middelenmisbruik/-afhankelijkheid en trage acetylering.
@@ -148,6 +165,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-06 | Verwijderd: “Bovendien is de enige Nederlandse registratie ingetrokken” | Gecorrigeerd (herzien op 2026-11-24; eerdere versie bewaard in het record) | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Isoniazide Costero 200 mg, tabletten als citaat toegevoegd | Sectie met bronnen toegevoegd | [Isoniazide Costero 200 mg, tabletten — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h52072_smpc.pdf) |
 
 <!-- review:end log -->
 

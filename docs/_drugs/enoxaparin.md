@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Enoxaparin: voorspelde nieuwe indicatie Trombofilie door proteïne C-deficiëntie, autosomaal recessief (thrombophilia due to protein C deficiency… (bewijsniveau L5). Oorspronkelijke indicatie: Niet ve…"
 ---
 
@@ -107,6 +107,20 @@ In de lokale gegevens zijn registraties opgenomen, waaronder parallelimportregis
 
 <!-- review:end nl-lic-20261124b-enoxaparin-1 -->
 
+<!-- review:begin nl-lsmpc-20261225-enoxaparin-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Enoxaparine Becat 10.000 IE (100 mg)/1 ml oplossing voor injectie in een voorgevulde spuit (registratienummer RVG 116134), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Enoxaparine Becat is geïndiceerd voor gebruik bij volwassenen voor:
+> • profylaxe van veneuze trombo-embolische aandoeningen bij chirurgische patiënten met een matig of hoog risico, in het bijzonder bij patiënten die orthopedische of algemene chirurgie moeten ondergaan, inclusief kankerchirurgie.
+> • profylaxe van veneuze trombo-embolische aandoeningen bij patiënten met een acute aandoening (zoals acuut hartfalen, respiratoire insufficiëntie, ernstige infecties of reumatische aandoeningen) en verminderde mobiliteit die een verhoogd risico hebben
+
+Bron: [Enoxaparine Becat 10.000 IE (100 mg)/1 ml oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h116134_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 116134; SmPC bijgewerkt op 04-FEB-25; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-enoxaparin-1 -->
+
 ## Veiligheidsoverwegingen
 
 - **Geneesmiddelinteracties**: in totaal zijn 216 interacties gevonden. Voorbeelden van ernstige (Major) interacties zijn acetylsalicylzuur, deferasirox, ibritumomab tiuxetan, tositumomab, abciximab, acalabrutinib, ketorolac, trastuzumab emtansine, ibuprofen en alteplase. Matige (Moderate) interacties zijn onder meer dexfenfluramine, fenfluramine, sibutramine, jodide I-131, sugammadex, jodide I-123, aliskiren en diclofenac (topisch). Dit is een selectie uit de eerste 20 vermeldingen.
@@ -136,6 +150,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de Amerikaanse productinformatie | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
 | 2026-11-24 | “Er is één registratie (parallelimport/handelsvergunning) in de lokale gegevens o” → “In de lokale gegevens zijn registraties opgenomen, waaronder” | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv); [Geneesmiddeleninformatiebank](https://www.geneesmiddeleninformatiebank.nl/) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Enoxaparine Becat 10.000 IE (100 mg)/1 ml oplossing voor injectie in een voorgevulde spuit als citaat toegevoegd | Sectie met bronnen toegevoegd | [Enoxaparine Becat 10.000 IE (100 mg)/1 ml oplossing voor injectie in een voorgevulde spuit — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h116134_smpc.pdf) |
 
 <!-- review:end log -->
 

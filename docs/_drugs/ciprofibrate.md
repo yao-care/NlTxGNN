@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "ciprofibrate"
 predicted_indications: ["cholesterol-ester transfer protein deficiency", "fibroma of prostate"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ciprofibrate: voorspelde nieuwe indicatie Cholesterylester-transfereiwitdeficiëntie (cholesterol-ester transfer protein deficiency) (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de lo…"
 ---
 
@@ -105,6 +105,20 @@ Aantallen en de status per registratie bij het CBG-MEB staan in het snelle overz
 
 ---
 
+<!-- review:begin nl-lsmpc-20261225-ciprofibrate-1 -->
+
+## Goedgekeurde indicaties in Nederland
+
+De onderstaande tekst is letterlijk overgenomen uit rubriek 4.1 Therapeutische indicaties van de Nederlandse samenvatting van de productkenmerken (SmPC) van Modalim, tabletten 100 mg (registratienummer RVG 17863), zoals gepubliceerd door het CBG-MEB (Geneesmiddeleninformatiebank). Het gaat om de in Nederland goedgekeurde indicatie van dit geneesmiddel zelf — niet om een voorspelling op deze pagina. Andere producten met dezelfde werkzame stof kunnen een andere goedgekeurde indicatie hebben.
+
+> Modalim is geïndiceerd als aanvulling op dieet en andere niet-farmacologische maatregelen (bijvoorbeeld lichaamsbeweging, gewichtsvermindering) voor de behandeling van:
+> • ernstige hypertriglyceridemie met of zonder laag HDL cholesterol
+> • gecombineerde (gemengde) hyperlipedemie indien een statine is gecontra-indiceerd of niet wordt verdragen.
+
+Bron: [Modalim, tabletten 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h17863_smpc.pdf), rubriek 4.1 Therapeutische indicaties; registratienummer RVG 17863; SmPC bijgewerkt op 26-JUN-23; geraadpleegd op 2026-12-25.
+
+<!-- review:end nl-lsmpc-20261225-ciprofibrate-1 -->
+
 ## Veiligheidsoverwegingen
 
 Raadpleeg de SmPC (Samenvatting van de Productkenmerken) en de bijsluiter voor informatie over waarschuwingen en contra-indicaties. Voor dit rapport zijn geen gegevens over interacties met andere geneesmiddelen gevonden; alleen de farmacologische doelwitrelatie met PPAR-alfa is vastgelegd.
@@ -134,6 +148,7 @@ Hieronder staat het controlelogboek van deze pagina: gegevens gecontroleerd aan 
 |------|------|------|------|
 | 2026-11-19 | Zin ‘gegevens over het werkingsmechanisme niet beschikbaar’ vervangen door uittreksel uit de databank ChEMBL | Zin dat gegevens over het werkingsmechanisme ontbraken vervangen door een uittreksel met bron (herzien op 2026-11-20; eerdere versie bewaard in het record) | [ChEMBL CHEMBL557555 (ciprofibrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL557555) |
 | 2026-12-01 | „Het product is in de handel in Nederland” → verwijzing naar overzicht en vergunningstabel | Gecorrigeerd | [CBG-MEB – Geneesmiddeleninformatiebank (metadata)](https://www.geneesmiddeleninformatiebank.nl/metadata.csv) |
+| 2026-12-25 | Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Modalim, tabletten 100 mg als citaat toegevoegd | Sectie met bronnen toegevoegd | [Modalim, tabletten 100 mg — SmPC (CBG-MEB)](https://www.geneesmiddeleninformatiebank.nl/smpc/h17863_smpc.pdf) |
 
 <!-- review:end log -->
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over depressie (depression)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over depressie (depression). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over depressie (depression). 2 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/depression/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over depressie (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over depressie (depression)?">
-<strong>depressie (depression)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>depressie (depression)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “depressie” en toont 
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Herstel van depressie gaat samen met minder kans op chronische aandoeningen](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0hXNmFpYy1KWHRuUFNWNnhMU1FXaHRqY3BiNzV6azJ1eGl3T2t6cXh6Z24xWDVQVEdEOERILWo5LTBoSEVhM29LcjliNmhvanB3NkNEYTJiQUwzNzJIeEE4TWxMb280R1Q3QUREdEk0NVJ1MWx3Wms4TVptZzBCYktQTXJCWTJoaUhRa3JiUWV4OFJ3MEM3MVVzZWJpUQ?oc=5)
+
+2026-12-23
+
+Bron: [Scientias.nl](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0hXNmFpYy1KWHRuUFNWNnhMU1FXaHRqY3BiNzV6azJ1eGl3T2t6cXh6Z24xWDVQVEdEOERILWo5LTBoSEVhM29LcjliNmhvanB3NkNEYTJiQUwzNzJIeEE4TWxMb280R1Q3QUREdEk0NVJ1MWx3Wms4TVptZzBCYktQTXJCWTJoaUhRa3JiUWV4OFJ3MEM3MVVzZWJpUQ?oc=5)
+
+---
 
 ### ['Ik heb enorme angst om afgewezen te worden'
 

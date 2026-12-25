@@ -42,6 +42,36 @@ Deze pagina combineert de door AI voorspelde indicaties voor Doxorubicin met het
 
 ## Gerelateerd nieuws (50)
 
+### [Nu er meer behandelingsmogelijkheden voor leukemie zijn, moeten jongeren alert zijn op vroege signalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5)
+
+---
+
+### [Bij een elfjarige jongen met een opgezwollen buik werd kanker geconstateerd; zijn ouders waren verbijsterd toen ze over zijn gewoontes hoorden.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2N6WTN3Zk1ZU2t1WFdnNlRKcVJUR0luckFUS3pmOUROMkxhT1BuUjQyS1RfVlJtdHc0dlM0c0RUQUtKTWkzdUpiQ00zQkxINE1VbUlkUU16bWxSYlVZUFdnWHh1OFd4WGktSURpMHhFV3VBYXdYa1hLRFp0OWZGbzJuZDBldklnQW9zTmctVm0wVHhnUENDTjhiWUJtSG1reEVJYnBLU0dlR3dzUWRiUFVUUzdfd1dV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2N6WTN3Zk1ZU2t1WFdnNlRKcVJUR0luckFUS3pmOUROMkxhT1BuUjQyS1RfVlJtdHc0dlM0c0RUQUtKTWkzdUpiQ00zQkxINE1VbUlkUU16bWxSYlVZUFdnWHh1OFd4WGktSURpMHhFV3VBYXdYa1hLRFp0OWZGbzJuZDBldklnQW9zTmctVm0wVHhnUENDTjhiWUJtSG1reEVJYnBLU0dlR3dzUWRiUFVUUzdfd1dV?oc=5)
+
+---
+
+### [Claudia heeft kanker en gaat naar Mexico voor behandeling: 'Je bent daar geen protocol'](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUhHNDZTWkNCNmNHRTh2UVUwMVd1dHJRcV9pS1FGSDAycU1HRXE1dmxocEFma3NWMHR2ZnJrU3d5YW5COHBBWXlnN2hRcm5BeUdhZXNiQzd1d0J3OTBZYmE5U0cwRmxwV1B0cVUzLVBndU9XbVhIRkR2Q1hKbEs3YlkzZzFfSFZSZkI5MjNUbE1EbGphT2E2MFFGUjlldUNpeFZRWFozanhIQzJVV1k5RUdvT3ZwaVk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [L1](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUhHNDZTWkNCNmNHRTh2UVUwMVd1dHJRcV9pS1FGSDAycU1HRXE1dmxocEFma3NWMHR2ZnJrU3d5YW5COHBBWXlnN2hRcm5BeUdhZXNiQzd1d0J3OTBZYmE5U0cwRmxwV1B0cVUzLVBndU9XbVhIRkR2Q1hKbEs3YlkzZzFfSFZSZkI5MjNUbE1EbGphT2E2MFFGUjlldUNpeFZRWFozanhIQzJVV1k5RUdvT3ZwaVk?oc=5)
+
+---
+
 ### [Themabijeenkomst | Familiebetrokkenheid bij besluitvorming over de behandeling van oudere oncologie patiënten](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0tEYm13X2lWS0w1SWlnUmo2WGdBbmJJSVRDSTdXTnJiaF8wMXg2alRMNmxPdG1md1V6TUJaNmhEcG90R0ZCbHRkRnRUeGZnWnQ4ckRDMEh0TS1lVnpMQkhqTnQ5ekJMT1lZQmRWSkZaU204cUMtT3UwdlE4RmdYRlRKQmQ0WFFUdlNpSUsxNXF1ZWZsalcwYmVOWklxa09sOHhkU1ZvVnVlVUo1d0F2bm5Cb201b29jM3dQZ3d0Z3JtLVBkSmJTZmpCZ0prbWs4NnI1aDdmN2hsT2Y1Z1BUbVhpX0VnRzBxaUM0U1o5UENOc255ek1DaEt2ZU1YUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">oncologie</span>
@@ -92,16 +122,6 @@ Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUs0ZG8x
 
 ---
 
-### [Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
-
-2026-12-22 <span class="news-indication-tag">bloedkanker</span>
-
-<span class="news-basis">Verband: “bloedkanker” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
-
----
-
 ### [Patiënten bij wie plotseling kanker in een vergevorderd stadium wordt vastgesteld.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1hQXQyaWJvTFhQSTdwY2RfZ0t2dTZBdFIzdzU4aDduRTJOOXo5SGZVV2czcjNGUmNkNEpsQjMyVzJLSFAxWDdHbjNUcm5yd0U0cHJoSEJ5Z0JhQWw5STRkMUZDeXd3T2Y4Z2FTb0pKV19id3R3d0Qya2NVX0d1dUxVSXhHcHFv?oc=5)
 
 2026-12-22 <span class="news-indication-tag">kanker</span>
@@ -112,6 +132,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1h
 
 ---
 
+### [Aandelen Gilead stijgen nadat FDA CAR-T-therapie tegen bloedkanker goedkeurt - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVTAzQmlPR1NZcmFlS216dFQtYmdoOVFMX2VCMFpOTER2SUd0UEFtNElXTVQzSnIzbVR1LUtuWW5aRFQ5TzU0RlZfSUNBc3kxRV82YU41b3NSZmFnNzh1b2RQSGJqNktfVldBNnBrMm5USm5yRTVBdUsySmNQa0o4NThtMlEtUlQweTVDMFd2aTV1NnFiNE1nQ0xPZ3hiQWJ5aHIySWJNTXhLaHBUREZWRG5NS3hiaFZZSjBFRksxVkpST1k2V05TQ1lJXzh3cU5peE5GeWx6MU9RcURmaVE0cmRoM3JnQnNFYURQQ214Yw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bloedkanker</span>
+
+<span class="news-basis">Verband: “bloedkanker” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVTAzQmlPR1NZcmFlS216dFQtYmdoOVFMX2VCMFpOTER2SUd0UEFtNElXTVQzSnIzbVR1LUtuWW5aRFQ5TzU0RlZfSUNBc3kxRV82YU41b3NSZmFnNzh1b2RQSGJqNktfVldBNnBrMm5USm5yRTVBdUsySmNQa0o4NThtMlEtUlQweTVDMFd2aTV1NnFiNE1nQ0xPZ3hiQWJ5aHIySWJNTXhLaHBUREZWRG5NS3hiaFZZSjBFRksxVkpST1k2V05TQ1lJXzh3cU5peE5GeWx6MU9RcURmaVE0cmRoM3JnQnNFYURQQ214Yw?oc=5)
+
+---
+
 ### [Sentire, centrum voor leven met en na kanker - Goudse Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxObVZwY2ZtS0xyd1VDaWdNNkY5NUpPTWt0ako2VUxPb3EwMXVHdlQ1eDNNSGlDVkxNX1g4YjMxckY5VlVzUG5Jcnl2TU81UExHdTVGMlhpb3pLQlBkM2dmM01JRTFDRENFcUk1MFhkZHIxZ2o0UnRUeHUtSjZ3VEdmWUpCVThTdjBfWW9feXhOLUhkSEZkUW5yRFlB?oc=5)
 
 2026-12-22 <span class="news-indication-tag">kanker</span>
@@ -119,6 +149,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZweG1h
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Goudse Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxObVZwY2ZtS0xyd1VDaWdNNkY5NUpPTWt0ako2VUxPb3EwMXVHdlQ1eDNNSGlDVkxNX1g4YjMxckY5VlVzUG5Jcnl2TU81UExHdTVGMlhpb3pLQlBkM2dmM01JRTFDRENFcUk1MFhkZHIxZ2o0UnRUeHUtSjZ3VEdmWUpCVThTdjBfWW9feXhOLUhkSEZkUW5yRFlB?oc=5)
+
+---
+
+### [Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bloedkanker</span>
+
+<span class="news-basis">Verband: “bloedkanker” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5) · [IEX.nl](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU29DTnAybG0zTzk2ekpWdHYwYjdxNjFOMTNQOGwzSnVHQUNMVDNLelNKSFEzZVF3dzRjTG5rdDdYRnVBSExFZGJFNFZ3QkZqS0lwR2xVdGJ2NTRiZ1VJZnlZRDdtT2l4c09RclNvc2tPbkZfS3p5bm9Ial9nMnpfeUNka25VTThBZnZIRG5jZVRSV08yQVhHRUtYV1FmcHB0NEtpNVJlbnFFQmU3Y1VCZg?oc=5)
 
 ---
 
@@ -219,6 +259,26 @@ Bron: [GVA](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elp
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
+
+---
+
+### [Patiënten met bloedkanker vertellen over de symptomen die hen hielpen de ziekte te ontdekken.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVJEX19oOU1xcWtWNW9LM3I5VEd0MDdRbG1uaFpLdUJ3NEtmcFI3NmltSXJHa3ZNWXBreXJscllQOXFRVkVuYVNzX2pHZVM5LVAtZkt4ZmtFRnJONGRNU09aamVKeVQ2ZmZTTDdOY0U2S0gtLVowcHViemg5TWRfNEE5cGJab0U5am5HN1pIbndvaTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bloedkanker</span>
+
+<span class="news-basis">Verband: “bloedkanker” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVJEX19oOU1xcWtWNW9LM3I5VEd0MDdRbG1uaFpLdUJ3NEtmcFI3NmltSXJHa3ZNWXBreXJscllQOXFRVkVuYVNzX2pHZVM5LVAtZkt4ZmtFRnJONGRNU09aamVKeVQ2ZmZTTDdOY0U2S0gtLVowcHViemg5TWRfNEE5cGJab0U5am5HN1pIbndvaTQ?oc=5)
+
+---
+
+### [Wat moet er na het overlijden van Hau Hoang gedaan worden om leukemie in een vroeg stadium op te sporen?](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlUtdmtzREtGOWxVdlAyRTd0YWdTZ0xhc1VXWmxKTEE2T3I3WHZFN3NkM2VsY2VjN0pwTmF1c0taTzFPbktOb0xEU3Q2UjRpYXFlTWVyYmhHaE8wYUxyWFRNSnlOb19IbjctTy1pLUI1NnJ4dXBnci1pMVk2ekotejk4SGtyNGNNMFhrVHRGSmJSdWxmSWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlUtdmtzREtGOWxVdlAyRTd0YWdTZ0xhc1VXWmxKTEE2T3I3WHZFN3NkM2VsY2VjN0pwTmF1c0taTzFPbktOb0xEU3Q2UjRpYXFlTWVyYmhHaE8wYUxyWFRNSnlOb19IbjctTy1pLUI1NnJ4dXBnci1pMVk2ekotejk4SGtyNGNNMFhrVHRGSmJSdWxmSWc?oc=5)
 
 ---
 
@@ -479,66 +539,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkZMamRN
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNHMW1ZelZfTGt4Zmlicjc1Sm5TZFpWbjgwVXV2UDRoYlJjckVpRjgtLXptR09hdkEyVUJrRGhlOG9OREgya1NOMGxqdnpTZW5HQ2dfaUxHY1dkUHhEN3hHRVVrN1RlOTZFbTFBY3lidW9TWnloeklhMUFnQktmZTVIRXdNS214d3k0aENhRWdMOEJtZnppRHFBMGYza29kbGp4ZFVMaTU?oc=5)
-
----
-
-### [Een tumor van bijna 10 cm is in de buikholte van een 6 maanden oude jongen gescheurd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5)
-
----
-
-### [Lotgenoten die strijden tegen kanker creatief aan de slag met wol, stof en draad: “Iets betekenen voor medemens en wereld beetje mooier maken”](https://news.google.com/rss/articles/CBMiswJBVV95cUxQSlkxMlpFTnRELWNGVVA4VkFxMDYxc3MxYW9zMXp2WXZQSU15Z0RNRi1YLUVnR1NvRVV1TS1jaHVCTElORnJ0OVVheEp4TGlXYXdYMkVXOVlrRjdYX0FKYV9tV085NTZwZWk0RFJrekJSN29Rc1EyR2NEb3hRTk5rdlNmVDcxR0Q4OEdUQ0R4RTdrWWE5NHVsekNXQVdrS1NDaWVheGVjQWoxRjZmZzFOYnRESEtIcFNlMTBjLVJ5LWQzT0FQa1I0SnNaTFROaVFMQkxtYUljdDh6SEZjdmFINjBfVDg1Q3lFSlFzWWEtZnNGODlTNGVnZXZ3amJKdHBudW5Xc3BxeHN5dnY5Qzc4V1hKclFMb2JqQTZ4MEhGT2U5eFJBb3R3VjhsMFlKcUZWOUhN?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiswJBVV95cUxQSlkxMlpFTnRELWNGVVA4VkFxMDYxc3MxYW9zMXp2WXZQSU15Z0RNRi1YLUVnR1NvRVV1TS1jaHVCTElORnJ0OVVheEp4TGlXYXdYMkVXOVlrRjdYX0FKYV9tV085NTZwZWk0RFJrekJSN29Rc1EyR2NEb3hRTk5rdlNmVDcxR0Q4OEdUQ0R4RTdrWWE5NHVsekNXQVdrS1NDaWVheGVjQWoxRjZmZzFOYnRESEtIcFNlMTBjLVJ5LWQzT0FQa1I0SnNaTFROaVFMQkxtYUljdDh6SEZjdmFINjBfVDg1Q3lFSlFzWWEtZnNGODlTNGVnZXZ3amJKdHBudW5Xc3BxeHN5dnY5Qzc4V1hKclFMb2JqQTZ4MEhGT2U5eFJBb3R3VjhsMFlKcUZWOUhN?oc=5)
-
----
-
-### [Na zware strijd tegen leukemie loopt Ties (5) zelf mee met sponsorloop: ‘Hij blijft ons verbazen’ - Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ25kdU1MekZyLWwzRTkya0hVY2Y1bEFWSHNlZDY0OFR0MVNyQXpQa21WakU4dzlMYTdnREhyemdRc3RQekNTSGE3SjdfSGdLOTVoX29uNFZuNGd1RkNSd0MxNWNLdlVtTWN2Mm1MTTVrSzM5cHhmVEpfQXB4dXRvYnFfQzROakxZWmNDSWVjR010dlpPcXlTa2s4a0Jfemc2RDV2VUtnTndfSVNld0U2X0oxTUpDUW5Kb2ZnY2hGSXI5MDVZUmxPaWNCRQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Brabants Dagblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ25kdU1MekZyLWwzRTkya0hVY2Y1bEFWSHNlZDY0OFR0MVNyQXpQa21WakU4dzlMYTdnREhyemdRc3RQekNTSGE3SjdfSGdLOTVoX29uNFZuNGd1RkNSd0MxNWNLdlVtTWN2Mm1MTTVrSzM5cHhmVEpfQXB4dXRvYnFfQzROakxZWmNDSWVjR010dlpPcXlTa2s4a0Jfemc2RDV2VUtnTndfSVNld0U2X0oxTUpDUW5Kb2ZnY2hGSXI5MDVZUmxPaWNCRQ?oc=5)
-
----
-
-### [Spreekuurassistent Poli Interne Geneeskunde-Oncologie | Drachten](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVQ0VkZlNHk4UTZGaV9iTXpjM3VWLUplMzVhYUliRHVzeDlTdnF2dmFhNVRCSk50dlR0UEdjYlFiODVjRS1VaDFKRG0wc2lXbGRsUUpsdk1oOUlXaEZVNzNheFp1Q21uYWEyd3hxMHI3WF9rWDBncmhTbFBGTHZ4UlBzc2RUYVJzTkVqUm9qRC1vQUlqajhLLTV6OHpRNVVJ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">oncologie</span>
-
-<span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
-
-Bron: [assistentensite.nl](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVQ0VkZlNHk4UTZGaV9iTXpjM3VWLUplMzVhYUliRHVzeDlTdnF2dmFhNVRCSk50dlR0UEdjYlFiODVjRS1VaDFKRG0wc2lXbGRsUUpsdk1oOUlXaEZVNzNheFp1Q21uYWEyd3hxMHI3WF9rWDBncmhTbFBGTHZ4UlBzc2RUYVJzTkVqUm9qRC1vQUlqajhLLTV6OHpRNVVJ?oc=5)
-
----
-
-### [Mannelijke onvruchtbaarheid kan wijzen op verhoogd risico op kanker en hartziekten - Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">hartziekten</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
-
-Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZk1zOTg1U1lNeldfNFhfaTkyUUt5Mm1GbWMteXllNUwzTlZkVXZWUWZwRndvMDdwVlRVVnRFUWhQcjNQbDVEZkQtajA4TjBSZFJNaVlqdkctVEZ5UWFadFAzYm9UelliXzJwSVBwN3V2MjR0QTVwTkp4bkNqUUZtRmJZZE12RjJjUXpyb3pHVDhZcXMzazJYaTVUNEZuNFlkX1hKWHo4TE0?oc=5)
-
----
-
-### [WHO zet AI in om alcohol en kanker bespreekbaar te maken bij de arts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
-
-Bron: [MAROKKO.nl](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVd6ckFOaXlXRHFNSFZYVmFoczJ0eGY1NjZKeE0yczlyV0VkaVJNUHZfd2xNWmFITWpaRzNJRFFRcDFKTDZTU0FzcHpzUFl3SUpfakhOSzgtN2trWU9xSTNrU3YzX011OENiWFZkVzFFR3M0Q2NKbEp1SU1nZDNMQ3dxY0x3Z3ZiRU1sUHFZUWhvOG9pNFRxbENSNG9fUmJfck9aRElYSmNPVGdCSHNsX2JScndySWVmemhBb1B5UUF3anVrLVZpOWFkOWFxR1MtYV9N?oc=5)
 
 ---
 

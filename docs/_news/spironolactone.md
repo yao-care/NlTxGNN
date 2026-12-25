@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Spironolactone. 2 voorspelde indicaties."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over Spironolactone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Spironolactone?">
-<strong>Spironolactone</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Spironolactone</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
+
+### [Nieuwe aanbevelingen voor de behandeling van hypertensie.](https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUFdfMFJHQy1tdnJid29MeUJnU0QwZ0lwdVI3dFV6WFVob202YlQ0Wk9NTEZkQ21VQ2ltSWs1WWhXdXIyZm1CcWJFZ1BkeXBvWXZiWXA4cjhhWnVKT0UzLTVUcUEwUUdoMDNaN1pxTER2a2QtYWhQRA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertensie</span>
+
+<span class="news-basis">Verband: “hypertensie” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUFdfMFJHQy1tdnJid29MeUJnU0QwZ0lwdVI3dFV6WFVob202YlQ0Wk9NTEZkQ21VQ2ltSWs1WWhXdXIyZm1CcWJFZ1BkeXBvWXZiWXA4cjhhWnVKT0UzLTVUcUEwUUdoMDNaN1pxTER2a2QtYWhQRA?oc=5)
+
+---
 
 ### [Patiënten met hoge bloeddruk en diabetes in Can Tho zullen worden behandeld in lokale gezondheidscentra.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
 

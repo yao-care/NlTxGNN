@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>33 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (30)
+## Gerelateerd nieuws (33)
+
+### [Megan (39) moest door borstkanker stoppen met haar hardloopchallenge, maar anderen liepen voor haar door](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYmlvNHlhOTc1T3BvRHJpeEo0MGxDcDYydmljRUx6aEtRZmN1U0pyYl81ZXJvYmdTYmpUblg2OFQxb244SGhNTzNzZkFabWhWSURLVHZwdVctTEZKS2tCeklVcmNPU2I2NmhtUDgzUXF0Y3RlbWxwVVViUm5wOHdjbktsaFNuQ0pqVE1rTGZYdkhfRjRtZ1VvbkpCQ0RXWmhteHA0NEpzRTg2WjE4MDdjc1hOaG02YnFRcldVWW9OMHRGS1l4cTJwWm5jWWhjWTBGRGtXelZ5Q2ZJRTJpbWFVbEdDTXR4QU5SbldpX1gtV19zc05hbWRNcVN4YVFCUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Drimble](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYmlvNHlhOTc1T3BvRHJpeEo0MGxDcDYydmljRUx6aEtRZmN1U0pyYl81ZXJvYmdTYmpUblg2OFQxb244SGhNTzNzZkFabWhWSURLVHZwdVctTEZKS2tCeklVcmNPU2I2NmhtUDgzUXF0Y3RlbWxwVVViUm5wOHdjbktsaFNuQ0pqVE1rTGZYdkhfRjRtZ1VvbkpCQ0RXWmhteHA0NEpzRTg2WjE4MDdjc1hOaG02YnFRcldVWW9OMHRGS1l4cTJwWm5jWWhjWTBGRGtXelZ5Q2ZJRTJpbWFVbEdDTXR4QU5SbldpX1gtV19zc05hbWRNcVN4YVFCUQ?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVVBwTDA2bTA5Z0ZGdmczekVGdkc4Mk5FY3BmaDMtbHdhRjJ6Q0h5ZkN4azN3eExNZXNNcGVCT2oyRndBTDN3OHFnU01MS2RMOWk1dFVmWXpPZXJvZDh4N240ZVBLVk1kNjhZaV9tUFpLWjZkNXJiVzlvbVlSdkpGSTJmdk1xbXpmcnJPeUlVZlN5X1ZMeHV3VTY5VVdaRmlhTC1PVDZiRTh6cDF2cmNMd0NIcnFGV2lvNENpWjh3X05IQXlqalRQNXVES3NJeGJiWEFBcFBB?oc=5)
+
+---
+
+### [Oud-schaatsster Cerise vindt na borstkanker een nieuwe uitdaging in fotografie: ‘Luister naar je lichaam’ - Goudse Post](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUHpJWTZlYWpfcXVkU0xPZGlxRUZvMTZnU2g0Wnk5RDB3cmFDbEVCQkdTX2p2SmlDelFmWkozY09ocU53dlQ2X2ZUZFRhVlVnb1RzRGdJY3RaV21CWXZxNmNqM1AtTEZxVGZuaEI4eTk2YzdGSlUyV2xHcGRpSXBmeTJSNVRfWDVacU84QnNKLTVNd1dSemJQR2ZLeDNOT0UwaGJhMHdYLU1QMExNckVxdkV6blJXOUcyQU5HZXVBYmlRTHU5cG5GNkptMFU3VkJSaWNwYURycGc4dU54X2t1UktoSQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Goudse Post](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUHpJWTZlYWpfcXVkU0xPZGlxRUZvMTZnU2g0Wnk5RDB3cmFDbEVCQkdTX2p2SmlDelFmWkozY09ocU53dlQ2X2ZUZFRhVlVnb1RzRGdJY3RaV21CWXZxNmNqM1AtTEZxVGZuaEI4eTk2YzdGSlUyV2xHcGRpSXBmeTJSNVRfWDVacU84QnNKLTVNd1dSemJQR2ZLeDNOT0UwaGJhMHdYLU1QMExNckVxdkV6blJXOUcyQU5HZXVBYmlRTHU5cG5GNkptMFU3VkJSaWNwYURycGc4dU54X2t1UktoSQ?oc=5)
+
+---
+
+### [Kapster Kelly (38) heropent haar kapsalon nadat ze voor tweede keer werd getroffen door borstkanker: “Vijf jaar geleden ook mijn zus verloren”](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUk5WRlFseGNwOHloQjMxSnhvRGVQeTZQczVHSXEwdUZzbnhXR3Y3cklyU244NUExZlVRMEROb2RmU3o5MFNTdGpETk5rLVVJNW9Ka2lia2JzUWpJMXcwd2pia2N0LU5FMVM0UkVLUXlaVmJzSGhWQWNtOW1ERnlwWVRPdWMyc21hSGZqUmlCV2wzMEEtazhCSTVSbGRiOFRwenUtVlNKMk9TR0syTmxQUjI5LUxUWENyU0p5MS1zOXNLSnZMNTVxelhDWi0ySjJ1ajJ4b2l1bE5jdlV0S1lIYjJ3X1VSdGVCclNHOGtESnAyY29CSXFLWEJQZUtSNXNh?oc=5)
+
+2026-12-24 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [KW.be](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUk5WRlFseGNwOHloQjMxSnhvRGVQeTZQczVHSXEwdUZzbnhXR3Y3cklyU244NUExZlVRMEROb2RmU3o5MFNTdGpETk5rLVVJNW9Ka2lia2JzUWpJMXcwd2pia2N0LU5FMVM0UkVLUXlaVmJzSGhWQWNtOW1ERnlwWVRPdWMyc21hSGZqUmlCV2wzMEEtazhCSTVSbGRiOFRwenUtVlNKMk9TR0syTmxQUjI5LUxUWENyU0p5MS1zOXNLSnZMNTVxelhDWi0ySjJ1ajJ4b2l1bE5jdlV0S1lIYjJ3X1VSdGVCclNHOGtESnAyY29CSXFLWEJQZUtSNXNh?oc=5)
+
+---
 
 ### [Actrice Imke Mol kreeg op haar 35ste borstkanker: “Je raakt het vertrouwen in je lichaam kwijt” - De Standaard](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVR3eVBUMHpweUJLYjZOWHBENWtDUVJfYzBWZ1FYbmxOY1JTSW5xRmpOeGxTbVJUMXhseTdXalRTd0lfSDZkdmMzRVBsYkttbEc3Y19BRThuczFDenBFNFdLaVJVTXAtX21Nc3poZ24zQ0I0VmNQVjVRN1dpQnF6NDBlNWdVdERwTHNOdjMtd0I3ZTQ1VFdhcEFKcVpZdzdJVGFkb1ViaFhBY3czSkVJTzY5MGxIWVJnbnRQZVNzT01pT2w0UnVYekdETS1qaFkzVDZKUlEwZHJVNmtIaF81LXBCaw?oc=5)
 

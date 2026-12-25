@@ -3,7 +3,7 @@ layout: default
 title: "Nieuws over leukemie (myeloid leukemia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over leukemie (myeloid leukemia). 37 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over leukemie (myeloid leukemia). 41 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over leukemie (myeloid leukemia)?">
-<strong>leukemie (myeloid leukemia)</strong> heeft momenteel <strong>37 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<strong>leukemie (myeloid leukemia)</strong> heeft momenteel <strong>41 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “leukemie” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (37)
+## Gerelateerd nieuws (41)
+
+### [Nu er meer behandelingsmogelijkheden voor leukemie zijn, moeten jongeren alert zijn op vroege signalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5)
+
+2026-12-25
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5)
+
+---
 
 ### [De jongeman kreeg op 24-jarige leeftijd de diagnose leukemie, maar is nu, twaalf jaar later, gezond.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NXajJvTS1CX3BxYWtWVFkyZTlZLWdoc1c3RWRNTTYtRV85eFUzXzM2YkFXZi1NY3VWTjBxc2lvRWYyWGxMS2hmVTc1QW85NlRHTUVIVlFrV3c1TkJ2aFFsbFdOWkJFWEtnZDVoVDBERHI0TVIzdl9rZWhybUI2SVhYYkM3UVl1Snp3?oc=5)
 
@@ -43,11 +51,19 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZIS3NX
 
 ---
 
+### [Aandelen Gilead stijgen nadat FDA CAR-T-therapie tegen bloedkanker goedkeurt - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVTAzQmlPR1NZcmFlS216dFQtYmdoOVFMX2VCMFpOTER2SUd0UEFtNElXTVQzSnIzbVR1LUtuWW5aRFQ5TzU0RlZfSUNBc3kxRV82YU41b3NSZmFnNzh1b2RQSGJqNktfVldBNnBrMm5USm5yRTVBdUsySmNQa0o4NThtMlEtUlQweTVDMFd2aTV1NnFiNE1nQ0xPZ3hiQWJ5aHIySWJNTXhLaHBUREZWRG5NS3hiaFZZSjBFRksxVkpST1k2V05TQ1lJXzh3cU5peE5GeWx6MU9RcURmaVE0cmRoM3JnQnNFYURQQ214Yw?oc=5)
+
+2026-12-22
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVTAzQmlPR1NZcmFlS216dFQtYmdoOVFMX2VCMFpOTER2SUd0UEFtNElXTVQzSnIzbVR1LUtuWW5aRFQ5TzU0RlZfSUNBc3kxRV82YU41b3NSZmFnNzh1b2RQSGJqNktfVldBNnBrMm5USm5yRTVBdUsySmNQa0o4NThtMlEtUlQweTVDMFd2aTV1NnFiNE1nQ0xPZ3hiQWJ5aHIySWJNTXhLaHBUREZWRG5NS3hiaFZZSjBFRksxVkpST1k2V05TQ1lJXzh3cU5peE5GeWx6MU9RcURmaVE0cmRoM3JnQnNFYURQQ214Yw?oc=5)
+
+---
+
 ### [Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
 
 2026-12-22
 
-Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5)
+Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5) · [IEX.nl](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU29DTnAybG0zTzk2ekpWdHYwYjdxNjFOMTNQOGwzSnVHQUNMVDNLelNKSFEzZVF3dzRjTG5rdDdYRnVBSExFZGJFNFZ3QkZqS0lwR2xVdGJ2NTRiZ1VJZnlZRDdtT2l4c09RclNvc2tPbkZfS3p5bm9Ial9nMnpfeUNka25VTThBZnZIRG5jZVRSV08yQVhHRUtYV1FmcHB0NEtpNVJlbnFFQmU3Y1VCZg?oc=5)
 
 ---
 
@@ -64,6 +80,22 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmlBeXhM
 2026-12-21
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzlEX0dyRzBMV3pGNVBqWjdtMnh3SEZqZkNsQ3ctaFFuNEdYazR2T01ZUnJxckkzMnBjUjI5MXJ4OWQzVlRSSjN2UWIxOHdNd2RoNHNTMVNxU1A0YV9yaWl5ZU03VVNoRE5JdXZycGtQbVRJWUl4THBoZlVUWkxjSW5xNzRLZUthT0hRSW9hRWxzeVMzV2pORA?oc=5)
+
+---
+
+### [Patiënten met bloedkanker vertellen over de symptomen die hen hielpen de ziekte te ontdekken.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVJEX19oOU1xcWtWNW9LM3I5VEd0MDdRbG1uaFpLdUJ3NEtmcFI3NmltSXJHa3ZNWXBreXJscllQOXFRVkVuYVNzX2pHZVM5LVAtZkt4ZmtFRnJONGRNU09aamVKeVQ2ZmZTTDdOY0U2S0gtLVowcHViemg5TWRfNEE5cGJab0U5am5HN1pIbndvaTQ?oc=5)
+
+2026-12-20
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVJEX19oOU1xcWtWNW9LM3I5VEd0MDdRbG1uaFpLdUJ3NEtmcFI3NmltSXJHa3ZNWXBreXJscllQOXFRVkVuYVNzX2pHZVM5LVAtZkt4ZmtFRnJONGRNU09aamVKeVQ2ZmZTTDdOY0U2S0gtLVowcHViemg5TWRfNEE5cGJab0U5am5HN1pIbndvaTQ?oc=5)
+
+---
+
+### [Wat moet er na het overlijden van Hau Hoang gedaan worden om leukemie in een vroeg stadium op te sporen?](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlUtdmtzREtGOWxVdlAyRTd0YWdTZ0xhc1VXWmxKTEE2T3I3WHZFN3NkM2VsY2VjN0pwTmF1c0taTzFPbktOb0xEU3Q2UjRpYXFlTWVyYmhHaE8wYUxyWFRNSnlOb19IbjctTy1pLUI1NnJ4dXBnci1pMVk2ekotejk4SGtyNGNNMFhrVHRGSmJSdWxmSWc?oc=5)
+
+2026-12-20
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlUtdmtzREtGOWxVdlAyRTd0YWdTZ0xhc1VXWmxKTEE2T3I3WHZFN3NkM2VsY2VjN0pwTmF1c0taTzFPbktOb0xEU3Q2UjRpYXFlTWVyYmhHaE8wYUxyWFRNSnlOb19IbjctTy1pLUI1NnJ4dXBnci1pMVk2ekotejk4SGtyNGNNMFhrVHRGSmJSdWxmSWc?oc=5)
 
 ---
 

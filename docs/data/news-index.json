@@ -1,32 +1,196 @@
 {
-  "generated": "2026-12-25T06:54:38.185710+00:00",
-  "count": 504,
+  "generated": "2026-12-25T18:58:58.661717+00:00",
+  "count": 523,
   "news": [
     {
-      "id": "218f22cd94a3",
-      "title": "Boeren en burgers presenteren plan maatschappelijke landbouw - Sterke Erven",
-      "published": "2026-12-25T06:00:52+00:00",
+      "id": "b09705d49564",
+      "title": "Doe niet boos, maar neem angst weg en breng mensen bij elkaar. Dat maakt grote vreugde los - Friesch Dagblad",
+      "published": "2026-12-25T11:49:00+00:00",
       "sources": [
         {
-          "name": "Sterke Erven",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnlSTDUzMUwzRVRRU0U0bmxHMWllYWFpMXo2cUs2TnY1NXl0dE40YkVhYWloMFdVeWswOXdkOVJueXBIVEtWbjh0T3VBc2lzVXFwbFdXTGdzMTg3dlJTaVVNTmozNjVOcVJWRmQwajZmMk5aSnRRMzV2WWNfOElBeW92YUpPLWNZNkFNemRpM0Z2bzVnZkdYV0ZrQjlYbVZpbUE?oc=5"
+          "name": "Friesch Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVUxSdkd5alA3ZVNVQ3VYT3lDS21hRVpLdlprOHFJRHZEYWE1UFBKU0x1cm9TR2YtU3QzZWt5bUhlcmpMWDRGVFRYemZQMTc0cmRZQmVTOVdURHBtUFpLcTBWV2dvbjR1Tkc0U0NIY1dQd1lnY2xTb2hTdmpRUW8xeEJnRlRUaGI4SGtycVMyanJBXzh5Zm9iZVhYNDBGQXUwNzgyRWIwaHBGUWpJSEFxRU83V0xKT2xWNi1kcFJEWmU3TTRCTjE1dzJ4VGcxVjh3VktsUTdLZ1dvUQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
+          "name": "anxiety disorder",
+          "keyword": "angst",
           "related_drugs": [
             {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
             },
             {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b573bb54aaf2",
+      "title": "Nu er meer behandelingsmogelijkheden voor leukemie zijn, moeten jongeren alert zijn op vroege signalen.",
+      "published": "2026-12-25T11:19:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef6ea8384e55",
+      "title": "Megan (39) moest door borstkanker stoppen met haar hardloopchallenge, maar anderen liepen voor haar door",
+      "published": "2026-12-25T10:00:22+00:00",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYmlvNHlhOTc1T3BvRHJpeEo0MGxDcDYydmljRUx6aEtRZmN1U0pyYl81ZXJvYmdTYmpUblg2OFQxb244SGhNTzNzZkFabWhWSURLVHZwdVctTEZKS2tCeklVcmNPU2I2NmhtUDgzUXF0Y3RlbWxwVVViUm5wOHdjbktsaFNuQ0pqVE1rTGZYdkhfRjRtZ1VvbkpCQ0RXWmhteHA0NEpzRTg2WjE4MDdjc1hOaG02YnFRcldVWW9OMHRGS1l4cTJwWm5jWWhjWTBGRGtXelZ5Q2ZJRTJpbWFVbEdDTXR4QU5SbldpX1gtV19zc05hbWRNcVN4YVFCUQ?oc=5"
+        },
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVVBwTDA2bTA5Z0ZGdmczekVGdkc4Mk5FY3BmaDMtbHdhRjJ6Q0h5ZkN4azN3eExNZXNNcGVCT2oyRndBTDN3OHFnU01MS2RMOWk1dFVmWXpPZXJvZDh4N240ZVBLVk1kNjhZaV9tUFpLWjZkNXJiVzlvbVlSdkpGSTJmdk1xbXpmcnJPeUlVZlN5X1ZMeHV3VTY5VVdaRmlhTC1PVDZiRTh6cDF2cmNMd0NIcnFGV2lvNENpWjh3X05IQXlqalRQNXVES3NJeGJiWEFBcFBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88bcaec1cc4d",
+      "title": "Bank of Canada sust onrust na lege geldautomaten door AI-angst: ‘Voldoende cash op voorraad’",
+      "published": "2026-12-25T09:58:00+00:00",
+      "sources": [
+        {
+          "name": "bnr.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTkhCdlBIdVhqOWFZTnZ4WHdNOUZWNThtYWVjOUdOZ0psNWQzWG1QeXVGYWxaaXpNTnhMZFk0TVd6UXpNSEo0cE93Tmc2YXRkckQxVWRvNzlXRUVlUmRhZk02VVoteE50ZWFUalY3eTEwUlpwX2p6cUZRczZkaVVfcm9fNDc1WW9nNnZoYVVWSDdvWXZMQnJRUmRGakhoSGVtejBubkFiR0V6NEU3R0tnaEdFRlhlY0ZTd1BhUFNaTnpnUEI5R0xkYk9KazFvTDY3YllkWjl3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09032cb76119",
+      "title": "Oud-schaatsster Cerise vindt na borstkanker een nieuwe uitdaging in fotografie: ‘Luister naar je lichaam’ - Goudse Post",
+      "published": "2026-12-25T07:01:00+00:00",
+      "sources": [
+        {
+          "name": "Goudse Post",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUHpJWTZlYWpfcXVkU0xPZGlxRUZvMTZnU2g0Wnk5RDB3cmFDbEVCQkdTX2p2SmlDelFmWkozY09ocU53dlQ2X2ZUZFRhVlVnb1RzRGdJY3RaV21CWXZxNmNqM1AtTEZxVGZuaEI4eTk2YzdGSlUyV2xHcGRpSXBmeTJSNVRfWDVacU84QnNKLTVNd1dSemJQR2ZLeDNOT0UwaGJhMHdYLU1QMExNckVxdkV6blJXOUcyQU5HZXVBYmlRTHU5cG5GNkptMFU3VkJSaWNwYURycGc4dU54X2t1UktoSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3132121fed2f",
+      "title": "Cambodja verscherpt de regels voor interbancaire transacties vanwege de angst voor cyberaanvallen.",
+      "published": "2026-12-25T05:34:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVFEYzVSLV9IcC1EUU9qNjdHRWduM255M0NaUlpVVW5WN2tJVGlmTXZtU3ozNHBkOGp2emhZMWRiM3BCcnNBdEMwZlJHbGtfUnpfNWJRY0Mtd1RtMkhhRnNsNUlVazk5TVREcVZqblFucldJaXQ4UldvTHlvQjNELWh4dm12VzVjWmRxVVB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
             }
           ]
         }
@@ -69,6 +233,658 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18a276cb7950",
+      "title": "Schrik en angst in Hillegom na twee explosies - Head Topics",
+      "published": "2026-12-24T22:49:17+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUhhLUYwcS1MWUhNSmx4QTBFcUJmenJxZUtlWVVjbEtoenRuN0FTN1NXMnZiWkcwNldkQ0h5QXI0N0NnMzExandrS05XcTAtUi04MHNzbXhpRmtLdG85OURaMU15X1dyMUVIQkFVcmtUdmxySnFTaEVyZkg3Q0djbEE1Mi13a1lRZWNURkx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96fbb7bd18c6",
+      "title": "Bij een elfjarige jongen met een opgezwollen buik werd kanker geconstateerd; zijn ouders waren verbijsterd toen ze over zijn gewoontes hoorden.",
+      "published": "2026-12-24T22:05:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2N6WTN3Zk1ZU2t1WFdnNlRKcVJUR0luckFUS3pmOUROMkxhT1BuUjQyS1RfVlJtdHc0dlM0c0RUQUtKTWkzdUpiQ00zQkxINE1VbUlkUU16bWxSYlVZUFdnWHh1OFd4WGktSURpMHhFV3VBYXdYa1hLRFp0OWZGbzJuZDBldklnQW9zTmctVm0wVHhnUENDTjhiWUJtSG1reEVJYnBLU0dlR3dzUWRiUFVUUzdfd1dV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe37ae2e4958",
+      "title": "Angst voor Amerikaanse aanval groeit op Cuba terwijl bevolking kreunt onder olieblokkade - Business AM",
+      "published": "2026-12-24T19:46:56+00:00",
+      "sources": [
+        {
+          "name": "Business AM",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWgtdzFWNEt3RFVWVjZXazlUaHNVUjg0WnlIZW1qLVIxdGlncHhpbnFqVUZaalhqT2Q0cWY3ZkJKb01jQW9LMlJoM0VfeHhDRUF1ZDZ2RkZfd1NiUm9NcnVsRkFfWmFIVTNZMUJkcnd6VERyeWJfWm0zV0R3blZ0a2tScjhCYXJWSWJMdFU3eXhfRnNFckNMUzJ5bklFUWMwdUhPbnB3c3VGRC0tZzZiaQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e117ed1f6196",
+      "title": "Buurtbewoners leven in angst na explosies: 'Je bent bang dat je de volgende bent' - Omroep West",
+      "published": "2026-12-24T18:42:06+00:00",
+      "sources": [
+        {
+          "name": "Omroep West",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXZEZ3Y0T1NhbVdmVF9mYTdXWUJRd0tOUkxxNlEwR0p4U1dhSGFYTU5nOU0wSG0tTnVKOVdKeXVqbFlDNjh5Z0ROeDNtQk8wLV9BYmhYaEVzQkFPeFVHSlc3WW52ams4TmZRdy11V2lMMHBfdnBhMVdUekpicTRZRUlObVBoTmc3VjFLclp3RVhRXzdhZDg4UDVMNnpESFAxYzYzd3hVMUFQODRiODk0RF9fOWJVU2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03cbfe7a14fe",
+      "title": "Papier als nieuwe megatrend op de beurs? Xerox stijgt 67% door angst voor hackers",
+      "published": "2026-12-24T12:25:00+00:00",
+      "sources": [
+        {
+          "name": "Newsbit",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzVpRENRbFJUMDlrQVR2QmF4M2dhZ2RBSkpZV29JU29odkxHU0JEVXFPbldsV2FMd2UxeWU0VjdCRkNKVm1kbHBya0dIR3A2N0NoWlZyVjJUdlZFdTZqcVY3Tk1tUVdNeWxYaG5ON1NJTnoxMkFlVnQ2eXRqdF9iSlRmZ19yZDdVZXRFcFlCMzk3d283Y0x1Wkh5YnJzOHBk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d89b8b9ef6f8",
+      "title": "Opinie: Achter jouw pakketje van morgen schuilt een nacht vol angst en uitputting. Bestel #nachtwerkvrij - de Volkskrant",
+      "published": "2026-12-24T11:00:32+00:00",
+      "sources": [
+        {
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZXFQWWFpRnBoTVFBYWlHdEVlQkZJWnFJR3JLdWZJV05hSUI5cmo3Xzc0M2dFd1pKQm12STNvX3hWbF9WdXhvT0RRdTlDWXl2MWJyeE5iLWdmMzRrS3RCanBPMDg1VEpybHBYRjlBNWNURkk2R3dXTVpoN3MxMEVQUE1Rem1GWk9udlVhLTdiN2RESzM2QkFDd3V2S2w2UW1WN21QWnB3ZEdYMmwwUkEzY0J4RXpUU21vcDk5cVNFVk8yc0ktbE1tU3k0ckxUTDJ0MHdOblB4UFFfaDVBQ29wdTlaLUFYTlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd8f8a780eba",
+      "title": "Kapster Kelly (38) heropent haar kapsalon nadat ze voor tweede keer werd getroffen door borstkanker: “Vijf jaar geleden ook mijn zus verloren”",
+      "published": "2026-12-24T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "KW.be",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUk5WRlFseGNwOHloQjMxSnhvRGVQeTZQczVHSXEwdUZzbnhXR3Y3cklyU244NUExZlVRMEROb2RmU3o5MFNTdGpETk5rLVVJNW9Ka2lia2JzUWpJMXcwd2pia2N0LU5FMVM0UkVLUXlaVmJzSGhWQWNtOW1ERnlwWVRPdWMyc21hSGZqUmlCV2wzMEEtazhCSTVSbGRiOFRwenUtVlNKMk9TR0syTmxQUjI5LUxUWENyU0p5MS1zOXNLSnZMNTVxelhDWi0ySjJ1ajJ4b2l1bE5jdlV0S1lIYjJ3X1VSdGVCclNHOGtESnAyY29CSXFLWEJQZUtSNXNh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb51c13b9238",
+      "title": "Claudia heeft kanker en gaat naar Mexico voor behandeling: 'Je bent daar geen protocol'",
+      "published": "2026-12-24T04:12:24+00:00",
+      "sources": [
+        {
+          "name": "L1",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUhHNDZTWkNCNmNHRTh2UVUwMVd1dHJRcV9pS1FGSDAycU1HRXE1dmxocEFma3NWMHR2ZnJrU3d5YW5COHBBWXlnN2hRcm5BeUdhZXNiQzd1d0J3OTBZYmE5U0cwRmxwV1B0cVUzLVBndU9XbVhIRkR2Q1hKbEs3YlkzZzFfSFZSZkI5MjNUbE1EbGphT2E2MFFGUjlldUNpeFZRWFozanhIQzJVV1k5RUdvT3ZwaVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e0b74282b47",
+      "title": "Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.",
+      "published": "2026-12-23T14:42:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische shock",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cb114842341",
+      "title": "Herstel van depressie gaat samen met minder kans op chronische aandoeningen",
+      "published": "2026-12-23T14:06:38+00:00",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0hXNmFpYy1KWHRuUFNWNnhMU1FXaHRqY3BiNzV6azJ1eGl3T2t6cXh6Z24xWDVQVEdEOERILWo5LTBoSEVhM29LcjliNmhvanB3NkNEYTJiQUwzNzJIeEE4TWxMb280R1Q3QUREdEk0NVJ1MWx3Wms4TVptZzBCYktQTXJCWTJoaUhRa3JiUWV4OFJ3MEM3MVVzZWJpUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depressie",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7b0087aeae69",
+      "title": "Nieuwe aanbevelingen voor de behandeling van hypertensie.",
+      "published": "2026-12-23T03:05:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUFdfMFJHQy1tdnJid29MeUJnU0QwZ0lwdVI3dFV6WFVob202YlQ0Wk9NTEZkQ21VQ2ltSWs1WWhXdXIyZm1CcWJFZ1BkeXBvWXZiWXA4cjhhWnVKT0UzLTVUcUEwUUdoMDNaN1pxTER2a2QtYWhQRA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertensie",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3699e3931ade",
+      "title": "Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker",
+      "published": "2026-12-22T12:05:00+00:00",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5"
+        },
+        {
+          "name": "IEX.nl",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU29DTnAybG0zTzk2ekpWdHYwYjdxNjFOMTNQOGwzSnVHQUNMVDNLelNKSFEzZVF3dzRjTG5rdDdYRnVBSExFZGJFNFZ3QkZqS0lwR2xVdGJ2NTRiZ1VJZnlZRDdtT2l4c09RclNvc2tPbkZfS3p5bm9Ial9nMnpfeUNka25VTThBZnZIRG5jZVRSV08yQVhHRUtYV1FmcHB0NEtpNVJlbnFFQmU3Y1VCZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daba03414ece",
+      "title": "Gilead Sciences krijgt versnelde FDA-goedkeuring voor celtherapie Zenddmya bij multipel myeloom",
+      "published": "2026-12-22T12:16:25+00:00",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multipel myeloom",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65139ca3057d",
+      "title": "Aandelen Gilead stijgen nadat FDA CAR-T-therapie tegen bloedkanker goedkeurt - MarketScreener Nederland",
+      "published": "2026-12-22T12:14:14+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVTAzQmlPR1NZcmFlS216dFQtYmdoOVFMX2VCMFpOTER2SUd0UEFtNElXTVQzSnIzbVR1LUtuWW5aRFQ5TzU0RlZfSUNBc3kxRV82YU41b3NSZmFnNzh1b2RQSGJqNktfVldBNnBrMm5USm5yRTVBdUsySmNQa0o4NThtMlEtUlQweTVDMFd2aTV1NnFiNE1nQ0xPZ3hiQWJ5aHIySWJNTXhLaHBUREZWRG5NS3hiaFZZSjBFRksxVkpST1k2V05TQ1lJXzh3cU5peE5GeWx6MU9RcURmaVE0cmRoM3JnQnNFYURQQ214Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e5e06ad3371",
+      "title": "Darmkanker bij jonge mensen: let op deze signalen",
+      "published": "2026-12-22T07:30:52+00:00",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6300361704b",
+      "title": "Patiënten met bloedkanker vertellen over de symptomen die hen hielpen de ziekte te ontdekken.",
+      "published": "2026-12-20T05:17:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVJEX19oOU1xcWtWNW9LM3I5VEd0MDdRbG1uaFpLdUJ3NEtmcFI3NmltSXJHa3ZNWXBreXJscllQOXFRVkVuYVNzX2pHZVM5LVAtZkt4ZmtFRnJONGRNU09aamVKeVQ2ZmZTTDdOY0U2S0gtLVowcHViemg5TWRfNEE5cGJab0U5am5HN1pIbndvaTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03715b7b9b7c",
+      "title": "Wat moet er na het overlijden van Hau Hoang gedaan worden om leukemie in een vroeg stadium op te sporen?",
+      "published": "2026-12-20T04:09:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlUtdmtzREtGOWxVdlAyRTd0YWdTZ0xhc1VXWmxKTEE2T3I3WHZFN3NkM2VsY2VjN0pwTmF1c0taTzFPbktOb0xEU3Q2UjRpYXFlTWVyYmhHaE8wYUxyWFRNSnlOb19IbjctTy1pLUI1NnJ4dXBnci1pMVk2ekotejk4SGtyNGNNMFhrVHRGSmJSdWxmSWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de1455e222b7",
+      "title": "Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -",
+      "published": "2026-12-19T06:07:34+00:00",
+      "sources": [
+        {
+          "name": "Newsmonkey -",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "218f22cd94a3",
+      "title": "Boeren en burgers presenteren plan maatschappelijke landbouw - Sterke Erven",
+      "published": "2026-12-25T06:00:52+00:00",
+      "sources": [
+        {
+          "name": "Sterke Erven",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnlSTDUzMUwzRVRRU0U0bmxHMWllYWFpMXo2cUs2TnY1NXl0dE40YkVhYWloMFdVeWswOXdkOVJueXBIVEtWbjh0T3VBc2lzVXFwbFdXTGdzMTg3dlJTaVVNTmozNjVOcVJWRmQwajZmMk5aSnRRMzV2WWNfOElBeW92YUpPLWNZNkFNemRpM0Z2bzVnZkdYV0ZrQjlYbVZpbUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
             }
           ]
         }
@@ -349,31 +1165,6 @@
       ]
     },
     {
-      "id": "7e0b74282b47",
-      "title": "Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.",
-      "published": "2026-12-23T14:42:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylactische shock",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4365637c9512",
       "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
       "published": "2026-12-23T11:58:57+00:00",
@@ -560,46 +1351,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de1455e222b7",
-      "title": "Nieuwe combinatie van kankermedicijnen kan behandeling van bloedkanker veranderen - Newsmonkey -",
-      "published": "2026-12-19T06:07:34+00:00",
-      "sources": [
-        {
-          "name": "Newsmonkey -",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXZIbUY4c3V6ZGtFVW1mRUVKdDJnSzRKcE1HSlVHS0RtTTB4UWY5TFZEb192QUZQbmVESGJjb3NIZHZMRC1HWjRnRldQY1BwbElmM2EwUWtUOWRUUDlWODRodXZYMkdDd0h3SzJtYVJnWXpTWjUzYkRWbjVaREJNNXJZbXlkYlVxbmVtSlI3TlQ4eGQ5Z0k4WWxEVzlLR3pDQkRlaE9KSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "bloedkanker",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -1225,46 +1976,6 @@
       ]
     },
     {
-      "id": "3699e3931ade",
-      "title": "Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker",
-      "published": "2026-12-22T13:17:00+00:00",
-      "sources": [
-        {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "bloedkanker",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "635ef3dd6964",
       "title": "Gilead Sciences en Kite krijgen versnelde goedkeuring van de FDA voor Zenddmya bij multipel myeloom - MarketScreener Nederland",
       "published": "2026-12-22T13:13:24+00:00",
@@ -1272,31 +1983,6 @@
         {
           "name": "MarketScreener Nederland",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSktoR19oYnF4a1QydHpXV2NxbE9Xdm14djF0U3NCZGUzSkVIMDExUi1OUWtCQjlxcWpGYzQ0RWdVR1pUQW5OV204RlJHZTdBRzhWU3RWRzlKUFI5T2JMaVJyZnBFdS1oSTdOSG9wVDFtNDlMdUUwVnVfSzhQcHFCSXR5V0JVWmM2WVRMaVRsWnRVRjlKTlc5bmVYcXdYWXZXNTcyUnhqYkhvanhiaVlES2Y3dmd0c2pod1B1X1ZIcHdGQTJ5Q3ZfU0ZCcFVaLUQwTndjRWpJbDlFOUNLQW8xaGMtbVpFcWFJbF9oUEhlaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multipel myeloom",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "daba03414ece",
-      "title": "Gilead Sciences krijgt versnelde FDA-goedkeuring voor celtherapie Zenddmya bij multipel myeloom",
-      "published": "2026-12-22T12:16:25+00:00",
-      "sources": [
-        {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5"
         }
       ],
       "keywords": [
@@ -2087,36 +2773,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e5e06ad3371",
-      "title": "Darmkanker bij jonge mensen: let op deze signalen",
-      "published": "2026-12-22T07:30:52+00:00",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
             }
           ]
         }

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over hoge bloeddruk (hypertension)"
+title: "Nieuws over hypertensie (hypertension)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over hoge bloeddruk (hypertension). 4 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over hypertensie (hypertension). 5 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-25
 ---
 
-# Nieuws over hoge bloeddruk (hypertension)
+# Nieuws over hypertensie (hypertension)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over hoge bloeddruk (hypertension)?">
-<strong>hoge bloeddruk (hypertension)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over hypertensie (hypertension)?">
+<strong>hypertensie (hypertension)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “hoge bloeddruk” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “hypertensie” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “hoge bloeddruk” en t
 </ul>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [Nieuwe aanbevelingen voor de behandeling van hypertensie.](https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUFdfMFJHQy1tdnJid29MeUJnU0QwZ0lwdVI3dFV6WFVob202YlQ0Wk9NTEZkQ21VQ2ltSWs1WWhXdXIyZm1CcWJFZ1BkeXBvWXZiWXA4cjhhWnVKT0UzLTVUcUEwUUdoMDNaN1pxTER2a2QtYWhQRA?oc=5)
+
+2026-12-23
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUFdfMFJHQy1tdnJid29MeUJnU0QwZ0lwdVI3dFV6WFVob202YlQ0Wk9NTEZkQ21VQ2ltSWs1WWhXdXIyZm1CcWJFZ1BkeXBvWXZiWXA4cjhhWnVKT0UzLTVUcUEwUUdoMDNaN1pxTER2a2QtYWhQRA?oc=5)
+
+---
 
 ### [Patiënten met hoge bloeddruk en diabetes in Can Tho zullen worden behandeld in lokale gezondheidscentra.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJ1T19QeDlXRXNvYWlKY012M21aVUYzX0c4ZGxpdVU2b010SVJuMHhHRDhmUnd6VHkta3ZoNkItcUlUMi02cXpweUpoWXUwajFIUXFzV1ZKbFNnVmVMNFVJVEk4OEZvQjJUU0ZPaXlUUkxjSTdzZVo2ckptaHdCcWVfMVhsM0FDUXpkVktKX2lrOXRsemNNYl84ckZscDNvMVBtbDhiR3Y?oc=5)
 

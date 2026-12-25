@@ -109,12 +109,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 37
+      "count": 41
     },
     {
       "url": "/news/neuroblastoma/",
@@ -185,7 +185,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     },
     {
@@ -198,12 +198,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/leprosy/",
@@ -511,7 +511,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     },
     {
@@ -608,13 +608,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 37
+      "count": 41
     }
   ],
   "/drugs/droperidol/": [
@@ -643,12 +643,12 @@
     {
       "url": "/news/duloxetine/",
       "title": "Nieuws over Duloxetine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/depression/",
       "title": "Nieuws over depressie (depression)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/emtricitabine/": [
@@ -696,7 +696,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 37
+      "count": 41
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -758,7 +758,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     }
   ],
@@ -823,7 +823,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     },
     {
@@ -1004,7 +1004,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     },
     {
@@ -1320,7 +1320,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     }
   ],
@@ -1518,12 +1518,12 @@
     {
       "url": "/news/spironolactone/",
       "title": "Nieuws over Spironolactone",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nieuws over hoge bloeddruk (hypertension)",
-      "count": 4
+      "title": "Nieuws over hypertensie (hypertension)",
+      "count": 5
     },
     {
       "url": "/news/heart-failure/",
@@ -1595,12 +1595,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 26
+      "count": 29
     }
   ],
   "/drugs/tramadol/": [
@@ -1707,13 +1707,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "Nieuws over oncologie",
+      "title": "Nieuws over kanker",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 37
+      "count": 41
     },
     {
       "url": "/news/liver-sarcoma/",

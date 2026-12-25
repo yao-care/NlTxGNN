@@ -1,36 +1,36 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-25T06:53:05.494995+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-25T18:57:05.271167+00:00",
+  "count": 6,
   "news": [
     {
-      "id": "b0024b070e24",
-      "title": "Advies aan minister: geef baby drie keer een hoge dosis vitamine K - RTL.nl",
-      "published": "2026-12-24T08:27:21+00:00",
-      "summary": "Advies aan minister: geef baby drie keer een hoge dosis vitamine K&nbsp;&nbsp;RTL.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "a375a5ae5bf6",
+      "title": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven - NU",
+      "published": "2026-12-24T10:00:24+00:00",
+      "summary": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPSHAtSnNoOEVHN2lGTTFKTXVtS2RGSG0tTzZGb2c0U1lVOVlDbWdRRG5vNV9YZlB6dTZ2cjEyZkMxZ0l0Q0tCaUtfUkJTQkFEODlnQk5haDNjd3FWS0ZtTjZNU20weDJ5VzF2TlRDLXBzREx0UkVqaHVrX2Nadw?oc=5"
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVER3THhZcEFDMVJ0dkl4ZU9hbXlQaTlRQVNPQ1FDRWpiMTQ5WlBKMTNnYzZ5R0VsaXh0ZTVyYjVmenRrZFozc29BVFgySjNROWJYeGZsRTlnWmd5SzdwRjd4a3FEbURXQnhJaVFtOXlCa2lQYkhsRkk4YS1fd2ZZb3BET1VBUG9CdkhYcHFDcFl0TlhwanRGZ01JZUttaHktY2t4Y0JfRnZ3cFBiWFE?oc=5"
         }
       ]
     },
     {
-      "id": "75ed4a5d0d63",
-      "title": "MERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid' - EenVandaag",
-      "published": "2026-12-22T16:31:01+00:00",
-      "summary": "MERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagMERS-coronavirus vastgesteld in China&nbsp;&nbsp;Het Nederlands Huisartsen GenootschapIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSMERS-coronavirus duikt op in China, maar grote zorgen zijn er nog niet&nbsp;&nbsp;NU",
+      "id": "836aec47c352",
+      "title": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus - de Volkskrant",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen&nbsp;&nbsp;de VolkskrantDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nb",
       "sources": [
         {
-          "name": "EenVandaag",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2lWcW84ZmkzcnZuaHBabkNZTjc3eWhud1F0Q3VGXzNFbFBYYjF1LVo5RmQyVlFlSlFVUjBxdGtoYmVHWVNURE14aUg3RTJTTmN6QXYxX2xIRHhJY3l4NWZsb0FyZmVsb3ptZndmeGx6R0JQMnpOTjFsLVh3RTlOOFc1RVBPR0ljUHdNTFd1T0ZBNXRIQzhXc0hicUxaOFJxdEVwOUQyR0c4aWdjUVVTNFpWbTh5aU9ZaERIaldn?oc=5"
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNalVqT2swSTJ4eUtfN1VZYVpvS2xETWVhelVHd3VXZzNQNDBWdG1EWjZOUU16Y1pVWVdxdC1zUDlITFctTTNQcDB6NGxXczVNWEVGMW1zSDVGV2hzSFNWcHR2UEV4aHdUNDFHM09UeU03cTQ3T2FWR3ZDaVJPNWttWEc3VTNJS0g5TG5TQ0RwWjRyN2Rqb01Nb2tNc2Y5LTVDWXBIMXpaQkV1RVVXVUZhbmpJMW95RVBHRllHSGF4TlhlV0NhcE5uYkRyYlVTeHVBWjRPemtrZDVYNzhKZTN0NDFrUHhlUWc?oc=5"
         }
       ]
     },
     {
       "id": "f2d31650ef50",
       "title": "Zelf vragen om DNA-test: veel mannen weten niet dat hun prostaatkanker erfelijk is - RTL.nl",
-      "published": "2026-12-24T05:42:26+00:00",
+      "published": "2026-12-24T05:43:33+00:00",
       "summary": "Zelf vragen om DNA-test: veel mannen weten niet dat hun prostaatkanker erfelijk is&nbsp;&nbsp;RTL.nlErfelijke prostaatkanker: DNA en familierisico&nbsp;&nbsp;UMC UtrechtZit prostaatkanker in de familie? Vraag zelf om een DNA-test&nbsp;&nbsp;Nationale Zorggids",
       "sources": [
         {
@@ -40,14 +40,26 @@
       ]
     },
     {
-      "id": "4365637c9512",
-      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
-      "published": "2026-12-23T11:58:57+00:00",
-      "summary": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA&nbsp;&nbsp;National GeographicDeskundigen waarschuwen voor darmkanker bij jongeren: 3 symptomen die gemakkelijk voor spijsverteringsproblemen kunnen worden aangezien.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8e5e06ad3371",
+      "title": "Darmkanker bij jonge mensen: let op deze signalen - Scientias.nl",
+      "published": "2026-12-22T07:30:52+00:00",
+      "summary": "Darmkanker bij jonge mensen: let op deze signalen&nbsp;&nbsp;Scientias.nlWaarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA&nbsp;&nbsp;National GeographicDeskundigen waarschuwen voor darmkanker bij jongeren: 3 symptomen die gemakkelijk voor spijsverteringsproblemen kunnen worden aangezien.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6f8c8e2f598b",
+      "title": "Onderzoek onder 222.000 mensen legt link tussen groene bladgroenten en lager dementierisico - Metronieuws.nl",
+      "published": "2026-12-23T16:01:00+00:00",
+      "summary": "Onderzoek onder 222.000 mensen legt link tussen groene bladgroenten en lager dementierisico&nbsp;&nbsp;Metronieuws.nl",
+      "sources": [
+        {
+          "name": "Metronieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM1dKVnJLVndDZU1mVTFFSkdEZllYTVowdUVKZTdlS3diZWdZVzE2ZUowaHdRRTBQVl9aS2hINklGNTFHOEVHdjVCU3BQbTdqcE1yMDlHZ1VMLUpjYktjdmtkY01USVNTODRqUS01VlFFME1Gd2xEU1pydHFaRDlYSWRHYkwxSWpPY1BfeWxmTDFUUkc0dU9QN1c3SHZoQnB4YmczbGdIMWNOb0VGNWhTdm54SmxSLVJRc3prUVBfeUYtNE1DcjlxanozdDVZY2pJd3RsVVhSdlhHdDFVY2NvZnhn?oc=5"
         }
       ]
     },

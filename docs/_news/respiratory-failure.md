@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over ademhalingsfalen (respiratory failure)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 6 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 7 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over ademhalingsfalen (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over ademhalingsfalen (respiratory failure)?">
-<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “ademhalingsfalen” en
 </ul>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Het redden van een premature baby met RSV en ademhalingsfalen die zuurstofondersteuning nodig had.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVptMGE1dDRDMzZvNkxiNDNvdEhkYTRFNkprZlo5S3liN1BZUmI2V096S2RZRjA5TVl5Y2NPRmRnQUNEZFdUV1lJMXFvSUl3eThQeEd1cXZaMU1HZmxKM2hPa19Sem82RkZMNkljWHo0U21rZm1tZm91NEVROFN5Z19CWQ?oc=5)
+
+2026-12-26
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVptMGE1dDRDMzZvNkxiNDNvdEhkYTRFNkprZlo5S3liN1BZUmI2V096S2RZRjA5TVl5Y2NPRmRnQUNEZFdUV1lJMXFvSUl3eThQeEd1cXZaMU1HZmxKM2hPa19Sem82RkZMNkljWHo0U21rZm1tZm91NEVROFN5Z19CWQ?oc=5)
+
+---
 
 ### [Aanhoudende koorts, ademhalingsfalen als gevolg van Strongyloides-sepsis en meervoudig orgaanfalen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXp6VjBiVHRNanV5bk9KN21kcEFaMVdIV1BSS2hta0hvR2FoMm9IZHY0TnF2YnBXdjdpTnhRQldGVWt3RmFWQlpXZmk2cnVKMUpGWVlDaU82T1BfTmQ0ZUppWlRuMWg5TGtpVl9ubmU0SjZGby1tQ1lIbkRlck50Uk5hbUxYT3ZFMGFLdlpCN29HZ3IyZldOb2ZZOU8?oc=5)
 

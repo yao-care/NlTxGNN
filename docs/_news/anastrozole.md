@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Anastrozole. 5 voorspelde indicaties."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Anastrozole?">
-<strong>Anastrozole</strong> heeft momenteel <strong>42 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Anastrozole</strong> heeft momenteel <strong>44 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (42)
+## Gerelateerd nieuws (44)
 
 ### [Nu er meer behandelingsmogelijkheden voor leukemie zijn, moeten jongeren alert zijn op vroege signalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5)
 
@@ -46,6 +46,26 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5)
+
+---
+
+### [Zijn familie nam al afscheid en zijn rechterbeen bleef verlamd, maar Dieter (38) overwon leukemie: “Ik leef nu alsof elke dag mijn laatste is” (Krant van West-Vlaanderen)](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMEVLY2FKLXpHT0hWR1JLSEtIeDNrRzFBY2tkcHY2XzlZMGliUmtsMlBLUGNlWFVySXJ3NE5zOXNrOC1zX0NzVkZPMzF5akREUW15ZWlJN2hWNFg5NXFfbEdFSGpyWjhSV2JBVlMwa3FLOW5YNTQ0Ri1GS0JTRU1jazVScW9wQjBEbm8wQzBTZzg4ZXZWWndSMHI1MEx0azFDWjNJZWRLUER2aDVPQW1oMEtMdzg2cDlwYUVMRGhjQmg5N0l0RV93Vmg1Y3lyWEFiSDM4UXJWMVQwLXo5WHc5QVNkV1FENllDZDRxV2lvcFlzQjdFN0VaM2J6TjJJcVk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [KW.be](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMEVLY2FKLXpHT0hWR1JLSEtIeDNrRzFBY2tkcHY2XzlZMGliUmtsMlBLUGNlWFVySXJ3NE5zOXNrOC1zX0NzVkZPMzF5akREUW15ZWlJN2hWNFg5NXFfbEdFSGpyWjhSV2JBVlMwa3FLOW5YNTQ0Ri1GS0JTRU1jazVScW9wQjBEbm8wQzBTZzg4ZXZWWndSMHI1MEx0azFDWjNJZWRLUER2aDVPQW1oMEtMdzg2cDlwYUVMRGhjQmg5N0l0RV93Vmg1Y3lyWEFiSDM4UXJWMVQwLXo5WHc5QVNkV1FENllDZDRxV2lvcFlzQjdFN0VaM2J6TjJJcVk?oc=5)
+
+---
+
+### [Deborah (34) overleefde brandwonden en leukemie, nu raakt ze heel Nederland met het lied van haar neef MICHA - De Gelderlander](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYUM0aUlId1MxdjV5ZVg4eko1UVBsbnUzSTcyWTVZTnF3Tl9INWZVbmxfazZLejRaWFNQWjdkQzVDWnpIcnktcVE1ZDk2R2hjeHl4a1d1WXpXeXluU1RHbG95NGdhUWVmOUlEalpGMWhxR2tNcjBsS2hOZXJLRVFOM1pqWmNjZ1BQTWtlSER2MXljVWdGMnBjZHFhSlZVWjdHSUtMV1gyeF9aQi1uSDNMVlV4UDkyRW1QUlFab1FxaFNXbkRRRi1MRjJvckVrNGlxUGhFU2l6N2tYcDVERHVHeFRCM2s?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYUM0aUlId1MxdjV5ZVg4eko1UVBsbnUzSTcyWTVZTnF3Tl9INWZVbmxfazZLejRaWFNQWjdkQzVDWnpIcnktcVE1ZDk2R2hjeHl4a1d1WXpXeXluU1RHbG95NGdhUWVmOUlEalpGMWhxR2tNcjBsS2hOZXJLRVFOM1pqWmNjZ1BQTWtlSER2MXljVWdGMnBjZHFhSlZVWjdHSUtMV1gyeF9aQi1uSDNMVlV4UDkyRW1QUlFab1FxaFNXbkRRRi1MRjJvckVrNGlxUGhFU2l6N2tYcDVERHVHeFRCM2s?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWFhNdmF4bXVQU3JqRHBYSTh1OVdmTEVnWlFOUTl0cFRMaHBWT05kdUJhNjFuQk11LVJFNzNJLWwweEx5c29kaHRGMXpvZjUxbzZCdjEteENwRTc5ck5NMkJPRFVDam5sMWFPSm9zNnltczFWV2xKU3R5cGp4YWlyVEd4bWc2UF85amt3V18zS0RuTTZvcUxTSXIxT1YySW9vUmVxTEdpdmg4ZU9ZZUZ0cDdJblhGckZ1NkZpVkxzZU81emh4WTlzcldDS0FpQmZ1ZUFPeFd0cw?oc=5)
 
 ---
 

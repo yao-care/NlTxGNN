@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Chlorambucil. 5 voorspelde indicaties."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Chlorambucil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Chlorambucil?">
-<strong>Chlorambucil</strong> heeft momenteel <strong>18 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Chlorambucil</strong> heeft momenteel <strong>21 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Chlorambucil met he
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (18)
+## Gerelateerd nieuws (21)
+
+### [Frieda (57) leeft al 9 jaar met longkanker en vertelt](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5)
+
+2026-12-25 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Libelle](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5)
+
+---
+
+### [Medisch nieuws, update 25 december: Vroegtijdige opsporing van longkanker vermindert de ziektelast en de behandelingskosten.](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTJaM2FqaV93VEx3V3ZCcWUtNlZaemk4Q2FuQUMzLV9zOXNxemVpckxPTUFsWU10T2M4T3dEZzRfVlNQamlwSGNTd0tPdlNzeDB5cnpnNjBFSVRRRFp5ZHZjN3BnbXB5eFFMWjYtdFVtclFfNGpfbGN6ZjI1N2hBNXkwVi1aY1VVNDVwYUk0Z0IxYzJLVDZlZlZDTE9FV2FvLV9YX0IwcmExXzdrdWFuS3pVaEpYOFJtMHRHNg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTJaM2FqaV93VEx3V3ZCcWUtNlZaemk4Q2FuQUMzLV9zOXNxemVpckxPTUFsWU10T2M4T3dEZzRfVlNQamlwSGNTd0tPdlNzeDB5cnpnNjBFSVRRRFp5ZHZjN3BnbXB5eFFMWjYtdFVtclFfNGpfbGN6ZjI1N2hBNXkwVi1aY1VVNDVwYUk0Z0IxYzJLVDZlZlZDTE9FV2FvLV9YX0IwcmExXzdrdWFuS3pVaEpYOFJtMHRHNg?oc=5)
+
+---
+
+### [Ellipses Pharma verwelkomt de goedkeuring van EP0031 (Lunbotinib) door China's NMPA voor de behandeling van RET-fusie-positieve niet-kleincellige longkanker - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kleincellige longkanker</span> <span class="news-indication-tag">niet-kleincellige longkanker</span>
+
+<span class="news-basis">Verband: “kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5); “niet-kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5)
+
+---
 
 ### [Terugblik: bijeenkomst voor mensen met longkanker met een mutatie in het UMCG - Longkanker Nederland](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkdaOVdJODVybzJneld5OGdTV1NQbDU5NHZWcXllbFRNcjJ3UXFlcXVSNzFxSy1NWnZqbkUwdVFmZlpqOVZKOXhlYlluVTVFbVI5Y0ZWdXROcERkRE9tNDFJTTJ2RkJXVWoyeVV5STlORFZYbTYtRDVoQ3FNMko4cGw3V01GeklBM042VDlHek4wcUxvRktNNkNfdXhpcWZTOTJnandIUHhmUU84R19MWFJteVpXbE1wWWc?oc=5)
 

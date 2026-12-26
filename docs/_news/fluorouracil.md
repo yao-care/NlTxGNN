@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fluorouracil. 10 voorspelde indicaties."
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Fluorouracil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fluorouracil?">
-<strong>Fluorouracil</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fluorouracil</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fluorouracil met he
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (14)
+
+### [Gratis screening op leverkanker en schildklieraandoeningen.](https://news.google.com/rss/articles/CBMihgFBVV95cUxORXN1TFRPc2dzbnJIUF9ldVA5MlpFSlAzRUZudmdObWYwVThqU01FTGVKdmhEbW1XYWtZaDlVdTUzeGRlc2RHVkVPM3ptblExbWpkYlBteWlyR05nSk5QbThlUElld3VrZS0zNGZuUldjdklhc3lHem41S1oycUkyblFEQktxUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leverkanker</span>
+
+<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxORXN1TFRPc2dzbnJIUF9ldVA5MlpFSlAzRUZudmdObWYwVThqU01FTGVKdmhEbW1XYWtZaDlVdTUzeGRlc2RHVkVPM3ptblExbWpkYlBteWlyR05nSk5QbThlUElld3VrZS0zNGZuUldjdklhc3lHem41S1oycUkyblFEQktxUQ?oc=5)
+
+---
 
 ### [Het hoofd van de oncologieafdeling van het Bach Mai-ziekenhuis schetst de groepen mensen die in aanmerking komen voor screening op leverkanker.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2V5RlY1Z3NQeEhpYXk0UlM5N0UtWnY0VWxUSnc5ejlDYjVScVZpSkpiLWprUGd0M0k0WmhEZnhaUFFfeXdSZXZKbk54ZUpqWUYtdE9vdkttMGFsOWVHVl9kUGd1UF9Ua2dsZTRCdXJENTgyc1JEQ01OT25BcVA3bVRTeHVTQUVYREYxTFpaRVVUeUpETkdHam5RUUdIbkwzTUxLUFJXZklSekE?oc=5)
 

@@ -109,12 +109,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/neuroblastoma/",
@@ -228,6 +228,18 @@
       "count": 3
     }
   ],
+  "/drugs/biotin/": [
+    {
+      "url": "/news/biotin/",
+      "title": "Nieuws over Biotin",
+      "count": 1
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "Nieuws over indigestie (dyspepsia)",
+      "count": 1
+    }
+  ],
   "/drugs/budesonide/": [
     {
       "url": "/news/budesonide/",
@@ -280,12 +292,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/cefazolin/": [
@@ -304,17 +316,17 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -517,12 +529,12 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/neuroblastoma/",
@@ -587,12 +599,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
@@ -614,7 +626,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 41
+      "count": 43
     }
   ],
   "/drugs/droperidol/": [
@@ -696,17 +708,17 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ethambutol/": [
@@ -848,12 +860,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Nieuws over Fluorouracil",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/fosfomycin/": [
@@ -889,12 +901,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/glimepiride/": [
@@ -1713,12 +1725,12 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/neuroblastoma/",

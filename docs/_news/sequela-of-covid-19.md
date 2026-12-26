@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over long covid (sequela of covid-19)"
+title: "Nieuws over postcovid (sequela of covid-19)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over long covid (sequela of covid-19). 22 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over postcovid (sequela of covid-19). 23 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
-# Nieuws over long covid (sequela of covid-19)
+# Nieuws over postcovid (sequela of covid-19)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over postcovid (sequela of covid-19)?">
+<strong>postcovid (sequela of covid-19)</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “postcovid” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (22)
+## Gerelateerd nieuws (23)
+
+### [Kerst in een stille, donkere kamer: 'Postcovid stopt niet tijdens de feestdagen'](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWVxOVlZa1pJdXFvN0ZPU2djVnhDZE1pVnNZMFhYQVFjWktlazh2Uk5TT3pMdGFSZktwM2NtNUZXd1l0M2NaM05xV3FsWjg5ZnRUcWZ1LXJUS1NaTm1sQk9BWVR2ZjRjOXBpZWhuUlNYN1ZRV0ZOTTRUT2lBVkl4Wk9LRUJsZVJwbTBrNjlkV1FrRUM4aXlEQ096S0FmN3BtQTJublJWTHNESktTUWRlZWVPMA?oc=5)
+
+2026-12-24
+
+Bron: [RTL.nl](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWVxOVlZa1pJdXFvN0ZPU2djVnhDZE1pVnNZMFhYQVFjWktlazh2Uk5TT3pMdGFSZktwM2NtNUZXd1l0M2NaM05xV3FsWjg5ZnRUcWZ1LXJUS1NaTm1sQk9BWVR2ZjRjOXBpZWhuUlNYN1ZRV0ZOTTRUT2lBVkl4Wk9LRUJsZVJwbTBrNjlkV1FrRUM4aXlEQ096S0FmN3BtQTJublJWTHNESktTUWRlZWVPMA?oc=5)
+
+---
 
 ### [Van long covid naar een eigen horlogemerk › GROC - Groninger Ondernemers Courant](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWo2UWtMbGxQZzBNaEJSQ2tKV29FSER3ZEc4VEozMGRiWGJ2RGVkMVZJVmo1VG5ER0ttNXRUTEZ6Ml9ZdVFEcFVabUhXNUdjUGhBXzFrdHVDU2s0R1ZqVWU2NGJvbHdLWlh4MnRZUXh5bHIwYTZhU1JQRWNIakdKZkE1d3BkNHY2NVNBNWlNRUwzWTlBYmc?oc=5)
 

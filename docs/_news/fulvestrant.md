@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fulvestrant. 10 voorspelde indicaties."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Fulvestrant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fulvestrant?">
-<strong>Fulvestrant</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fulvestrant</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fulvestrant met het
 <p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
+
+### [Bloedonderzoek auto-immuunziekten: reuma, lupus, coeliakie - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VTdU92dkJwbG5lNmJfcXZFVzFlWUZRNHlKMFJVcm45RUNqS1hzVTFrLUdkRVoyWjM0Q2RoSlVSM2lpdWJKNXo5d0RyU2o4b3JLSVBGeVRmSjZkQjNSUEM3X3hjWFBPVUtZb3d1QW02VU9RcWRJNHlwY2wwZ2NUM3JOd3R0a2hhb1RhdGw0M2pGNHN2a2x4UHM4OVdaYVRVNElROGQ4OA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">reuma</span>
+
+<span class="news-basis">Verband: “reuma” → voorspelde indicatie “Reumatoïde artritis (rheumatoid arthritis)” (L5)</span>
+
+Bron: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VTdU92dkJwbG5lNmJfcXZFVzFlWUZRNHlKMFJVcm45RUNqS1hzVTFrLUdkRVoyWjM0Q2RoSlVSM2lpdWJKNXo5d0RyU2o4b3JLSVBGeVRmSjZkQjNSUEM3X3hjWFBPVUtZb3d1QW02VU9RcWRJNHlwY2wwZ2NUM3JOd3R0a2hhb1RhdGw0M2pGNHN2a2x4UHM4OVdaYVRVNElROGQ4OA?oc=5)
+
+---
 
 ### [Roos: ‘Met dit magische spul kan ik al mijn acne-littekentjes verbloemen’](https://news.google.com/rss/articles/CBMickFVX3lxTE9qQlJxZkZYbXFSekdjYU5vd3l2SjRZSzJQRk1aMlh2RXh4SEZ0bUk0MTNOQW5IUGU2NnBiT2FZMVZNZ2tqQjVmOUlCb1d6d0hNVXE2ODkzT0tyRWtlaEpXUnVGeXpnV05wZEdMZFdMc2RFQQ?oc=5)
 

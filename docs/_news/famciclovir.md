@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>29 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (29)
+## Gerelateerd nieuws (30)
+
+### [Kerst in een stille, donkere kamer: 'Postcovid stopt niet tijdens de feestdagen'](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWVxOVlZa1pJdXFvN0ZPU2djVnhDZE1pVnNZMFhYQVFjWktlazh2Uk5TT3pMdGFSZktwM2NtNUZXd1l0M2NaM05xV3FsWjg5ZnRUcWZ1LXJUS1NaTm1sQk9BWVR2ZjRjOXBpZWhuUlNYN1ZRV0ZOTTRUT2lBVkl4Wk9LRUJsZVJwbTBrNjlkV1FrRUM4aXlEQ096S0FmN3BtQTJublJWTHNESktTUWRlZWVPMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Verband: “postcovid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [RTL.nl](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWVxOVlZa1pJdXFvN0ZPU2djVnhDZE1pVnNZMFhYQVFjWktlazh2Uk5TT3pMdGFSZktwM2NtNUZXd1l0M2NaM05xV3FsWjg5ZnRUcWZ1LXJUS1NaTm1sQk9BWVR2ZjRjOXBpZWhuUlNYN1ZRV0ZOTTRUT2lBVkl4Wk9LRUJsZVJwbTBrNjlkV1FrRUM4aXlEQ096S0FmN3BtQTJublJWTHNESktTUWRlZWVPMA?oc=5)
+
+---
 
 ### [Van long covid naar een eigen horlogemerk › GROC - Groninger Ondernemers Courant](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWo2UWtMbGxQZzBNaEJSQ2tKV29FSER3ZEc4VEozMGRiWGJ2RGVkMVZJVmo1VG5ER0ttNXRUTEZ6Ml9ZdVFEcFVabUhXNUdjUGhBXzFrdHVDU2s0R1ZqVWU2NGJvbHdLWlh4MnRZUXh5bHIwYTZhU1JQRWNIakdKZkE1d3BkNHY2NVNBNWlNRUwzWTlBYmc?oc=5)
 

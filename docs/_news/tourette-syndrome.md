@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over Tourette (tourette syndrome)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over Tourette (tourette syndrome). 7 berichten, 11 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over Tourette (tourette syndrome). 8 berichten, 11 gerelateerde geneesmiddelen."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
+<strong>Tourette (tourette syndrome)</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 11 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “Tourette” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
+
+### [Maastrichtse behandeling tegen Gilles de la Tourette maakt Mats een ander mens](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGNNLW11a0FUM2lZZzdCeWZvdTYzMV9FTXd4ODJ2QWxvSVJRdE9YOTVPM1VNSHRjN3gzb21jc3JsX2p1OXVoa0dSTno5bU9tOW9mTzVfZ2taT2ljbjR4QVF1UFJwSTczOWlvSFRxWGVjaE5tZ19MOUZWVmcwc0lFcGYyV3lkbFVTYlNyNEZHQWYzNkpvd1dRdHd0eVhoYlcyd3hpUjByVlhyN2VNNnBIZ04yc3RnQQ?oc=5)
+
+2026-12-26
+
+Bron: [L1](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGNNLW11a0FUM2lZZzdCeWZvdTYzMV9FTXd4ODJ2QWxvSVJRdE9YOTVPM1VNSHRjN3gzb21jc3JsX2p1OXVoa0dSTno5bU9tOW9mTzVfZ2taT2ljbjR4QVF1UFJwSTczOWlvSFRxWGVjaE5tZ19MOUZWVmcwc0lFcGYyV3lkbFVTYlNyNEZHQWYzNkpvd1dRdHd0eVhoYlcyd3hpUjByVlhyN2VNNnBIZ04yc3RnQQ?oc=5)
+
+---
 
 ### [Eindelijk rust na jaren van kwelling door Gilles de la Tourette](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjRKQkc2Ykx2NlBGLUV5Z0tZX25vcFgtT3B5dUg2emJmYWVGbDlGSHhzMGFCNFlLUjhtSHhhOFBMLXFaUFlOaXNzU19JTmpWT0s3cVNtQk9LLW4ycGFBZURQSDM4TlRHN3l6TXJGR3dCM3ZKSVFwSXZKcXFTWUFjbWNWdjdhaEtzLVB3bXZUN0JUVTB6S1dydk1hTDFVOHI1TU1JRmw4MnF1UEtyNTU4VTBR?oc=5)
 

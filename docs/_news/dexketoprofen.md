@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Dexketoprofen. 10 voorspelde indicaties."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Dexketoprofen?">
-<strong>Dexketoprofen</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Dexketoprofen</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dexketoprofen met h
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Bloedonderzoek auto-immuunziekten: reuma, lupus, coeliakie - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VTdU92dkJwbG5lNmJfcXZFVzFlWUZRNHlKMFJVcm45RUNqS1hzVTFrLUdkRVoyWjM0Q2RoSlVSM2lpdWJKNXo5d0RyU2o4b3JLSVBGeVRmSjZkQjNSUEM3X3hjWFBPVUtZb3d1QW02VU9RcWRJNHlwY2wwZ2NUM3JOd3R0a2hhb1RhdGw0M2pGNHN2a2x4UHM4OVdaYVRVNElROGQ4OA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">reuma</span>
+
+<span class="news-basis">Verband: “reuma” → voorspelde indicatie “Reumatoïde artritis (rheumatoid arthritis)” (L5)</span>
+
+Bron: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VTdU92dkJwbG5lNmJfcXZFVzFlWUZRNHlKMFJVcm45RUNqS1hzVTFrLUdkRVoyWjM0Q2RoSlVSM2lpdWJKNXo5d0RyU2o4b3JLSVBGeVRmSjZkQjNSUEM3X3hjWFBPVUtZb3d1QW02VU9RcWRJNHlwY2wwZ2NUM3JOd3R0a2hhb1RhdGw0M2pGNHN2a2x4UHM4OVdaYVRVNElROGQ4OA?oc=5)
+
+---
 
 ### [Chase the dream: Anette Visser over grenzen verleggen, reuma en dromen najagen](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRyTVF4bFdRWFQ0cWtjMDRMQndVTDNRVk5peEx1MGc3VXR3Zl9GTXNUbkpIWThOdkxURDV3ck50ZmI0cUEwemtlbVR6U2NrUGo1UUZsbEpCWHRram9ZWHdmamJtOHVMUVJ6OTRubG82RnA0MnRBUGp5eVFjUk9xeWk5SlpRYkxwTXNpNU5VRmV5UEkzVzZtclFxbjhYSGpFcWU3Uk1LSERYOVZV?oc=5)
 

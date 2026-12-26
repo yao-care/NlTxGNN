@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Zuclopenthixol. 9 voorspelde indicaties."
 permalink: /news/zuclopenthixol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Zuclopenthixol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Zuclopenthixol?">
-<strong>Zuclopenthixol</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Zuclopenthixol</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Zuclopenthixol met 
 <p><a href="{{ '/drugs/zuclopenthixol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">schizofrenie</span>
+
+<span class="news-basis">Verband: “schizofrenie” → oorspronkelijke indicatie</span>
+
+Bron: [historianet.nl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5)
+
+---
 
 ### [“Hij heeft nooit diagnose gekregen”: vrouw Paris komt terug op uitspraken rond schizofrenie van Tyson Fury, gevecht met Anthony Joshua even op de helling](https://news.google.com/rss/articles/CBMimAJBVV95cUxOU19BYjhhQlROMThKZzNPbG1rbXFDbTBsX3ZiUmVQWUZtWkFDeGQ2YzFWY0JwYllwT1Z4MzNPY3pDREJHN2QxNFM5MXZfLWF2OGtGenRGR0NRWHdWQXZLTVFTY1lBWGRvZzd3WG45aXg4Uk52clZtNVhvODZVNWlUajZJMmpxXzBoYnoyTnNvREdIOV9tY2JBWlpvcmpZNWVOU0htV3NSZTAzUmxYT0FPd0FqVlhYZS1kS0h3WVBXUGt6TS1EY1VkODkwVmU0eEtpRnd2T194Z3JiZnFNU19TdGhjZWVCQXNPRkFzOHdVWHFzSHYwWGM3WnBTa3RPeWpPRVpxVTNJQUNlYjNtTUFMNEs1MVFEVENR?oc=5)
 

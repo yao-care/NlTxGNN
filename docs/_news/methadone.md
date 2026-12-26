@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Methadone. 7 voorspelde indicaties."
 permalink: /news/methadone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Methadone?">
-<strong>Methadone</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Methadone</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Methadone met het l
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (12)
+## Gerelateerd nieuws (13)
+
+### [Maastrichtse behandeling tegen Gilles de la Tourette maakt Mats een ander mens](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGNNLW11a0FUM2lZZzdCeWZvdTYzMV9FTXd4ODJ2QWxvSVJRdE9YOTVPM1VNSHRjN3gzb21jc3JsX2p1OXVoa0dSTno5bU9tOW9mTzVfZ2taT2ljbjR4QVF1UFJwSTczOWlvSFRxWGVjaE5tZ19MOUZWVmcwc0lFcGYyV3lkbFVTYlNyNEZHQWYzNkpvd1dRdHd0eVhoYlcyd3hpUjByVlhyN2VNNnBIZ04yc3RnQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Verband: “Tourette” → voorspelde indicatie “Tourette-syndroom (Tourette syndrome)” (L4)</span>
+
+Bron: [L1](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGNNLW11a0FUM2lZZzdCeWZvdTYzMV9FTXd4ODJ2QWxvSVJRdE9YOTVPM1VNSHRjN3gzb21jc3JsX2p1OXVoa0dSTno5bU9tOW9mTzVfZ2taT2ljbjR4QVF1UFJwSTczOWlvSFRxWGVjaE5tZ19MOUZWVmcwc0lFcGYyV3lkbFVTYlNyNEZHQWYzNkpvd1dRdHd0eVhoYlcyd3hpUjByVlhyN2VNNnBIZ04yc3RnQQ?oc=5)
+
+---
 
 ### [Griep, corona of verkoudheid: zo herken je het verschil deze winter](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXJVXzJpVHFJRmxQZ3dWTFJWQ0ItVFdFclhlSlpNNEhoaV9zbE5HZjVnYjYzeEw2X3FocHdydjg3eXhudndpNFVOOEppNlphOXJyVUlKSmtNRmFOMkItS1V0S3BnaG5zbm1DTjRWcmlHMkItLTh3TE83UF9HMmI0ZnpOUTh2VTBtZUF1bko3aWdkMUxmNUtn?oc=5)
 

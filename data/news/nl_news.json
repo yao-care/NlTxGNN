@@ -1,7 +1,7 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-26T13:39:34.174366+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-26T22:21:13.015111+00:00",
+  "count": 6,
   "news": [
     {
       "id": "a375a5ae5bf6",
@@ -28,14 +28,14 @@
       ]
     },
     {
-      "id": "f3b21b6fed07",
-      "title": "Decemberkilo’s? Zoveel kun je daadwerkelijk aankomen tijdens de feestdagen - De Telegraaf",
-      "published": "2026-12-25T06:00:00+00:00",
-      "summary": "Decemberkilo’s? Zoveel kun je daadwerkelijk aankomen tijdens de feestdagen&nbsp;&nbsp;De TelegraafEmina Zorlak: ‘Met deze tips zit je dit jaar niet met een opgeblazen buik aan het kerstdiner!’&nbsp;&nbsp;MAX VandaagHoe vermijd je indigestie tijdens de feestdagen? Maagspecialist geeft advies: “Vermijd een hele dag vasten om er dan in te vliegen”&nbsp;&nbsp;HLNDecemberkilo’s: hoeveel kom je aan tijdens de feesten? (Minder dan je denkt)&nbsp;&nbsp;trendystyleDiëtist Michaël Sels geeft tips om extra",
+      "id": "4365637c9512",
+      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
+      "published": "2026-12-23T11:58:57+00:00",
+      "summary": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA&nbsp;&nbsp;National GeographicDarmkanker bij jonge mensen: let op deze signalen&nbsp;&nbsp;Scientias.nlOp 17-jarige leeftijd werd bij hem darmkanker vastgesteld.&nbsp;&nbsp;Vietnam.vnArtsen waarschuwen, op basis van het geval van een 17-jarige patiënt, dat je niet tot je middelbare leeftijd moet wachten om je zorgen te maken over darmkanker.&nbsp;&nbsp;Vietnam.vnEen 15-jarig meisje is overleden aan kan",
       "sources": [
         {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNXI3SkVSYXZmdS1OTFRBQlNMRFpiWUZJazdvUG42b1NfbGlQamZ5RjdWWFhqMFVjalZ3UjJGSkVaVzhiekJLc25jWDN6SVVDeGNRazlyc2E1d19md1ZKdFFzTFNrWlhITlBTZjBUZjVSSkpJY21ZRVl6N0NjR1h0UVlqeXU5NUVaRWNncGgtWmJxT095WC1wVlZBS0t2bWlsSlJSVU1ET3dKb1k5dGFBUTdjY3VncDBucDdUcHdjVHlsWGM?oc=5"
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
         }
       ]
     },
@@ -43,35 +43,11 @@
       "id": "8634eda2919e",
       "title": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig - Westlanders.nu",
       "published": "2026-12-24T14:16:30+00:00",
-      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nuGriep, corona en het RS-virus gaan rond met kerst, maar de griepgolf begon dit seizoen ongewoon vroeg&nbsp;&nbsp;DuurzaamnieuwsGriepseizoen thuis: zo verlaag je het besmettingsrisico tijdens de feestdagen&nbsp;&nbsp;upday NewsVan handen wassen tot ramen openzetten: HLN-huisarts legt uit hoe je besmettingen met wintervirussen aan de feesttafel beperkt&nbsp;&nbsp;HLN",
+      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nuGriep, corona en het RS-virus gaan rond met kerst, maar de griepgolf begon dit seizoen ongewoon vroeg&nbsp;&nbsp;DuurzaamnieuwsGriepseizoen thuis: zo verlaag je het besmettingsrisico tijdens de feestdagen&nbsp;&nbsp;upday NewsZiekenhuisopnames voor luchtweginfecties al op piekniveau van vorige winters&nbsp;&nbsp;Artsenkrant",
       "sources": [
         {
           "name": "Westlanders.nu",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0xXOVFQZzVWS0RtY3VNT1NUeVplOEhFTWoxaEdfNzRwd2g4NjRib0lJWC1HMGlRZnZTaEtHRHoyUWtPTFdQUWxTUS1wU2NPdXlqalFWOGF2VVhYb0V4NXB1X1pvZDJtQkhkekZ4aXVTNzFUZUVnSG9hY1UxRktFeE9rc0xUbElGMFNEbnRndFNPNHBKR1ZOSnh3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f2d31650ef50",
-      "title": "Zelf vragen om DNA-test: veel mannen weten niet dat hun prostaatkanker erfelijk is - RTL.nl",
-      "published": "2026-12-24T05:43:33+00:00",
-      "summary": "Zelf vragen om DNA-test: veel mannen weten niet dat hun prostaatkanker erfelijk is&nbsp;&nbsp;RTL.nlErfelijke prostaatkanker: DNA en familierisico&nbsp;&nbsp;UMC UtrechtZit prostaatkanker in de familie? Vraag zelf om een DNA-test&nbsp;&nbsp;Nationale Zorggids",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkZpOWdaVUF3UEtnblo0SFdUZkZiMTFCMF9qc3VkX2tVNzVIbW5idVNVOE4yNTQzZHVVa015el9yVEM4dlRGcTF5N3M4WDF6eWdpWVZ0X0U2cmsyem10VXJHOXRkb3NWU1lIQ0V3cG8tLV9iSzdqQ1ctQWR1T29BQVl4Yi1BMDgtaGdPdC1Wcw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8e5e06ad3371",
-      "title": "Darmkanker bij jonge mensen: let op deze signalen - Scientias.nl",
-      "published": "2026-12-22T07:30:52+00:00",
-      "summary": "Darmkanker bij jonge mensen: let op deze signalen&nbsp;&nbsp;Scientias.nlWaarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA&nbsp;&nbsp;National GeographicOp 17-jarige leeftijd werd bij hem darmkanker vastgesteld.&nbsp;&nbsp;Vietnam.vnArtsen waarschuwen, op basis van het geval van een 17-jarige patiënt, dat je niet tot je middelbare leeftijd moet wachten om je zorgen te maken over darmkanker.&nbsp;&nbsp;Vietnam.vnEen 15-jarig meisje is overleden aan kan",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWlVoMV9ZVlVFMFhrNEpFT3c5SllGbTZjTGh1QU5Sd1hTMm1HRjNpb1U1TzRQdDBxbzZUeDliWGQxekdTZlNjYmVnelc5MElGOGhtRDlmOFh0aFpIX01xM3pMM1RyQXNOSmpTdGtLaTNQOWxPWUJQMnpn?oc=5"
         }
       ]
     },
@@ -84,6 +60,18 @@
         {
           "name": "Libelle",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "706fb3410c3e",
+      "title": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie - historianet.nl",
+      "published": "2026-12-25T19:30:00+00:00",
+      "summary": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie&nbsp;&nbsp;historianet.nl",
+      "sources": [
+        {
+          "name": "historianet.nl",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5"
         }
       ]
     }

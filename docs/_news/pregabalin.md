@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Pregabalin. 6 voorspelde indicaties."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over Pregabalin
@@ -80,16 +80,6 @@ Bron: [Head Topics](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUhhLUY
 
 ---
 
-### [Angst voor Amerikaanse aanval groeit op Cuba terwijl bevolking kreunt onder olieblokkade - Business AM](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWgtdzFWNEt3RFVWVjZXazlUaHNVUjg0WnlIZW1qLVIxdGlncHhpbnFqVUZaalhqT2Q0cWY3ZkJKb01jQW9LMlJoM0VfeHhDRUF1ZDZ2RkZfd1NiUm9NcnVsRkFfWmFIVTNZMUJkcnd6VERyeWJfWm0zV0R3blZ0a2tScjhCYXJWSWJMdFU3eXhfRnNFckNMUzJ5bklFUWMwdUhPbnB3c3VGRC0tZzZiaQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Business AM](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWgtdzFWNEt3RFVWVjZXazlUaHNVUjg0WnlIZW1qLVIxdGlncHhpbnFqVUZaalhqT2Q0cWY3ZkJKb01jQW9LMlJoM0VfeHhDRUF1ZDZ2RkZfd1NiUm9NcnVsRkFfWmFIVTNZMUJkcnd6VERyeWJfWm0zV0R3blZ0a2tScjhCYXJWSWJMdFU3eXhfRnNFckNMUzJ5bklFUWMwdUhPbnB3c3VGRC0tZzZiaQ?oc=5)
-
----
-
 ### [Buurtbewoners leven in angst na explosies: 'Je bent bang dat je de volgende bent' - Omroep West](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXZEZ3Y0T1NhbVdmVF9mYTdXWUJRd0tOUkxxNlEwR0p4U1dhSGFYTU5nOU0wSG0tTnVKOVdKeXVqbFlDNjh5Z0ROeDNtQk8wLV9BYmhYaEVzQkFPeFVHSlc3WW52ams4TmZRdy11V2lMMHBfdnBhMVdUekpicTRZRUlObVBoTmc3VjFLclp3RVhRXzdhZDg4UDVMNnpESFAxYzYzd3hVMUFQODRiODk0RF9fOWJVU2s?oc=5)
 
 2026-12-24 <span class="news-indication-tag">angst</span>
@@ -97,6 +87,16 @@ Bron: [Business AM](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWgtdzF
 <span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
 
 Bron: [Omroep West](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXZEZ3Y0T1NhbVdmVF9mYTdXWUJRd0tOUkxxNlEwR0p4U1dhSGFYTU5nOU0wSG0tTnVKOVdKeXVqbFlDNjh5Z0ROeDNtQk8wLV9BYmhYaEVzQkFPeFVHSlc3WW52ams4TmZRdy11V2lMMHBfdnBhMVdUekpicTRZRUlObVBoTmc3VjFLclp3RVhRXzdhZDg4UDVMNnpESFAxYzYzd3hVMUFQODRiODk0RF9fOWJVU2s?oc=5)
+
+---
+
+### [Angst voor Amerikaanse aanval groeit op Cuba terwijl bevolking kreunt onder olieblokkade - Business AM](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWgtdzFWNEt3RFVWVjZXazlUaHNVUjg0WnlIZW1qLVIxdGlncHhpbnFqVUZaalhqT2Q0cWY3ZkJKb01jQW9LMlJoM0VfeHhDRUF1ZDZ2RkZfd1NiUm9NcnVsRkFfWmFIVTNZMUJkcnd6VERyeWJfWm0zV0R3blZ0a2tScjhCYXJWSWJMdFU3eXhfRnNFckNMUzJ5bklFUWMwdUhPbnB3c3VGRC0tZzZiaQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Business AM](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWgtdzFWNEt3RFVWVjZXazlUaHNVUjg0WnlIZW1qLVIxdGlncHhpbnFqVUZaalhqT2Q0cWY3ZkJKb01jQW9LMlJoM0VfeHhDRUF1ZDZ2RkZfd1NiUm9NcnVsRkFfWmFIVTNZMUJkcnd6VERyeWJfWm0zV0R3blZ0a2tScjhCYXJWSWJMdFU3eXhfRnNFckNMUzJ5bklFUWMwdUhPbnB3c3VGRC0tZzZiaQ?oc=5)
 
 ---
 

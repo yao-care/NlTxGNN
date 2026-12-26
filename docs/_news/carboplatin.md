@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Carboplatin?">
-<strong>Carboplatin</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Carboplatin</strong> heeft momenteel <strong>18 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Carboplatin met het
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (17)
+## Gerelateerd nieuws (18)
 
 ### [Artsen waarschuwen, op basis van het geval van een 17-jarige patiënt, dat je niet tot je middelbare leeftijd moet wachten om je zorgen te maken over darmkanker.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDBqSHhYdEV2N21xbnpYUzV3RlduRTMxc2Rvdm4ydEtBekJkVTZJSUZrZVVWVHBnLVg5X1JpWEk0Y01sMGRQbGJCbTlWaW9fVVNpc3hZZWdRZ2ZYNUJsUC0zejhVeVYya1BOLUEzd0wzMEowYm9hRUFXUXJ6SUVNTmg0bmFDX1ZSdHg4dlJZUlJGU1RzeGhJWEVMaGd6RGNpZWxScjZyWFg0SkFNM3U0?oc=5)
 
@@ -50,6 +50,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Carboplatin met het
 <span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDBqSHhYdEV2N21xbnpYUzV3RlduRTMxc2Rvdm4ydEtBekJkVTZJSUZrZVVWVHBnLVg5X1JpWEk0Y01sMGRQbGJCbTlWaW9fVVNpc3hZZWdRZ2ZYNUJsUC0zejhVeVYya1BOLUEzd0wzMEowYm9hRUFXUXJ6SUVNTmg0bmFDX1ZSdHg4dlJZUlJGU1RzeGhJWEVMaGd6RGNpZWxScjZyWFg0SkFNM3U0?oc=5)
+
+---
+
+### [Een 17-jarige jongen kreeg de diagnose endeldarmkanker nadat hij bloed in zijn ontlasting had gehad.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1o2TDdfTXVXYVdYUTVJaTZ4NXFmN3JfblF6MmhRSnpRQlZsT2NDVi01cGpMVmdPM3laTEhjY0pyTnhOOVFXS2E0WlRMc3AyTmlXanZvWXlXX1ZqZVNXSmFzUUtxYjRZbGp3RlVwSUFqc0hHeFdtTnNoZ2ZjN1NTVWpSbU5NNm9FUEN5SFZtSE05LW8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">endeldarmkanker</span>
+
+<span class="news-basis">Verband: “endeldarmkanker” → voorspelde indicatie “mucineus adenocarcinoom van het rectum (rectum mucinous adenocarcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1o2TDdfTXVXYVdYUTVJaTZ4NXFmN3JfblF6MmhRSnpRQlZsT2NDVi01cGpMVmdPM3laTEhjY0pyTnhOOVFXS2E0WlRMc3AyTmlXanZvWXlXX1ZqZVNXSmFzUUtxYjRZbGp3RlVwSUFqc0hHeFdtTnNoZ2ZjN1NTVWpSbU5NNm9FUEN5SFZtSE05LW8?oc=5)
 
 ---
 

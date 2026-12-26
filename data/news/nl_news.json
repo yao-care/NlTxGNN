@@ -1,17 +1,17 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-26T06:33:17.540475+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-26T13:39:34.174366+00:00",
+  "count": 7,
   "news": [
     {
-      "id": "3a3d91e4e56e",
-      "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen - AD.nl",
-      "published": "2026-12-24T11:44:42+00:00",
-      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
+      "id": "a375a5ae5bf6",
+      "title": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven - NU",
+      "published": "2026-12-24T10:00:24+00:00",
+      "summary": "Artsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT29yUExuOHVYLWc2OVVEMmpNenFiUVcwTmRKUXR6X19TcURIRzRDbVVweUlyaXNrcUt1WGFBZ1NqaWRjdERYd0ZVbFNsaXdRSGM2ZGh3ZEZlWEpCTF9ZOTh4bW4yRXducm1nTmdMVDNUV05LUC1qMzFOc002ckoxVXRjSXZTN2ZZZUpyUjlveUlINlN5OTM5REhpWm1rV19OcU85OTJvNDNGNmZYZDd5NklKZjRpUjA?oc=5"
+          "name": "NU",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVER3THhZcEFDMVJ0dkl4ZU9hbXlQaTlRQVNPQ1FDRWpiMTQ5WlBKMTNnYzZ5R0VsaXh0ZTVyYjVmenRrZFozc29BVFgySjNROWJYeGZsRTlnWmd5SzdwRjd4a3FEbURXQnhJaVFtOXlCa2lQYkhsRkk4YS1fd2ZZb3BET1VBUG9CdkhYcHFDcFl0TlhwanRGZ01JZUttaHktY2t4Y0JfRnZ3cFBiWFE?oc=5"
         }
       ]
     },
@@ -19,11 +19,35 @@
       "id": "836aec47c352",
       "title": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus - de Volkskrant",
       "published": "2026-12-21T16:00:00+00:00",
-      "summary": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSMERS-coronavirus vastgesteld in China&nbsp;&nbsp;Het Nederlands Huisartsen Geno",
+      "summary": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagIn China wordt gezocht naar de oorsprong van drie besmettingen met het mersvirus&nbsp;&nbsp;nrc.nlDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen&nbsp;&nbsp;d",
       "sources": [
         {
           "name": "de Volkskrant",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNalVqT2swSTJ4eUtfN1VZYVpvS2xETWVhelVHd3VXZzNQNDBWdG1EWjZOUU16Y1pVWVdxdC1zUDlITFctTTNQcDB6NGxXczVNWEVGMW1zSDVGV2hzSFNWcHR2UEV4aHdUNDFHM09UeU03cTQ3T2FWR3ZDaVJPNWttWEc3VTNJS0g5TG5TQ0RwWjRyN2Rqb01Nb2tNc2Y5LTVDWXBIMXpaQkV1RVVXVUZhbmpJMW95RVBHRllHSGF4TlhlV0NhcE5uYkRyYlVTeHVBWjRPemtrZDVYNzhKZTN0NDFrUHhlUWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f3b21b6fed07",
+      "title": "Decemberkilo’s? Zoveel kun je daadwerkelijk aankomen tijdens de feestdagen - De Telegraaf",
+      "published": "2026-12-25T06:00:00+00:00",
+      "summary": "Decemberkilo’s? Zoveel kun je daadwerkelijk aankomen tijdens de feestdagen&nbsp;&nbsp;De TelegraafEmina Zorlak: ‘Met deze tips zit je dit jaar niet met een opgeblazen buik aan het kerstdiner!’&nbsp;&nbsp;MAX VandaagHoe vermijd je indigestie tijdens de feestdagen? Maagspecialist geeft advies: “Vermijd een hele dag vasten om er dan in te vliegen”&nbsp;&nbsp;HLNDecemberkilo’s: hoeveel kom je aan tijdens de feesten? (Minder dan je denkt)&nbsp;&nbsp;trendystyleDiëtist Michaël Sels geeft tips om extra",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNXI3SkVSYXZmdS1OTFRBQlNMRFpiWUZJazdvUG42b1NfbGlQamZ5RjdWWFhqMFVjalZ3UjJGSkVaVzhiekJLc25jWDN6SVVDeGNRazlyc2E1d19md1ZKdFFzTFNrWlhITlBTZjBUZjVSSkpJY21ZRVl6N0NjR1h0UVlqeXU5NUVaRWNncGgtWmJxT095WC1wVlZBS0t2bWlsSlJSVU1ET3dKb1k5dGFBUTdjY3VncDBucDdUcHdjVHlsWGM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8634eda2919e",
+      "title": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig - Westlanders.nu",
+      "published": "2026-12-24T14:16:30+00:00",
+      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nuGriep, corona en het RS-virus gaan rond met kerst, maar de griepgolf begon dit seizoen ongewoon vroeg&nbsp;&nbsp;DuurzaamnieuwsGriepseizoen thuis: zo verlaag je het besmettingsrisico tijdens de feestdagen&nbsp;&nbsp;upday NewsVan handen wassen tot ramen openzetten: HLN-huisarts legt uit hoe je besmettingen met wintervirussen aan de feesttafel beperkt&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "Westlanders.nu",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0xXOVFQZzVWS0RtY3VNT1NUeVplOEhFTWoxaEdfNzRwd2g4NjRib0lJWC1HMGlRZnZTaEtHRHoyUWtPTFdQUWxTUS1wU2NPdXlqalFWOGF2VVhYb0V4NXB1X1pvZDJtQkhkekZ4aXVTNzFUZUVnSG9hY1UxRktFeE9rc0xUbElGMFNEbnRndFNPNHBKR1ZOSnh3?oc=5"
         }
       ]
     },
@@ -52,26 +76,14 @@
       ]
     },
     {
-      "id": "6f8c8e2f598b",
-      "title": "Onderzoek onder 222.000 mensen legt link tussen groene bladgroenten en lager dementierisico - Metronieuws.nl",
-      "published": "2026-12-23T16:01:00+00:00",
-      "summary": "Onderzoek onder 222.000 mensen legt link tussen groene bladgroenten en lager dementierisico&nbsp;&nbsp;Metronieuws.nl",
+      "id": "579c8b3d6406",
+      "title": "Frieda (57) leeft al 9 jaar met longkanker en vertelt - Libelle",
+      "published": "2026-12-25T13:04:11+00:00",
+      "summary": "Frieda (57) leeft al 9 jaar met longkanker en vertelt&nbsp;&nbsp;Libelle",
       "sources": [
         {
-          "name": "Metronieuws.nl",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM1dKVnJLVndDZU1mVTFFSkdEZllYTVowdUVKZTdlS3diZWdZVzE2ZUowaHdRRTBQVl9aS2hINklGNTFHOEVHdjVCU3BQbTdqcE1yMDlHZ1VMLUpjYktjdmtkY01USVNTODRqUS01VlFFME1Gd2xEU1pydHFaRDlYSWRHYkwxSWpPY1BfeWxmTDFUUkc0dU9QN1c3SHZoQnB4YmczbGdIMWNOb0VGNWhTdm54SmxSLVJRc3prUVBfeUYtNE1DcjlxanozdDVZY2pJd3RsVVhSdlhHdDFVY2NvZnhn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8634eda2919e",
-      "title": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig - Westlanders.nu",
-      "published": "2026-12-24T14:16:30+00:00",
-      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nu",
-      "sources": [
-        {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0xXOVFQZzVWS0RtY3VNT1NUeVplOEhFTWoxaEdfNzRwd2g4NjRib0lJWC1HMGlRZnZTaEtHRHoyUWtPTFdQUWxTUS1wU2NPdXlqalFWOGF2VVhYb0V4NXB1X1pvZDJtQkhkekZ4aXVTNzFUZUVnSG9hY1UxRktFeE9rc0xUbElGMFNEbnRndFNPNHBKR1ZOSnh3?oc=5"
+          "name": "Libelle",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5"
         }
       ]
     }

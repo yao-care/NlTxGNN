@@ -232,12 +232,12 @@
     {
       "url": "/news/biotin/",
       "title": "Nieuws over Biotin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dyspepsia/",
       "title": "Nieuws over indigestie (dyspepsia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/budesonide/": [
@@ -292,24 +292,29 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
       "count": 17
+    },
+    {
+      "url": "/news/rectum-mucinous-adenocarcinoma/",
+      "title": "Nieuws over endeldarmkanker (rectum mucinous adenocarcinoma)",
+      "count": 1
     }
   ],
   "/drugs/cefazolin/": [
     {
       "url": "/news/cefazolin/",
       "title": "Nieuws over Cefazolin",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/pneumonia/",
       "title": "Nieuws over longontsteking (pneumonia)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/chlorambucil/": [
@@ -599,12 +604,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -901,12 +906,17 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
       "count": 17
+    },
+    {
+      "url": "/news/rectum-mucinous-adenocarcinoma/",
+      "title": "Nieuws over endeldarmkanker (rectum mucinous adenocarcinoma)",
+      "count": 1
     }
   ],
   "/drugs/glimepiride/": [

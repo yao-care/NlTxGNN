@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over longontsteking (pneumonia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over longontsteking (pneumonia). 3 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over longontsteking (pneumonia). 6 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nieuws over longontsteking (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over longontsteking (pneumonia)?">
-<strong>longontsteking (pneumonia)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>longontsteking (pneumonia)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “longontsteking” en t
 </ul>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (6)
+
+### [Een zwangere vrouw van 29 weken verkeert in kritieke toestand als gevolg van complicaties door influenza A, waaronder ernstige longontsteking.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN6NVotSElzWmxRNHRodXlCWGQyUHF5ZEJLZzZqTUJ5NW9oc1piamRBcUlFaWhOT25nMHhkS2NZU3RFank4M0M1eFI4Z3ladlRHYXVsczFqX0xMRVhIREhIaDQtMEY5QlRUdGR3Z0xZT1ExOHhHMFFDSkx4TlBhVm9mRC1VSEZnTzFFTzNkYTlZZWMtemNyQzNPVjM?oc=5)
+
+2026-12-25
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN6NVotSElzWmxRNHRodXlCWGQyUHF5ZEJLZzZqTUJ5NW9oc1piamRBcUlFaWhOT25nMHhkS2NZU3RFank4M0M1eFI4Z3ladlRHYXVsczFqX0xMRVhIREhIaDQtMEY5QlRUdGR3Z0xZT1ExOHhHMFFDSkx4TlBhVm9mRC1VSEZnTzFFTzNkYTlZZWMtemNyQzNPVjM?oc=5)
+
+---
+
+### [Seizoensgriepuitbraken nemen toe, risico op verspreiding tijdens de Tet-vakantie: proactieve preventie om longontsteking en ademhalingsfalen te voorkomen.](https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUpZNVl0WnNkSS05Q3AxWWREMWRRZUdQY0ZLY1UwRnZ1OGZmTlFoUUU4d1hHTVpuc1JpelhRQlJjcFdIbDNucVlKdTRMWFpWeGoyNFJkY0lqWUNMWjY2UV9HUmVJYTg2WDFZNlBuZ01KTEZIYnpDbFFSVmtCT3VIOTVDSHJrdkl5SWp6OHN6X2I1U3F6WXdQOHowcS1BVW1LVG9oc3B6N3BmU3NMYTZvMW0tRXhabXdMdXNRQmlaMA?oc=5)
+
+2026-12-24
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUpZNVl0WnNkSS05Q3AxWWREMWRRZUdQY0ZLY1UwRnZ1OGZmTlFoUUU4d1hHTVpuc1JpelhRQlJjcFdIbDNucVlKdTRMWFpWeGoyNFJkY0lqWUNMWjY2UV9HUmVJYTg2WDFZNlBuZ01KTEZIYnpDbFFSVmtCT3VIOTVDSHJrdkl5SWp6OHN6X2I1U3F6WXdQOHowcS1BVW1LVG9oc3B6N3BmU3NMYTZvMW0tRXhabXdMdXNRQmlaMA?oc=5)
+
+---
 
 ### [Waarschuwing: het RSV-virus kan longontsteking en ernstig ademhalingsfalen veroorzaken.](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zS1FLOWZFWjdUZVdjdlVtS2VJSlhHU0F5czc5aFJmS1FldEtBYzZ3YzV6NjJZWGZtMFRsWkhqYVRqWDR2X1NmaFNJQjdGX1BaS3BaODdLa2UzbllVTkMwd18zNjBmcW9Xa3c0UVFra3NCQ0thSnktTDh3R1ZQZWM?oc=5)
 
 2026-12-20
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zS1FLOWZFWjdUZVdjdlVtS2VJSlhHU0F5czc5aFJmS1FldEtBYzZ3YzV6NjJZWGZtMFRsWkhqYVRqWDR2X1NmaFNJQjdGX1BaS3BaODdLa2UzbllVTkMwd18zNjBmcW9Xa3c0UVFra3NCQ0thSnktTDh3R1ZQZWM?oc=5)
+
+---
+
+### [Waarschuwing: Het RSV-virus veroorzaakt longontsteking en ernstig ademhalingsfalen. Meer dan 80% van de kinderen is vatbaar.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQR3V5ckcxdnNOS3BFMkN1LWlJS1J1UFFDaUFaYWl6NFMxcklEM2dXZ1p4djFqODBuZExDYWZ1ZnN6TzkzTDVWbTliUy1wWVdlcUlGc3JHSXREVkQ2NEhKeG1RNlk1X0JKQWlqcDVOdVkyNDB3ZXJZdTZnNlVfMGkxWElhN3FwbmJLWnpyVzJPa3FLRUR2Q2JJ?oc=5)
+
+2026-12-20
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQR3V5ckcxdnNOS3BFMkN1LWlJS1J1UFFDaUFaYWl6NFMxcklEM2dXZ1p4djFqODBuZExDYWZ1ZnN6TzkzTDVWbTliUy1wWVdlcUlGc3JHSXREVkQ2NEhKeG1RNlk1X0JKQWlqcDVOdVkyNDB3ZXJZdTZnNlVfMGkxWElhN3FwbmJLWnpyVzJPa3FLRUR2Q2JJ?oc=5)
 
 ---
 

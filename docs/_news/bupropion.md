@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bupropion. 10 voorspelde indicaties."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bupropion?">
-<strong>Bupropion</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bupropion</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bupropion met het l
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (14)
+
+### [André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’ - Weekend Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Bron: [Weekend Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5)
+
+---
+
+### [André Hazes open over ADHD en moeilijke schooltijd: gebrek aan vertrouwen bleef hem bij - Weekblad Party](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkxVLXJTQ3VyclM5OVpHcDhNdWJzaGQ2ME1jMldORWlnYzJ3UFd4UTQwRTZ6US1PdVc5Wk5QbWowcm5EN0lzUzRjbGM2LW8tZ1VBN3hVbXctZ0lqMG1wSmxrUk1sbS13ZlN2OVVMUzRfLVFvYXk0Ny1wdTlucWdXMGNLeUNKNVZFYjFDVURXWnpmRHNlMmkxbWtqa2JJV28yQ3BTTmxrS1VzaWE0M3UtWFJB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Bron: [Weekblad Party](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkxVLXJTQ3VyclM5OVpHcDhNdWJzaGQ2ME1jMldORWlnYzJ3UFd4UTQwRTZ6US1PdVc5Wk5QbWowcm5EN0lzUzRjbGM2LW8tZ1VBN3hVbXctZ0lqMG1wSmxrUk1sbS13ZlN2OVVMUzRfLVFvYXk0Ny1wdTlucWdXMGNLeUNKNVZFYjFDVURXWnpmRHNlMmkxbWtqa2JJV28yQ3BTTmxrS1VzaWE0M3UtWFJB?oc=5) · [Headliner.nl](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdlJCLVlNMHRhcTdKcFN0YWVIcWxVbE5qRnBCZnBxRHRnTFJDcFhsTWFzQjdrZ0tyeFl0Y3R0enFzVFd4bVNWSDMyTDA4VndHcG5LaG01dWZSMlBTZl9kUERkQjBYQTNJc2Y5VUJ0MFpDSHBEOHBFZGJZWWJoMHk0cVdwd2JLZmZ3Y05acTM0UnZPVm5nM0Z5S19iMnhIMFBmTDBmYTlydjQ5NHVSUlVidHpmTHc1eXVjQzRGTkZaMHBOeHJJM1VpU0I5amFNalUzbzk5TnRwOA?oc=5)
+
+---
+
+### [Steeds meer vrouwen krijgen de diagnose ADHD. Hoogleraar heeft gezien hoe de ‘perfecte storm’ zich op een bepaald moment in het leven voordoet](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2RGOFp4ZTZRVjlMSWlmTHFoNGd3VmFFRFhFUmd6dkhGRzJackdOaXhvbmlyYWY3dy1GeWlVWFhmR0xIVmYwM083TzhsOGQzbGQySGN5UUV4LWJmRmxPRmhNYnZxMUdpQWRPbU1yUVRoR3dMV1RnVjJVanRpVEF3LUZDX2p6dFlOcjZRdE5IeGV0dENIaW1qODhRWlFOcnFrQU9IX0l4RVQ5NUJ5ZzBQWWlhQ3R3NFJ6MF9fRS11ZVREczlIQ21tTkhGd1A3Tm54SjF1VkZ4bmNUbHk0QkFQcG9hQVdWVlhwVXRoUXdkSE9TdURF?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Bron: [wibnet.nl](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2RGOFp4ZTZRVjlMSWlmTHFoNGd3VmFFRFhFUmd6dkhGRzJackdOaXhvbmlyYWY3dy1GeWlVWFhmR0xIVmYwM083TzhsOGQzbGQySGN5UUV4LWJmRmxPRmhNYnZxMUdpQWRPbU1yUVRoR3dMV1RnVjJVanRpVEF3LUZDX2p6dFlOcjZRdE5IeGV0dENIaW1qODhRWlFOcnFrQU9IX0l4RVQ5NUJ5ZzBQWWlhQ3R3NFJ6MF9fRS11ZVREczlIQ21tTkhGd1A3Tm54SjF1VkZ4bmNUbHk0QkFQcG9hQVdWVlhwVXRoUXdkSE9TdURF?oc=5)
+
+---
 
 ### [ADHD-coach deelt 5 kersttips: zo voorkom je overprikkeling en blijft het thuis gezellig dit jaar - J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
 

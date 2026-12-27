@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cytarabine. 9 voorspelde indicaties."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Cytarabine
@@ -42,6 +42,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cytarabine met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Ederson, ex-Lazio, rondt chemotherapie tegen kanker af - Tu Futbolero](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFBpMkFfakpKN0YyN1dSWlNic1BJc1Q4b1R0aDN2RG5aeXNvUWZaN05ZV2J3MkJocjRqWXM5emtwTEs0WG1yUmNuUFptWTdlYlFMOWcyRjdzcmFUejY4dFFUQ0hTc1dMRHBGeC1RRm9oZWtoNXpnbHFlOFQxdW9zbTdRdEVaSVlBc1JoNzNoa1ZwT0hDVmUzZVNkdGE0UQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Tu Futbolero](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFBpMkFfakpKN0YyN1dSWlNic1BJc1Q4b1R0aDN2RG5aeXNvUWZaN05ZV2J3MkJocjRqWXM5emtwTEs0WG1yUmNuUFptWTdlYlFMOWcyRjdzcmFUejY4dFFUQ0hTc1dMRHBGeC1RRm9oZWtoNXpnbHFlOFQxdW9zbTdRdEVaSVlBc1JoNzNoa1ZwT0hDVmUzZVNkdGE0UQ?oc=5)
+
+---
 
 ### [Na kanker begon Pieter aan zijn droomreis met de fiets, maar bizarre pech gooide roet in het eten: “Daar lachen ze in Thailand blijkbaar niet mee”](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQS0swamlYZk9hMXRZTmdxa3pGaVRHT1Z5ZkF6TFBucGUzNS0xcDBMVGd0c3ViVHRfS3RDekxvNS1YWk9ZLTZBaTFiRHcwbVJiSXp5Nkg0SVVHdjVwWVl4S1F0NXpRQWJoR1NpeHEya3I2cEtVN0VDV1k2cmU5Rm5hdzE2WUI1SGNlX0JKTkxOYkZtcnBjeUh3MnVldVM4ZE9GTDNKd2NVQWdoTU1uX1NodUlUTWgtNmF3UnNuX3ZTVzJaalN3bUhIVF9xa0xHazhveHg1YTlsYmtlSWllSDcya0lHWnNhOFpyZG5ub3VGZ3N0TUhrdVVxYkNEbnVUa0RQSFdNd1V5OTU?oc=5)
 
@@ -120,6 +130,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2N6WTN3
 <span class="news-basis">Verband: “kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3); “niet-kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5)
+
+---
+
+### [Kwaadaardige kanker ontdekt aan de hand van ongebruikelijke symptomen aan de voet.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWtNOWVGNnZyRUJ1VnkycFNkQlhxV0hIWjJxa2MzTkhiTEt0MjB6ek1ObE5BbEE1ekh5b3o1MVpQeFhmanFwRVljOWdVZldjWm9OWllYLUwtd09lUU1DOHhLVURNa3VhVmRORWNSSTNwUnRrT19UQlRDcXotbk9rVFR3UQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWtNOWVGNnZyRUJ1VnkycFNkQlhxV0hIWjJxa2MzTkhiTEt0MjB6ek1ObE5BbEE1ekh5b3o1MVpQeFhmanFwRVljOWdVZldjWm9OWllYLUwtd09lUU1DOHhLVURNa3VhVmRORWNSSTNwUnRrT19UQlRDcXotbk9rVFR3UQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNHMW1Z
 <span class="news-basis">Verband: “tumor” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5)
-
----
-
-### [Lotgenoten die strijden tegen kanker creatief aan de slag met wol, stof en draad: “Iets betekenen voor medemens en wereld beetje mooier maken”](https://news.google.com/rss/articles/CBMiswJBVV95cUxQSlkxMlpFTnRELWNGVVA4VkFxMDYxc3MxYW9zMXp2WXZQSU15Z0RNRi1YLUVnR1NvRVV1TS1jaHVCTElORnJ0OVVheEp4TGlXYXdYMkVXOVlrRjdYX0FKYV9tV085NTZwZWk0RFJrekJSN29Rc1EyR2NEb3hRTk5rdlNmVDcxR0Q4OEdUQ0R4RTdrWWE5NHVsekNXQVdrS1NDaWVheGVjQWoxRjZmZzFOYnRESEtIcFNlMTBjLVJ5LWQzT0FQa1I0SnNaTFROaVFMQkxtYUljdDh6SEZjdmFINjBfVDg1Q3lFSlFzWWEtZnNGODlTNGVnZXZ3amJKdHBudW5Xc3BxeHN5dnY5Qzc4V1hKclFMb2JqQTZ4MEhGT2U5eFJBb3R3VjhsMFlKcUZWOUhN?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiswJBVV95cUxQSlkxMlpFTnRELWNGVVA4VkFxMDYxc3MxYW9zMXp2WXZQSU15Z0RNRi1YLUVnR1NvRVV1TS1jaHVCTElORnJ0OVVheEp4TGlXYXdYMkVXOVlrRjdYX0FKYV9tV085NTZwZWk0RFJrekJSN29Rc1EyR2NEb3hRTk5rdlNmVDcxR0Q4OEdUQ0R4RTdrWWE5NHVsekNXQVdrS1NDaWVheGVjQWoxRjZmZzFOYnRESEtIcFNlMTBjLVJ5LWQzT0FQa1I0SnNaTFROaVFMQkxtYUljdDh6SEZjdmFINjBfVDg1Q3lFSlFzWWEtZnNGODlTNGVnZXZ3amJKdHBudW5Xc3BxeHN5dnY5Qzc4V1hKclFMb2JqQTZ4MEhGT2U5eFJBb3R3VjhsMFlKcUZWOUhN?oc=5)
-
----
-
-### [Advies - niet vergoeden amivantamab (Rybrevant®) in combinatie met chemotherapie voor de behandeling van gevorderde niet-kleincellige longkanker - Zorginstituut Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGJPNlFkbW1fNTdzaGotLTdRWEhMUm5Cb2EzRGRFNWNwNGJ2MlgwTnRVY3JKVGE4REo2SDcwY0lfaTRoUVJ4RVFFWm9RZkFnTkdHNTNpd1ZTcjZHZVQ2QTRzZXlkV0gwQjJWV3c5Z2pvOHUxRmFfbkd3WDlkOHNXaXh1ak1GM0JENldRU3N3Z2NOcGNjSllOdFp3dTE3bF9KVV9fRXhqbkEtREN0UlJxV3h2RHQ0bTlNd1FfLUdpVkFxNUxFdkE2NTVzSTJNSUp3UWNxbm1BVDlaS0hJWEVhZUo5U3RHNE1Q?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kleincellige longkanker</span> <span class="news-indication-tag">niet-kleincellige longkanker</span>
-
-<span class="news-basis">Verband: “kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3); “niet-kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Zorginstituut Nederland](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGJPNlFkbW1fNTdzaGotLTdRWEhMUm5Cb2EzRGRFNWNwNGJ2MlgwTnRVY3JKVGE4REo2SDcwY0lfaTRoUVJ4RVFFWm9RZkFnTkdHNTNpd1ZTcjZHZVQ2QTRzZXlkV0gwQjJWV3c5Z2pvOHUxRmFfbkd3WDlkOHNXaXh1ak1GM0JENldRU3N3Z2NOcGNjSllOdFp3dTE3bF9KVV9fRXhqbkEtREN0UlJxV3h2RHQ0bTlNd1FfLUdpVkFxNUxFdkE2NTVzSTJNSUp3UWNxbm1BVDlaS0hJWEVhZUo5U3RHNE1Q?oc=5)
 
 ---
 

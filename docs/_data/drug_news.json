@@ -169,12 +169,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Nieuws over Baclofen",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/bendamustine/": [
@@ -256,12 +256,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nieuws over Bupropion",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/cabergoline/": [
@@ -292,12 +292,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -466,12 +466,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Nieuws over Clozapine",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -575,12 +575,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Nieuws over Diazepam",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/insomnia/",
@@ -638,22 +638,22 @@
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
-      "count": 16
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Nieuws over verkoudheid (common cold)",
+      "count": 9
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 8
-    },
-    {
-      "url": "/news/common-cold/",
-      "title": "Nieuws over verkoudheid (common cold)",
-      "count": 5
     }
   ],
   "/drugs/duloxetine/": [
@@ -819,12 +819,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Nieuws over Flavoxate",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -906,12 +906,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -1191,17 +1191,17 @@
     {
       "url": "/news/methadone/",
       "title": "Nieuws over Methadone",
-      "count": 13
+      "count": 17
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Nieuws over verkoudheid (common cold)",
+      "count": 9
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 8
-    },
-    {
-      "url": "/news/common-cold/",
-      "title": "Nieuws over verkoudheid (common cold)",
-      "count": 5
     }
   ],
   "/drugs/methionine/": [
@@ -1244,12 +1244,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Nieuws over Midodrine",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/modafinil/": [
@@ -1314,7 +1314,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/olmesartan/": [
@@ -1398,12 +1398,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Nieuws over Pimozide",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/insomnia/",
@@ -1506,12 +1506,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nieuws over Ropinirole",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
@@ -1523,16 +1523,16 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nieuws over Salbutamol",
-      "count": 10
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nieuws over anafylactische reactie (anaphylaxis)",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/common-cold/",
       "title": "Nieuws over verkoudheid (common cold)",
+      "count": 9
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nieuws over anafylactische reactie (anaphylaxis)",
       "count": 5
     }
   ],
@@ -1581,12 +1581,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nieuws over Thiopental",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/substance-abusedependence/",
       "title": "Nieuws over verslaving (substance abuse/dependence)",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/tourette-syndrome/",

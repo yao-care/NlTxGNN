@@ -1,7 +1,761 @@
 {
-  "generated": "2026-12-26T22:23:12.855602+00:00",
-  "count": 556,
+  "generated": "2026-12-27T06:26:49.371326+00:00",
+  "count": 569,
   "news": [
+    {
+      "id": "b911548ce79c",
+      "title": "Last van een verkoudheid? Het kan zomaar hooikoorts zijn!",
+      "published": "2026-12-27T05:05:23+00:00",
+      "sources": [
+        {
+          "name": "Oosterhout.nieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0ZXZUE3b3NrTmNDTV9GWExuSnZWck1rczY5b3dvaGU3cXV1ZWRqZDd3THNoV1kyMU41M2FVZFRSVzd0XzJ1SUhhZ0x0empueDA5QjNQMkhFeks0dmpFU2cxY1VzRUVVUnNmWVFQUGdOUVhqU2tQOEZBUThXVTZvZnprVjFmUnJqQ0hTQmMzbnJDTFdTVUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "verkoudheid",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a33495f0348",
+      "title": "Verslaving aan horrorfilms: een \"psychologische snack\" die tieners helpt stress te verlichten of juist meer problemen veroorzaakt?",
+      "published": "2026-12-27T02:32:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEQ3ampxNFdVVk0wSk10eWs5ZW9SdVhhNElHSjNPVWVwVUt0ZFBLMEtYRVdkb0J5VENidEx3TTR6bkhoZVh6M2E2LWVrSERTYldESmxEVk9IOUphUFY3YlVfY2xlZHRuNHdWRHZDQXF5ZjRLcEFteWZPUEp0LURYNWtldkhxLVZ0T0Y3Z3czNG1aaXpmWExrT3IzaVgzRGdrTmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08a635dd6fca",
+      "title": "‘Ik streef naar een saai leven. Dat is voor mij het mooiste wat er is’. Michael (41) uit Hoogeveen vocht zich los van zijn verslaving - Hoogeveensche Courant",
+      "published": "2026-12-26T20:44:00+00:00",
+      "sources": [
+        {
+          "name": "Hoogeveensche Courant",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOUW8wTzd4OGJQVVJTM2dJVjREVnNtb0NDMGtmbzM2d1Z2amFFRC1ocV96eUhHdm9WcVlJT0RtN3o5Q1BJTE8wRzhybHJPeXdHMUJSM09RcXJiM2g0ZlhHR0MzZGVKQ2lOOWpMMjd4RkpucUNCbDZhaElMb1VMRDlmLVJZcXNpR3NRVWZDUWF3RHRWQk1TV3N0b3IwSTkxTGVvcVNQdzhRYm5Fa19VeXo5aEQ2YTNackdGZU9UWkI0VFhQaTZRcEx2eTZkM2JrV3gyZDZIQUtla0JMUk44cXZXamVTc1RxTEhMdzFRSk9JMzZrakNidFFNYWVaaFkxdkxub2VkN0U1TnBDZDVSdE1qQm40VHl3ZzRtdHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0f1a6511749",
+      "title": "André Hazes open over ADHD en moeilijke schooltijd: gebrek aan vertrouwen bleef hem bij - Weekblad Party",
+      "published": "2026-12-26T14:01:00+00:00",
+      "sources": [
+        {
+          "name": "Weekblad Party",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkxVLXJTQ3VyclM5OVpHcDhNdWJzaGQ2ME1jMldORWlnYzJ3UFd4UTQwRTZ6US1PdVc5Wk5QbWowcm5EN0lzUzRjbGM2LW8tZ1VBN3hVbXctZ0lqMG1wSmxrUk1sbS13ZlN2OVVMUzRfLVFvYXk0Ny1wdTlucWdXMGNLeUNKNVZFYjFDVURXWnpmRHNlMmkxbWtqa2JJV28yQ3BTTmxrS1VzaWE0M3UtWFJB?oc=5"
+        },
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdlJCLVlNMHRhcTdKcFN0YWVIcWxVbE5qRnBCZnBxRHRnTFJDcFhsTWFzQjdrZ0tyeFl0Y3R0enFzVFd4bVNWSDMyTDA4VndHcG5LaG01dWZSMlBTZl9kUERkQjBYQTNJc2Y5VUJ0MFpDSHBEOHBFZGJZWWJoMHk0cVdwd2JLZmZ3Y05acTM0UnZPVm5nM0Z5S19iMnhIMFBmTDBmYTlydjQ5NHVSUlVidHpmTHc1eXVjQzRGTkZaMHBOeHJJM1VpU0I5amFNalUzbzk5TnRwOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82ab6cac6d5a",
+      "title": "André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’ - Weekend Online",
+      "published": "2026-12-26T14:01:25+00:00",
+      "sources": [
+        {
+          "name": "Weekend Online",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1419cd06b5d0",
+      "title": "Ederson, ex-Lazio, rondt chemotherapie tegen kanker af - Tu Futbolero",
+      "published": "2026-12-26T13:25:20+00:00",
+      "sources": [
+        {
+          "name": "Tu Futbolero",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFBpMkFfakpKN0YyN1dSWlNic1BJc1Q4b1R0aDN2RG5aeXNvUWZaN05ZV2J3MkJocjRqWXM5emtwTEs0WG1yUmNuUFptWTdlYlFMOWcyRjdzcmFUejY4dFFUQ0hTc1dMRHBGeC1RRm9oZWtoNXpnbHFlOFQxdW9zbTdRdEVaSVlBc1JoNzNoa1ZwT0hDVmUzZVNkdGE0UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8bc54ec6539",
+      "title": "Steeds meer vrouwen krijgen de diagnose ADHD. Hoogleraar heeft gezien hoe de ‘perfecte storm’ zich op een bepaald moment in het leven voordoet",
+      "published": "2026-12-26T08:00:04+00:00",
+      "sources": [
+        {
+          "name": "wibnet.nl",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2RGOFp4ZTZRVjlMSWlmTHFoNGd3VmFFRFhFUmd6dkhGRzJackdOaXhvbmlyYWY3dy1GeWlVWFhmR0xIVmYwM083TzhsOGQzbGQySGN5UUV4LWJmRmxPRmhNYnZxMUdpQWRPbU1yUVRoR3dMV1RnVjJVanRpVEF3LUZDX2p6dFlOcjZRdE5IeGV0dENIaW1qODhRWlFOcnFrQU9IX0l4RVQ5NUJ5ZzBQWWlhQ3R3NFJ6MF9fRS11ZVREczlIQ21tTkhGd1A3Tm54SjF1VkZ4bmNUbHk0QkFQcG9hQVdWVlhwVXRoUXdkSE9TdURF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "706fb3410c3e",
+      "title": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie",
+      "published": "2026-12-25T19:30:00+00:00",
+      "sources": [
+        {
+          "name": "historianet.nl",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d322dfcf064",
+      "title": "Ex-hoofdagent Tim wordt na dakloosheid en verslaving bewoner van oude viskotter in Rotterdam - Head Topics",
+      "published": "2026-12-25T17:35:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDgtRUJheDBLZlBndkgyLVEybUJ4ZThBRkdEMjV5SVNuakNha1hNeWtfaTF2YTNmRFlqbktERE5xQ0RubklYczJMOWp2cGY2MFgySE0zbEZHTlFwajY0YVVxRzdKcG5YUjhKQ3lDcEhzS0xFZDRoYS15dkNSYkJqTjRwNE9ERU5lZ0VyVFhaSkg2N21mYmkyeQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "verslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "579c8b3d6406",
+      "title": "Frieda (57) leeft al 9 jaar met longkanker en vertelt",
+      "published": "2026-12-25T13:04:11+00:00",
+      "sources": [
+        {
+          "name": "Libelle",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00554b1bac28",
+      "title": "Verkoudheid of nu al hooikoorts? Recordaantal pollen voor deze tijd van het jaar - Omroep Gelderland",
+      "published": "2026-12-25T05:22:17+00:00",
+      "sources": [
+        {
+          "name": "Omroep Gelderland",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSi00VTlJblhLOWo5bjk5bDNmN2U5UXdSMWRQQ1RvUUJvUzFES0pabGwxdTU3NXlFUDNpcFJEaVpORlREdDF6MFFSNlR5UWZuQk5ORFNWOGE5OHJ1M0gtMDJQenNybTF5T3lRblNCdjk2UnJuSVdOYTZONEhBbjBsSHlSVlUycG9JR3VXYzltZFVGaHZHQ3hUYUswMG1lTloyRVNJMmRMVE5SQzFSVVRFVG9JTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "verkoudheid",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad5df0c5589d",
+      "title": "Noord-Vietnam kampt met strenge kou: artsen van het Bach Mai-ziekenhuis waarschuwen dat een beroerte gemakkelijk kan worden aangezien voor een gewone verkoudheid.",
+      "published": "2026-12-25T03:18:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1FYeGZOUDduV2JPWWxqVWNDWlYxVU1iS1RDTlpFcURRdUJ5ZWxueTYyTEVqb1ZUNHUyYnRfend3QzFnclJ6Z1JzU01Vb0NCWDVlWHpfaVNNTVBwU1lXcUVNTVNFNHA1NktUWDQxaXBvNTVLdEhvSXhYaS1ESm1XRS1jeFZYQ1hkb2Q3RUk5SUQ4SFlZVnhJX3NjYm9SQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "verkoudheid",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8d0250a4c22",
+      "title": "Een 17-jarige jongen kreeg de diagnose endeldarmkanker nadat hij bloed in zijn ontlasting had gehad.",
+      "published": "2026-12-25T01:33:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1o2TDdfTXVXYVdYUTVJaTZ4NXFmN3JfblF6MmhRSnpRQlZsT2NDVi01cGpMVmdPM3laTEhjY0pyTnhOOVFXS2E0WlRMc3AyTmlXanZvWXlXX1ZqZVNXSmFzUUtxYjRZbGp3RlVwSUFqc0hHeFdtTnNoZ2ZjN1NTVWpSbU5NNm9FUEN5SFZtSE05LW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rectum mucinous adenocarcinoma",
+          "keyword": "endeldarmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c9a1fa56be2",
+      "title": "Op 17-jarige leeftijd werd bij hem darmkanker vastgesteld.",
+      "published": "2026-12-25T00:43:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCbDNGWWlIYjk4bEctbVJCY2hqa1piX21KUC1ERmNCSmx3R2puM2dTZ2RUYWxab1ZvLVJ2Q0s0NHZ6blMxeXhhUmJfNHFjS0JYeHdhc0w0Nm1jendmR1JaM0szOVFpZ1lJdUtpTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c9d4515ed38",
+      "title": "Vroege herkenning van acute rhinosinusitis is cruciaal om verwarring met een gewone verkoudheid te voorkomen.",
+      "published": "2026-12-25T00:38:58+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0lhaXdJM1ZwanlPYWdqbk92NXhTUl9kNWFWTWllZEtySXBENGo5SHgyYnNuMkltVGFRZjlTZVlzOUN5bGZsSm9yM3V3ZGJoQjYyeHJkMUJCSE1pWjhNOHV4Wm1GZW9QVUNlNDd6YnJZcmVUc05NRGlQd3luRHdSNW9sWVJwVGdXN2RaVlJVZUtBcHB1bk1OQS1EWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "verkoudheid",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4dcad68bad3",
+      "title": "Kwaadaardige kanker ontdekt aan de hand van ongebruikelijke symptomen aan de voet.",
+      "published": "2026-12-24T08:31:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWtNOWVGNnZyRUJ1VnkycFNkQlhxV0hIWjJxa2MzTkhiTEt0MjB6ek1ObE5BbEE1ekh5b3o1MVpQeFhmanFwRVljOWdVZldjWm9OWllYLUwtd09lUU1DOHhLVURNa3VhVmRORWNSSTNwUnRrT19UQlRDcXotbk9rVFR3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e0b74282b47",
+      "title": "Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.",
+      "published": "2026-12-23T14:42:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylactische shock",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4365637c9512",
+      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
+      "published": "2026-12-23T11:58:57+00:00",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a81acb0d40d8",
+      "title": "Waarom 2026 toch een paar lichtpuntjes kende voor meisjes - Plan International",
+      "published": "2026-12-23T08:04:24+00:00",
+      "sources": [
+        {
+          "name": "Plan International",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGllc3pabTFSSnp6UzNLR0VZUWE0cHdQT2dBdUx6Nk95YVhqcWdjc3ZiQUlaa1lYc0Z4RTV1VG1hM3pKenNkb1R5a2JvNENyanF1bzloRmQtUjZGNkVNVjdoZXA0TkZwd0NUeXdHdU05Y2ZyN3lzX3VWS2hfTGU3TzlvVTdWWGlhQVFQOE9DcEhtT0RJNGZPeTRTZ1JUa1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1e3708754969",
       "title": "George Russell trekt een ander plan dan Max Verstappen: 'Ik zou ooit graag die kans krijgen'",
@@ -181,31 +935,6 @@
       ]
     },
     {
-      "id": "706fb3410c3e",
-      "title": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie",
-      "published": "2026-12-25T19:30:00+00:00",
-      "sources": [
-        {
-          "name": "historianet.nl",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofrenie",
-          "related_drugs": [
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6bab44140693",
       "title": "‘Fantastisch plan’ of ‘dit wordt een grote vuilnisbelt’: meningen verdeeld over ondergrondse containers in Nijmegen - De Gelderlander",
       "published": "2026-12-25T18:32:30+00:00",
@@ -290,41 +1019,6 @@
               "slug": "entacapone",
               "name": "Entacapone",
               "url": "/drugs/entacapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "579c8b3d6406",
-      "title": "Frieda (57) leeft al 9 jaar met longkanker en vertelt",
-      "published": "2026-12-25T13:04:11+00:00",
-      "sources": [
-        {
-          "name": "Libelle",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
             }
           ]
         }
@@ -487,61 +1181,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7e0b74282b47",
-      "title": "Extreem koud weer kan leiden tot acronecrose van de ledematen en anafylactische shock bij mensen met auto-immuunziekten.",
-      "published": "2026-12-23T14:42:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEFCZjg0aGJpbmtaNzhqSDdHQ3lKaVgtQUI1ckpkWHV3eGdQbkhGNHVEMzkwdTFKdjBCcWM1NnhSNFB6N2pQSWFReUU4QV9SQjhKWXBnc1pINkdacDkyaWduMHNxS2RVbUhjTHhfUTV3SlFkUmRKUGVlWnN4MTdfY3JjMk5ucFRPNmw0Rk9aLWZCc1NQdjkzTmF6enhyZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylactische shock",
-          "related_drugs": [
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4365637c9512",
-      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
-      "published": "2026-12-23T11:58:57+00:00",
-      "sources": [
-        {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
             }
           ]
         }
@@ -769,36 +1408,6 @@
           "name": "pneumonia",
           "keyword": "longontsteking",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f8d0250a4c22",
-      "title": "Een 17-jarige jongen kreeg de diagnose endeldarmkanker nadat hij bloed in zijn ontlasting had gehad.",
-      "published": "2026-12-25T01:33:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1o2TDdfTXVXYVdYUTVJaTZ4NXFmN3JfblF6MmhRSnpRQlZsT2NDVi01cGpMVmdPM3laTEhjY0pyTnhOOVFXS2E0WlRMc3AyTmlXanZvWXlXX1ZqZVNXSmFzUUtxYjRZbGp3RlVwSUFqc0hHeFdtTnNoZ2ZjN1NTVWpSbU5NNm9FUEN5SFZtSE05LW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rectum mucinous adenocarcinoma",
-          "keyword": "endeldarmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            }
-          ]
         }
       ]
     },
@@ -2940,36 +3549,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a81acb0d40d8",
-      "title": "Waarom 2026 toch een paar lichtpuntjes kende voor meisjes - Plan International",
-      "published": "2026-12-23T08:04:24+00:00",
-      "sources": [
-        {
-          "name": "Plan International",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGllc3pabTFSSnp6UzNLR0VZUWE0cHdQT2dBdUx6Nk95YVhqcWdjc3ZiQUlaa1lYc0Z4RTV1VG1hM3pKenNkb1R5a2JvNENyanF1bzloRmQtUjZGNkVNVjdoZXA0TkZwd0NUeXdHdU05Y2ZyN3lzX3VWS2hfTGU3TzlvVTdWWGlhQVFQOE9DcEhtT0RJNGZPeTRTZ1JUa1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lamotrigine. 2 voorspelde indicaties."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Lamotrigine
@@ -35,6 +35,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lamotrigine met het
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Ederson, ex-Lazio, rondt chemotherapie tegen kanker af - Tu Futbolero](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFBpMkFfakpKN0YyN1dSWlNic1BJc1Q4b1R0aDN2RG5aeXNvUWZaN05ZV2J3MkJocjRqWXM5emtwTEs0WG1yUmNuUFptWTdlYlFMOWcyRjdzcmFUejY4dFFUQ0hTc1dMRHBGeC1RRm9oZWtoNXpnbHFlOFQxdW9zbTdRdEVaSVlBc1JoNzNoa1ZwT0hDVmUzZVNkdGE0UQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
+
+Bron: [Tu Futbolero](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFBpMkFfakpKN0YyN1dSWlNic1BJc1Q4b1R0aDN2RG5aeXNvUWZaN05ZV2J3MkJocjRqWXM5emtwTEs0WG1yUmNuUFptWTdlYlFMOWcyRjdzcmFUejY4dFFUQ0hTc1dMRHBGeC1RRm9oZWtoNXpnbHFlOFQxdW9zbTdRdEVaSVlBc1JoNzNoa1ZwT0hDVmUzZVNkdGE0UQ?oc=5)
+
+---
 
 ### [Na kanker begon Pieter aan zijn droomreis met de fiets, maar bizarre pech gooide roet in het eten: “Daar lachen ze in Thailand blijkbaar niet mee”](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQS0swamlYZk9hMXRZTmdxa3pGaVRHT1Z5ZkF6TFBucGUzNS0xcDBMVGd0c3ViVHRfS3RDekxvNS1YWk9ZLTZBaTFiRHcwbVJiSXp5Nkg0SVVHdjVwWVl4S1F0NXpRQWJoR1NpeHEya3I2cEtVN0VDV1k2cmU5Rm5hdzE2WUI1SGNlX0JKTkxOYkZtcnBjeUh3MnVldVM4ZE9GTDNKd2NVQWdoTU1uX1NodUlUTWgtNmF3UnNuX3ZTVzJaalN3bUhIVF9xa0xHazhveHg1YTlsYmtlSWllSDcya0lHWnNhOFpyZG5ub3VGZ3N0TUhrdVVxYkNEbnVUa0RQSFdNd1V5OTU?oc=5)
 
@@ -83,6 +93,16 @@ Bron: [Drimble](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa2UtT2tabG9
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2N6WTN3Zk1ZU2t1WFdnNlRKcVJUR0luckFUS3pmOUROMkxhT1BuUjQyS1RfVlJtdHc0dlM0c0RUQUtKTWkzdUpiQ00zQkxINE1VbUlkUU16bWxSYlVZUFdnWHh1OFd4WGktSURpMHhFV3VBYXdYa1hLRFp0OWZGbzJuZDBldklnQW9zTmctVm0wVHhnUENDTjhiWUJtSG1reEVJYnBLU0dlR3dzUWRiUFVUUzdfd1dV?oc=5)
+
+---
+
+### [Kwaadaardige kanker ontdekt aan de hand van ongebruikelijke symptomen aan de voet.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWtNOWVGNnZyRUJ1VnkycFNkQlhxV0hIWjJxa2MzTkhiTEt0MjB6ek1ObE5BbEE1ekh5b3o1MVpQeFhmanFwRVljOWdVZldjWm9OWllYLUwtd09lUU1DOHhLVURNa3VhVmRORWNSSTNwUnRrT19UQlRDcXotbk9rVFR3UQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWtNOWVGNnZyRUJ1VnkycFNkQlhxV0hIWjJxa2MzTkhiTEt0MjB6ek1ObE5BbEE1ekh5b3o1MVpQeFhmanFwRVljOWdVZldjWm9OWllYLUwtd09lUU1DOHhLVURNa3VhVmRORWNSSTNwUnRrT19UQlRDcXotbk9rVFR3UQ?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi0ydURu
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWdZZVdhV1NLeTRDVmRtOWFBRTFWWGl3aXJia0FfTVZpYWdoWGQtN2ctMXc4WGlxbUFPVjhobjVvQTRHdzlIU290Z3BNeHdkX0Q2S05JVmxMUllUeVUwRWZqM09DbGpwUlhDQ05lamNhZ2RybGNFQjJiQkZsVUY2OHZ0MnNsYUUxcXo3cmVOOGhYbldDV1d5Ymh3?oc=5)
-
----
-
-### [Digitale cognitieve en gedragstherapie om beter te slapen na kanker](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DUF9aWFg5ZUVXVHdYdWt0bUhaaUl1endzX2ZiYldHb2tZQjVEaThlYUFoNWJ5Y1BKakhKVzJyQUNlRDlucFBVWDZ0R2cxanlOWjJKdzQyVmdoay14MEtTY3lwbw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
-
-Bron: [Artsenkrant](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DUF9aWFg5ZUVXVHdYdWt0bUhaaUl1endzX2ZiYldHb2tZQjVEaThlYUFoNWJ5Y1BKakhKVzJyQUNlRDlucFBVWDZ0R2cxanlOWjJKdzQyVmdoay14MEtTY3lwbw?oc=5)
-
----
-
-### [Sentire, centrum voor leven met en na kanker - Goudse Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVlMYVE0MnE1Y2N6WU1ERGZqU0xyQzZfY2hSTTVUa3IxMkZmZXdyRnVCTDVMZExSZnRXMmdIeTFIci13cmp6NkVBNWhpNzVTTFdmbXFRSVV2MlRKNkRJaEdHMm9xZ1pLQjVvRzY3SmxaWWdoS2huaGppWTkxU0VYeVVKVElXQjBWVmtPX2F0b1BydVNaSjY5WVBn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Trigeminuszenuwneoplasma (trigeminal nerve neoplasm)” (L2)</span>
-
-Bron: [Goudse Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVlMYVE0MnE1Y2N6WU1ERGZqU0xyQzZfY2hSTTVUa3IxMkZmZXdyRnVCTDVMZExSZnRXMmdIeTFIci13cmp6NkVBNWhpNzVTTFdmbXFRSVV2MlRKNkRJaEdHMm9xZ1pLQjVvRzY3SmxaWWdoS2huaGppWTkxU0VYeVVKVElXQjBWVmtPX2F0b1BydVNaSjY5WVBn?oc=5)
 
 ---
 

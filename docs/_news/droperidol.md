@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Droperidol. 10 voorspelde indicaties."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Droperidol?">
-<strong>Droperidol</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Droperidol</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Deze pagina combineert de door AI voorspelde indicaties voor Droperidol met het 
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (16)
+## Gerelateerd nieuws (23)
+
+### [Last van een verkoudheid? Het kan zomaar hooikoorts zijn!](https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0ZXZUE3b3NrTmNDTV9GWExuSnZWck1rczY5b3dvaGU3cXV1ZWRqZDd3THNoV1kyMU41M2FVZFRSVzd0XzJ1SUhhZ0x0empueDA5QjNQMkhFeks0dmpFU2cxY1VzRUVVUnNmWVFQUGdOUVhqU2tQOEZBUThXVTZvZnprVjFmUnJqQ0hTQmMzbnJDTFdTVUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Oosterhout.nieuws.nl](https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0ZXZUE3b3NrTmNDTV9GWExuSnZWck1rczY5b3dvaGU3cXV1ZWRqZDd3THNoV1kyMU41M2FVZFRSVzd0XzJ1SUhhZ0x0empueDA5QjNQMkhFeks0dmpFU2cxY1VzRUVVUnNmWVFQUGdOUVhqU2tQOEZBUThXVTZvZnprVjFmUnJqQ0hTQmMzbnJDTFdTVUE?oc=5)
+
+---
+
+### [André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’ - Weekend Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [Weekend Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5)
+
+---
+
+### [André Hazes open over ADHD en moeilijke schooltijd: gebrek aan vertrouwen bleef hem bij - Weekblad Party](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkxVLXJTQ3VyclM5OVpHcDhNdWJzaGQ2ME1jMldORWlnYzJ3UFd4UTQwRTZ6US1PdVc5Wk5QbWowcm5EN0lzUzRjbGM2LW8tZ1VBN3hVbXctZ0lqMG1wSmxrUk1sbS13ZlN2OVVMUzRfLVFvYXk0Ny1wdTlucWdXMGNLeUNKNVZFYjFDVURXWnpmRHNlMmkxbWtqa2JJV28yQ3BTTmxrS1VzaWE0M3UtWFJB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [Weekblad Party](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkxVLXJTQ3VyclM5OVpHcDhNdWJzaGQ2ME1jMldORWlnYzJ3UFd4UTQwRTZ6US1PdVc5Wk5QbWowcm5EN0lzUzRjbGM2LW8tZ1VBN3hVbXctZ0lqMG1wSmxrUk1sbS13ZlN2OVVMUzRfLVFvYXk0Ny1wdTlucWdXMGNLeUNKNVZFYjFDVURXWnpmRHNlMmkxbWtqa2JJV28yQ3BTTmxrS1VzaWE0M3UtWFJB?oc=5) · [Headliner.nl](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdlJCLVlNMHRhcTdKcFN0YWVIcWxVbE5qRnBCZnBxRHRnTFJDcFhsTWFzQjdrZ0tyeFl0Y3R0enFzVFd4bVNWSDMyTDA4VndHcG5LaG01dWZSMlBTZl9kUERkQjBYQTNJc2Y5VUJ0MFpDSHBEOHBFZGJZWWJoMHk0cVdwd2JLZmZ3Y05acTM0UnZPVm5nM0Z5S19iMnhIMFBmTDBmYTlydjQ5NHVSUlVidHpmTHc1eXVjQzRGTkZaMHBOeHJJM1VpU0I5amFNalUzbzk5TnRwOA?oc=5)
+
+---
+
+### [Steeds meer vrouwen krijgen de diagnose ADHD. Hoogleraar heeft gezien hoe de ‘perfecte storm’ zich op een bepaald moment in het leven voordoet](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2RGOFp4ZTZRVjlMSWlmTHFoNGd3VmFFRFhFUmd6dkhGRzJackdOaXhvbmlyYWY3dy1GeWlVWFhmR0xIVmYwM083TzhsOGQzbGQySGN5UUV4LWJmRmxPRmhNYnZxMUdpQWRPbU1yUVRoR3dMV1RnVjJVanRpVEF3LUZDX2p6dFlOcjZRdE5IeGV0dENIaW1qODhRWlFOcnFrQU9IX0l4RVQ5NUJ5ZzBQWWlhQ3R3NFJ6MF9fRS11ZVREczlIQ21tTkhGd1A3Tm54SjF1VkZ4bmNUbHk0QkFQcG9hQVdWVlhwVXRoUXdkSE9TdURF?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Bron: [wibnet.nl](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2RGOFp4ZTZRVjlMSWlmTHFoNGd3VmFFRFhFUmd6dkhGRzJackdOaXhvbmlyYWY3dy1GeWlVWFhmR0xIVmYwM083TzhsOGQzbGQySGN5UUV4LWJmRmxPRmhNYnZxMUdpQWRPbU1yUVRoR3dMV1RnVjJVanRpVEF3LUZDX2p6dFlOcjZRdE5IeGV0dENIaW1qODhRWlFOcnFrQU9IX0l4RVQ5NUJ5ZzBQWWlhQ3R3NFJ6MF9fRS11ZVREczlIQ21tTkhGd1A3Tm54SjF1VkZ4bmNUbHk0QkFQcG9hQVdWVlhwVXRoUXdkSE9TdURF?oc=5)
+
+---
+
+### [Verkoudheid of nu al hooikoorts? Recordaantal pollen voor deze tijd van het jaar - Omroep Gelderland](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSi00VTlJblhLOWo5bjk5bDNmN2U5UXdSMWRQQ1RvUUJvUzFES0pabGwxdTU3NXlFUDNpcFJEaVpORlREdDF6MFFSNlR5UWZuQk5ORFNWOGE5OHJ1M0gtMDJQenNybTF5T3lRblNCdjk2UnJuSVdOYTZONEhBbjBsSHlSVlUycG9JR3VXYzltZFVGaHZHQ3hUYUswMG1lTloyRVNJMmRMVE5SQzFSVVRFVG9JTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Omroep Gelderland](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSi00VTlJblhLOWo5bjk5bDNmN2U5UXdSMWRQQ1RvUUJvUzFES0pabGwxdTU3NXlFUDNpcFJEaVpORlREdDF6MFFSNlR5UWZuQk5ORFNWOGE5OHJ1M0gtMDJQenNybTF5T3lRblNCdjk2UnJuSVdOYTZONEhBbjBsSHlSVlUycG9JR3VXYzltZFVGaHZHQ3hUYUswMG1lTloyRVNJMmRMVE5SQzFSVVRFVG9JTQ?oc=5)
+
+---
+
+### [Noord-Vietnam kampt met strenge kou: artsen van het Bach Mai-ziekenhuis waarschuwen dat een beroerte gemakkelijk kan worden aangezien voor een gewone verkoudheid.](https://news.google.com/rss/articles/CBMingFBVV95cUxOX1FYeGZOUDduV2JPWWxqVWNDWlYxVU1iS1RDTlpFcURRdUJ5ZWxueTYyTEVqb1ZUNHUyYnRfend3QzFnclJ6Z1JzU01Vb0NCWDVlWHpfaVNNTVBwU1lXcUVNTVNFNHA1NktUWDQxaXBvNTVLdEhvSXhYaS1ESm1XRS1jeFZYQ1hkb2Q3RUk5SUQ4SFlZVnhJX3NjYm9SQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOX1FYeGZOUDduV2JPWWxqVWNDWlYxVU1iS1RDTlpFcURRdUJ5ZWxueTYyTEVqb1ZUNHUyYnRfend3QzFnclJ6Z1JzU01Vb0NCWDVlWHpfaVNNTVBwU1lXcUVNTVNFNHA1NktUWDQxaXBvNTVLdEhvSXhYaS1ESm1XRS1jeFZYQ1hkb2Q3RUk5SUQ4SFlZVnhJX3NjYm9SQQ?oc=5)
+
+---
+
+### [Vroege herkenning van acute rhinosinusitis is cruciaal om verwarring met een gewone verkoudheid te voorkomen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0lhaXdJM1ZwanlPYWdqbk92NXhTUl9kNWFWTWllZEtySXBENGo5SHgyYnNuMkltVGFRZjlTZVlzOUN5bGZsSm9yM3V3ZGJoQjYyeHJkMUJCSE1pWjhNOHV4Wm1GZW9QVUNlNDd6YnJZcmVUc05NRGlQd3luRHdSNW9sWVJwVGdXN2RaVlJVZUtBcHB1bk1OQS1EWQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0lhaXdJM1ZwanlPYWdqbk92NXhTUl9kNWFWTWllZEtySXBENGo5SHgyYnNuMkltVGFRZjlTZVlzOUN5bGZsSm9yM3V3ZGJoQjYyeHJkMUJCSE1pWjhNOHV4Wm1GZW9QVUNlNDd6YnJZcmVUc05NRGlQd3luRHdSNW9sWVJwVGdXN2RaVlJVZUtBcHB1bk1OQS1EWQ?oc=5)
+
+---
 
 ### [ADHD-coach deelt 5 kersttips: zo voorkom je overprikkeling en blijft het thuis gezellig dit jaar - J/M Ouders](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEthMk1HaEJiSlROOXhBY1dGUWc0N25RX29idkVWZndPY1pydUZURExTSUdRWjFfRXdBcllFOEp0czlyVmpsOTQwdHZObG94eFlnZDdvMnR5QVotaGN2R3dhRnMwSHU1bUM1RzhBWXpmOWdPQXR3VkEtUzFaSjNldFpEN2ZLaW9oeURwUmhLanZVcmphdGc?oc=5)
 

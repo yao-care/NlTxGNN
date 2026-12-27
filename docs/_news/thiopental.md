@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Thiopental. 8 voorspelde indicaties."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Thiopental?">
-<strong>Thiopental</strong> heeft momenteel <strong>12 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Thiopental</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Thiopental met het 
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (12)
+## Gerelateerd nieuws (15)
+
+### [Verslaving aan horrorfilms: een "psychologische snack" die tieners helpt stress te verlichten of juist meer problemen veroorzaakt?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEQ3ampxNFdVVk0wSk10eWs5ZW9SdVhhNElHSjNPVWVwVUt0ZFBLMEtYRVdkb0J5VENidEx3TTR6bkhoZVh6M2E2LWVrSERTYldESmxEVk9IOUphUFY3YlVfY2xlZHRuNHdWRHZDQXF5ZjRLcEFteWZPUEp0LURYNWtldkhxLVZ0T0Y3Z3czNG1aaXpmWExrT3IzaVgzRGdrTmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEQ3ampxNFdVVk0wSk10eWs5ZW9SdVhhNElHSjNPVWVwVUt0ZFBLMEtYRVdkb0J5VENidEx3TTR6bkhoZVh6M2E2LWVrSERTYldESmxEVk9IOUphUFY3YlVfY2xlZHRuNHdWRHZDQXF5ZjRLcEFteWZPUEp0LURYNWtldkhxLVZ0T0Y3Z3czNG1aaXpmWExrT3IzaVgzRGdrTmc?oc=5)
+
+---
+
+### [‘Ik streef naar een saai leven. Dat is voor mij het mooiste wat er is’. Michael (41) uit Hoogeveen vocht zich los van zijn verslaving - Hoogeveensche Courant](https://news.google.com/rss/articles/CBMimgJBVV95cUxOUW8wTzd4OGJQVVJTM2dJVjREVnNtb0NDMGtmbzM2d1Z2amFFRC1ocV96eUhHdm9WcVlJT0RtN3o5Q1BJTE8wRzhybHJPeXdHMUJSM09RcXJiM2g0ZlhHR0MzZGVKQ2lOOWpMMjd4RkpucUNCbDZhaElMb1VMRDlmLVJZcXNpR3NRVWZDUWF3RHRWQk1TV3N0b3IwSTkxTGVvcVNQdzhRYm5Fa19VeXo5aEQ2YTNackdGZU9UWkI0VFhQaTZRcEx2eTZkM2JrV3gyZDZIQUtla0JMUk44cXZXamVTc1RxTEhMdzFRSk9JMzZrakNidFFNYWVaaFkxdkxub2VkN0U1TnBDZDVSdE1qQm40VHl3ZzRtdHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Hoogeveensche Courant](https://news.google.com/rss/articles/CBMimgJBVV95cUxOUW8wTzd4OGJQVVJTM2dJVjREVnNtb0NDMGtmbzM2d1Z2amFFRC1ocV96eUhHdm9WcVlJT0RtN3o5Q1BJTE8wRzhybHJPeXdHMUJSM09RcXJiM2g0ZlhHR0MzZGVKQ2lOOWpMMjd4RkpucUNCbDZhaElMb1VMRDlmLVJZcXNpR3NRVWZDUWF3RHRWQk1TV3N0b3IwSTkxTGVvcVNQdzhRYm5Fa19VeXo5aEQ2YTNackdGZU9UWkI0VFhQaTZRcEx2eTZkM2JrV3gyZDZIQUtla0JMUk44cXZXamVTc1RxTEhMdzFRSk9JMzZrakNidFFNYWVaaFkxdkxub2VkN0U1TnBDZDVSdE1qQm40VHl3ZzRtdHc?oc=5)
+
+---
+
+### [Ex-hoofdagent Tim wordt na dakloosheid en verslaving bewoner van oude viskotter in Rotterdam - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDgtRUJheDBLZlBndkgyLVEybUJ4ZThBRkdEMjV5SVNuakNha1hNeWtfaTF2YTNmRFlqbktERE5xQ0RubklYczJMOWp2cGY2MFgySE0zbEZHTlFwajY0YVVxRzdKcG5YUjhKQ3lDcEhzS0xFZDRoYS15dkNSYkJqTjRwNE9ERU5lZ0VyVFhaSkg2N21mYmkyeQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDgtRUJheDBLZlBndkgyLVEybUJ4ZThBRkdEMjV5SVNuakNha1hNeWtfaTF2YTNmRFlqbktERE5xQ0RubklYczJMOWp2cGY2MFgySE0zbEZHTlFwajY0YVVxRzdKcG5YUjhKQ3lDcEhzS0xFZDRoYS15dkNSYkJqTjRwNE9ERU5lZ0VyVFhaSkg2N21mYmkyeQ?oc=5)
+
+---
 
 ### [3FM-dj Barend van Deelen openhartig over verslaving: 'Vier keer per week bij de pinautomaat'](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjdWZ3N5YjNNd21oa05neVdjVVA4Q2J1Q1dVUkRYRTUwVFMycW9ZU0h6NmJaYmZCVDIyTmdhQVM2X1dGUzB2dF9MMTdpdU9RdTBxYzlyQXZIOGhjR1BWRFBpOUdTLVp6WG96Qnp6d1I4ekh6bzdUNUR0TnZkZnN4Uw?oc=5)
 

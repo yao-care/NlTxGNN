@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Methadone. 7 voorspelde indicaties."
 permalink: /news/methadone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Methadone?">
-<strong>Methadone</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Methadone</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Methadone met het l
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (17)
+
+### [Last van een verkoudheid? Het kan zomaar hooikoorts zijn!](https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0ZXZUE3b3NrTmNDTV9GWExuSnZWck1rczY5b3dvaGU3cXV1ZWRqZDd3THNoV1kyMU41M2FVZFRSVzd0XzJ1SUhhZ0x0empueDA5QjNQMkhFeks0dmpFU2cxY1VzRUVVUnNmWVFQUGdOUVhqU2tQOEZBUThXVTZvZnprVjFmUnJqQ0hTQmMzbnJDTFdTVUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Oosterhout.nieuws.nl](https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0ZXZUE3b3NrTmNDTV9GWExuSnZWck1rczY5b3dvaGU3cXV1ZWRqZDd3THNoV1kyMU41M2FVZFRSVzd0XzJ1SUhhZ0x0empueDA5QjNQMkhFeks0dmpFU2cxY1VzRUVVUnNmWVFQUGdOUVhqU2tQOEZBUThXVTZvZnprVjFmUnJqQ0hTQmMzbnJDTFdTVUE?oc=5)
+
+---
 
 ### [Maastrichtse behandeling tegen Gilles de la Tourette maakt Mats een ander mens](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGNNLW11a0FUM2lZZzdCeWZvdTYzMV9FTXd4ODJ2QWxvSVJRdE9YOTVPM1VNSHRjN3gzb21jc3JsX2p1OXVoa0dSTno5bU9tOW9mTzVfZ2taT2ljbjR4QVF1UFJwSTczOWlvSFRxWGVjaE5tZ19MOUZWVmcwc0lFcGYyV3lkbFVTYlNyNEZHQWYzNkpvd1dRdHd0eVhoYlcyd3hpUjByVlhyN2VNNnBIZ04yc3RnQQ?oc=5)
 
@@ -48,6 +58,36 @@ Deze pagina combineert de door AI voorspelde indicaties voor Methadone met het l
 <span class="news-basis">Verband: “Tourette” → voorspelde indicatie “Tourette-syndroom (Tourette syndrome)” (L4)</span>
 
 Bron: [L1](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGNNLW11a0FUM2lZZzdCeWZvdTYzMV9FTXd4ODJ2QWxvSVJRdE9YOTVPM1VNSHRjN3gzb21jc3JsX2p1OXVoa0dSTno5bU9tOW9mTzVfZ2taT2ljbjR4QVF1UFJwSTczOWlvSFRxWGVjaE5tZ19MOUZWVmcwc0lFcGYyV3lkbFVTYlNyNEZHQWYzNkpvd1dRdHd0eVhoYlcyd3hpUjByVlhyN2VNNnBIZ04yc3RnQQ?oc=5)
+
+---
+
+### [Verkoudheid of nu al hooikoorts? Recordaantal pollen voor deze tijd van het jaar - Omroep Gelderland](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSi00VTlJblhLOWo5bjk5bDNmN2U5UXdSMWRQQ1RvUUJvUzFES0pabGwxdTU3NXlFUDNpcFJEaVpORlREdDF6MFFSNlR5UWZuQk5ORFNWOGE5OHJ1M0gtMDJQenNybTF5T3lRblNCdjk2UnJuSVdOYTZONEhBbjBsSHlSVlUycG9JR3VXYzltZFVGaHZHQ3hUYUswMG1lTloyRVNJMmRMVE5SQzFSVVRFVG9JTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Omroep Gelderland](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSi00VTlJblhLOWo5bjk5bDNmN2U5UXdSMWRQQ1RvUUJvUzFES0pabGwxdTU3NXlFUDNpcFJEaVpORlREdDF6MFFSNlR5UWZuQk5ORFNWOGE5OHJ1M0gtMDJQenNybTF5T3lRblNCdjk2UnJuSVdOYTZONEhBbjBsSHlSVlUycG9JR3VXYzltZFVGaHZHQ3hUYUswMG1lTloyRVNJMmRMVE5SQzFSVVRFVG9JTQ?oc=5)
+
+---
+
+### [Noord-Vietnam kampt met strenge kou: artsen van het Bach Mai-ziekenhuis waarschuwen dat een beroerte gemakkelijk kan worden aangezien voor een gewone verkoudheid.](https://news.google.com/rss/articles/CBMingFBVV95cUxOX1FYeGZOUDduV2JPWWxqVWNDWlYxVU1iS1RDTlpFcURRdUJ5ZWxueTYyTEVqb1ZUNHUyYnRfend3QzFnclJ6Z1JzU01Vb0NCWDVlWHpfaVNNTVBwU1lXcUVNTVNFNHA1NktUWDQxaXBvNTVLdEhvSXhYaS1ESm1XRS1jeFZYQ1hkb2Q3RUk5SUQ4SFlZVnhJX3NjYm9SQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOX1FYeGZOUDduV2JPWWxqVWNDWlYxVU1iS1RDTlpFcURRdUJ5ZWxueTYyTEVqb1ZUNHUyYnRfend3QzFnclJ6Z1JzU01Vb0NCWDVlWHpfaVNNTVBwU1lXcUVNTVNFNHA1NktUWDQxaXBvNTVLdEhvSXhYaS1ESm1XRS1jeFZYQ1hkb2Q3RUk5SUQ4SFlZVnhJX3NjYm9SQQ?oc=5)
+
+---
+
+### [Vroege herkenning van acute rhinosinusitis is cruciaal om verwarring met een gewone verkoudheid te voorkomen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0lhaXdJM1ZwanlPYWdqbk92NXhTUl9kNWFWTWllZEtySXBENGo5SHgyYnNuMkltVGFRZjlTZVlzOUN5bGZsSm9yM3V3ZGJoQjYyeHJkMUJCSE1pWjhNOHV4Wm1GZW9QVUNlNDd6YnJZcmVUc05NRGlQd3luRHdSNW9sWVJwVGdXN2RaVlJVZUtBcHB1bk1OQS1EWQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">verkoudheid</span>
+
+<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0lhaXdJM1ZwanlPYWdqbk92NXhTUl9kNWFWTWllZEtySXBENGo5SHgyYnNuMkltVGFRZjlTZVlzOUN5bGZsSm9yM3V3ZGJoQjYyeHJkMUJCSE1pWjhNOHV4Wm1GZW9QVUNlNDd6YnJZcmVUc05NRGlQd3luRHdSNW9sWVJwVGdXN2RaVlJVZUtBcHB1bk1OQS1EWQ?oc=5)
 
 ---
 

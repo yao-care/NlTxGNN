@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over schizofrenie (schizophrenia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over schizofrenie (schizophrenia). 2 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over schizofrenie (schizophrenia). 1 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over schizofrenie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over schizofrenie (schizophrenia)?">
-<strong>schizofrenie (schizophrenia)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>schizofrenie (schizophrenia)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -38,21 +38,13 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “schizofrenie” en too
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (1)
 
 ### [Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5)
 
 2026-12-25
 
 Bron: [historianet.nl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5)
-
----
-
-### [“Hij heeft nooit diagnose gekregen”: vrouw Paris komt terug op uitspraken rond schizofrenie van Tyson Fury, gevecht met Anthony Joshua even op de helling](https://news.google.com/rss/articles/CBMimAJBVV95cUxOU19BYjhhQlROMThKZzNPbG1rbXFDbTBsX3ZiUmVQWUZtWkFDeGQ2YzFWY0JwYllwT1Z4MzNPY3pDREJHN2QxNFM5MXZfLWF2OGtGenRGR0NRWHdWQXZLTVFTY1lBWGRvZzd3WG45aXg4Uk52clZtNVhvODZVNWlUajZJMmpxXzBoYnoyTnNvREdIOV9tY2JBWlpvcmpZNWVOU0htV3NSZTAzUmxYT0FPd0FqVlhYZS1kS0h3WVBXUGt6TS1EY1VkODkwVmU0eEtpRnd2T194Z3JiZnFNU19TdGhjZWVCQXNPRkFzOHdVWHFzSHYwWGM3WnBTa3RPeWpPRVpxVTNJQUNlYjNtTUFMNEs1MVFEVENR?oc=5)
-
-2026-11-27
-
-Bron: [HLN](https://news.google.com/rss/articles/CBMimAJBVV95cUxOU19BYjhhQlROMThKZzNPbG1rbXFDbTBsX3ZiUmVQWUZtWkFDeGQ2YzFWY0JwYllwT1Z4MzNPY3pDREJHN2QxNFM5MXZfLWF2OGtGenRGR0NRWHdWQXZLTVFTY1lBWGRvZzd3WG45aXg4Uk52clZtNVhvODZVNWlUajZJMmpxXzBoYnoyTnNvREdIOV9tY2JBWlpvcmpZNWVOU0htV3NSZTAzUmxYT0FPd0FqVlhYZS1kS0h3WVBXUGt6TS1EY1VkODkwVmU0eEtpRnd2T194Z3JiZnFNU19TdGhjZWVCQXNPRkFzOHdVWHFzSHYwWGM3WnBTa3RPeWpPRVpxVTNJQUNlYjNtTUFMNEs1MVFEVENR?oc=5)
 
 ---
 

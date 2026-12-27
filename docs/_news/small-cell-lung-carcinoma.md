@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over longkanker (small cell lung carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 21 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 22 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over longkanker (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over longkanker (small cell lung carcinoma)?">
-<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>21 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “longkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (21)
+## Gerelateerd nieuws (22)
 
 ### [Frieda (57) leeft al 9 jaar met longkanker en vertelt](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5)
 
@@ -55,6 +55,14 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTJaM2Fq
 2026-12-24
 
 Bron: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5)
+
+---
+
+### [NMPA in China keurt lunbotinib goed voor gevorderde RET-fusiepositieve niet-kleincellige longkanker](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxSQTJRWGxGa1lXQnpHSzY2TTVPX3ZlYkdKUUZjYWl4SzZqZlRUVGIzU3pYZ09UYmxzNGUxYjhFRjIxWmtsTGJ5RGp0bU5JbmNqZVV6RnlaVUFQVlM3bllJNGVBLTh3QmhkejhxeFB2cWpRTVZsNkllTjVYSVRBZXJqNHhrUV81aHF4djdPNG9BMTNqUFJiRTFCOE5rRk0?oc=5)
+
+2026-12-24
+
+Bron: [Securities.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxSQTJRWGxGa1lXQnpHSzY2TTVPX3ZlYkdKUUZjYWl4SzZqZlRUVGIzU3pYZ09UYmxzNGUxYjhFRjIxWmtsTGJ5RGp0bU5JbmNqZVV6RnlaVUFQVlM3bllJNGVBLTh3QmhkejhxeFB2cWpRTVZsNkllTjVYSVRBZXJqNHhrUV81aHF4djdPNG9BMTNqUFJiRTFCOE5rRk0?oc=5)
 
 ---
 

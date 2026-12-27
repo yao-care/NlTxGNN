@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over niet-kleincellige longkanker (non-small cell lung carcinoma). 3 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over niet-kleincellige longkanker (non-small cell lung carcinoma). 4 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over niet-kleincellige longkanker (non-small cell lung carcinoma)?">
-<strong>niet-kleincellige longkanker (non-small cell lung carcinoma)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>niet-kleincellige longkanker (non-small cell lung carcinoma)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “niet-kleincellige long
 </ul>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (4)
 
 ### [Ellipses Pharma verwelkomt de goedkeuring van EP0031 (Lunbotinib) door China's NMPA voor de behandeling van RET-fusie-positieve niet-kleincellige longkanker - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5)
 
 2026-12-24
 
 Bron: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5)
+
+---
+
+### [NMPA in China keurt lunbotinib goed voor gevorderde RET-fusiepositieve niet-kleincellige longkanker](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxSQTJRWGxGa1lXQnpHSzY2TTVPX3ZlYkdKUUZjYWl4SzZqZlRUVGIzU3pYZ09UYmxzNGUxYjhFRjIxWmtsTGJ5RGp0bU5JbmNqZVV6RnlaVUFQVlM3bllJNGVBLTh3QmhkejhxeFB2cWpRTVZsNkllTjVYSVRBZXJqNHhrUV81aHF4djdPNG9BMTNqUFJiRTFCOE5rRk0?oc=5)
+
+2026-12-24
+
+Bron: [Securities.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxSQTJRWGxGa1lXQnpHSzY2TTVPX3ZlYkdKUUZjYWl4SzZqZlRUVGIzU3pYZ09UYmxzNGUxYjhFRjIxWmtsTGJ5RGp0bU5JbmNqZVV6RnlaVUFQVlM3bllJNGVBLTh3QmhkejhxeFB2cWpRTVZsNkllTjVYSVRBZXJqNHhrUV81aHF4djdPNG9BMTNqUFJiRTFCOE5rRk0?oc=5)
 
 ---
 

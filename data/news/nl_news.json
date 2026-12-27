@@ -1,25 +1,13 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-27T06:25:13.478324+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-27T13:53:50.913795+00:00",
+  "count": 4,
   "news": [
-    {
-      "id": "3a3d91e4e56e",
-      "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen - AD.nl",
-      "published": "2026-12-24T11:44:42+00:00",
-      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlMeer koppen en standpunten bekijken via Google Nieuws",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT29yUExuOHVYLWc2OVVEMmpNenFiUVcwTmRKUXR6X19TcURIRzRDbVVweUlyaXNrcUt1WGFBZ1NqaWRjdERYd0ZVbFNsaXdRSGM2ZGh3ZEZlWEpCTF9ZOTh4bW4yRXducm1nTmdMVDNUV05LUC1qMzFOc002ckoxVXRjSXZTN2ZZZUpyUjlveUlINlN5OTM5REhpWm1rV19OcU85OTJvNDNGNmZYZDd5NklKZjRpUjA?oc=5"
-        }
-      ]
-    },
     {
       "id": "836aec47c352",
       "title": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus - de Volkskrant",
       "published": "2026-12-21T16:00:00+00:00",
-      "summary": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSChina koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen&nbsp;&nbsp;de VolkskrantWHO meldt nieuwe Mers-besmettingen in China: één patiënt overleden&nbsp;&nbsp;AD.nl",
+      "summary": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSWHO meldt nieuwe Mers-besmettingen in China: één patiënt overleden&nbsp;&nbsp;AD.nlMERS-coronavirus vastgesteld in China&nbsp;&nbsp;Het Nederlands Huisartsen Genootschap",
       "sources": [
         {
           "name": "de Volkskrant",
@@ -36,18 +24,6 @@
         {
           "name": "National Geographic",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8634eda2919e",
-      "title": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig - Westlanders.nu",
-      "published": "2026-12-24T14:16:30+00:00",
-      "summary": "Griepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;Westlanders.nuGriep, corona en het RS-virus gaan rond met kerst, maar de griepgolf begon dit seizoen ongewoon vroeg&nbsp;&nbsp;DuurzaamnieuwsGriepseizoen thuis: zo verlaag je het besmettingsrisico tijdens de feestdagen&nbsp;&nbsp;upday NewsZiekenhuisopnames voor luchtweginfecties al op piekniveau van vorige winters&nbsp;&nbsp;Artsenkrant",
-      "sources": [
-        {
-          "name": "Westlanders.nu",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0xXOVFQZzVWS0RtY3VNT1NUeVplOEhFTWoxaEdfNzRwd2g4NjRib0lJWC1HMGlRZnZTaEtHRHoyUWtPTFdQUWxTUS1wU2NPdXlqalFWOGF2VVhYb0V4NXB1X1pvZDJtQkhkekZ4aXVTNzFUZUVnSG9hY1UxRktFeE9rc0xUbElGMFNEbnRndFNPNHBKR1ZOSnh3?oc=5"
         }
       ]
     },

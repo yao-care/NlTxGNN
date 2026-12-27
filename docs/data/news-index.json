@@ -1,7 +1,365 @@
 {
-  "generated": "2026-12-27T06:26:49.371326+00:00",
+  "generated": "2026-12-27T13:55:14.418358+00:00",
   "count": 569,
   "news": [
+    {
+      "id": "706fb3410c3e",
+      "title": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie",
+      "published": "2026-12-25T19:30:00+00:00",
+      "sources": [
+        {
+          "name": "historianet.nl",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "579c8b3d6406",
+      "title": "Frieda (57) leeft al 9 jaar met longkanker en vertelt",
+      "published": "2026-12-25T13:04:11+00:00",
+      "sources": [
+        {
+          "name": "Libelle",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4116b812a191",
+      "title": "Medisch nieuws, update 25 december: Vroegtijdige opsporing van longkanker vermindert de ziektelast en de behandelingskosten.",
+      "published": "2026-12-25T03:59:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTJaM2FqaV93VEx3V3ZCcWUtNlZaemk4Q2FuQUMzLV9zOXNxemVpckxPTUFsWU10T2M4T3dEZzRfVlNQamlwSGNTd0tPdlNzeDB5cnpnNjBFSVRRRFp5ZHZjN3BnbXB5eFFMWjYtdFVtclFfNGpfbGN6ZjI1N2hBNXkwVi1aY1VVNDVwYUk0Z0IxYzJLVDZlZlZDTE9FV2FvLV9YX0IwcmExXzdrdWFuS3pVaEpYOFJtMHRHNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4ae3216983b",
+      "title": "Ellipses Pharma verwelkomt de goedkeuring van EP0031 (Lunbotinib) door China's NMPA voor de behandeling van RET-fusie-positieve niet-kleincellige longkanker - Business Wire",
+      "published": "2026-12-24T16:12:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "kleincellige longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "non-small cell lung carcinoma",
+          "keyword": "niet-kleincellige longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2d5d54f346d",
+      "title": "NMPA in China keurt lunbotinib goed voor gevorderde RET-fusiepositieve niet-kleincellige longkanker",
+      "published": "2026-12-24T10:03:06+00:00",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxSQTJRWGxGa1lXQnpHSzY2TTVPX3ZlYkdKUUZjYWl4SzZqZlRUVGIzU3pYZ09UYmxzNGUxYjhFRjIxWmtsTGJ5RGp0bU5JbmNqZVV6RnlaVUFQVlM3bllJNGVBLTh3QmhkejhxeFB2cWpRTVZsNkllTjVYSVRBZXJqNHhrUV81aHF4djdPNG9BMTNqUFJiRTFCOE5rRk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "kleincellige longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "non-small cell lung carcinoma",
+          "keyword": "niet-kleincellige longkanker",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4365637c9512",
+      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
+      "published": "2026-12-23T11:58:57+00:00",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "darmkanker",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3699e3931ade",
+      "title": "Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker",
+      "published": "2026-12-22T12:05:00+00:00",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5"
+        },
+        {
+          "name": "IEX.nl",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU29DTnAybG0zTzk2ekpWdHYwYjdxNjFOMTNQOGwzSnVHQUNMVDNLelNKSFEzZVF3dzRjTG5rdDdYRnVBSExFZGJFNFZ3QkZqS0lwR2xVdGJ2NTRiZ1VJZnlZRDdtT2l4c09RclNvc2tPbkZfS3p5bm9Ial9nMnpfeUNka25VTThBZnZIRG5jZVRSV08yQVhHRUtYV1FmcHB0NEtpNVJlbnFFQmU3Y1VCZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "635ef3dd6964",
+      "title": "Gilead Sciences en Kite krijgen versnelde goedkeuring van de FDA voor Zenddmya bij multipel myeloom - MarketScreener Nederland",
+      "published": "2026-12-22T13:13:24+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Nederland",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSktoR19oYnF4a1QydHpXV2NxbE9Xdm14djF0U3NCZGUzSkVIMDExUi1OUWtCQjlxcWpGYzQ0RWdVR1pUQW5OV204RlJHZTdBRzhWU3RWRzlKUFI5T2JMaVJyZnBFdS1oSTdOSG9wVDFtNDlMdUUwVnVfSzhQcHFCSXR5V0JVWmM2WVRMaVRsWnRVRjlKTlc5bmVYcXdYWXZXNTcyUnhqYkhvanhiaVlES2Y3dmd0c2pod1B1X1ZIcHdGQTJ5Q3ZfU0ZCcFVaLUQwTndjRWpJbDlFOUNLQW8xaGMtbVpFcWFJbF9oUEhlaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multipel myeloom",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daba03414ece",
+      "title": "Gilead Sciences krijgt versnelde FDA-goedkeuring voor celtherapie Zenddmya bij multipel myeloom",
+      "published": "2026-12-22T12:16:25+00:00",
+      "sources": [
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multipel myeloom",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca75bb30812b",
+      "title": "Bronzen Amber Gersjes (29) kreeg nieuwe look door nierbekkenontsteking: ’Krullen, dat was best even schrikken’ - De Telegraaf",
+      "published": "2026-12-21T09:01:00+00:00",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZFo3bld3TXNOWDgtUUprQjhVaC0xVnNSZUM0cW1PMmdTYi1oTlJ0V2xpQkdmTWpjZUFPVDdGZ1NvOTBfd1Y4TGtrNDZCdGJTVmg5SmtlTTZEMUZYMDgxWkxELUpUMnVtVUZkYmNWT1hDVThHd3Qzek9HUVYza2I2dDA2OVh1ak04dVp2akdzaW04ZkhpaHlyUUZaZzV5RGE1NnNqX0l4bFl0MFM1dFUxTUhtbU9fSTdNNEFuMDU4N1dxVW1maS1vOWdOZE5KQmJjX0FRbFRCeUY4bWJZLVdVc3lUSks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pyelitis",
+          "keyword": "nierbekkenontsteking",
+          "related_drugs": [
+            {
+              "slug": "fosfomycin",
+              "name": "Fosfomycin",
+              "url": "/drugs/fosfomycin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b911548ce79c",
       "title": "Last van een verkoudheid? Het kan zomaar hooikoorts zijn!",
@@ -362,31 +720,6 @@
       ]
     },
     {
-      "id": "706fb3410c3e",
-      "title": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie",
-      "published": "2026-12-25T19:30:00+00:00",
-      "sources": [
-        {
-          "name": "historianet.nl",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofrenie",
-          "related_drugs": [
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4d322dfcf064",
       "title": "Ex-hoofdagent Tim wordt na dakloosheid en verslaving bewoner van oude viskotter in Rotterdam - Head Topics",
       "published": "2026-12-25T17:35:00+00:00",
@@ -406,41 +739,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "579c8b3d6406",
-      "title": "Frieda (57) leeft al 9 jaar met longkanker en vertelt",
-      "published": "2026-12-25T13:04:11+00:00",
-      "sources": [
-        {
-          "name": "Libelle",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
             }
           ]
         }
@@ -691,36 +989,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4365637c9512",
-      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
-      "published": "2026-12-23T11:58:57+00:00",
-      "sources": [
-        {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "darmkanker",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
             }
           ]
         }
@@ -1995,98 +2263,6 @@
       ]
     },
     {
-      "id": "4116b812a191",
-      "title": "Medisch nieuws, update 25 december: Vroegtijdige opsporing van longkanker vermindert de ziektelast en de behandelingskosten.",
-      "published": "2026-12-25T03:59:59+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTJaM2FqaV93VEx3V3ZCcWUtNlZaemk4Q2FuQUMzLV9zOXNxemVpckxPTUFsWU10T2M4T3dEZzRfVlNQamlwSGNTd0tPdlNzeDB5cnpnNjBFSVRRRFp5ZHZjN3BnbXB5eFFMWjYtdFVtclFfNGpfbGN6ZjI1N2hBNXkwVi1aY1VVNDVwYUk0Z0IxYzJLVDZlZlZDTE9FV2FvLV9YX0IwcmExXzdrdWFuS3pVaEpYOFJtMHRHNg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d4ae3216983b",
-      "title": "Ellipses Pharma verwelkomt de goedkeuring van EP0031 (Lunbotinib) door China's NMPA voor de behandeling van RET-fusie-positieve niet-kleincellige longkanker - Business Wire",
-      "published": "2026-12-24T16:12:00+00:00",
-      "sources": [
-        {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "kleincellige longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "non-small cell lung carcinoma",
-          "keyword": "niet-kleincellige longkanker",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d433ecce9a92",
       "title": "Hoe vermijd je indigestie tijdens de feestdagen? Maagspecialist geeft advies: “Vermijd een hele dag vasten om er dan in te vliegen”",
       "published": "2026-12-24T15:01:06+00:00",
@@ -2823,75 +2999,6 @@
           "name": "hypertension",
           "keyword": "hypertensie",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3699e3931ade",
-      "title": "Aandeel Gilead stijgt na FDA-goedkeuring CAR-T-therapie tegen bloedkanker",
-      "published": "2026-12-22T12:05:00+00:00",
-      "sources": [
-        {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEQ1MzFXWEtqcXBUY0ctb2tTNTBYYmp6aU40NnNKMlBUVlJLRFBwaGRWbzVKX1U1RE1QZVRfazF4UDlSblAyQ01UVjdRU1h2ZUpOMi1RTVFvZmtPTGg0a2VDdGhRQnQxWDI4R1VTTmZ4cXZKRldyRmlOWWtlS0VSX2JaS182a2hHOTN4Mm1qWWF1c1BfNDhYZk83RTZRODFSeUp0cHU0RjQ1cFhhdnVhNGVIakNwem1FZU5mVmxZQUlJUmJC?oc=5"
-        },
-        {
-          "name": "IEX.nl",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU29DTnAybG0zTzk2ekpWdHYwYjdxNjFOMTNQOGwzSnVHQUNMVDNLelNKSFEzZVF3dzRjTG5rdDdYRnVBSExFZGJFNFZ3QkZqS0lwR2xVdGJ2NTRiZ1VJZnlZRDdtT2l4c09RclNvc2tPbkZfS3p5bm9Ial9nMnpfeUNka25VTThBZnZIRG5jZVRSV08yQVhHRUtYV1FmcHB0NEtpNVJlbnFFQmU3Y1VCZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "bloedkanker",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "daba03414ece",
-      "title": "Gilead Sciences krijgt versnelde FDA-goedkeuring voor celtherapie Zenddmya bij multipel myeloom",
-      "published": "2026-12-22T12:16:25+00:00",
-      "sources": [
-        {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1dKVklsanM1aWF6bTVscVFBc0FUaC1ncmp5S2VCOTFQWmM2X1ZDSEM5dXZDbV9hWUVROFFJZWxXR2pOU0tEQlFmX3FNWmtoZTRNTTdsN3gtb19vbmFBSy13SVFNNC05ZmNYV2NaTWQ2TE45YV80WS1jSHduWEdJSWZ1YVVSd3V3X3Z2Mm9HQ05zTEVCLXFrYUlPMENzb3ZvcmtGeHUxYW40aVZlcE5RUXdUeDYxTXUwWURPTFJWWGZNeWdlT3dR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multipel myeloom",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
         }
       ]
     },
@@ -3963,56 +4070,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "635ef3dd6964",
-      "title": "Gilead Sciences en Kite krijgen versnelde goedkeuring van de FDA voor Zenddmya bij multipel myeloom - MarketScreener Nederland",
-      "published": "2026-12-22T13:13:24+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSktoR19oYnF4a1QydHpXV2NxbE9Xdm14djF0U3NCZGUzSkVIMDExUi1OUWtCQjlxcWpGYzQ0RWdVR1pUQW5OV204RlJHZTdBRzhWU3RWRzlKUFI5T2JMaVJyZnBFdS1oSTdOSG9wVDFtNDlMdUUwVnVfSzhQcHFCSXR5V0JVWmM2WVRMaVRsWnRVRjlKTlc5bmVYcXdYWXZXNTcyUnhqYkhvanhiaVlES2Y3dmd0c2pod1B1X1ZIcHdGQTJ5Q3ZfU0ZCcFVaLUQwTndjRWpJbDlFOUNLQW8xaGMtbVpFcWFJbF9oUEhlaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multipel myeloom",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ca75bb30812b",
-      "title": "Bronzen Amber Gersjes (29) kreeg nieuwe look door nierbekkenontsteking: ’Krullen, dat was best even schrikken’ - De Telegraaf",
-      "published": "2026-12-21T17:01:00+00:00",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZFo3bld3TXNOWDgtUUprQjhVaC0xVnNSZUM0cW1PMmdTYi1oTlJ0V2xpQkdmTWpjZUFPVDdGZ1NvOTBfd1Y4TGtrNDZCdGJTVmg5SmtlTTZEMUZYMDgxWkxELUpUMnVtVUZkYmNWT1hDVThHd3Qzek9HUVYza2I2dDA2OVh1ak04dVp2akdzaW04ZkhpaHlyUUZaZzV5RGE1NnNqX0l4bFl0MFM1dFUxTUhtbU9fSTdNNEFuMDU4N1dxVW1maS1vOWdOZE5KQmJjX0FRbFRCeUY4bWJZLVdVc3lUSks?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pyelitis",
-          "keyword": "nierbekkenontsteking",
-          "related_drugs": [
-            {
-              "slug": "fosfomycin",
-              "name": "Fosfomycin",
-              "url": "/drugs/fosfomycin/"
             }
           ]
         }
@@ -20703,31 +20760,6 @@
               "slug": "vecuronium",
               "name": "Vecuronium",
               "url": "/drugs/vecuronium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "faa33f62a629",
-      "title": "“Hij heeft nooit diagnose gekregen”: vrouw Paris komt terug op uitspraken rond schizofrenie van Tyson Fury, gevecht met Anthony Joshua even op de helling",
-      "published": "2026-11-27T10:16:00+00:00",
-      "sources": [
-        {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOU19BYjhhQlROMThKZzNPbG1rbXFDbTBsX3ZiUmVQWUZtWkFDeGQ2YzFWY0JwYllwT1Z4MzNPY3pDREJHN2QxNFM5MXZfLWF2OGtGenRGR0NRWHdWQXZLTVFTY1lBWGRvZzd3WG45aXg4Uk52clZtNVhvODZVNWlUajZJMmpxXzBoYnoyTnNvREdIOV9tY2JBWlpvcmpZNWVOU0htV3NSZTAzUmxYT0FPd0FqVlhYZS1kS0h3WVBXUGt6TS1EY1VkODkwVmU0eEtpRnd2T194Z3JiZnFNU19TdGhjZWVCQXNPRkFzOHdVWHFzSHYwWGM3WnBTa3RPeWpPRVpxVTNJQUNlYjNtTUFMNEs1MVFEVENR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofrenie",
-          "related_drugs": [
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epirubicin. 7 voorspelde indicaties."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Epirubicin
@@ -78,6 +78,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTJaM2Fq
 <span class="news-basis">Verband: “kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5); “niet-kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
 
 Bron: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUXhtTEwtM1N5dFBDdHBkd3hpY0dsUXlodXpacDlMcHRBY09OVjRKYVA2NFBBdEJpeWVKdUp5REhGbmtPdFExSWZwWEoteDF5NzUtcWFwU3VydkJ5eWR3QzVGOEF4WEE?oc=5)
+
+---
+
+### [NMPA in China keurt lunbotinib goed voor gevorderde RET-fusiepositieve niet-kleincellige longkanker](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxSQTJRWGxGa1lXQnpHSzY2TTVPX3ZlYkdKUUZjYWl4SzZqZlRUVGIzU3pYZ09UYmxzNGUxYjhFRjIxWmtsTGJ5RGp0bU5JbmNqZVV6RnlaVUFQVlM3bllJNGVBLTh3QmhkejhxeFB2cWpRTVZsNkllTjVYSVRBZXJqNHhrUV81aHF4djdPNG9BMTNqUFJiRTFCOE5rRk0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kleincellige longkanker</span> <span class="news-indication-tag">niet-kleincellige longkanker</span>
+
+<span class="news-basis">Verband: “kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5); “niet-kleincellige longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Securities.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxSQTJRWGxGa1lXQnpHSzY2TTVPX3ZlYkdKUUZjYWl4SzZqZlRUVGIzU3pYZ09UYmxzNGUxYjhFRjIxWmtsTGJ5RGp0bU5JbmNqZVV6RnlaVUFQVlM3bllJNGVBLTh3QmhkejhxeFB2cWpRTVZsNkllTjVYSVRBZXJqNHhrUV81aHF4djdPNG9BMTNqUFJiRTFCOE5rRk0?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Bron: [Longkanker Nederland](https://news.google.com/rss/articles/CBMikgFBVV95cU
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0t5T3JNVWUtTklaVnVYYUc4OW1QZkJFcHU1cGFlYUY4aVhDaW5WM0lwS253bkEzUTJJZ3UtczJzcXBlNy1Bd1Z4T3BGTjNFbGlIOE1CNzR1UldiYzhCSENYSXJ4VEZqUUdVQUJBMWFTV2RDandYc3IwX080Ulo5MEVoTQ?oc=5)
-
----
-
-### [Veel jongeren ontwikkelen leukemie: artsen wijzen op vroege waarschuwingssignalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjNpWDRpNmk3Q0NjYkhXRjdrUURhQS1FWVBkSmxJTUdJX0NtUGZHVGNKT1ljQkJYWk9SNVNKZV81UWtiaWpFbTByNkpTOHIzeEdiT1dlRzVzNEFqUnBmaEJ3X05DSXFueURVMk9qdzFIVm1ZUTUwa243dFZCWjY2ajN5WlQ5ajR5NlZ0STNGdkw4aUtmenc?oc=5)
 
 ---
 

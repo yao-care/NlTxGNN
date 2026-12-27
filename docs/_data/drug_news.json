@@ -321,17 +321,17 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -534,12 +534,12 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/neuroblastoma/",
@@ -718,12 +718,12 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "Nieuws over niet-kleincellige longkanker (non-small cell lung carcinoma)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ethambutol/": [
@@ -1506,7 +1506,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nieuws over Ropinirole",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1516,7 +1516,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Nieuws over schizofrenie (schizophrenia)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/salbutamol/": [
@@ -1759,12 +1759,12 @@
     {
       "url": "/news/zuclopenthixol/",
       "title": "Nieuws over Zuclopenthixol",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nieuws over schizofrenie (schizophrenia)",
-      "count": 2
+      "count": 1
     }
   ]
 }

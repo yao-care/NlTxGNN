@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over postcovid (sequela of covid-19)"
+title: "Nieuws over long covid (sequela of covid-19)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over postcovid (sequela of covid-19). 23 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over long covid (sequela of covid-19). 25 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# Nieuws over postcovid (sequela of covid-19)
+# Nieuws over long covid (sequela of covid-19)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over postcovid (sequela of covid-19)?">
-<strong>postcovid (sequela of covid-19)</strong> heeft momenteel <strong>23 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over long covid (sequela of covid-19)?">
+<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>25 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “postcovid” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “postcovid” en toont 
 </ul>
 </div>
 
-## Gerelateerd nieuws (23)
+## Gerelateerd nieuws (25)
+
+### [Hans de Booij (68) leeft na ‘Annabel’-roem met long covid en 420 euro pensioen op Malta: “Nederland is onbetaalbaar geworden”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON3VEUlpZX2ZhNHlEc2NZbzd1VWpHZGM0Vzlhb2Q5U2Vwd19sc0JvdTN4dWZKYmpBWkp1aGtzR0tfYzR0X2l0LXVzX3cxVGVKbVp2Tm1UZEk5RG1nT290RzRmNkdfSTczbWJmZlFvbzdfZlNOUEVmcFNPMXY5TkxfdTFWdng1REkwT2NNeFkteFFtZWJ2QUNkOGp5TlRRNXpwMFR3R18wV0MwRl9wNElQZWgwTk5yRnhvRkVoR0prNEVQYTdYYUozdWlCT3VrUzl6MUVzMUFkVldPMV9lTmxSRWZMSkdNckk4RUE?oc=5)
+
+2026-12-26
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON3VEUlpZX2ZhNHlEc2NZbzd1VWpHZGM0Vzlhb2Q5U2Vwd19sc0JvdTN4dWZKYmpBWkp1aGtzR0tfYzR0X2l0LXVzX3cxVGVKbVp2Tm1UZEk5RG1nT290RzRmNkdfSTczbWJmZlFvbzdfZlNOUEVmcFNPMXY5TkxfdTFWdng1REkwT2NNeFkteFFtZWJ2QUNkOGp5TlRRNXpwMFR3R18wV0MwRl9wNElQZWgwTk5yRnhvRkVoR0prNEVQYTdYYUozdWlCT3VrUzl6MUVzMUFkVldPMV9lTmxSRWZMSkdNckk4RUE?oc=5)
+
+---
+
+### [Van grote ‘Annabel’-hit naar 420 euro pensioen en long covid: het bewogen leven van Hans de Booij (68). “Schandalig, zo weinig”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbUx2djJsc1VPM0ZZYUdtNEFrc3dOcGJITnlyWWhMOFBrM3B4NVpqYmhCdGlUa1p3b0dBTTJRRElwUWpMRjJoZ05UM2xtbFdmcUdyLTVYUlNHTVM3c1lBVzVLa1liaW1TaE1yTklMblNqaEV5cDZFMmxBZjNzQWRmLVhLNWc0MHcyYWRTRnhFakx5MFUxSVVwUk1TOHVHcWtJNWN3MWVZaEZvaHFqYVMxdERBZWVPYjZXR29udXdfOG9iejVtZFE2MzYwM1B5dDc4d3R6RmdQbVc0QjdPSlNoT1BmWG5rM1hTc1E?oc=5)
+
+2026-12-26
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbUx2djJsc1VPM0ZZYUdtNEFrc3dOcGJITnlyWWhMOFBrM3B4NVpqYmhCdGlUa1p3b0dBTTJRRElwUWpMRjJoZ05UM2xtbFdmcUdyLTVYUlNHTVM3c1lBVzVLa1liaW1TaE1yTklMblNqaEV5cDZFMmxBZjNzQWRmLVhLNWc0MHcyYWRTRnhFakx5MFUxSVVwUk1TOHVHcWtJNWN3MWVZaEZvaHFqYVMxdERBZWVPYjZXR29udXdfOG9iejVtZFE2MzYwM1B5dDc4d3R6RmdQbVc0QjdPSlNoT1BmWG5rM1hTc1E?oc=5)
+
+---
 
 ### [Kerst in een stille, donkere kamer: 'Postcovid stopt niet tijdens de feestdagen'](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWVxOVlZa1pJdXFvN0ZPU2djVnhDZE1pVnNZMFhYQVFjWktlazh2Uk5TT3pMdGFSZktwM2NtNUZXd1l0M2NaM05xV3FsWjg5ZnRUcWZ1LXJUS1NaTm1sQk9BWVR2ZjRjOXBpZWhuUlNYN1ZRV0ZOTTRUT2lBVkl4Wk9LRUJsZVJwbTBrNjlkV1FrRUM4aXlEQ096S0FmN3BtQTJublJWTHNESktTUWRlZWVPMA?oc=5)
 

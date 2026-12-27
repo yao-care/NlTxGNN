@@ -1,7 +1,7 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-27T13:53:50.913795+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-27T22:37:35.704935+00:00",
+  "count": 3,
   "news": [
     {
       "id": "836aec47c352",
@@ -28,26 +28,14 @@
       ]
     },
     {
-      "id": "579c8b3d6406",
-      "title": "Frieda (57) leeft al 9 jaar met longkanker en vertelt - Libelle",
-      "published": "2026-12-25T13:04:11+00:00",
-      "summary": "Frieda (57) leeft al 9 jaar met longkanker en vertelt&nbsp;&nbsp;Libelle",
+      "id": "ebab45bad812",
+      "title": "Nieuwe ontdekking over de darmen verrast: Onderzoeker doet nu één specifieke oproep als je je darmgezondheid wilt verbeteren en langer gezond wilt blijven - wibnet.nl",
+      "published": "2026-12-26T19:30:29+00:00",
+      "summary": "Nieuwe ontdekking over de darmen verrast: Onderzoeker doet nu één specifieke oproep als je je darmgezondheid wilt verbeteren en langer gezond wilt blijven&nbsp;&nbsp;wibnet.nl",
       "sources": [
         {
-          "name": "Libelle",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "706fb3410c3e",
-      "title": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie - historianet.nl",
-      "published": "2026-12-25T19:30:00+00:00",
-      "summary": "Nieuw onderzoek: Bepaald Neanderthalergen beschermt ons tegen schizofrenie&nbsp;&nbsp;historianet.nl",
-      "sources": [
-        {
-          "name": "historianet.nl",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVGM0hmN2haUy16akU5NWRQNE5YVFd6Zlk2QXQ3STR0VlhSdHRiTnlYc2gxTXY0cVAxeHhRWWZfS0JRMzlDbTk0VmFwQ21RMUM5WFJMUnQ2MmVPRzFiVWdaNG5RR3g1dGZfV0MyX2J6N190RGx0SVJPVzdVWHFVNDNaNXN0MEFvb09oM2lhSnZYdXZmakNGeUtlakJLQ1ZLNEt0N0lkSFVGMFE?oc=5"
+          "name": "wibnet.nl",
+          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNUWdJN19wUTBDX1VZbktIcEtDRVBWRUNTQWJBTEFWSDNERzZia2dEQ3hkTzBXakh6WUNoX0E4RVljd2o2NUZ4YThUTk55ZHdQOEFPdTJRWl96NzVvaGo4LW1Dcmd2ZWNwSFczcllOR1FybW1pMVZUTGwzaDVfRVQzOUI1UXk3UU5zdzdKVUZiMmZ0VDFVWndFR3VlSDVYRVdtT0cwd0FIOWFpMmE0Q29NNXBfbDBLbzMtVGxUcDZRZi1MZW14VXBaMmY5RzhvOVJsZ2lpVVpTMzF5c3NOeWZGWWRJd0NzMHZhbzR2ZXUteG9kdFRNM0VLcVRlcDBVTWNEdmhRQThRTUlta0FYcWNadGJ2RjMzT0dLVklEMFFleGR3LS01ZmRmTWRNcGZGNEtSSUNsTmlQNzFJUWxHTlFBRHN6SjdndEtnSElsaw?oc=5"
         }
       ]
     }

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Chlorambucil?">
-<strong>Chlorambucil</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Chlorambucil</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ Deze pagina combineert de door AI voorspelde indicaties voor Chlorambucil met he
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (22)
+## Gerelateerd nieuws (26)
+
+### [Longkanker kan in het geheim gevaarlijke complicaties veroorzaken die het hart onder druk zetten.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVyS3hFQWRaRHBaNkVrYm8zVDd3NXhnTy1oOEZLMjNVMnVSYUdaRkxQRC1Hd01UdVR5dVlxVTJGRHpaeFdoVjZiM3dmc1NtWWxPd0NXdzJWN2VxMk1PQ3JEbWVfejZOUEljYS1QbE9CN1VzNzl0R2cyU0V3Q2xOcmlYQnNLWjNuZXRR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVyS3hFQWRaRHBaNkVrYm8zVDd3NXhnTy1oOEZLMjNVMnVSYUdaRkxQRC1Hd01UdVR5dVlxVTJGRHpaeFdoVjZiM3dmc1NtWWxPd0NXdzJWN2VxMk1PQ3JEbWVfejZOUEljYS1QbE9CN1VzNzl0R2cyU0V3Q2xOcmlYQnNLWjNuZXRR?oc=5)
+
+---
+
+### [Martijn Krabbé blijft actief met longkanker en sterk financieel resultaat - Head Topics](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHhOMU5sSUZsOVczSlJTOUY0NHhnelJCcE1kTU5VbzAzLVh1dWduZVJVWEdMZjE0VXI5R01STFlRU3FPVE5xZm83dUZwMnFNWVo2aXladmt6akxZRXVobFZhSGRVTm5aQUdQb1FzNTg1VnFwc0VobzkwenR4UTRqZ3lEc0VSTk52dlpmaV9vR0ZpYkdFODZSbDV5T0IzdEZONGladnpLSndvemNPVXNIeFNqVQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHhOMU5sSUZsOVczSlJTOUY0NHhnelJCcE1kTU5VbzAzLVh1dWduZVJVWEdMZjE0VXI5R01STFlRU3FPVE5xZm83dUZwMnFNWVo2aXladmt6akxZRXVobFZhSGRVTm5aQUdQb1FzNTg1VnFwc0VobzkwenR4UTRqZ3lEc0VSTk52dlpmaV9vR0ZpYkdFODZSbDV5T0IzdEZONGladnpLSndvemNPVXNIeFNqVQ?oc=5)
+
+---
+
+### [Na longkanker bakt Guido brood voor Kom op tegen Kanker: "De houtoven is de Rolls-Royce van de ovens"](https://news.google.com/rss/articles/CBMi0gFBVV95cUxONEhoaTlhZnBzWGdsNFI0SG9uUFB3dTgydmQxZEZiN3FfWFlpczBRMzFOQm5fOVIyYnFhX0hVVHRXN1NneDliSDdwaEpyZXl6U2VTY0s3NkMwNTBadDJVLUxIT3dicDY0REo4bXZfOXZ1VmwtcTZRMm1YZEh2cmw0dXhCZDkyMWJlMHdGSGxVaXVrdlVzV2pudGNfRlcxaHJ6bV9ZY2tUWnRxQlF2Rkpsb2NOc1V0T1lrMFFEU3AwWWFoMW1FaWg3bFhPUktvSFBaMGc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxONEhoaTlhZnBzWGdsNFI0SG9uUFB3dTgydmQxZEZiN3FfWFlpczBRMzFOQm5fOVIyYnFhX0hVVHRXN1NneDliSDdwaEpyZXl6U2VTY0s3NkMwNTBadDJVLUxIT3dicDY0REo4bXZfOXZ1VmwtcTZRMm1YZEh2cmw0dXhCZDkyMWJlMHdGSGxVaXVrdlVzV2pudGNfRlcxaHJ6bV9ZY2tUWnRxQlF2Rkpsb2NOc1V0T1lrMFFEU3AwWWFoMW1FaWg3bFhPUktvSFBaMGc?oc=5)
+
+---
+
+### [Na diagnose van agressieve longkanker staat bakker-op-rust Guido Van de Velde (76) weer aan de oven voor het goede doel](https://news.google.com/rss/articles/CBMingJBVV95cUxOeFFrNDFkVE9uXy14Z2U2anJBWnJQaDlHNVM0czhEZV95cVluMm8xUHBmcWR4d280WDVrekxoTWxEV3AtcW01U09Jblc0SV9Hb3p3dkRYWVVCVUpKZjZtM05BX2k2cEJGVy1faDFzOHFFdmt0dGhmQVdvWGNyUjBORG82UVhXRC1xNV9KVmlKQndvSzRyOEhnQ2NmV01HUnhQdmFkb3BaUkh1QzhEaFFvbXhQeGNKUHY3MDJVeGFvSVlrRHMtcDMyd29PaEhhTzRGOGM4cVNDTTh2QURyZ1g3OHhwTlhJN3ZhN1NJVE9yczZqSUN2YzVvTEo2RF9fMlFXb2JabzlfLWN6dDU0V0lqQVhsTTZGQ1RiaUFNS3l3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMingJBVV95cUxOeFFrNDFkVE9uXy14Z2U2anJBWnJQaDlHNVM0czhEZV95cVluMm8xUHBmcWR4d280WDVrekxoTWxEV3AtcW01U09Jblc0SV9Hb3p3dkRYWVVCVUpKZjZtM05BX2k2cEJGVy1faDFzOHFFdmt0dGhmQVdvWGNyUjBORG82UVhXRC1xNV9KVmlKQndvSzRyOEhnQ2NmV01HUnhQdmFkb3BaUkh1QzhEaFFvbXhQeGNKUHY3MDJVeGFvSVlrRHMtcDMyd29PaEhhTzRGOGM4cVNDTTh2QURyZ1g3OHhwTlhJN3ZhN1NJVE9yczZqSUN2YzVvTEo2RF9fMlFXb2JabzlfLWN6dDU0V0lqQVhsTTZGQ1RiaUFNS3l3?oc=5)
+
+---
 
 ### [Frieda (57) leeft al 9 jaar met longkanker en vertelt](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5)
 

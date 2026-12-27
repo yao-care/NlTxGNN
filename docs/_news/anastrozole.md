@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Anastrozole. 5 voorspelde indicaties."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Anastrozole?">
-<strong>Anastrozole</strong> heeft momenteel <strong>44 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Anastrozole</strong> heeft momenteel <strong>45 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (44)
+## Gerelateerd nieuws (45)
+
+### [De man dacht dat zijn jicht was teruggekeerd, maar was geschokt toen bleek dat hij leukemie had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemie</span> <span class="news-indication-tag">jicht</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
+
+---
 
 ### [Nu er meer behandelingsmogelijkheden voor leukemie zijn, moeten jongeren alert zijn op vroege signalen.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5)
 

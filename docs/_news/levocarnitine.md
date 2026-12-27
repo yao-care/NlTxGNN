@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Levocarnitine. 10 voorspelde indicaties."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Levocarnitine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Levocarnitine?">
-<strong>Levocarnitine</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Levocarnitine</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Levocarnitine met h
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
+
+### [De man dacht dat zijn jicht was teruggekeerd, maar was geschokt toen bleek dat hij leukemie had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemie</span> <span class="news-indication-tag">jicht</span>
+
+<span class="news-basis">Verband: “jicht” → voorspelde indicatie “Jicht (gout)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
+
+---
 
 ### [Bloedonderzoek auto-immuunziekten: reuma, lupus, coeliakie - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VTdU92dkJwbG5lNmJfcXZFVzFlWUZRNHlKMFJVcm45RUNqS1hzVTFrLUdkRVoyWjM0Q2RoSlVSM2lpdWJKNXo5d0RyU2o4b3JLSVBGeVRmSjZkQjNSUEM3X3hjWFBPVUtZb3d1QW02VU9RcWRJNHlwY2wwZ2NUM3JOd3R0a2hhb1RhdGw0M2pGNHN2a2x4UHM4OVdaYVRVNElROGQ4OA?oc=5)
 

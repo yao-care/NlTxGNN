@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>33 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (33)
+## Gerelateerd nieuws (30)
 
 ### [Megan (39) moest door borstkanker stoppen met haar hardloopchallenge, maar anderen liepen voor haar door](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYmlvNHlhOTc1T3BvRHJpeEo0MGxDcDYydmljRUx6aEtRZmN1U0pyYl81ZXJvYmdTYmpUblg2OFQxb244SGhNTzNzZkFabWhWSURLVHZwdVctTEZKS2tCeklVcmNPU2I2NmhtUDgzUXF0Y3RlbWxwVVViUm5wOHdjbktsaFNuQ0pqVE1rTGZYdkhfRjRtZ1VvbkpCQ0RXWmhteHA0NEpzRTg2WjE4MDdjc1hOaG02YnFRcldVWW9OMHRGS1l4cTJwWm5jWWhjWTBGRGtXelZ5Q2ZJRTJpbWFVbEdDTXR4QU5SbldpX1gtV19zc05hbWRNcVN4YVFCUQ?oc=5)
 
@@ -341,36 +341,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFxNUNV
 <span class="news-basis">Verband: “Pulmonale hypertensie” → voorspelde indicatie “Pulmonale hypertensie (pulmonary hypertension)” (L5)</span>
 
 Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckpyMXlNcUdLM1YyYkNHbjdTMU9ZWVlScDlYcVZRY1lYTVd6YndMRWR3X3Q3N0RkaEt3THQyTzRGVXFJVGJCQzBPR29HV1k2aUNhRzk2bS1JbjROclhmeXk3bXd0Q3luZzB4V1phUV85aUZNbUNPemR3OWJhYWVHOG5RZEp5Z1JTNDRLSTVmVFBudE9VQnJfNTU2bGNnX3k2NUtSczZ5YnBMTV81UXc2Y3dPTjV6bWxlVzZTdDlMVEhGVzd0OWtpZnJDSXQ3RUdzTExGc1JYQXVibjBSU0xLeTRYSG9VMTViMUhzc1lwMkQ?oc=5)
-
----
-
-### [Waarschijnlijk geen verhoogd risico op borstkanker door nachtwerk, blijkt uit nieuw onderzoek - NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">borstkanker</span>
-
-<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
-
-Bron: [NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVVZWWwzMlJZSnhGeVg3VTRuWlQxUXk2Z01lZEpyMWk2MHhhT1lEalFTTlRtdF9xWGptdXlmQ2tlSUxBdDJXUnhrS2VlcXoxd0VmbWc2S05UQUpvNkthVXI0TU4wR083NGlHOWUtX3hySlNBUnhhMmNyQUZqNExPejY0SmFtZkdZMWFEMXdKXy01ZWpDSzN0cXJsR2tiVEhjUHRiakFsTTR5UFVFaHl5NHdKaUo1QW5RNUlGbmtaeXU0M1lHMzRsVXJtSEdrTHZteG1rWQ?oc=5)
-
----
-
-### [Onderzoek: geen verband tussen nachtdienst verpleegkundigen en borstkanker](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5)
-
-2026-11-27 <span class="news-indication-tag">borstkanker</span>
-
-<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
-
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3IwNXlwUW41QTZUenp4ZENHcjg2WXByN19DVEFZOGdJWm5fMmRySXI3UnZZZXY0Y09KT2dCSTJXS2VFV0Z4cnV3bURweHZIWjRzTmFCbG1YeTRmaEtVLWZwZkRnbkdnYmxpdTFzUzhEbnlhaVp4OUF4c1JvY1dWSWtkek5URFBtWElWUDV5VG82WmpDcFJzTmI5T2duZE02OGljSFAxRUcwbUlxNGV6Y0tn?oc=5)
-
----
-
-### [Onderzoek: geen verband nachtdienst verpleegkundigen en borstkanker](https://news.google.com/rss/articles/CBMingFBVV95cUxNbmt3cm00SkxqSDhzSi1SYTVfTGhIblpzbnR3M2dyVTZOV3RwQnMxMFhmU0IxazZrY0dBd2lNM0VSdnVGMTFjOVdhaFZTVFRRUVAyYlFIZTVuRnBJMjJJM0l5TUtSVWF5NUZjUUJ3OW1nSFl0UFR3bTJfb0lGSWk5ZTNNYlNSczRxNTA5bE9tZU5zRnBXSzZIRmYzR2pMdw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">borstkanker</span>
-
-<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
-
-Bron: [RTL.nl](https://news.google.com/rss/articles/CBMingFBVV95cUxNbmt3cm00SkxqSDhzSi1SYTVfTGhIblpzbnR3M2dyVTZOV3RwQnMxMFhmU0IxazZrY0dBd2lNM0VSdnVGMTFjOVdhaFZTVFRRUVAyYlFIZTVuRnBJMjJJM0l5TUtSVWF5NUZjUUJ3OW1nSFl0UFR3bTJfb0lGSWk5ZTNNYlNSczRxNTA5bE9tZU5zRnBXSzZIRmYzR2pMdw?oc=5)
 
 ---
 

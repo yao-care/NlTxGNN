@@ -32,12 +32,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Nieuws over Acyclovir",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over postcovid (sequela of covid-19)",
-      "count": 23
+      "title": "Nieuws over long covid (sequela of covid-19)",
+      "count": 25
     }
   ],
   "/drugs/alitretinoin/": [
@@ -80,12 +80,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Nieuws over Amiodarone",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -109,12 +109,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/neuroblastoma/",
@@ -126,12 +126,12 @@
     {
       "url": "/news/articaine/",
       "title": "Nieuws over Articaine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/atomoxetine/": [
@@ -198,12 +198,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 33
+      "count": 30
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 29
+      "count": 26
     },
     {
       "url": "/news/leprosy/",
@@ -321,12 +321,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -488,12 +488,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Nieuws over Colchicine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/cyclizine/": [
@@ -534,7 +534,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -631,7 +631,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 43
+      "count": 44
     }
   ],
   "/drugs/droperidol/": [
@@ -713,12 +713,12 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -783,12 +783,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nieuws over postcovid (sequela of covid-19)",
-      "count": 23
+      "title": "Nieuws over long covid (sequela of covid-19)",
+      "count": 25
     },
     {
       "url": "/news/chickenpox/",
@@ -1039,12 +1039,12 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Nieuws over Levocarnitine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/gout/",
       "title": "Nieuws over jicht (gout)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1617,12 +1617,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 29
+      "count": 26
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 29
+      "count": 26
     }
   ],
   "/drugs/tramadol/": [
@@ -1735,7 +1735,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/liver-sarcoma/",

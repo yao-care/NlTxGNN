@@ -41,6 +41,56 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epirubicin met het 
 
 ## Gerelateerd nieuws (50)
 
+### [De man dacht dat zijn jicht was teruggekeerd, maar was geschokt toen bleek dat hij leukemie had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemie</span> <span class="news-indication-tag">jicht</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
+
+---
+
+### [Longkanker kan in het geheim gevaarlijke complicaties veroorzaken die het hart onder druk zetten.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVyS3hFQWRaRHBaNkVrYm8zVDd3NXhnTy1oOEZLMjNVMnVSYUdaRkxQRC1Hd01UdVR5dVlxVTJGRHpaeFdoVjZiM3dmc1NtWWxPd0NXdzJWN2VxMk1PQ3JEbWVfejZOUEljYS1QbE9CN1VzNzl0R2cyU0V3Q2xOcmlYQnNLWjNuZXRR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVyS3hFQWRaRHBaNkVrYm8zVDd3NXhnTy1oOEZLMjNVMnVSYUdaRkxQRC1Hd01UdVR5dVlxVTJGRHpaeFdoVjZiM3dmc1NtWWxPd0NXdzJWN2VxMk1PQ3JEbWVfejZOUEljYS1QbE9CN1VzNzl0R2cyU0V3Q2xOcmlYQnNLWjNuZXRR?oc=5)
+
+---
+
+### [Martijn Krabbé blijft actief met longkanker en sterk financieel resultaat - Head Topics](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHhOMU5sSUZsOVczSlJTOUY0NHhnelJCcE1kTU5VbzAzLVh1dWduZVJVWEdMZjE0VXI5R01STFlRU3FPVE5xZm83dUZwMnFNWVo2aXladmt6akxZRXVobFZhSGRVTm5aQUdQb1FzNTg1VnFwc0VobzkwenR4UTRqZ3lEc0VSTk52dlpmaV9vR0ZpYkdFODZSbDV5T0IzdEZONGladnpLSndvemNPVXNIeFNqVQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHhOMU5sSUZsOVczSlJTOUY0NHhnelJCcE1kTU5VbzAzLVh1dWduZVJVWEdMZjE0VXI5R01STFlRU3FPVE5xZm83dUZwMnFNWVo2aXladmt6akxZRXVobFZhSGRVTm5aQUdQb1FzNTg1VnFwc0VobzkwenR4UTRqZ3lEc0VSTk52dlpmaV9vR0ZpYkdFODZSbDV5T0IzdEZONGladnpLSndvemNPVXNIeFNqVQ?oc=5)
+
+---
+
+### [Na longkanker bakt Guido brood voor Kom op tegen Kanker: "De houtoven is de Rolls-Royce van de ovens"](https://news.google.com/rss/articles/CBMi0gFBVV95cUxONEhoaTlhZnBzWGdsNFI0SG9uUFB3dTgydmQxZEZiN3FfWFlpczBRMzFOQm5fOVIyYnFhX0hVVHRXN1NneDliSDdwaEpyZXl6U2VTY0s3NkMwNTBadDJVLUxIT3dicDY0REo4bXZfOXZ1VmwtcTZRMm1YZEh2cmw0dXhCZDkyMWJlMHdGSGxVaXVrdlVzV2pudGNfRlcxaHJ6bV9ZY2tUWnRxQlF2Rkpsb2NOc1V0T1lrMFFEU3AwWWFoMW1FaWg3bFhPUktvSFBaMGc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxONEhoaTlhZnBzWGdsNFI0SG9uUFB3dTgydmQxZEZiN3FfWFlpczBRMzFOQm5fOVIyYnFhX0hVVHRXN1NneDliSDdwaEpyZXl6U2VTY0s3NkMwNTBadDJVLUxIT3dicDY0REo4bXZfOXZ1VmwtcTZRMm1YZEh2cmw0dXhCZDkyMWJlMHdGSGxVaXVrdlVzV2pudGNfRlcxaHJ6bV9ZY2tUWnRxQlF2Rkpsb2NOc1V0T1lrMFFEU3AwWWFoMW1FaWg3bFhPUktvSFBaMGc?oc=5)
+
+---
+
+### [Na diagnose van agressieve longkanker staat bakker-op-rust Guido Van de Velde (76) weer aan de oven voor het goede doel](https://news.google.com/rss/articles/CBMingJBVV95cUxOeFFrNDFkVE9uXy14Z2U2anJBWnJQaDlHNVM0czhEZV95cVluMm8xUHBmcWR4d280WDVrekxoTWxEV3AtcW01U09Jblc0SV9Hb3p3dkRYWVVCVUpKZjZtM05BX2k2cEJGVy1faDFzOHFFdmt0dGhmQVdvWGNyUjBORG82UVhXRC1xNV9KVmlKQndvSzRyOEhnQ2NmV01HUnhQdmFkb3BaUkh1QzhEaFFvbXhQeGNKUHY3MDJVeGFvSVlrRHMtcDMyd29PaEhhTzRGOGM4cVNDTTh2QURyZ1g3OHhwTlhJN3ZhN1NJVE9yczZqSUN2YzVvTEo2RF9fMlFXb2JabzlfLWN6dDU0V0lqQVhsTTZGQ1RiaUFNS3l3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMingJBVV95cUxOeFFrNDFkVE9uXy14Z2U2anJBWnJQaDlHNVM0czhEZV95cVluMm8xUHBmcWR4d280WDVrekxoTWxEV3AtcW01U09Jblc0SV9Hb3p3dkRYWVVCVUpKZjZtM05BX2k2cEJGVy1faDFzOHFFdmt0dGhmQVdvWGNyUjBORG82UVhXRC1xNV9KVmlKQndvSzRyOEhnQ2NmV01HUnhQdmFkb3BaUkh1QzhEaFFvbXhQeGNKUHY3MDJVeGFvSVlrRHMtcDMyd29PaEhhTzRGOGM4cVNDTTh2QURyZ1g3OHhwTlhJN3ZhN1NJVE9yczZqSUN2YzVvTEo2RF9fMlFXb2JabzlfLWN6dDU0V0lqQVhsTTZGQ1RiaUFNS3l3?oc=5)
+
+---
+
 ### [Frieda (57) leeft al 9 jaar met longkanker en vertelt](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUZTbHc0MnpqUVJTSVZSQlFZREhuaDh6VC0tVTB4ZEFpRDZnMEhoUXdLX2t5VDdLMjVfUU95OHFJTU94TUhJcnNqTTBPc3ZHVGUwcWpYczZFb3huV2xOaktsdFFoYklqTldyMFRUSHM5dGRUQldvUEpqWkpUVXBxV2g2aGtwdTcwNzNiNi1KZDY?oc=5)
 
 2026-12-25 <span class="news-indication-tag">longkanker</span>
@@ -488,56 +538,6 @@ Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndvSX
 <span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
 
 Bron: [De Specialist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0xYZF84RFZCbUpPZ3dJUU1RWjI5azkwa1F3b2RhVnAtY0tIN3dHQ0tQTDUzVzYzOEw4UXBwV1U1NW12eWlMUThKWXNIM2RnWU9yeWNHQUpQZmxiY2VqZUJzY3dFcXpTS1QtVUZQdnYydUpzR090azNUdHlXS2hrQk02QWVQbVdYMDFYLWxLWXJELUxubC0yNEZhc2dIb3ZkX3VBWVAzSjJfalZBMzdYenVKWE9NZk5SbUZibg?oc=5)
-
----
-
-### [Nieuwe behandeling houdt specifieke vorm van longkanker langer onder controle](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM1VsNTVabndON3BwZ29HaXcwcnprRUlTTlk2NXd1MDF1QjFrUmVRNXNPQzVDTTExMWtaeUhpTHh2bXc2bXN0VWFlUHpucEFKZXlGWXYyMU1tUnlYYllyVWI3eXJtRWZYcEtHbjRJdjlxdENKY0t3bV9hTDNsOXVCQjFBVWdNbE5qSm9xUDV6Q2ZxbHpXYnlsc1lyb0ZQNnVvYnV0U1ZiT0dndy1NRjVZamRvUjZOeEhoamc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
-
-Bron: [Medi-Sfeer](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM1VsNTVabndON3BwZ29HaXcwcnprRUlTTlk2NXd1MDF1QjFrUmVRNXNPQzVDTTExMWtaeUhpTHh2bXc2bXN0VWFlUHpucEFKZXlGWXYyMU1tUnlYYllyVWI3eXJtRWZYcEtHbjRJdjlxdENKY0t3bV9hTDNsOXVCQjFBVWdNbE5qSm9xUDV6Q2ZxbHpXYnlsc1lyb0ZQNnVvYnV0U1ZiT0dndy1NRjVZamRvUjZOeEhoamc?oc=5)
-
----
-
-### [Quizartinib geassocieerd met verbeterde overleving dan midostaurin bij acute myeloïde leukemie](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTm9WSEdJcWJpTEpDSGc4bHVlNF9PdFBTd2VEREFmOG9aWEhRWWJrZ2cwM1k3bkFxbUJ4VGJwRmxCa0pGWThheVBBUEtnclFNYlNQME95LVpfVTFrS0FCLXo0REd0NEVaSUR4ZmpjU1dRLUFoc1h1RXRQQXZUVXRXbThrNm5TaThPSlF3Z0lQOEdVTkpIRW9LTG1uMHZpdm5EY3FQRWxfblpBdDJwT1lMWTl6MTRHdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
-
-Bron: [NTVH](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTm9WSEdJcWJpTEpDSGc4bHVlNF9PdFBTd2VEREFmOG9aWEhRWWJrZ2cwM1k3bkFxbUJ4VGJwRmxCa0pGWThheVBBUEtnclFNYlNQME95LVpfVTFrS0FCLXo0REd0NEVaSUR4ZmpjU1dRLUFoc1h1RXRQQXZUVXRXbThrNm5TaThPSlF3Z0lQOEdVTkpIRW9LTG1uMHZpdm5EY3FQRWxfblpBdDJwT1lMWTl6MTRHdw?oc=5)
-
----
-
-### [Bristol Myers Squibb zou volgens de Financial Times dicht bij een deal van 2 miljard dollar voor biotechnologiebedrijf Halia Therapeutics staan, dat geneesmiddelen tegen bloedkanker ontwikkelt - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmhRODA5VG1HVTdxSEpwb0p3UFlrVFZBT3N4eTd4QnhKdkFUX1h4NzNEa01PaHFFQkpXYklWYWh0Y2VVbWxHUnRpaG5fLU1EX1NiaGlYNlNybTBSY203eW9tcmF3ak9wZkZmQ3V1LXk3OUNzbGdBcEZpeEt2dVF0dnl3bUlZcXNycjNzUWRRbHVwVlJqaVdVcWFVdTJrRHJ2RE9Zek93bGFPWVUzTkEwalpvd2Z5eUVqZ2VCcHpJd1lIWlJ0d1ZKdFFXNzI1NjI2dGU2LWRFTWZ6eS1NZmdlSmVQM3hlWW9ueXZNRVYzdWs?oc=5)
-
-2026-12-10 <span class="news-indication-tag">bloedkanker</span>
-
-<span class="news-basis">Verband: “bloedkanker” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
-
-Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmhRODA5VG1HVTdxSEpwb0p3UFlrVFZBT3N4eTd4QnhKdkFUX1h4NzNEa01PaHFFQkpXYklWYWh0Y2VVbWxHUnRpaG5fLU1EX1NiaGlYNlNybTBSY203eW9tcmF3ak9wZkZmQ3V1LXk3OUNzbGdBcEZpeEt2dVF0dnl3bUlZcXNycjNzUWRRbHVwVlJqaVdVcWFVdTJrRHJ2RE9Zek93bGFPWVUzTkEwalpvd2Z5eUVqZ2VCcHpJd1lIWlJ0d1ZKdFFXNzI1NjI2dGU2LWRFTWZ6eS1NZmdlSmVQM3hlWW9ueXZNRVYzdWs?oc=5)
-
----
-
-### [Patiëntendag over de thymus in Maastricht - Longkanker Nederland](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYTg2dnpuNGt2cXFRWjEweEJ4LTlxcGVaMFEtWXRzelJHdHg4S25IUzhHVDZPTEc2emtnbXdLY013czFMd3BnUXFvNm1MalJUdlFOTFJuSEZPSkhwbXNyLTMtVmZYS3QxMDg0dFhCcmZ2aWR3S3JjT0tQcnhXNDRwdV9TNnlqQTJYaWpSWjZBamZDQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
-
-Bron: [Longkanker Nederland](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYTg2dnpuNGt2cXFRWjEweEJ4LTlxcGVaMFEtWXRzelJHdHg4S25IUzhHVDZPTEc2emtnbXdLY013czFMd3BnUXFvNm1MalJUdlFOTFJuSEZPSkhwbXNyLTMtVmZYS3QxMDg0dFhCcmZ2aWR3S3JjT0tQcnhXNDRwdV9TNnlqQTJYaWpSWjZBamZDQQ?oc=5)
-
----
-
-### [De subtiele tekenen van leukemie worden gemakkelijk over het hoofd gezien.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0t5T3JNVWUtTklaVnVYYUc4OW1QZkJFcHU1cGFlYUY4aVhDaW5WM0lwS253bkEzUTJJZ3UtczJzcXBlNy1Bd1Z4T3BGTjNFbGlIOE1CNzR1UldiYzhCSENYSXJ4VEZqUUdVQUJBMWFTV2RDandYc3IwX080Ulo5MEVoTQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0t5T3JNVWUtTklaVnVYYUc4OW1QZkJFcHU1cGFlYUY4aVhDaW5WM0lwS253bkEzUTJJZ3UtczJzcXBlNy1Bd1Z4T3BGTjNFbGlIOE1CNzR1UldiYzhCSENYSXJ4VEZqUUdVQUJBMWFTV2RDandYc3IwX080Ulo5MEVoTQ?oc=5)
 
 ---
 

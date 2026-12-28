@@ -1,8 +1,20 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-28T19:25:10.001565+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-28T22:55:12.426490+00:00",
+  "count": 5,
   "news": [
+    {
+      "id": "223b2c1f2fe3",
+      "title": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden - L1",
+      "published": "2026-12-28T18:55:55+00:00",
+      "summary": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden&nbsp;&nbsp;L1",
+      "sources": [
+        {
+          "name": "L1",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVBySjhEdnZrbVR2aDd1T2ZEdHpsTm9HNkFpZDdTNzZNck5iVFY1ZXEzZFRxUl8xRklBWXNwTEt3TEdCQ3pYUTVMd2pxcGRaVVd2b1JZZlhTZVpjcmJNMU5NNzYyNkRZZzVBU1FuSDFFeENNOVNwNXZPWFM3YkcteDF2Yjd2OVZQUlA0WW1ZdVlxNVBpSFFKMWZ1N05OMGF0Tk5wZTBRdm9SemliOUpxQg?oc=5"
+        }
+      ]
+    },
     {
       "id": "3a3d91e4e56e",
       "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen - AD.nl",

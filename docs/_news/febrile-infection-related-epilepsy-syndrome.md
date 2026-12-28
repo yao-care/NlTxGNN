@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over FIRES (febrile infection-related epilepsy syndrome)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over FIRES (febrile infection-related epilepsy syndrome). 6 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over FIRES (febrile infection-related epilepsy syndrome). 7 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Nieuws over FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “FIRES” en toont afzo
 </ul>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Third oil tanker fires after mine strike east of Strait of Hormuz - Head Topics](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGU4NEVFTUpGT1dGQzYyQTFNaWFmcXJtbkNTWGVvTjhmdVFuMW1zWVZkRGhTZDJ2UnJrRmdNdXB5ckxWLUUxcGpnWDRiVVNrOUxxMzhsdkZoa1pJLS1ESG84d1VOLTkyOVN5WENFbDhiSFVja0hUYnVBTHpLdVRzOUEwOE9kblZKdWkwaVlTRnFTSFl4MHlLa1dHQXowZXprUFlYZGZ2c3c?oc=5)
+
+2026-12-26
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGU4NEVFTUpGT1dGQzYyQTFNaWFmcXJtbkNTWGVvTjhmdVFuMW1zWVZkRGhTZDJ2UnJrRmdNdXB5ckxWLUUxcGpnWDRiVVNrOUxxMzhsdkZoa1pJLS1ESG84d1VOLTkyOVN5WENFbDhiSFVja0hUYnVBTHpLdVRzOUEwOE9kblZKdWkwaVlTRnFTSFl4MHlLa1dHQXowZXprUFlYZGZ2c3c?oc=5)
+
+---
 
 ### [112 blog zaterdag latest news accidents fires disruptions crimes - Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Clobazam. 10 voorspelde indicaties."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Nieuws over Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Clobazam?">
-<strong>Clobazam</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Clobazam</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Clobazam met het la
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (7)
+
+### [Third oil tanker fires after mine strike east of Strait of Hormuz - Head Topics](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGU4NEVFTUpGT1dGQzYyQTFNaWFmcXJtbkNTWGVvTjhmdVFuMW1zWVZkRGhTZDJ2UnJrRmdNdXB5ckxWLUUxcGpnWDRiVVNrOUxxMzhsdkZoa1pJLS1ESG84d1VOLTkyOVN5WENFbDhiSFVja0hUYnVBTHpLdVRzOUEwOE9kblZKdWkwaVlTRnFTSFl4MHlLa1dHQXowZXprUFlYZGZ2c3c?oc=5)
+
+2026-12-26 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Verband: “FIRES” → voorspelde indicatie “febrile infection-related epilepsy syndroom (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Bron: [Head Topics](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGU4NEVFTUpGT1dGQzYyQTFNaWFmcXJtbkNTWGVvTjhmdVFuMW1zWVZkRGhTZDJ2UnJrRmdNdXB5ckxWLUUxcGpnWDRiVVNrOUxxMzhsdkZoa1pJLS1ESG84d1VOLTkyOVN5WENFbDhiSFVja0hUYnVBTHpLdVRzOUEwOE9kblZKdWkwaVlTRnFTSFl4MHlLa1dHQXowZXprUFlYZGZ2c3c?oc=5)
+
+---
 
 ### [112 blog zaterdag latest news accidents fires disruptions crimes - Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxOY3J6NEdwcDIyMmw5cXF4YW8yNkdMLXBpNlI0dXY2UVlxZHFDbmljczYtdndSRlppQ1ZpTjBfOGZGTFdfSEZ3RU5LRmItandhVFBhUTlJamdGLUhVT2pzRGFtOGJsTEZtUEVDVERHRVVxRWkxUE1VeDlld0NOS0VDa1JaNkpXYnlrbElTc2Q5b1AxbFJJRkpRYVlQRWE5QQ?oc=5)
 

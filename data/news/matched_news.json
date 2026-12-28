@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-28T19:26:44.185833+00:00",
-  "total_count": 611,
-  "matched_count": 587,
+  "last_updated": "2026-12-28T22:57:08.370657+00:00",
+  "total_count": 607,
+  "matched_count": 588,
   "news": [
+    {
+      "id": "223b2c1f2fe3",
+      "title": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden",
+      "published": "2026-12-28T18:55:55+00:00",
+      "summary": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden&nbsp;&nbsp;L1",
+      "sources": [
+        {
+          "name": "L1",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVBySjhEdnZrbVR2aDd1T2ZEdHpsTm9HNkFpZDdTNzZNck5iVFY1ZXEzZFRxUl8xRklBWXNwTEt3TEdCQ3pYUTVMd2pxcGRaVVd2b1JZZlhTZVpjcmJNMU5NNzYyNkRZZzVBU1FuSDFFeENNOVNwNXZPWFM3YkcteDF2Yjd2OVZQUlA0WW1ZdVlxNVBpSFFKMWZ1N05OMGF0Tk5wZTBRdm9SemliOUpxQg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "31203956756a",
       "title": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard",
@@ -23,14 +36,40 @@
       ]
     },
     {
-      "id": "f8df76286a69",
-      "title": "Zundagsrijders schenken 11.000 euro aan goede doelen (Krant van West-Vlaanderen)",
-      "published": "2026-12-28T13:09:34+00:00",
-      "summary": "Zundagsrijders schenken 11.000 euro aan goede doelen (Krant van West-Vlaanderen)&nbsp;&nbsp;KW.be",
+      "id": "06c5ce09529e",
+      "title": "Jeugd-tbs voor dader moord op 15-jarige Tim uit Middelburg met jaar verlengd",
+      "published": "2026-12-28T16:30:36+00:00",
+      "summary": "Jeugd-tbs voor dader moord op 15-jarige Tim uit Middelburg met jaar verlengd&nbsp;&nbsp;NOS",
       "sources": [
         {
-          "name": "KW.be",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa210VW5nUWtsOTQ5M1ZKUnc0Q1JqX1VRMGpneFZSaXVQVjVkTUtvSjFaRUZ0TE1tZE5YSHJCcmdfS2ZmMGZnZGNCdjNfQk04ZGRRdlJHNDZoQ0lHWVFyZFJzeHJLWFItaDhqcGh6WmN2cnZCa05hdFdfMS1OcGhRMHZuaGR0UDBrY09UdHBB?oc=5"
+          "name": "NOS",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGJNWjVOQlVZZGJnZGFDSVRQNHBMNk1waGdlZ0xHWEtLaWp0U3BiZS04M1IyclZ3b2JQdzhHbVJDWjQ3d2xHdnE3Qmt2Y1AtRW9CQVFPRlQzSlk5NloxYzM2VW1XSUZyeUZzNU8wYnVNUEs3TDl0aTFmQTdodjBFNERybnlKVHBjSDc3S3JHOFRoWGlYdkFJbm44SkJxYTFrZkZkeEtmV2xRZ00?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b193c4791b6f",
+      "title": "Geconstipeerd na de feestdagen? Maag-darmspecialist: “Opstapkrukje kan een groot hulpmiddel zijn”",
+      "published": "2026-12-28T14:00:00+00:00",
+      "summary": "Geconstipeerd na de feestdagen? Maag-darmspecialist: “Opstapkrukje kan een groot hulpmiddel zijn”&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmVSb1RHRHYyQWNpYUw4b0VuZ2k3Zzg4aTZ2UE8ta2tRWHZqLVA5QlljdFdNSWlqX3VRUnNhMGV3QWduOC12VlhYTGxnb09Ra3BRZFFqQ0lkdEdFai11enpzaHFPWlcyOEl5SDFxbTZ3c0VFZW5BQVExQWs2aHFXNjZodDNpRWNHTFdWZ25NNE9yLTJkaXUyN25XMlZ4b0NHdk1wa20xbHIxUzJSU0JIUVlfRUdwZkhib1JsU0l4dnZPS2F0amkxWXlKV3RuZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0a19d86b449b",
+      "title": "Duo inbrekers vergist zich van woning en riskeert jaar cel: “Leek wel Home Alone”",
+      "published": "2026-12-28T12:30:00+00:00",
+      "summary": "Duo inbrekers vergist zich van woning en riskeert jaar cel: “Leek wel Home Alone”&nbsp;&nbsp;Nieuwsblad",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNU0dWbWNHVDVpb2J3eFNubV90UWVwU2ppQVdQdzhDMjB6WU5BeXZxUDl3Y2pZTTZ3U3BWZTgxaWZHMzc5RUY1Q1J4a2xZQ0F1dDVUb2U3ZExOMEZaeWZoN2VzaFQ0OWkzM0VHQzl4WWZYb1g0czYyR1dFUExndDI2REFNNHFOWEkwaFlON0p5eTJ1dlB4d05CNGlYS3A3VU5zQUFSb2dFMENpUjhjUkt4eDZSbWlzRHZzZjlWYmFJU2lTaEpfbTJ6WEtCdmVJT3czcldHYkxqWnRtYXpmMElUa216c3diTVdTLXc0U0M3ZTQxNHFiNkZMUjd1MHpmdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -49,27 +88,244 @@
       "matched_keywords": []
     },
     {
-      "id": "fda2547a27dc",
-      "title": "CBG: oproep tot registratie medicijn met metoclopramide - Pharmaceutisch Weekblad",
-      "published": "2026-12-28T09:49:57+00:00",
-      "summary": "CBG: oproep tot registratie medicijn met metoclopramide&nbsp;&nbsp;Pharmaceutisch Weekblad",
+      "id": "83f1ed2a533c",
+      "title": "De 5 meest gelezen verhalen op IntoNijmegen in 2026 - Into Nijmegen",
+      "published": "2026-12-28T08:58:19+00:00",
+      "summary": "De 5 meest gelezen verhalen op IntoNijmegen in 2026&nbsp;&nbsp;Into Nijmegen",
       "sources": [
         {
-          "name": "Pharmaceutisch Weekblad",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckpHX2V3RXY0cG5Cck0zRzcxdjFpOTgxM2xOVXFhbTZmT2w1WWN3d3lrN3NmMmlZZEViMzV0MXJka2NIdThwS1JxVlBWTDJOMDZEVEhpMWRvSGtoWV84TWZQLTZGT2JJQ3hMQzRIRE5TX3RCTTFJNnJCQnVJME5XbE1MNkJzMkFtdWF0RE1RWXNUeXEtaHVJZ0U0Mmc4WGpBTzExYXRR?oc=5"
+          "name": "Into Nijmegen",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMTdXajY4WG9MV0F5ZW10NHR4dzJJUVlNa0twVkh3UkFuWkR5cXhhTEdueGpiVkhwU1NCUGFGR0RpUzFNM3BETWtzM2RWWlBrUkpiajVJb19xa1RhQi1mYzF4eTdQSWVaWF9HOWx2NGtLeXczOFI2YTFPNm1KdXU0RVFIOUt5R3BaSlZsT2FnUWdxdjV2MlFwOXE3OW95V21uRU9PdzdIbnJScm8?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "77e816c3af4c",
-      "title": "Eisai en Biogen starten in China met thuisbehandeling met Leqembi bij aanvang van de behandeling",
-      "published": "2026-12-28T07:47:01+00:00",
-      "summary": "Eisai en Biogen starten in China met thuisbehandeling met Leqembi bij aanvang van de behandeling&nbsp;&nbsp;Securities.io",
+      "id": "4efb5010591e",
+      "title": "Cuba keurt eigen Alzheimer-medicijn NeuralCIM goed",
+      "published": "2026-12-27T23:30:00+00:00",
+      "summary": "Cuba keurt eigen Alzheimer-medicijn NeuralCIM goed&nbsp;&nbsp;Starnieuws",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFVFZzRGQkpXTlNJZExGZVdhX3psbXE0OHZwU3BUSy1Ec2hacUNpMW5KWFhncDhSaEN5Sl9YcWJXVXVfLXVWTU5kUFNPYjNyVng2Y083bEZRNEwtY2RZN0FkWi13Z1Z0R0pYUXZYbVZ6RDB3RGFjb2N0UTl1MW1xcFFJcFZ0eTJFQkxOMTJRcVY5eVp0MmtaT215M1RmbTNr?oc=5"
+          "name": "Starnieuws",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRER4alVOaU52WExZZGh6MU9xSXRkTjB6blFCRVlla3FBRVdYWVNHakV6SFVRWUlCYUp5OUNtaVZXU0otSkRhUk1VY19QWF8zR2tVazh5djBhNUxiQXk4NU5za3ZSb1cwNmpSOVBRNllaejd1ZlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5d8cb67a4f39",
+      "title": "150 durvers trotseren ijskoud water voor kankerpatiënt Warre (13): “Zoveel steun doet enorm deugd”",
+      "published": "2026-12-27T21:52:31+00:00",
+      "summary": "150 durvers trotseren ijskoud water voor kankerpatiënt Warre (13): “Zoveel steun doet enorm deugd”&nbsp;&nbsp;HBVL",
+      "sources": [
+        {
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlZQVU5BNDdQM3NTblFxWjVhTU9vSEFpdzRFVzgyUDBQZmNYZVZKWDNQc0pWSTJQOGxvRU56Wkc3ZnZtRDY2QVRZRmVNbF81OE5nQk1PNmlyWkpYdXJJSE9EcWhzeXZLSmNOa1JGUkd3VGpvbkFyRElqUHVDZTRHRDB4VTI1Z1JvUXBMWlhUVE5kVXEyT1lHSkNiT3h5M19SNElsMjVjeHdFZ2RzY0VDcjNjYTVTbW1ySmVIQW5BN3AxVm92Q2xJbTNMYTBRcm9BTnIyYThn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7375b927713d",
+      "title": "Financiële topweek voor Schorpioen, en Kreeft kan een oppepper gebruiken: zo ziet jouw week eruit volgens astrologe Esther",
+      "published": "2026-12-27T15:02:00+00:00",
+      "summary": "Financiële topweek voor Schorpioen, en Kreeft kan een oppepper gebruiken: zo ziet jouw week eruit volgens astrologe Esther&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa240UGcwbFJKZFlpVk1ReDNYa3NxZGpLd2t6NkpMRGJJSnJnVzJHdHhuYXVROTNHXzktTF9qblVNYlptR0dKTkhCUUJUby1lLWhSTXdmVUg4ZEk1Ni13cWVYcHVsanRGQUl2TUFma3RsVXRkZE1XNWFiQjU0RGgtTENHeXpxdVFTdEtEZjFxU0FONW5wZUR4eDJGLVV1MkxqS1pJeWdlTDBtVGdGVDI0V3ZtdjI5NzVpcmI3QTgzb1VtVms5TzBrVTMxdUxIZ0pUbzdLVnNvS3FodEJmMFBWUTZQb1djT1RVRHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "818b21c3306a",
+      "title": "Hij was 25, ongeneeslijk ziek en bang The Elder Scrolls 6 nooit te zien. Bethesda vloog hem in en liet hem de game al spelen",
+      "published": "2026-12-27T08:45:12+00:00",
+      "summary": "Hij was 25, ongeneeslijk ziek en bang The Elder Scrolls 6 nooit te zien. Bethesda vloog hem in en liet hem de game al spelen&nbsp;&nbsp;Xboxygen",
+      "sources": [
+        {
+          "name": "Xboxygen",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRnp5MFoxWEVOQTlmOFg0VWxWMk5TQnk3SjdiaTJHTEVOb05KVVMzRlVMTGNUSkxvNjFVSVRiWE14dC1zOG9VZWhZbHoyU0t0LUloMl9SZDFGdEtjaVBjejlTZ2NzS2ktQlllQ01TR2piS09faE45Ri1vd3dReFJQQ24tbGtHVzlXZEZYcjBjT0pJcEZpUG1Jek1XNFlnUG9PY3R3OWJFYUdraGc1MFlhenJ0Z1BSRnA4eWlZZEJhSTdaZnJFbWpNQ1BacXpwSmxJU0QzWVBEWkFHQWEtMXJLNkJJWVpBV3Bfb1U2SnVPNFMtdFJqME9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5d33cb8ed525",
+      "title": "Denzel Dumfries doet opvallende onthulling over zijn jeugd: ‘Wat heel weinig mensen weten…’",
+      "published": "2026-12-26T20:30:00+00:00",
+      "summary": "Denzel Dumfries doet opvallende onthulling over zijn jeugd: ‘Wat heel weinig mensen weten…’&nbsp;&nbsp;FCUpdate.nl",
+      "sources": [
+        {
+          "name": "FCUpdate.nl",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXl2aTdTXzVkUmppRDlINFZjV29CdUpZQlVHTkZVLXQzMjcxek5vWlREUTB3LWtaN0lwMU95eDd2TnFMSjVDTUNVSTJOa3VJX3pscjU3OFlYaXhrS0RJVURLWXVmaTFveVFZUkpsNVpLRFZ5R2dxUmxfUGlIdjFwVXljdmZIRkQxcV8tZW9WTkRFQ0sySmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7fd2e1b6f04f",
+      "title": "De Hai Phong Oogheelkundige Vereniging actualiseert haar expertise en verbetert de kwaliteit van de behandeling van oogziekten.",
+      "published": "2026-12-26T17:56:32+00:00",
+      "summary": "De Hai Phong Oogheelkundige Vereniging actualiseert haar expertise en verbetert de kwaliteit van de behandeling van oogziekten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaGNlTVJ0VnRjVHlyX3NUMExUdjd5c2RSY2FXUWJJS2dmMk5Jbi1FOXowajlQLXpLS0dxdHRDdnYtV05HSlB5Sy15STQ1d1VnNGprRURtM1djc1FVZ1hqTzZrRU1mWS1ocGNPaXNZZTRrNU03S0xQRFk5cVZRZ1dLMlVYWU5zYjRPREFULU14Tk5SX1IzaGwyYmJOa25rZ0t4VW00T3I3bDRuc0VzRkQtV0NOdjFiSU12OGdUcG9yNTJadw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c0f1a6511749",
+      "title": "André Hazes open over ADHD en moeilijke schooltijd: gebrek aan vertrouwen bleef hem bij - Weekblad Party",
+      "published": "2026-12-26T14:01:00+00:00",
+      "summary": "André Hazes open over ADHD en moeilijke schooltijd: gebrek aan vertrouwen bleef hem bij&nbsp;&nbsp;Weekblad Party",
+      "sources": [
+        {
+          "name": "Weekblad Party",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkxVLXJTQ3VyclM5OVpHcDhNdWJzaGQ2ME1jMldORWlnYzJ3UFd4UTQwRTZ6US1PdVc5Wk5QbWowcm5EN0lzUzRjbGM2LW8tZ1VBN3hVbXctZ0lqMG1wSmxrUk1sbS13ZlN2OVVMUzRfLVFvYXk0Ny1wdTlucWdXMGNLeUNKNVZFYjFDVURXWnpmRHNlMmkxbWtqa2JJV28yQ3BTTmxrS1VzaWE0M3UtWFJB?oc=5"
+        },
+        {
+          "name": "Headliner.nl",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdlJCLVlNMHRhcTdKcFN0YWVIcWxVbE5qRnBCZnBxRHRnTFJDcFhsTWFzQjdrZ0tyeFl0Y3R0enFzVFd4bVNWSDMyTDA4VndHcG5LaG01dWZSMlBTZl9kUERkQjBYQTNJc2Y5VUJ0MFpDSHBEOHBFZGJZWWJoMHk0cVdwd2JLZmZ3Y05acTM0UnZPVm5nM0Z5S19iMnhIMFBmTDBmYTlydjQ5NHVSUlVidHpmTHc1eXVjQzRGTkZaMHBOeHJJM1VpU0I5amFNalUzbzk5TnRwOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "82ab6cac6d5a",
+      "title": "André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’ - Weekend Online",
+      "published": "2026-12-26T14:01:25+00:00",
+      "summary": "André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’&nbsp;&nbsp;Weekend Online",
+      "sources": [
+        {
+          "name": "Weekend Online",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "155e7537da7e",
+      "title": "Third oil tanker fires after mine strike east of Strait of Hormuz - Head Topics",
+      "published": "2026-12-26T13:38:00+00:00",
+      "summary": "Third oil tanker fires after mine strike east of Strait of Hormuz&nbsp;&nbsp;Head Topics",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGU4NEVFTUpGT1dGQzYyQTFNaWFmcXJtbkNTWGVvTjhmdVFuMW1zWVZkRGhTZDJ2UnJrRmdNdXB5ckxWLUUxcGpnWDRiVVNrOUxxMzhsdkZoa1pJLS1ESG84d1VOLTkyOVN5WENFbDhiSFVja0hUYnVBTHpLdVRzOUEwOE9kblZKdWkwaVlTRnFTSFl4MHlLa1dHQXowZXprUFlYZGZ2c3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
+      "id": "ff075dfb84cf",
+      "title": "Terminaal zieke Cecilia (69) viert kerst in het ziekenhuis: ’Zolang we maar bij elkaar zijn’ - De Telegraaf",
+      "published": "2026-12-26T12:45:00+00:00",
+      "summary": "Terminaal zieke Cecilia (69) viert kerst in het ziekenhuis: ’Zolang we maar bij elkaar zijn’&nbsp;&nbsp;De Telegraaf",
+      "sources": [
+        {
+          "name": "De Telegraaf",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWhQTzkyeVlVZTMzNVhxT2hZaDJ4c0t1enM0bGM4YVU1RkdQQTZTUzBhOFE5bm9vall2M05nazBUbTJSZ2M3ZmxQYlN6M1VDbHNYS21KSUVXRFNyVXRDVFNHVmNBM2h3MHRLdXhnTzVKMjk0Y1E0dS0ySGhTazJYZng3SUtYa2pyd09UNkNDeUo2VGxOazZuZ0x3X0NaMnd2WW1aa3JlU1hUOWpjZ2hGNkg3czkwNV9xWVNZTEdyUEtpVVMwNGdVcldGVmVfaTRsZU9YcA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3601221e3087",
+      "title": "Afgelopen jaar zijn in Rusland 35 mensen omgekomen bij een berenaanval... want de jagers zitten aan het front - De Standaard",
+      "published": "2026-12-25T16:14:00+00:00",
+      "summary": "Afgelopen jaar zijn in Rusland 35 mensen omgekomen bij een berenaanval... want de jagers zitten aan het front&nbsp;&nbsp;De Standaard",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObndTd2xmODE5ZTg4aVBmUlQ3bTFMVDR2SGs2V2dQZEM3NXp6RzFmMnFZem9ORU83ZGZucGdrTmR1eG1NUnAwN3VoajFVVExpXy1OUi04anNYd3JOcVNBOXFHYWdRUmF3eFNreS1vZWRPSVplTzVmaExHUmVCREZ2X0dZQzI2NlBheElwc194ZmhWVjExWElqQ0N2NXc4eXMzNTN5VmxZYm0zT2NBTHJlcHk5d3drakxobVppVFF4REpHNTIyV0FLTDZuZ2VrbWV6RG1ueUM1ekhBTnQ3S0lIbjdHbzhSOFVmb3dCbXFFUV9XZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "71ecbeef59aa",
+      "title": "Je hebt een keuze welk verhaal je over jezelf vertelt - de Stentor",
+      "published": "2026-12-25T10:15:03+00:00",
+      "summary": "Je hebt een keuze welk verhaal je over jezelf vertelt&nbsp;&nbsp;de Stentor",
+      "sources": [
+        {
+          "name": "de Stentor",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSUNEOEo5TmFyQzdYSVRMVU11WlpoSTM3Rk9ZR242djJWc2xNdlFsVTIxYU5ZYmpmTHBYTXlWMlItNG5jcUxkRXFFZXV3bHBXQkpDOFlvVUxNMmQ4VXZrbkF6NGdXMXc0YmhScUtfdUttMkRudzVjWTFUT2NvajBwR2JndkhPX0lyUG9xN3ptUE1ybW9PZ2czUjRR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dd7a791a1c5a",
+      "title": "Column: Een jaar van ziekte, afscheid en dankbaarheid: ‘Loslaten zonder het leven los te laten’",
+      "published": "2026-12-25T10:00:00+00:00",
+      "summary": "Column: Een jaar van ziekte, afscheid en dankbaarheid: ‘Loslaten zonder het leven los te laten’&nbsp;&nbsp;Allesoverkatwijk.nl",
+      "sources": [
+        {
+          "name": "Allesoverkatwijk.nl",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDFmRjl6ODNkQkVYbUNkUmxxMFRIeGplQWhXWkdDaW5PNUtSSVJHNmR0X2o4TzhwT0RMV2tIeE5KNl9qWG15N3d2MGh0QjB5NHgyZ1FHWHFTdXoyYUZkTnNxN3Y2TWF6T2QyUTYtdXV5SUxRY1ozeFl4R1ctaFdPNW1HOU5aZzB6R3BoY2NJbGgyc1ZBR1dNMzZnRmVrVENZVWpzQTdYdFJqbVMxTENsNnQ4bmhhalk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "76164504773a",
+      "title": "Sterrenchef Edwin Vinke ziet horeca veranderen: 'Gasten verwachten méér' - Misset Horeca",
+      "published": "2026-12-24T14:39:46+00:00",
+      "summary": "Sterrenchef Edwin Vinke ziet horeca veranderen: 'Gasten verwachten méér'&nbsp;&nbsp;Misset Horeca",
+      "sources": [
+        {
+          "name": "Misset Horeca",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFJabDUzaFJPcWhJd2xMS1kyaHZFLWV3Vi1Ka3ZSOEhxVG9na1ktQmN5bmhGZm9xcVY1QjFlRGhKN1VZYjlEbjlWNUs0R29BWjRBQ2xFcVk3WEpRdTNiZklpblM0ZkFGMmZMRXpJZGtsX1c2WGwzdmJwazd2aEJNOVZnM1hmb2ZYc2xtdTBYSmNrVTRnSlZQMkd3YmhfRGpKOFVyZ1pHQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3a3d91e4e56e",
+      "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen",
+      "published": "2026-12-24T11:44:42+00:00",
+      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlArtsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUNieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen&nbsp;&nbsp;NOSGeef pasgeboren baby’s drie keer een hoge dosis vitamine K om hersenbloedingen te voorkomen, luidt nieuw advies&nbsp;&nbsp;de VolkskrantGeboortezorg wil dat baby’s in de toekomst drie grote doses vitamine K krijgen&nbsp;&nbsp;Nationale Zor",
+      "sources": [
+        {
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT29yUExuOHVYLWc2OVVEMmpNenFiUVcwTmRKUXR6X19TcURIRzRDbVVweUlyaXNrcUt1WGFBZ1NqaWRjdERYd0ZVbFNsaXdRSGM2ZGh3ZEZlWEpCTF9ZOTh4bW4yRXducm1nTmdMVDNUV05LUC1qMzFOc002ckoxVXRjSXZTN2ZZZUpyUjlveUlINlN5OTM5REhpWm1rV19OcU85OTJvNDNGNmZYZDd5NklKZjRpUjA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fd39de64de2e",
+      "title": "Emma Kok (18) openbaart hartverscheurend laatste appje aan overleden Jade Kops (19)",
+      "published": "2026-12-23T20:03:33+00:00",
+      "summary": "Emma Kok (18) openbaart hartverscheurend laatste appje aan overleden Jade Kops (19)&nbsp;&nbsp;Socialnieuws.nl",
+      "sources": [
+        {
+          "name": "Socialnieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGQ0YldnVE9JQ3ctZWhxZFlzM3dvQ0tpMVdPei0yNDRzYmZ4NlNEOTBiaWlEc1BBY2VlUjlLMVQxNllTSnZDQ3FqMDBOVmNSdk5FeHBFRG5YcDdzamh3TTFyRXpUSEdza2ZGMHJLV1pEb3BqTGU5Wi15eXZheFF0VkhZdWI2VUlrT0RLekltbXAwY19nbVdJV3ppdUw5YmM4MzZMellKdXRBR2tkbVJDRTc0d1dkdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -113,170 +369,6 @@
       ]
     },
     {
-      "id": "4efb5010591e",
-      "title": "Cuba keurt eigen Alzheimer-medicijn NeuralCIM goed",
-      "published": "2026-12-27T23:30:00+00:00",
-      "summary": "Cuba keurt eigen Alzheimer-medicijn NeuralCIM goed&nbsp;&nbsp;Starnieuws",
-      "sources": [
-        {
-          "name": "Starnieuws",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRER4alVOaU52WExZZGh6MU9xSXRkTjB6blFCRVlla3FBRVdYWVNHakV6SFVRWUlCYUp5OUNtaVZXU0otSkRhUk1VY19QWF8zR2tVazh5djBhNUxiQXk4NU5za3ZSb1cwNmpSOVBRNllaejd1ZlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5d8cb67a4f39",
-      "title": "150 durvers trotseren ijskoud water voor kankerpatiënt Warre (13): “Zoveel steun doet enorm deugd”",
-      "published": "2026-12-27T21:52:31+00:00",
-      "summary": "150 durvers trotseren ijskoud water voor kankerpatiënt Warre (13): “Zoveel steun doet enorm deugd”&nbsp;&nbsp;HBVL",
-      "sources": [
-        {
-          "name": "HBVL",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlZQVU5BNDdQM3NTblFxWjVhTU9vSEFpdzRFVzgyUDBQZmNYZVZKWDNQc0pWSTJQOGxvRU56Wkc3ZnZtRDY2QVRZRmVNbF81OE5nQk1PNmlyWkpYdXJJSE9EcWhzeXZLSmNOa1JGUkd3VGpvbkFyRElqUHVDZTRHRDB4VTI1Z1JvUXBMWlhUVE5kVXEyT1lHSkNiT3h5M19SNElsMjVjeHdFZ2RzY0VDcjNjYTVTbW1ySmVIQW5BN3AxVm92Q2xJbTNMYTBRcm9BTnIyYThn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "00cb04b874d0",
-      "title": "Russische is dol op reizen, maar onderhandelen in Marokko werd haar te veel",
-      "published": "2026-12-27T19:00:00+00:00",
-      "summary": "Russische is dol op reizen, maar onderhandelen in Marokko werd haar te veel&nbsp;&nbsp;Bladna",
-      "sources": [
-        {
-          "name": "Bladna",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNmNkg0S2d0WEZBWTl5U0s1WkFiNXhBNHhBYVhzMVdUaExNb1pXdVlFQldyNjlHUHlwWldrVGlIbTJrZHhkc3NrMXc2ZUlkZE1FbXVqckpIVHlQTWx0X2wwaFlRWkJkQ1Nabm43TW1SbGh0Zkp5RXBWQ1NCRWRKOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "412c22abecd9",
-      "title": "Het ministerie van Volksgezondheid heeft een lijst voorgesteld met 310 geneesmiddelen voor de behandeling van zeldzame ziekten, waaronder veel kankerbehandelingen.",
-      "published": "2026-12-27T05:21:53+00:00",
-      "summary": "Het ministerie van Volksgezondheid heeft een lijst voorgesteld met 310 geneesmiddelen voor de behandeling van zeldzame ziekten, waaronder veel kankerbehandelingen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVR5S0tsTG9GU01seUVhQnRZalRERDJlSUllLWUtR1lFVHdjNlYyZlA0TjFYenkxRzZPWnFyRUlJaFBDVmJiMF8xc0N6T3NxZTh0MHhLckRnbndaMVpDT2pLYkpVLXNCVnktUTFWRkVaTVRISWZnX1NDTVdhRERlMjB3Uk9aNjJhOWMtOHhKSnN1YXIzOE9sZy1oamdEQ0tjem9sekRfcnh1WlVScnduM3kyTXB2QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1bb3f1ada2cf",
-      "title": "De hoop is om effectieve kankerbehandelingen te vinden met behulp van de eigen tumorcellen van de patiënt.",
-      "published": "2026-12-26T17:32:12+00:00",
-      "summary": "De hoop is om effectieve kankerbehandelingen te vinden met behulp van de eigen tumorcellen van de patiënt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb0l3STY3NFlZZE9vOU5tSms5VTRGMV83TS1nS1d4ZVQ4RXpXNDV5eVhSMGpPTzFmZ1VHY252eHJZMm5QeFZQM3BPU1JGUGxMRURmSnFHM2xsNTlSWlItdmd6eTBOUWtESnBJd2VURXpLTFBHUGFjaU52emhMQTg5RjJoamdFWEthMXJCU3lGbVNxMEs1a0FLZS1PZWRDUWFXYm5uX2daOU85dGZBbHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d207da893f8e",
-      "title": "Hij heeft een verbod ingesteld op de verkoop van tabaksproducten aan mensen die na 2009 zijn geboren.",
-      "published": "2026-12-26T11:10:01+00:00",
-      "summary": "Hij heeft een verbod ingesteld op de verkoop van tabaksproducten aan mensen die na 2009 zijn geboren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVB4cjRZMlZiMEtlQVExcnkxNlI4by1DUFMzeC1PcGdzcUxscTBMSFJRVTBIdUtmczZuWHR1X2lQNXNZSllDYXdnejZjMEVLUVhrZW53WDRvcXIzbmRiUlpKSlk5Y3ZCakRCTllramt6bnFYQVBZRzBuZDJDQ0paSlRXZmxSVkRJc0xyX255UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1540e123377e",
-      "title": "Brand op Fmcl Henri Dunantweg in Leeuwarden",
-      "published": "2026-12-25T19:50:54+00:00",
-      "summary": "Brand op Fmcl Henri Dunantweg in Leeuwarden&nbsp;&nbsp;112Meldkamer.nl",
-      "sources": [
-        {
-          "name": "112Meldkamer.nl",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkNmVVhwOUhBVDZWMFpROXVYOFp1R1lTbGZPams4cVc0QnpQZFJCa1dEbk9uT0F1R3c2b3daS0h2dGZfT0FwWkl2S254MkllX25laUlLZnAwX3NBYXB0eFl1OW9Ga0o1d3ZlN2ZTbU93VmFabTd1S2xkNkxfZ1Ytb1M5M09aaUlaaGIwRGxYXzc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "789d9dd1b83b",
-      "title": "Geen fijne feestdagen, toch is deze vleugel van het Catharina Ziekenhuis volledig versierd: ‘Voor velen hun laatste kerst’ - Brabants Dagblad",
-      "published": "2026-12-25T18:00:00+00:00",
-      "summary": "Geen fijne feestdagen, toch is deze vleugel van het Catharina Ziekenhuis volledig versierd: ‘Voor velen hun laatste kerst’&nbsp;&nbsp;Brabants Dagblad",
-      "sources": [
-        {
-          "name": "Brabants Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdGx0X2liRXJQNGh1SjFYaDY2WUdwZlJybk9hWFZDMzJ3OG1XR1dzWUszdzdiU1VNaUNsdzU5VC1oM2tQd3IzakIzM3hrRmNzM3NEelBsNWl4U3ItNXh3UGlYSkJrTFdNSVdvZ0xpYURjLUQ0MnZDSWh3ekwyS3praWdwUXEyQ0VPaFZySTVwaHFsVlFaUUFJSHd2VWl0OHdKNi1NNnY2ZmxnYnRsLUlZZTFHamFqUDRFTUZVb2lYYVdfSkFTNmxwY2NkSjNaSGx6Q3V6WmV6aXplemo1dXNnSWJGVk9rLTNzYjZVOQ?oc=5"
-        },
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc2l3RUtxeU9UVWo0YUJHMjNQUVN5NUllRnhFN3pWdjJYOXJ3ejNQa1NpWGhRZXl6TFUxd2hqSjlrcmxjRktZUDdOWG1hRnJYdlVDRXBMRVY2Rm9HTHJlQUowTExxTVdxa0tGY1Z5ZDAtZGV0MDJzR1lzallsbkVDZTFNYkM4Y2dKVTBNLXFvRHJma05rVjUwcDIxV3VGLTl2UXM5QThYa294Z3cxYkNjbkVHQVVIcmtSS3N2a2N6TU56S1BvWWZwLUpjbjRuZ2pxYktJRXdQRS1wbHFtbko0M1BpMXZpTjFldXZ6Wg?oc=5"
-        },
-        {
-          "name": "Eindhovens Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEc4X09mRzREZnJOdzN1N2JNNzBDTWlPdnVnZmZ2a1NtT21HYzNleEw2WWdjbV9zSS1QSDl2VEx6S1BXdl9uMkttbmxqRHl6LXlpbFFqLU01UzFhUk9ZekpOc241dFJyVEpabC1vUjVjUUZ5Q0lDTkUyUFR3Ty1JdDJpSm5KSkp2aU4tOE43RGlSM1NoMUlGSFduTnZaU2F1dDllZ0NyMXZhZ3FfSHNuTm5WWDJ2amlrYXZhV3Nhd1Y1U200d2wyaTZsOTN4VldUY0JJYnRB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fa24f9ef68ea",
-      "title": "Een 36-jarige zwangere vrouw had haar galstenen verwaarloosd en moest met spoed geopereerd worden vanwege een verstopping in haar galwegen.",
-      "published": "2026-12-25T11:59:45+00:00",
-      "summary": "Een 36-jarige zwangere vrouw had haar galstenen verwaarloosd en moest met spoed geopereerd worden vanwege een verstopping in haar galwegen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONHc5emRDTmhuZk9JVDFqTFJWOXVDaFJpMzMwbm5uZzRJRzZ5TXFVNXBzMW9SeXoxTHpWY1JSeG1TWHR3MDJibjdEVy1SRGsxWlZrZzRiSlhmM0RIN3lNcWhsdnQ1bzBvakhxaU1XYzB3ZG14bzFQZmtwT0o5cVlBQmNPZEtrZ0RWVWU3dHNLLWtXR1UyREJPMFR5RFFnVU9KVWJv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ddcb5907321f",
-      "title": "Werken tijdens Kerst in het ziekenhuis: 'Het is elk jaar mooi om te doen'",
-      "published": "2026-12-25T08:30:12+00:00",
-      "summary": "Werken tijdens Kerst in het ziekenhuis: 'Het is elk jaar mooi om te doen'&nbsp;&nbsp;Nieuwsplein33",
-      "sources": [
-        {
-          "name": "Nieuwsplein33",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGhySktrLUw0LVVFWEJvX0RTaUlCcGdfM1gzLWdNQlNKTG5qQUVUeU12dmowZ1dBZ2xQY3AySWpPS0hkM3FRSzNRWUpMbTdLcUN2SXV6RjVvdm02MXhVNWNkSkRKUzVOcFphVk9vMUFqTGVCV3BBNUNGYVlESU4xRUJycFM5ZHZSdVZVSlNtYk15Q0xYSjNpeWFTU2FuUWlQMG1GdmxmY2FwMkpQb1Z4bTdHQWY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7949e22aae53",
-      "title": "Marion (58) kreeg een orgaan cadeau van haar man: ’Hij bleek een match, maar het was nog best spannend’ - De Telegraaf",
-      "published": "2026-12-25T07:00:00+00:00",
-      "summary": "Marion (58) kreeg een orgaan cadeau van haar man: ’Hij bleek een match, maar het was nog best spannend’&nbsp;&nbsp;De Telegraaf",
-      "sources": [
-        {
-          "name": "De Telegraaf",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR0pINnJpbEFyQ0NhdVNlSHZSZERoN0JkOGNvYXVwbmxCZGxINjBpRHdPd0RTaUZfSGZwdmU2V0ZpWmFfRkszN3dvdmw3a3I1V1J3Nnh0YWowUHJiSmFYZWhldFozdnVFWUF2T3Rjb2RLcXZlTTYyal84bU1FeXltRGJLVi1VTm1XaktELXRwY1kzVUhlbV9KaThDNk9FbFRpaXFubnRtWVRGUGRXb2ZDN2owSWgtNEpPMXBCZi13S2RqTHRndVEySUlJWU9aZ01jU3BJWlFhaEVFV2M?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ba8ab2681868",
-      "title": "Wet in New York beëindigt belastingvoordelen voor grote datacenters",
-      "published": "2026-12-24T20:11:02+00:00",
-      "summary": "Wet in New York beëindigt belastingvoordelen voor grote datacenters&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUE1Rc09qU1htMTZIZnd4M1NKbEk0UGxqajQwZkNENDdWS2E5RUU2bG1UM29CcTB4N0Nud2JKeEZKbV9CUzNxTlNCdWU1ZEZxejBJOFBsVmdKZVRnc3FxV0NNMi1NMy0wVjlYTTI1MnFmVzNEVENqd1owcDJLMmI2a21yTmJHS1BHYXhPdmtuX1Q?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "d4ae3216983b",
       "title": "Ellipses Pharma verwelkomt de goedkeuring van EP0031 (Lunbotinib) door China's NMPA voor de behandeling van RET-fusie-positieve niet-kleincellige longkanker - Business Wire",
       "published": "2026-12-24T16:12:00+00:00",
@@ -301,19 +393,6 @@
       ]
     },
     {
-      "id": "2e173863d1e5",
-      "title": "Nederlandse rechtbank beveelt Meta-onderdeel de verkoop van slimme brillen in Nederland te staken",
-      "published": "2026-12-24T12:39:03+00:00",
-      "summary": "Nederlandse rechtbank beveelt Meta-onderdeel de verkoop van slimme brillen in Nederland te staken&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3pyd2NNQzVUWW4tb0hGQjNVcVdSX1I3SUZ0aHhDODhBZ1BLQUtYQkhSX1NIUW5wdURwMHVTcUpFMjQtZjJ1amp0NWZNUjJUU3dDejdLYUFjQ21jVXFBb0duTnVsdXJlWFdzRF92YzZFdDRydHpRdUtVUTkwUmhjYlpWUUhzV0dZSnVCekVmS0hCUDhPR2FnTjlqYmU0XzBzREY4a0QtZGw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "ab2fd6ed130c",
       "title": "Kerst in een stille, donkere kamer: 'Postcovid stopt niet tijdens de feestdagen'",
       "published": "2026-12-24T11:59:24+00:00",
@@ -331,19 +410,6 @@
           "keyword": "postcovid"
         }
       ]
-    },
-    {
-      "id": "3a3d91e4e56e",
-      "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen",
-      "published": "2026-12-24T11:44:42+00:00",
-      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlArtsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUNieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen&nbsp;&nbsp;NOSGeef pasgeboren baby’s drie keer een hoge dosis vitamine K om hersenbloedingen te voorkomen, luidt nieuw advies&nbsp;&nbsp;de VolkskrantGeboortezorg wil dat baby’s in de toekomst drie grote doses vitamine K krijgen&nbsp;&nbsp;Nationale Zor",
-      "sources": [
-        {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT29yUExuOHVYLWc2OVVEMmpNenFiUVcwTmRKUXR6X19TcURIRzRDbVVweUlyaXNrcUt1WGFBZ1NqaWRjdERYd0ZVbFNsaXdRSGM2ZGh3ZEZlWEpCTF9ZOTh4bW4yRXducm1nTmdMVDNUV05LUC1qMzFOc002ckoxVXRjSXZTN2ZZZUpyUjlveUlINlN5OTM5REhpWm1rV19OcU85OTJvNDNGNmZYZDd5NklKZjRpUjA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "e2d5d54f346d",
@@ -368,84 +434,6 @@
           "keyword": "niet-kleincellige longkanker"
         }
       ]
-    },
-    {
-      "id": "fff1a11513f9",
-      "title": "CStone meldt dat sugemalimab in acht landen wordt vergoed",
-      "published": "2026-12-23T13:09:11+00:00",
-      "summary": "CStone meldt dat sugemalimab in acht landen wordt vergoed&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQck5uVXBJbW9wYkdQQ2dJeWQ1WjhCQ18tYWVqLVpEMTZsX1dyYU1EdG1jTHJTQk5xWk9fQkJSZ3lvYXl0UU4tX2o2WWZPSmpBX19KTV83RXVabko4bTJIeFlnWDF0Rm5XV1laT2RFRmlSemxrR1FfbE1ZSnZ6VC1aV0NpWmMxZ09ReHNSODJLRlVYZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3453120a8eb7",
-      "title": "Specialiste Elien Mahieu over de nieren: ‘Een boterham met twee schelletjes salami is toch al snel een goeie gram zout, terwijl onze nieren maar zes gram per dag aankunnen’",
-      "published": "2026-12-23T11:00:00+00:00",
-      "summary": "Specialiste Elien Mahieu over de nieren: ‘Een boterham met twee schelletjes salami is toch al snel een goeie gram zout, terwijl onze nieren maar zes gram per dag aankunnen’&nbsp;&nbsp;Humo",
-      "sources": [
-        {
-          "name": "Humo",
-          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNQ2RWa3V0dVJKZlBSVFFkLWREYTAyWlVPM3VhRnhTMW1LelBtN3d0MVZ0X0pkbWRfXzdmdnZ0Y1RsT0xJOHZiZkRTNWZRdktJbTlwbVNzM0p2VEU3VzF1TWo5TVJXSXNDbndMQWktRURjeVlITi1lQ29mRnpfSmtTVEhPNWM0ZHRtclpkaURHbENYYjVYb0pKTVljS3c0Y2I5bEo4MVVqc2FueWdHYkZOQ2NkRllrNk9UYVJISzFMSkhqN2ZHSkR1Q0RsU01rcDFKc2dUVnNYYmY4RHJTUVpxQnF6bDU0UFlDMzlMX292OGdsS0ZFRkhiZlQyNm5rVW5mYWxQbmRqZ3Q0TVdFQUpodUR6Um9KSTNDUDlfMGtrT1NNLXlpNTNieDdOWm95d2RiTUQ4bE9sTjVEbXhn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "108f1feee71e",
-      "title": "Steun niet klakkeloos de crowdfunding van een zieke influencer",
-      "published": "2026-12-22T21:00:00+00:00",
-      "summary": "Steun niet klakkeloos de crowdfunding van een zieke influencer&nbsp;&nbsp;Trouw",
-      "sources": [
-        {
-          "name": "Trouw",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa0FiMkFMSEpjOVFFQmNRNktRX2R1Y3JZeVZwYWZ0T1JaYWpBVWlrbzZXTHlBVkx5d29SOWtadm9INXkwQXdzdUFZUzdVeWd4NkZXV0tMN3Zvbl83WnB1a0JRWGdIVDJvUzUxNWN3Y3VaME5OU2VzaDlMTWREVEVaaF85U0h1cklxb05MUXBVTHl1c21SMWN0LWdObG9sV3N1WVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a5aa006d284c",
-      "title": "Overzicht gehonoreerde projecten Grote Trials Ronde 1-7",
-      "published": "2026-12-22T13:29:24+00:00",
-      "summary": "Overzicht gehonoreerde projecten Grote Trials Ronde 1-7&nbsp;&nbsp;ZonMw",
-      "sources": [
-        {
-          "name": "ZonMw",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZExrMTJMWmNnNGt1R2w4ejBJcDVGX0RmRXpJaUJKU01meEl5Y3FRVG9FSlg2S3VvZlo4MjEyOFdWS2tJRG9fOC0wYkFoMmRKOHBGam1tUEZPTFNKckZfSmd0clJwWU1HYXRBS19CUERXS2VDaFFxQzlkTUVvdElwSEZ6bWNJZVlOb1NCNDljS1A?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "62318ea62483",
-      "title": "Merck en Moderna krijgen prioritaire beoordeling voor melanoombehandeling - MarketScreener Nederland",
-      "published": "2026-12-22T13:09:21+00:00",
-      "summary": "Merck en Moderna krijgen prioritaire beoordeling voor melanoombehandeling&nbsp;&nbsp;MarketScreener Nederland",
-      "sources": [
-        {
-          "name": "MarketScreener Nederland",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmhlX2c5VElYMXltWGNfSUJQQlNiUFp6OVl4akNNaFVJMVlxMWluMWR6YWk3YU1jX2Vxd1AzY1djZXlxZVpYNmhUdGdoZU1WS3NGVld2eExqQ3hIYnA0MnZ6X0V1LVhNLVJmTnlCck9fWkhOZi04OHVmcFF1bENkQTJaR3JoTy1ndG94cEg1RW9Zc1VMcU81Qi1IeEgyTF9xb2tfbndwRlhTQkJ0UEppQS1DbS1ocERnY2d1MjZQUE5HTkZIV0tvUHVtQ0I?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9def3f8f5115",
-      "title": "Trump stelt invoertarief van 100% in op anthracietkolen, met uitzonderingen",
-      "published": "2026-12-21T21:47:03+00:00",
-      "summary": "Trump stelt invoertarief van 100% in op anthracietkolen, met uitzonderingen&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkNIN0J0UGFDLThZWmtpRXFYRDljbkpTcU1wZDhsMDhEREU1bmtScFdTcUd6NDRWZHlHaHp6RmlWbXBzRnFpbGFRU0RVbGUzejd4TFpNNGdpT29GdWdEQzQ1TGU4OVJObzRWZzQ4ZEZOY2RrQlhPOTFnUmpfY1gxazlORmRiNEQ3Z1ZxTlBsZ3dwUVVDdjg3Z3hB?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "8e016a1906ab",
@@ -1241,48 +1229,6 @@
           "type": "indication",
           "name": "substance abuse/dependence",
           "keyword": "verslaving"
-        }
-      ]
-    },
-    {
-      "id": "c0f1a6511749",
-      "title": "André Hazes open over ADHD en moeilijke schooltijd: gebrek aan vertrouwen bleef hem bij - Weekblad Party",
-      "published": "2026-12-26T14:01:00+00:00",
-      "summary": "André Hazes open over ADHD en moeilijke schooltijd: gebrek aan vertrouwen bleef hem bij&nbsp;&nbsp;Weekblad Party",
-      "sources": [
-        {
-          "name": "Weekblad Party",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkxVLXJTQ3VyclM5OVpHcDhNdWJzaGQ2ME1jMldORWlnYzJ3UFd4UTQwRTZ6US1PdVc5Wk5QbWowcm5EN0lzUzRjbGM2LW8tZ1VBN3hVbXctZ0lqMG1wSmxrUk1sbS13ZlN2OVVMUzRfLVFvYXk0Ny1wdTlucWdXMGNLeUNKNVZFYjFDVURXWnpmRHNlMmkxbWtqa2JJV28yQ3BTTmxrS1VzaWE0M3UtWFJB?oc=5"
-        },
-        {
-          "name": "Headliner.nl",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdlJCLVlNMHRhcTdKcFN0YWVIcWxVbE5qRnBCZnBxRHRnTFJDcFhsTWFzQjdrZ0tyeFl0Y3R0enFzVFd4bVNWSDMyTDA4VndHcG5LaG01dWZSMlBTZl9kUERkQjBYQTNJc2Y5VUJ0MFpDSHBEOHBFZGJZWWJoMHk0cVdwd2JLZmZ3Y05acTM0UnZPVm5nM0Z5S19iMnhIMFBmTDBmYTlydjQ5NHVSUlVidHpmTHc1eXVjQzRGTkZaMHBOeHJJM1VpU0I5amFNalUzbzk5TnRwOA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
-    },
-    {
-      "id": "82ab6cac6d5a",
-      "title": "André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’ - Weekend Online",
-      "published": "2026-12-26T14:01:25+00:00",
-      "summary": "André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’&nbsp;&nbsp;Weekend Online",
-      "sources": [
-        {
-          "name": "Weekend Online",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
         }
       ]
     },

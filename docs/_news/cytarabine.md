@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cytarabine met het 
 
 ## Gerelateerd nieuws (50)
 
+### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
+
+---
+
 ### [Een 19-jarige jongen bij wie kanker is vastgesteld, zegt iets dat zijn hele familie tot tranen toe beweegt.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzg3cklnWlpvSVlJbXkwSkpCTnRrTFlkOFRVTkM4elRoc0J3YTMtTlprekNSd0xCU0huc1B0d2tRVzJGZ2pVZDNmc2pzRzlEeWRqWlJuSHNLNWpfMWN0N0F6SGpuUUJaQ05RSEc1aUw1YzJ2Y2U0Z2l3SDk5SkNhRmJDVVAyR1ZyLS10cldEcG5TY3M5UE9wMmNB?oc=5)
 
 2026-12-28 <span class="news-indication-tag">kanker</span>
@@ -530,16 +540,6 @@ Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMijwJBVV95c
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [pzc.nl](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkMzRTB1UFdqLTh5R2dzelNDMnhwb3BkZW9TdUdUYi1oTEhnb2VBOEJPaUxqQmVnZC1zdGZ2MWNlUlVfRDVGbWJ6cVQ1ZWdmS2xLelQzVVcxcDU4UGhWZkUwX0JIMGU1QVpNVjIwOUE1TnBKdnpMRjV2T0ZIRXY1U3d5a2xQVk45dS1lWE9yZ1RSRi1zWE02elg0YkF2NExZd0o4?oc=5)
-
----
-
-### [VIDEO. Hoe gaat het intussen met Inge sinds ze kanker kreeg - Joris Herregods](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWtkQlRpWVI4WHBsMThvWVpESGMzTkYxZzlDdmczOVRpWGpYSHBfS2VyZTBZQU05cGw3NUpLRl8wYW5TNnpJSnBIQTlUSnQ4eWZzdHpXY3laaWhoSW9sMnU4QTFOTHFQNVc2ay1uT01XRWJjWEx1d20zdzdpSndQLUx6cy1rWnFMQm1oa040c0ZfZm5nZzl1MXRVN3pqOFFIc0d1bXRFREZkZktuMkp4eVVNVThSbklJOXV6RGhic3ZNeVVLSnJV?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWtkQlRpWVI4WHBsMThvWVpESGMzTkYxZzlDdmczOVRpWGpYSHBfS2VyZTBZQU05cGw3NUpLRl8wYW5TNnpJSnBIQTlUSnQ4eWZzdHpXY3laaWhoSW9sMnU4QTFOTHFQNVc2ay1uT01XRWJjWEx1d20zdzdpSndQLUx6cy1rWnFMQm1oa040c0ZfZm5nZzl1MXRVN3pqOFFIc0d1bXRFREZkZktuMkp4eVVNVThSbklJOXV6RGhic3ZNeVVLSnJV?oc=5)
 
 ---
 

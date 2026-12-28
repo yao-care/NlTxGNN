@@ -1,41 +1,53 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-28T07:19:13.026762+00:00",
-  "count": 3,
+  "fetched_at": "2026-12-28T19:25:10.001565+00:00",
+  "count": 4,
   "news": [
     {
-      "id": "836aec47c352",
-      "title": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus - de Volkskrant",
-      "published": "2026-12-21T16:00:00+00:00",
-      "summary": "China koortsachtig op zoek naar bron van ‘kamelenhoest’ bij mensen: drie patiënten ontdekt met het mersvirus&nbsp;&nbsp;de VolkskrantMERS-coronavirus duikt ineens op in China: zorgelijk? 'Echt anders dan covid'&nbsp;&nbsp;EenVandaagDrie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'&nbsp;&nbsp;NOSMERS-coronavirus vastgesteld in China&nbsp;&nbsp;Het Nederlands Huisartsen GenootschapCentraal-Aziatische landen verscherpen de grenscontroles nadat China een geval van MERS hee",
+      "id": "3a3d91e4e56e",
+      "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen - AD.nl",
+      "published": "2026-12-24T11:44:42+00:00",
+      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlArtsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUNieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen&nbsp;&nbsp;NOSGeef pasgeboren baby’s drie keer een hoge dosis vitamine K om hersenbloedingen te voorkomen, luidt nieuw advies&nbsp;&nbsp;de VolkskrantGeboortezorg wil dat baby’s in de toekomst drie grote doses vitamine K krijgen&nbsp;&nbsp;Nationale Zor",
       "sources": [
         {
-          "name": "de Volkskrant",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNalVqT2swSTJ4eUtfN1VZYVpvS2xETWVhelVHd3VXZzNQNDBWdG1EWjZOUU16Y1pVWVdxdC1zUDlITFctTTNQcDB6NGxXczVNWEVGMW1zSDVGV2hzSFNWcHR2UEV4aHdUNDFHM09UeU03cTQ3T2FWR3ZDaVJPNWttWEc3VTNJS0g5TG5TQ0RwWjRyN2Rqb01Nb2tNc2Y5LTVDWXBIMXpaQkV1RVVXVUZhbmpJMW95RVBHRllHSGF4TlhlV0NhcE5uYkRyYlVTeHVBWjRPemtrZDVYNzhKZTN0NDFrUHhlUWc?oc=5"
+          "name": "AD.nl",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT29yUExuOHVYLWc2OVVEMmpNenFiUVcwTmRKUXR6X19TcURIRzRDbVVweUlyaXNrcUt1WGFBZ1NqaWRjdERYd0ZVbFNsaXdRSGM2ZGh3ZEZlWEpCTF9ZOTh4bW4yRXducm1nTmdMVDNUV05LUC1qMzFOc002ckoxVXRjSXZTN2ZZZUpyUjlveUlINlN5OTM5REhpWm1rV19OcU85OTJvNDNGNmZYZDd5NklKZjRpUjA?oc=5"
         }
       ]
     },
     {
-      "id": "4365637c9512",
-      "title": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA - National Geographic",
-      "published": "2026-12-23T11:58:57+00:00",
-      "summary": "Waarom krijgen steeds meer jonge mensen darmkanker? Onderzoekers vinden opvallend spoor in DNA&nbsp;&nbsp;National GeographicDarmkanker bij jonge mensen: let op deze signalen&nbsp;&nbsp;Scientias.nlOp 17-jarige leeftijd werd bij hem darmkanker vastgesteld.&nbsp;&nbsp;Vietnam.vnArtsen waarschuwen, op basis van het geval van een 17-jarige patiënt, dat je niet tot je middelbare leeftijd moet wachten om je zorgen te maken over darmkanker.&nbsp;&nbsp;Vietnam.vnEen 15-jarig meisje is overleden aan kan",
+      "id": "9ecb2a932d80",
+      "title": "Spoedarts ziet toestroom van patiënten exploderen: “Mensen overschatten kleine klachten en onderschatten ernstige problemen” - Nieuwsblad",
+      "published": "2026-12-28T11:00:00+00:00",
+      "summary": "Spoedarts ziet toestroom van patiënten exploderen: “Mensen overschatten kleine klachten en onderschatten ernstige problemen”&nbsp;&nbsp;Nieuwsblad",
       "sources": [
         {
-          "name": "National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFyckV4NUh2WW5zTDdjRHppSklJWkhqdHdTOVcyQkRNYlV3aVZTLXNpeHBxaHJHdlZVVEdKWFFwYUp5NklQRnRiNnVNQVR2V1hxZVVIVmM0ZHprMTZ3cnZ0aUQ5emVxbnM3WG96X19ZVnNTRDA3RkVsUGZKTTNqMjE2SjdnNGlxU1F5cHpiVHR3Y3o2WS1JLXp4b0k?oc=5"
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQVF4cHdqRDgxclFNMjExNUl3cUJXTmhHQWtUSXk4bFdyM0p6YkF0R1FCOGJ4U3RJbDdVRzBONkdhWlprRVZkd3JEeFpJYVkwZUhkMHNsMERtSnpPcHo1bUszMkI5TXF2SG1FR2JhZ01oQUhlWU44dWxqeFFmaWZLU0NZUDB3cHZJTUtDbUpuSUhPVi13SEFuN0UtOGh0SGhaSmN6UU04SWlpX1Jia0FDaVZoNzlhTkpkenpVcjQ5MVNGYU1pX3dlOU1lc05BZWZSck1TY0xOM1BhaTE2aHlfeEp1UG5lR0hVdFpZazNVUExYY3ZxNzM3YVBiR3JNb2stM3lF?oc=5"
         }
       ]
     },
     {
-      "id": "ebab45bad812",
-      "title": "Nieuwe ontdekking over de darmen verrast: Onderzoeker doet nu één specifieke oproep als je je darmgezondheid wilt verbeteren en langer gezond wilt blijven - wibnet.nl",
-      "published": "2026-12-26T19:30:29+00:00",
-      "summary": "Nieuwe ontdekking over de darmen verrast: Onderzoeker doet nu één specifieke oproep als je je darmgezondheid wilt verbeteren en langer gezond wilt blijven&nbsp;&nbsp;wibnet.nl",
+      "id": "4efb5010591e",
+      "title": "Cuba keurt eigen Alzheimer-medicijn NeuralCIM goed - Starnieuws",
+      "published": "2026-12-27T23:30:00+00:00",
+      "summary": "Cuba keurt eigen Alzheimer-medicijn NeuralCIM goed&nbsp;&nbsp;Starnieuws",
       "sources": [
         {
-          "name": "wibnet.nl",
-          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNUWdJN19wUTBDX1VZbktIcEtDRVBWRUNTQWJBTEFWSDNERzZia2dEQ3hkTzBXakh6WUNoX0E4RVljd2o2NUZ4YThUTk55ZHdQOEFPdTJRWl96NzVvaGo4LW1Dcmd2ZWNwSFczcllOR1FybW1pMVZUTGwzaDVfRVQzOUI1UXk3UU5zdzdKVUZiMmZ0VDFVWndFR3VlSDVYRVdtT0cwd0FIOWFpMmE0Q29NNXBfbDBLbzMtVGxUcDZRZi1MZW14VXBaMmY5RzhvOVJsZ2lpVVpTMzF5c3NOeWZGWWRJd0NzMHZhbzR2ZXUteG9kdFRNM0VLcVRlcDBVTWNEdmhRQThRTUlta0FYcWNadGJ2RjMzT0dLVklEMFFleGR3LS01ZmRmTWRNcGZGNEtSSUNsTmlQNzFJUWxHTlFBRHN6SjdndEtnSElsaw?oc=5"
+          "name": "Starnieuws",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRER4alVOaU52WExZZGh6MU9xSXRkTjB6blFCRVlla3FBRVdYWVNHakV6SFVRWUlCYUp5OUNtaVZXU0otSkRhUk1VY19QWF8zR2tVazh5djBhNUxiQXk4NU5za3ZSb1cwNmpSOVBRNllaejd1ZlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "31203956756a",
+      "title": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard",
+      "published": "2026-12-28T16:32:04+00:00",
+      "summary": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen&nbsp;&nbsp;De Standaard‘Vergeten’ is geen optie meer: wie nog nooit inging op uitnodiging voor kankeronderzoek, zal het geweten hebben&nbsp;&nbsp;NieuwsbladBevolkingsonderzoeken naar kanker richten zich vanaf 2027 op mensen die nog nooit deelnamen&nbsp;&nbsp;HLNBevolkingsonderzoeken naar kanker gaan gericht op zoek naar wie nog nooit deelna&nbsp;&nbsp;De SpecialistHuisartsen krijgen lijst va",
+      "sources": [
+        {
+          "name": "De Standaard",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5"
         }
       ]
     }

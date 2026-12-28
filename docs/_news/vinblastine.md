@@ -44,6 +44,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 
 ## Gerelateerd nieuws (50)
 
+### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
+
+---
+
 ### [Een 19-jarige jongen bij wie kanker is vastgesteld, zegt iets dat zijn hele familie tot tranen toe beweegt.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzg3cklnWlpvSVlJbXkwSkpCTnRrTFlkOFRVTkM4elRoc0J3YTMtTlprekNSd0xCU0huc1B0d2tRVzJGZ2pVZDNmc2pzRzlEeWRqWlJuSHNLNWpfMWN0N0F6SGpuUUJaQ05RSEc1aUw1YzJ2Y2U0Z2l3SDk5SkNhRmJDVVAyR1ZyLS10cldEcG5TY3M5UE9wMmNB?oc=5)
 
 2026-12-28 <span class="news-indication-tag">kanker</span>
@@ -531,16 +541,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlUtdmtz
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Bron: [L1](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5)
-
----
-
-### [Kanker door stress en een verbrande huid door zonnebrandcrème? Ook Limburgers verkopen onwaarheden online: ‘Veel mensen hebben een slechte bullshitdetector’ - De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
 
 ---
 

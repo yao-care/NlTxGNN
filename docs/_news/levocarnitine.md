@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Levocarnitine. 10 voorspelde indicaties."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nieuws over Levocarnitine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Levocarnitine?">
-<strong>Levocarnitine</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Levocarnitine</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Levocarnitine met h
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (7)
 
 ### [De man dacht dat zijn jicht was teruggekeerd, maar was geschokt toen bleek dat hij leukemie had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
 
@@ -111,16 +111,6 @@ Bron: [trikipedia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTW1YbFRy
 <span class="news-basis">Verband: “gout” → voorspelde indicatie “Jicht (gout)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVMySFh3Y053VFpvZ2JRTFJOcWdQeEVfZUJ1dGlYMmR2TjgxLWZzSHFNdm9IVTE5LW9sSUFaTG9semVKMW1KamktUXcxVGFZNWEwT3h2dmRodUFmbkhpS29ONlMwZmFsQnhpeTFWMkJqcFlVUnpfYmZvWld3UWZHVWdKZVFvUTBQcjRKc0FMVGtpcHFFaGJDV3lwcw?oc=5)
-
----
-
-### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">reuma</span>
-
-<span class="news-basis">Verband: “reuma” → voorspelde indicatie “Reumatoïde artritis (rheumatoid arthritis)” (L5)</span>
-
-Bron: [Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
 
 ---
 

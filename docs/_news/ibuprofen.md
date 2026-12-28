@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ibuprofen. 7 voorspelde indicaties."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nieuws over Ibuprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ibuprofen?">
-<strong>Ibuprofen</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Ibuprofen</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ibuprofen met het l
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (6)
 
 ### [Bloedonderzoek auto-immuunziekten: reuma, lupus, coeliakie - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VTdU92dkJwbG5lNmJfcXZFVzFlWUZRNHlKMFJVcm45RUNqS1hzVTFrLUdkRVoyWjM0Q2RoSlVSM2lpdWJKNXo5d0RyU2o4b3JLSVBGeVRmSjZkQjNSUEM3X3hjWFBPVUtZb3d1QW02VU9RcWRJNHlwY2wwZ2NUM3JOd3R0a2hhb1RhdGw0M2pGNHN2a2x4UHM4OVdaYVRVNElROGQ4OA?oc=5)
 
@@ -98,16 +98,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2Jt
 <span class="news-basis">Verband: “artrose” → oorspronkelijke indicatie</span>
 
 Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
-
----
-
-### [Ondanks reuma wil Sanne (28) het hele Pieterpad afmaken - Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">reuma</span>
-
-<span class="news-basis">Verband: “reuma” → oorspronkelijke indicatie</span>
-
-Bron: [Reformatorisch Dagblad](https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQkVqbWNBWU1aWXB1T2Y4ZTB3c2FNeW5xUG1lN0pkOExmM1k5ekxlMWEwdFJlX0k2ak02YnBQTHdLWm1EMXpsb0hweUx4UHpqN1M4NUZVMkt6RXpLd01GTjVCTlR1bkhJOGk3SEZWcTlBdWRKMV9GN21MNFR4QQ?oc=5)
 
 ---
 

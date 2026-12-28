@@ -80,7 +80,7 @@
     {
       "url": "/news/amiodarone/",
       "title": "Nieuws over Amiodarone",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/gout/",
@@ -90,7 +90,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -449,7 +449,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nieuws over Clopidogrel",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/osteoarthritis/",
@@ -459,7 +459,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/clotrimazole/": [
@@ -575,12 +575,12 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Nieuws over Dexketoprofen",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/diazepam/": [
@@ -913,12 +913,12 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Nieuws over Fulvestrant",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/acne/",
@@ -993,7 +993,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nieuws over Ibuprofen",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1003,7 +1003,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/iohexol/": [
@@ -1068,7 +1068,7 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Nieuws over Levocarnitine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/gout/",
@@ -1078,19 +1078,19 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/levocetirizine/": [
     {
       "url": "/news/levocetirizine/",
       "title": "Nieuws over Levocetirizine",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/levodopa/": [
@@ -1203,7 +1203,7 @@
     {
       "url": "/news/mesalazine/",
       "title": "Nieuws over Mesalazine",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1213,7 +1213,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/methadone/": [
@@ -1506,12 +1506,12 @@
     {
       "url": "/news/rifampicin/",
       "title": "Nieuws over Rifampicin",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "Nieuws over reuma (rheumatoid arthritis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/acne/",

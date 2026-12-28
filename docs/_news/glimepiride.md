@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Glimepiride. 9 voorspelde indicaties."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Nieuws over Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Glimepiride?">
-<strong>Glimepiride</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Glimepiride</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Glimepiride met het
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (8)
+
+### [Waterspinazie bevat weinig zetmeel, dus hoe kunnen mensen met diabetes het dan wel eten?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclVsanNrdWVjdHJUeGg1UF8xZ0JlU25fOU50NHJCeV9XOHl1TjBYeVBYNkhydFJPV2o1MjdQM1kyTHY0QXlzUmtqQURHQUUwYTFSbnlpS0tGaVpsZ215TU8yNGhuYklKeGpYZWpCNkpKVFJENHpoYTR4MVpGQlYzUjFxV3VfY3E3OHI0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Verband: “diabetes” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclVsanNrdWVjdHJUeGg1UF8xZ0JlU25fOU50NHJCeV9XOHl1TjBYeVBYNkhydFJPV2o1MjdQM1kyTHY0QXlzUmtqQURHQUUwYTFSbnlpS0tGaVpsZ215TU8yNGhuYklKeGpYZWpCNkpKVFJENHpoYTR4MVpGQlYzUjFxV3VfY3E3OHI0?oc=5)
+
+---
 
 ### [Een zittende levensstijl en het risico op obesitas en diabetes.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVVvb01qOWpZMlBWaG90eG1KdThjdGlITFY2N19FMGozb3FMbkxVWldFYnM1eGphUEZudnJncTYwc3FNRTdWV2RFTzE1WmZTZmxvdlBRWVdDc2ZvemtidW1wZExrNjBWT1drNktRUDlvempHTWt0VkdYZ1lEb1NqbE9uTEV5THdw?oc=5)
 

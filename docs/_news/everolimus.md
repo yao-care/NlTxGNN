@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Everolimus. 8 voorspelde indicaties."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nieuws over Everolimus
@@ -42,6 +42,46 @@ Deze pagina combineert de door AI voorspelde indicaties voor Everolimus met het 
 
 ## Gerelateerd nieuws (50)
 
+### [Een 19-jarige jongen bij wie kanker is vastgesteld, zegt iets dat zijn hele familie tot tranen toe beweegt.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzg3cklnWlpvSVlJbXkwSkpCTnRrTFlkOFRVTkM4elRoc0J3YTMtTlprekNSd0xCU0huc1B0d2tRVzJGZ2pVZDNmc2pzRzlEeWRqWlJuSHNLNWpfMWN0N0F6SGpuUUJaQ05RSEc1aUw1YzJ2Y2U0Z2l3SDk5SkNhRmJDVVAyR1ZyLS10cldEcG5TY3M5UE9wMmNB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzg3cklnWlpvSVlJbXkwSkpCTnRrTFlkOFRVTkM4elRoc0J3YTMtTlprekNSd0xCU0huc1B0d2tRVzJGZ2pVZDNmc2pzRzlEeWRqWlJuSHNLNWpfMWN0N0F6SGpuUUJaQ05RSEc1aUw1YzJ2Y2U0Z2l3SDk5SkNhRmJDVVAyR1ZyLS10cldEcG5TY3M5UE9wMmNB?oc=5)
+
+---
+
+### [UMC-voorzitter over sluiting VU: ‘We hebben oncologie aan de ene kant en cardiologie aan de andere: als je een slecht hart hebt en je krijgt kanker, moet je naar twee plekken’ - Het Parool](https://news.google.com/rss/articles/CBMitwJBVV95cUxNa0xBZ1p3OFdXMFgwVUh4TmxzMWZpek9od0JONTRhMy15OHI5NFc3d2ZOM253ZnRTOWY2cDlZNFdoaDhVakpfTkl0dl9uSHk4VjJ5bzNGR25penktdmdwNWRfWXFlcXlUZDJSZkxXRGJvY1k1LTJDX3hjdHc0VmJEeW5Fdl9IZVdnX280U2pMSHNHdjRRRXdaQnFHaUVSZDRBVmctY2Ywek5tZlVBamtELURzR3o4RkhHbjFHZFY1aVE2RzFVTUc2Y29aejVjak9LQU5FNFIyYl9JYkJKemNib1lLRllpaUxKRmFyZDkwbFdJREl5T3MxZnd2eWx6LWZjQmF0THlPaEhvQTA5eUZwTFItUjQ4QzdIVmhZUWc5eW9IMnl6SGhteVA0Ym4wakthMEYwLXZ3TQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Het Parool](https://news.google.com/rss/articles/CBMitwJBVV95cUxNa0xBZ1p3OFdXMFgwVUh4TmxzMWZpek9od0JONTRhMy15OHI5NFc3d2ZOM253ZnRTOWY2cDlZNFdoaDhVakpfTkl0dl9uSHk4VjJ5bzNGR25penktdmdwNWRfWXFlcXlUZDJSZkxXRGJvY1k1LTJDX3hjdHc0VmJEeW5Fdl9IZVdnX280U2pMSHNHdjRRRXdaQnFHaUVSZDRBVmctY2Ywek5tZlVBamtELURzR3o4RkhHbjFHZFY1aVE2RzFVTUc2Y29aejVjak9LQU5FNFIyYl9JYkJKemNib1lLRllpaUxKRmFyZDkwbFdJREl5T3MxZnd2eWx6LWZjQmF0THlPaEhvQTA5eUZwTFItUjQ4QzdIVmhZUWc5eW9IMnl6SGhteVA0Ym4wakthMEYwLXZ3TQ?oc=5)
+
+---
+
+### [De ongewone symptomen hielden 3 maanden aan, waarna de man ontdekte dat hij kanker had.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWR1dXFCV0JvN0NsRGZLWVVKUjVfeG1ldklPQWx5S3JyMUQyaUt4S3JfcDc1TzU0cUdIVzFHNTI0OGdISGN5NkFHM3M4T3cwWkRyNXdqY2dGRHlYZE9abndkVmNsVnBnUVpHbTR2bVZkRWZtVzU3TTZWeHlsZ0tqeGJvbjM4bDV4Q2hjOFZ0cHRsQlU3ei1STDV3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWR1dXFCV0JvN0NsRGZLWVVKUjVfeG1ldklPQWx5S3JyMUQyaUt4S3JfcDc1TzU0cUdIVzFHNTI0OGdISGN5NkFHM3M4T3cwWkRyNXdqY2dGRHlYZE9abndkVmNsVnBnUVpHbTR2bVZkRWZtVzU3TTZWeHlsZ0tqeGJvbjM4bDV4Q2hjOFZ0cHRsQlU3ei1STDV3?oc=5)
+
+---
+
+### [Echtgenoot onthult dat hij kanker heeft, 11-jarige zoon barst in tranen uit, vrouw zegt dat ze klaar is om het huis en de grond te verkopen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWDRKM2NjMjM0cTI4VjJMRjFjZDdTZFNlRkY2aVlJdEN0cXE3d0ZGZV9ScXplcXhfYl9XUGF6Q1dKemVxRnNQNUVoV1ZpY1N5MFhXa2RLZjBCajJnd0dMaTh0c1MxaVNOb0pQQnA4c08ySHp3Vk9KbkN0MC1xRE8yNU92YlpHcmVoRnRkUDJtdF9hU1JTMWF1S1NLamVXRk5IN0E1V1FEb0R3Yms?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWDRKM2NjMjM0cTI4VjJMRjFjZDdTZFNlRkY2aVlJdEN0cXE3d0ZGZV9ScXplcXhfYl9XUGF6Q1dKemVxRnNQNUVoV1ZpY1N5MFhXa2RLZjBCajJnd0dMaTh0c1MxaVNOb0pQQnA4c08ySHp3Vk9KbkN0MC1xRE8yNU92YlpHcmVoRnRkUDJtdF9hU1JTMWF1S1NLamVXRk5IN0E1V1FEb0R3Yms?oc=5)
+
+---
+
 ### [Na kanker begon Pieter aan zijn droomreis met de fiets, maar bizarre pech gooide roet in het eten: “Daar lachen ze in Thailand blijkbaar niet mee”](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQS0swamlYZk9hMXRZTmdxa3pGaVRHT1Z5ZkF6TFBucGUzNS0xcDBMVGd0c3ViVHRfS3RDekxvNS1YWk9ZLTZBaTFiRHcwbVJiSXp5Nkg0SVVHdjVwWVl4S1F0NXpRQWJoR1NpeHEya3I2cEtVN0VDV1k2cmU5Rm5hdzE2WUI1SGNlX0JKTkxOYkZtcnBjeUh3MnVldVM4ZE9GTDNKd2NVQWdoTU1uX1NodUlUTWgtNmF3UnNuX3ZTVzJaalN3bUhIVF9xa0xHazhveHg1YTlsYmtlSWllSDcya0lHWnNhOFpyZG5ub3VGZ3N0TUhrdVVxYkNEbnVUa0RQSFdNd1V5OTU?oc=5)
 
 2026-12-27 <span class="news-indication-tag">kanker</span>
@@ -59,6 +99,16 @@ Bron: [HLN](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQS0swamlYZk9hMXR
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
 
 Bron: [Lokaalnieuws.online](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFZWT0FjZTc0anJjUjlnRnFJWjlGMm1sS1JmOEY4ZnNTMThrWGhtMzZ1NFdpRmZKWFU3NzRzOHJ5UkJyZlFOQ1JGa0lvQTZFd1lYeDRLSmNWQkZ4elFDT0gxUzBmYVYzNVh6T3dTUDRmS0gxN25LbnBlUC0wN1RVLTdJejFYal9DSnFjUGdQS0FMRW05Wm4tVURfNmg3VG5wdHhR?oc=5)
+
+---
+
+### [Dit was 2026: Ralph kreeg te horen dat hij de ziekte kanker heeft](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmdURHRFFPMDNDV0NPZnRvcjdLM2oybHc3dHY1dFJxSGk5U0dkZlYxMGI1S05FU283RFdOTUV6OUVWYXdSSXNKR1dB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Jeugdjournaal](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmdURHRFFPMDNDV0NPZnRvcjdLM2oybHc3dHY1dFJxSGk5U0dkZlYxMGI1S05FU283RFdOTUV6OUVWYXdSSXNKR1dB?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3lLeC
 <span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
 
 Bron: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3RfUzB6clV6RF9SX3RKQ281em1pdHlwQU5Kc1A5UEdoanIzUUloR0JRaVZnLXdJQnA1MmhIbmVBQ3lBeXhzcVBXZGZORGdISUtSWk5BdlpHTlk3UE9xb1BVdWt5M1ZlYWhlY012Znp0Wl9jOUJKNC1OakxtZ1NQMUtBbjZIaDQ?oc=5)
-
----
-
-### [Nieuwe bloedtest belooft tumor-DNA in vier uur op te sporen](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEl0c1Z6NkpSdWhRTklub1NUN1dQOHI5QmVkRHZCZGhGUW5uSjY2ajdlcHlNVjNQUUxPb3V4RHVwV1QxWUVtOTRvR0tTbVFBX2xvQ0d6U1hNZW9yVUtKZGhBbTV0WW1IMlp2NGdyUFBIeDFYSTJadUh2SEtjcmwwYnc4dnQ0RGpmcXpYZjdKbw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
-
-Bron: [IO+](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEl0c1Z6NkpSdWhRTklub1NUN1dQOHI5QmVkRHZCZGhGUW5uSjY2ajdlcHlNVjNQUUxPb3V4RHVwV1QxWUVtOTRvR0tTbVFBX2xvQ0d6U1hNZW9yVUtKZGhBbTV0WW1IMlp2NGdyUFBIeDFYSTJadUh2SEtjcmwwYnc4dnQ0RGpmcXpYZjdKbw?oc=5)
-
----
-
-### [Belgische ‘warmtecabine’ tegen pancreaskanker mikt op doorbraak: “Bij 41,5 graden raakt de tumor beschadigd”](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGtpTDdUUWR2X0tRWjJmR2xtT1dFTW9PRGhESFVJeWdKdW5XNncybURGNWpkXzJXSmRabFYxMmpBTTd2Q01rb1dZcVd5YVlSODNUeVp6M3FwMGlmTW5DYzFqOU9aVGtlVXVtbEVVYTdmb1dQZmFNTkY1b3Q5SXVtNEFPcGdDNjAtbld4clZRUzFoYU8wdmMzc2VvM2pqZ3A5NFVzbTZRcG5rQkFodUNhTkEwWl9BZGdqYlJld25PZ0Z4S09ISlNXcXJ2Uk1MYmZjV2UtLXVhcTU1bFk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
-
-Bron: [HLN](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGtpTDdUUWR2X0tRWjJmR2xtT1dFTW9PRGhESFVJeWdKdW5XNncybURGNWpkXzJXSmRabFYxMmpBTTd2Q01rb1dZcVd5YVlSODNUeVp6M3FwMGlmTW5DYzFqOU9aVGtlVXVtbEVVYTdmb1dQZmFNTkY1b3Q5SXVtNEFPcGdDNjAtbld4clZRUzFoYU8wdmMzc2VvM2pqZ3A5NFVzbTZRcG5rQkFodUNhTkEwWl9BZGdqYlJld25PZ0Z4S09ISlNXcXJ2Uk1MYmZjV2UtLXVhcTU1bFk?oc=5) · [HLN](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRVRfdnMzUHZQdWN4VjM5ejZiajNRN05TbEtOSFBuS0xVTG1VRFRId05pOVB5cjBjN0g4N2l6NWZxVmRreDluNHoyd3d5ZDJoc0FpUUpGUWJ1dGJQbXJFcTVXZWdpQ0VsY1BkREQ4b0tZWHJZcUlOUTZ6UTFjSlVqd2VTOVVaYU9xOHpmSm5kWnZVU05hSlY2S1BybDJMNEJiUGEycEVtbGdHU01JZkNOVlU3MG5HZktJaDR3TEZDUW52YXpOVVBBRXlRTS1EUHVSM1B5ZXZ2SDhPcWFjdFE?oc=5)
-
----
-
-### [Een 20-jarige man ontdekt een zeldzame kwaadaardige tumor na dagenlange pijn op de borst.](https://news.google.com/rss/articles/CBMingFBVV95cUxQTVlJZDFEZEx3eEFrSnJYeVR0OXpSNEhIOVp0UUNNWUE1Mk5SOTNjSE9WX2F2NTdWdU9jaE9xcDNwZEh0UmhGQnFUWlRqemlVa3hyaUFOcEY2dzloRTZZT2dWRjNHRTBmemYxWUNLaG4yaDFmckdaODQzTmliZUdmY2p6LUhXMk9oME5BODdXUDRrdzZRdGVHdmg0dW9XUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQTVlJZDFEZEx3eEFrSnJYeVR0OXpSNEhIOVp0UUNNWUE1Mk5SOTNjSE9WX2F2NTdWdU9jaE9xcDNwZEh0UmhGQnFUWlRqemlVa3hyaUFOcEY2dzloRTZZT2dWRjNHRTBmemYxWUNLaG4yaDFmckdaODQzTmliZUdmY2p6LUhXMk9oME5BODdXUDRrdzZRdGVHdmg0dW9XUQ?oc=5)
-
----
-
-### [Kanker ontdekt in een moedervlek op een gevoelige plek; 9 maanden behandeling kostte 700 miljoen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNHMW1ZelZfTGt4Zmlicjc1Sm5TZFpWbjgwVXV2UDRoYlJjckVpRjgtLXptR09hdkEyVUJrRGhlOG9OREgya1NOMGxqdnpTZW5HQ2dfaUxHY1dkUHhEN3hHRVVrN1RlOTZFbTFBY3lidW9TWnloeklhMUFnQktmZTVIRXdNS214d3k0aENhRWdMOEJtZnppRHFBMGYza29kbGp4ZFVMaTU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNHMW1ZelZfTGt4Zmlicjc1Sm5TZFpWbjgwVXV2UDRoYlJjckVpRjgtLXptR09hdkEyVUJrRGhlOG9OREgya1NOMGxqdnpTZW5HQ2dfaUxHY1dkUHhEN3hHRVVrN1RlOTZFbTFBY3lidW9TWnloeklhMUFnQktmZTVIRXdNS214d3k0aENhRWdMOEJtZnppRHFBMGYza29kbGp4ZFVMaTU?oc=5)
-
----
-
-### [Een tumor van bijna 10 cm is in de buikholte van een 6 maanden oude jongen gescheurd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc09RZFNud2JXVDQ5cDVBRFJLajgxLVRVa1VfdG5zWmp5eGxlbFhKVnlDaWc4T2haWGNfa2V5aXRuUENwSDMwS0ZaZlFlWTgxLUpjZEU1NWRjSjZUUDlXc0pvVDRPaml3eHlNcWM0dy1qTnFiSnJwOVFlaVVpZm5TVXJlOA?oc=5)
 
 ---
 

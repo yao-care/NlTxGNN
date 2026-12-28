@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lactulose. 8 voorspelde indicaties."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Nieuws over Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lactulose?">
-<strong>Lactulose</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Lactulose</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,23 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lactulose met het l
 <li>Galwegaandoening (biliary tract disease)</li>
 <li>hyperphosphatemia (disease)</li>
 <li>Inspanningsgebonden maligne hyperthermie (exercise-induced malignant hyperthermia)</li>
-<li>bile duct neoplasm</li>
+<li class="indication-matched">bile duct neoplasm<span class="indication-tag">📰 galwegkanker</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (6)
+
+### [“Na bijzonder zware periode is er opnieuw een sprankeltje hoop”: Elena (28), die uitgezaaide galwegkanker heeft, krijgt steun van vrienden](https://news.google.com/rss/articles/CBMitAJBVV95cUxNWDNBeXBQLXZwSjhLX0EzaG05RVJHNE9nMWp1bDlMN1YzeXRNMTNtNHRhSGxFSmw3SE1UOFVIQnJzN1pRMUw2QndKS01nNWVHMDhiNmVVRUpzdXpPZEM5aTM5SE5BX0ljWGg4THZ3WHZOZFMzZ09aclhHUXlUNkQzRThQMHFNZ2RaLWdUa29RRm9SczNhVlhtbEY1VVRUU092MFNoVjdsaWZraEdnRm9YWFdJYmZvV3RhMWxBdVE2RFpveUlLQjJRUVJWaTZORWJUWURhUnhsVlczd1FvVmxock1qdm9lYkpxWVRWVEE3X0NPWlZmSVNEd2VpWnk3aTdmS0JKWHJ1Y0NVdzE0TFBzeDdUZW1xVWF4ejFkM0pkcVA3SHY5M0hncDlHdU83VW5FS0p5ZQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">galwegkanker</span>
+
+<span class="news-basis">Verband: “galwegkanker” → voorspelde indicatie “bile duct neoplasm” (L5)</span>
+
+Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMitAJBVV95cUxNWDNBeXBQLXZwSjhLX0EzaG05RVJHNE9nMWp1bDlMN1YzeXRNMTNtNHRhSGxFSmw3SE1UOFVIQnJzN1pRMUw2QndKS01nNWVHMDhiNmVVRUpzdXpPZEM5aTM5SE5BX0ljWGg4THZ3WHZOZFMzZ09aclhHUXlUNkQzRThQMHFNZ2RaLWdUa29RRm9SczNhVlhtbEY1VVRUU092MFNoVjdsaWZraEdnRm9YWFdJYmZvV3RhMWxBdVE2RFpveUlLQjJRUVJWaTZORWJUWURhUnhsVlczd1FvVmxock1qdm9lYkpxWVRWVEE3X0NPWlZmSVNEd2VpWnk3aTdmS0JKWHJ1Y0NVdzE0TFBzeDdUZW1xVWF4ejFkM0pkcVA3SHY5M0hncDlHdU83VW5FS0p5ZQ?oc=5)
+
+---
 
 ### [Om te voorkomen dat nierstenen terugkeren, let dan op een bepaald signaal in uw urine.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzhYTloyVUE2TjFjZkFGLU5OdmNpOWl6QnhjMzBSV3d0cUVkU1ZYMXpyUlp3WFNxQm9BMEp6M0I0WUQtZk1HTkZFLU16TEtuSWFKcTZEWlQ3NG1XV3hyc0lBYXZRNlM4R29vMmduQUJldE1XeUhNUXhNZ1plRjlnREx2Tks3ckZ5SEFnNnN1YTV3ZnR6TkM4?oc=5)
 

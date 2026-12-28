@@ -334,6 +334,18 @@
       "count": 4
     }
   ],
+  "/drugs/chloramphenicol/": [
+    {
+      "url": "/news/chloramphenicol/",
+      "title": "Nieuws over Chloramphenicol",
+      "count": 1
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "Nieuws over hemolytisch uremisch syndroom (infection-related hemolytic uremic syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/chlordiazepoxide/": [
     {
       "url": "/news/chlordiazepoxide/",
@@ -861,6 +873,18 @@
       "count": 50
     }
   ],
+  "/drugs/fluorometholone/": [
+    {
+      "url": "/news/fluorometholone/",
+      "title": "Nieuws over Fluorometholone",
+      "count": 1
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "Nieuws over hemolytisch uremisch syndroom (infection-related hemolytic uremic syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/fluorouracil/": [
     {
       "url": "/news/fluorouracil/",
@@ -923,12 +947,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/granisetron/": [
@@ -1010,12 +1034,17 @@
     {
       "url": "/news/lactulose/",
       "title": "Nieuws over Lactulose",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Nieuws over nierstenen (nephrolithiasis)",
       "count": 5
+    },
+    {
+      "url": "/news/bile-duct-neoplasm/",
+      "title": "Nieuws over galwegkanker (bile duct neoplasm)",
+      "count": 1
     }
   ],
   "/drugs/lamotrigine/": [
@@ -1599,6 +1628,18 @@
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 8
+    }
+  ],
+  "/drugs/tobramycin/": [
+    {
+      "url": "/news/tobramycin/",
+      "title": "Nieuws over Tobramycin",
+      "count": 1
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "Nieuws over hemolytisch uremisch syndroom (infection-related hemolytic uremic syndrome)",
+      "count": 1
     }
   ],
   "/drugs/tolperisone/": [

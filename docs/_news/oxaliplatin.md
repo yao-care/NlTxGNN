@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Oxaliplatin. 4 voorspelde indicaties."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Oxaliplatin
@@ -40,7 +40,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Oxaliplatin met het
 
 ### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
 
-2026-12-28 <span class="news-indication-tag">kanker</span>
+2026-12-29 <span class="news-indication-tag">kanker</span>
 
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
 
@@ -55,6 +55,16 @@ Bron: [De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzg3cklnWlpvSVlJbXkwSkpCTnRrTFlkOFRVTkM4elRoc0J3YTMtTlprekNSd0xCU0huc1B0d2tRVzJGZ2pVZDNmc2pzRzlEeWRqWlJuSHNLNWpfMWN0N0F6SGpuUUJaQ05RSEc1aUw1YzJ2Y2U0Z2l3SDk5SkNhRmJDVVAyR1ZyLS10cldEcG5TY3M5UE9wMmNB?oc=5)
+
+---
+
+### [Op haar T-shirt doodt ongeneeslijk zieke Zoë (18) de tumor met humor: “Ze is zó positief... Wie zijn wij dan om de moed te laten zakken?”](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN1dJbUc3RU85emFKZ0NnYmt5RnpkV3VEU0x4cG41dUlhUHFjQ2FJU3BkTm1PekNwNUlQU0VVNHlPdkJRS09tWnI4dDlDUG1yeTUxb0E4LVgtdlZiZkFSTTVBTTBxbGNZUjhXRS1JT1hDcm5SR09GMWN4bFM3cmhrSjZBVTR0VXh5OXU2TnB6MkNPVDl2T1Y1anNtZ2I4MlQ4UnJKWkJWNDExbFBMY0J5Q3ZGOG1DUXloX1U4QjB5MDRaczdMam9fSWk2VllsWm45Ty1oakpwUTZtSHJwQkZFU0M2ZExicGdqV2JQOENmUzM2a0hjREtvWjBpaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN1dJbUc3RU85emFKZ0NnYmt5RnpkV3VEU0x4cG41dUlhUHFjQ2FJU3BkTm1PekNwNUlQU0VVNHlPdkJRS09tWnI4dDlDUG1yeTUxb0E4LVgtdlZiZkFSTTVBTTBxbGNZUjhXRS1JT1hDcm5SR09GMWN4bFM3cmhrSjZBVTR0VXh5OXU2TnB6MkNPVDl2T1Y1anNtZ2I4MlQ4UnJKWkJWNDExbFBMY0J5Q3ZGOG1DUXloX1U4QjB5MDRaczdMam9fSWk2VllsWm45Ty1oakpwUTZtSHJwQkZFU0M2ZExicGdqV2JQOENmUzM2a0hjREtvWjBpaw?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Bron: [AD.nl](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4V
 <span class="news-basis">Verband: “oncologie” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
 
 Bron: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80TmgwZ2FDWV9iZTUzYWpZNnF2S2NWejJWa3dXYnZ5TmZGQ1lXRUNZYzhROWdTazIxSmlPbGlTOFQ5bnY4dVFfUC1qdm1OY0p4aUVsTFA3R0JjWC1CSUFFb01YUjJ2N1k?oc=5)
-
----
-
-### [Bedrijf Khloé Kardashian moet 9 miljoen dollar betalen aan voormalig werkneemster met kanker - De Telegraaf](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3lLeC1kNUVzdGpmUDdtaC1SUXBWM0xjWGcwSlUzdk96cFZMeU1tcGJ3ekR2YlB3SXdkSk1GRGJpMlFtQXNZQ2JJZGJhSGVyWndnekJya3ZBcDROZTBHZ3pjV3hLaW0wOVpPeGpfQzNBOWNwVHlsX3pJSUhxTUMxNDhudWRTWVVsb2NSZmQyWmRiUHZoaDBPNnA0Z3h5Uk1JYklNLThRNVRSN2xuazJweTVELWNLSmtpZm9aZXViWHVBQjRacHk0cnRUOWU3X2FNRVVwVDl1bDdfRklyNG5IbTU0SjFvamVmNVE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Maligne pleuraal mesothelioom (malignant pleural mesothelioma)” (L2)</span>
-
-Bron: [De Telegraaf](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3lLeC1kNUVzdGpmUDdtaC1SUXBWM0xjWGcwSlUzdk96cFZMeU1tcGJ3ekR2YlB3SXdkSk1GRGJpMlFtQXNZQ2JJZGJhSGVyWndnekJya3ZBcDROZTBHZ3pjV3hLaW0wOVpPeGpfQzNBOWNwVHlsX3pJSUhxTUMxNDhudWRTWVVsb2NSZmQyWmRiUHZoaDBPNnA0Z3h5Uk1JYklNLThRNVRSN2xuazJweTVELWNLSmtpZm9aZXViWHVBQjRacHk0cnRUOWU3X2FNRVVwVDl1bDdfRklyNG5IbTU0SjFvamVmNVE?oc=5)
 
 ---
 

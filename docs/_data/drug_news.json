@@ -56,12 +56,12 @@
     {
       "url": "/news/alprazolam/",
       "title": "Nieuws over Alprazolam",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/amantadine/": [
@@ -350,12 +350,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "Nieuws over Chlordiazepoxide",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ciclesonide/": [
@@ -430,12 +430,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Nieuws over Clonazepam",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/clonidine/": [
@@ -587,7 +587,7 @@
     {
       "url": "/news/diazepam/",
       "title": "Nieuws over Diazepam",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -597,7 +597,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/dobutamine/": [
@@ -947,12 +947,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nieuws over Glimepiride",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nieuws over diabetes (diabetes mellitus)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/granisetron/": [
@@ -1010,12 +1010,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Nieuws over Iohexol",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1150,12 +1150,12 @@
     {
       "url": "/news/lynestrenol/",
       "title": "Nieuws over Lynestrenol",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
@@ -1261,12 +1261,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Nieuws over Midazolam",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/midodrine/": [
@@ -1285,12 +1285,12 @@
     {
       "url": "/news/modafinil/",
       "title": "Nieuws over Modafinil",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/nitrazepam/": [
@@ -1379,12 +1379,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Nieuws over Oxazepam",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1427,7 +1427,7 @@
     {
       "url": "/news/pimozide/",
       "title": "Nieuws over Pimozide",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1437,7 +1437,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/pregabalin/": [
@@ -1610,12 +1610,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nieuws over Thiopental",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nieuws over verslaving (substance abuse/dependence)",
-      "count": 15
+      "title": "Nieuws over drugsverslaving (substance abuse/dependence)",
+      "count": 17
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1706,12 +1706,12 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nieuws over Tryptophan",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/tyrosine/": [
@@ -1754,12 +1754,12 @@
     {
       "url": "/news/vecuronium/",
       "title": "Nieuws over Vecuronium",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/vinblastine/": [

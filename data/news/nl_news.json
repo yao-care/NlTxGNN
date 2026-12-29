@@ -1,20 +1,8 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-28T22:55:12.426490+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-29T07:37:29.198175+00:00",
+  "count": 6,
   "news": [
-    {
-      "id": "223b2c1f2fe3",
-      "title": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden - L1",
-      "published": "2026-12-28T18:55:55+00:00",
-      "summary": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden&nbsp;&nbsp;L1",
-      "sources": [
-        {
-          "name": "L1",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVBySjhEdnZrbVR2aDd1T2ZEdHpsTm9HNkFpZDdTNzZNck5iVFY1ZXEzZFRxUl8xRklBWXNwTEt3TEdCQ3pYUTVMd2pxcGRaVVd2b1JZZlhTZVpjcmJNMU5NNzYyNkRZZzVBU1FuSDFFeENNOVNwNXZPWFM3YkcteDF2Yjd2OVZQUlA0WW1ZdVlxNVBpSFFKMWZ1N05OMGF0Tk5wZTBRdm9SemliOUpxQg?oc=5"
-        }
-      ]
-    },
     {
       "id": "3a3d91e4e56e",
       "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen - AD.nl",
@@ -28,9 +16,21 @@
       ]
     },
     {
+      "id": "223b2c1f2fe3",
+      "title": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden - L1",
+      "published": "2026-12-28T18:55:55+00:00",
+      "summary": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden&nbsp;&nbsp;L1",
+      "sources": [
+        {
+          "name": "L1",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVBySjhEdnZrbVR2aDd1T2ZEdHpsTm9HNkFpZDdTNzZNck5iVFY1ZXEzZFRxUl8xRklBWXNwTEt3TEdCQ3pYUTVMd2pxcGRaVVd2b1JZZlhTZVpjcmJNMU5NNzYyNkRZZzVBU1FuSDFFeENNOVNwNXZPWFM3YkcteDF2Yjd2OVZQUlA0WW1ZdVlxNVBpSFFKMWZ1N05OMGF0Tk5wZTBRdm9SemliOUpxQg?oc=5"
+        }
+      ]
+    },
+    {
       "id": "9ecb2a932d80",
       "title": "Spoedarts ziet toestroom van patiënten exploderen: “Mensen overschatten kleine klachten en onderschatten ernstige problemen” - Nieuwsblad",
-      "published": "2026-12-28T11:00:00+00:00",
+      "published": "2026-12-28T03:00:00+00:00",
       "summary": "Spoedarts ziet toestroom van patiënten exploderen: “Mensen overschatten kleine klachten en onderschatten ernstige problemen”&nbsp;&nbsp;Nieuwsblad",
       "sources": [
         {
@@ -52,10 +52,22 @@
       ]
     },
     {
+      "id": "ab39d9da1a0f",
+      "title": "Zowel huisartsen als spoeddiensten overstelpt: “Patiënten blijven maar bellen” - HBVL",
+      "published": "2026-12-29T02:43:19+00:00",
+      "summary": "Zowel huisartsen als spoeddiensten overstelpt: “Patiënten blijven maar bellen”&nbsp;&nbsp;HBVL",
+      "sources": [
+        {
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUDdDejRZZkVISm1Pclc2N0x6UklFSmg0bVVfT3lCRDJqby1fN1lpRlczYjFkNlBhS252d2xoSWVVa1NzQTA1RUdSTHlNVG1SVGNXQzZLUGlmZzZneUlTT3BST2V5NjlyMDJIVF81SGRuLTdkMGNVNGxuSkpGVGF3VTBnUGctWnVMYWhHbEc5U2g5bGV1U3FtSk9IR3dMdWhRRW95RzJNemxodGhZWFFpUTFmREpaUVFIc043emNyZEpSTDdUbWhYczhNMzM?oc=5"
+        }
+      ]
+    },
+    {
       "id": "31203956756a",
       "title": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard",
-      "published": "2026-12-28T16:32:04+00:00",
-      "summary": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen&nbsp;&nbsp;De Standaard‘Vergeten’ is geen optie meer: wie nog nooit inging op uitnodiging voor kankeronderzoek, zal het geweten hebben&nbsp;&nbsp;NieuwsbladBevolkingsonderzoeken naar kanker richten zich vanaf 2027 op mensen die nog nooit deelnamen&nbsp;&nbsp;HLNBevolkingsonderzoeken naar kanker gaan gericht op zoek naar wie nog nooit deelna&nbsp;&nbsp;De SpecialistHuisartsen krijgen lijst va",
+      "published": "2026-12-29T00:32:04+00:00",
+      "summary": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen&nbsp;&nbsp;De StandaardMeer koppen en standpunten bekijken via Google Nieuws",
       "sources": [
         {
           "name": "De Standaard",

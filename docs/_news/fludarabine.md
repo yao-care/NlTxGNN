@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fludarabine. 10 voorspelde indicaties."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Fludarabine
@@ -46,7 +46,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 
 ### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
 
-2026-12-28 <span class="news-indication-tag">kanker</span>
+2026-12-29 <span class="news-indication-tag">kanker</span>
 
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
@@ -61,6 +61,16 @@ Bron: [De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzg3cklnWlpvSVlJbXkwSkpCTnRrTFlkOFRVTkM4elRoc0J3YTMtTlprekNSd0xCU0huc1B0d2tRVzJGZ2pVZDNmc2pzRzlEeWRqWlJuSHNLNWpfMWN0N0F6SGpuUUJaQ05RSEc1aUw1YzJ2Y2U0Z2l3SDk5SkNhRmJDVVAyR1ZyLS10cldEcG5TY3M5UE9wMmNB?oc=5)
+
+---
+
+### [Op haar T-shirt doodt ongeneeslijk zieke Zoë (18) de tumor met humor: “Ze is zó positief... Wie zijn wij dan om de moed te laten zakken?”](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN1dJbUc3RU85emFKZ0NnYmt5RnpkV3VEU0x4cG41dUlhUHFjQ2FJU3BkTm1PekNwNUlQU0VVNHlPdkJRS09tWnI4dDlDUG1yeTUxb0E4LVgtdlZiZkFSTTVBTTBxbGNZUjhXRS1JT1hDcm5SR09GMWN4bFM3cmhrSjZBVTR0VXh5OXU2TnB6MkNPVDl2T1Y1anNtZ2I4MlQ4UnJKWkJWNDExbFBMY0J5Q3ZGOG1DUXloX1U4QjB5MDRaczdMam9fSWk2VllsWm45Ty1oakpwUTZtSHJwQkZFU0M2ZExicGdqV2JQOENmUzM2a0hjREtvWjBpaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN1dJbUc3RU85emFKZ0NnYmt5RnpkV3VEU0x4cG41dUlhUHFjQ2FJU3BkTm1PekNwNUlQU0VVNHlPdkJRS09tWnI4dDlDUG1yeTUxb0E4LVgtdlZiZkFSTTVBTTBxbGNZUjhXRS1JT1hDcm5SR09GMWN4bFM3cmhrSjZBVTR0VXh5OXU2TnB6MkNPVDl2T1Y1anNtZ2I4MlQ4UnJKWkJWNDExbFBMY0J5Q3ZGOG1DUXloX1U4QjB5MDRaczdMam9fSWk2VllsWm45Ty1oakpwUTZtSHJwQkZFU0M2ZExicGdqV2JQOENmUzM2a0hjREtvWjBpaw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
-
----
-
-### [zUndagsrijders schenken twee keer 5.500 euro aan goede doelen die strijden tegen kanker](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [AD.nl](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekNmM1ZmRFF4VFJXVHVfbkFWSVJSS3Q2OXFGZmJPRjJ5RU94TGRDVmVWT2lpenQwZXRPbW11ck5lRWlWMzJ3dGNfdjc3RnRDNDNvSWVyaGMwZzU0aV9zS2pSTERPTU5IZVVzcmpsdkdzbUVNVUxyb0hyWWJoR3JrWGU1c3hNZnRBZ0lxcm5faGt3bmo0XzEyNlJFNnE1R1ZGLXh4ZV94a3MxeDR3ZDlicFI4UWNPOWVuS1Y2QXc2RDBBRnFWWW1QN0V3?oc=5) · [HLN](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1I5N2tGV3ZPcndFNWd6Sm5CZHBHWF9sVF9BZDV4RWx2Um1Xem9mVmVfYWNMZ1VJaG1DRkFDTHN1cDkwRk00ekRGUkpUc25rVGpoeWVjZGVVU0ItMEhZQ250WVZiRGdnaVZIWl9EblpTUXAtRGNXVGFrSlAwQmJ0Y2pVbm02bUdPYWU1VVBjaDBSV3lVakJJYTlGai1HMEVYMU1zMTNGOVd5Q2JNRDd5eXA3R2V5WUVCZG1kSEhQV0JyR3Rn?oc=5)
 
 ---
 

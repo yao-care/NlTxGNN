@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Thiopental. 8 voorspelde indicaties."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Thiopental?">
-<strong>Thiopental</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Thiopental</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Thiopental met het 
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (15)
+## Gerelateerd nieuws (17)
+
+### [Türkiye nadert verplichte behandeling voor drugsverslaving: hoofd van Yeilay](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDUkdma1J3bll6OGJHYTBZNTFzNV9xaWxYd3hSbEtzck5BVmFfZTVZQVZncjdic04zZEdueVZSU2JWWUkzZmFFNFNHWVRBakRHcVhaUDlWcGhDekRRVmt3NzJqRDBOMnFjcGd2NEFSVTJHWnNzeHgyWTJDY0tKTk9vOHkzcy1fOUpnNUM4akc1eGZqakNfQ180LUJTdlFHc2hGVC00a00?oc=5)
+
+2026-12-29 <span class="news-indication-tag">drugsverslaving</span>
+
+<span class="news-basis">Verband: “drugsverslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Rudaw](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDUkdma1J3bll6OGJHYTBZNTFzNV9xaWxYd3hSbEtzck5BVmFfZTVZQVZncjdic04zZEdueVZSU2JWWUkzZmFFNFNHWVRBakRHcVhaUDlWcGhDekRRVmt3NzJqRDBOMnFjcGd2NEFSVTJHWnNzeHgyWTJDY0tKTk9vOHkzcy1fOUpnNUM4akc1eGZqakNfQ180LUJTdlFHc2hGVC00a00?oc=5)
+
+---
+
+### [Bonnie St. Claire verloor contact met moeder door verslaving](https://news.google.com/rss/articles/CBMijwFBVV95cUxQcURKdnB0T0U0ZDc4MWotcVVtU3ZLdy13dy14S3czUzVObjJwRXlkbm03cEVZRVA5cENodDhjMmNNVER6WXpIZ1JrbWkzRTZEOU02ejNRNlN0bGpNNmwtTnU2Z2daNWxKdVFxWWtCa1llcGc5V09pMWNoRkdsSjl2SWh0dHU1TG0teTJVQ2NtUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">verslaving</span>
+
+<span class="news-basis">Verband: “verslaving” → voorspelde indicatie “substance abuse/dependence” (L5)</span>
+
+Bron: [Story](https://news.google.com/rss/articles/CBMijwFBVV95cUxQcURKdnB0T0U0ZDc4MWotcVVtU3ZLdy13dy14S3czUzVObjJwRXlkbm03cEVZRVA5cENodDhjMmNNVER6WXpIZ1JrbWkzRTZEOU02ejNRNlN0bGpNNmwtTnU2Z2daNWxKdVFxWWtCa1llcGc5V09pMWNoRkdsSjl2SWh0dHU1TG0teTJVQ2NtUQ?oc=5)
+
+---
 
 ### [Verslaving aan horrorfilms: een "psychologische snack" die tieners helpt stress te verlichten of juist meer problemen veroorzaakt?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEQ3ampxNFdVVk0wSk10eWs5ZW9SdVhhNElHSjNPVWVwVUt0ZFBLMEtYRVdkb0J5VENidEx3TTR6bkhoZVh6M2E2LWVrSERTYldESmxEVk9IOUphUFY3YlVfY2xlZHRuNHdWRHZDQXF5ZjRLcEFteWZPUEp0LURYNWtldkhxLVZ0T0Y3Z3czNG1aaXpmWExrT3IzaVgzRGdrTmc?oc=5)
 

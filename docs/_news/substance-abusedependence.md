@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over verslaving (substance abuse/dependence)"
+title: "Nieuws over drugsverslaving (substance abuse/dependence)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over verslaving (substance abuse/dependence). 15 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over drugsverslaving (substance abuse/dependence). 17 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
-# Nieuws over verslaving (substance abuse/dependence)
+# Nieuws over drugsverslaving (substance abuse/dependence)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over verslaving (substance abuse/dependence)?">
-<strong>verslaving (substance abuse/dependence)</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over drugsverslaving (substance abuse/dependence)?">
+<strong>drugsverslaving (substance abuse/dependence)</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “verslaving” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “drugsverslaving” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “verslaving” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (15)
+## Gerelateerd nieuws (17)
+
+### [Türkiye nadert verplichte behandeling voor drugsverslaving: hoofd van Yeilay](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDUkdma1J3bll6OGJHYTBZNTFzNV9xaWxYd3hSbEtzck5BVmFfZTVZQVZncjdic04zZEdueVZSU2JWWUkzZmFFNFNHWVRBakRHcVhaUDlWcGhDekRRVmt3NzJqRDBOMnFjcGd2NEFSVTJHWnNzeHgyWTJDY0tKTk9vOHkzcy1fOUpnNUM4akc1eGZqakNfQ180LUJTdlFHc2hGVC00a00?oc=5)
+
+2026-12-29
+
+Bron: [Rudaw](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDUkdma1J3bll6OGJHYTBZNTFzNV9xaWxYd3hSbEtzck5BVmFfZTVZQVZncjdic04zZEdueVZSU2JWWUkzZmFFNFNHWVRBakRHcVhaUDlWcGhDekRRVmt3NzJqRDBOMnFjcGd2NEFSVTJHWnNzeHgyWTJDY0tKTk9vOHkzcy1fOUpnNUM4akc1eGZqakNfQ180LUJTdlFHc2hGVC00a00?oc=5)
+
+---
+
+### [Bonnie St. Claire verloor contact met moeder door verslaving](https://news.google.com/rss/articles/CBMijwFBVV95cUxQcURKdnB0T0U0ZDc4MWotcVVtU3ZLdy13dy14S3czUzVObjJwRXlkbm03cEVZRVA5cENodDhjMmNNVER6WXpIZ1JrbWkzRTZEOU02ejNRNlN0bGpNNmwtTnU2Z2daNWxKdVFxWWtCa1llcGc5V09pMWNoRkdsSjl2SWh0dHU1TG0teTJVQ2NtUQ?oc=5)
+
+2026-12-28
+
+Bron: [Story](https://news.google.com/rss/articles/CBMijwFBVV95cUxQcURKdnB0T0U0ZDc4MWotcVVtU3ZLdy13dy14S3czUzVObjJwRXlkbm03cEVZRVA5cENodDhjMmNNVER6WXpIZ1JrbWkzRTZEOU02ejNRNlN0bGpNNmwtTnU2Z2daNWxKdVFxWWtCa1llcGc5V09pMWNoRkdsSjl2SWh0dHU1TG0teTJVQ2NtUQ?oc=5)
+
+---
 
 ### [Verslaving aan horrorfilms: een "psychologische snack" die tieners helpt stress te verlichten of juist meer problemen veroorzaakt?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEQ3ampxNFdVVk0wSk10eWs5ZW9SdVhhNElHSjNPVWVwVUt0ZFBLMEtYRVdkb0J5VENidEx3TTR6bkhoZVh6M2E2LWVrSERTYldESmxEVk9IOUphUFY3YlVfY2xlZHRuNHdWRHZDQXF5ZjRLcEFteWZPUEp0LURYNWtldkhxLVZ0T0Y3Z3czNG1aaXpmWExrT3IzaVgzRGdrTmc?oc=5)
 

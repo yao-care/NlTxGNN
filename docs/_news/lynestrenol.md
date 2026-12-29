@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Lynestrenol. 4 voorspelde indicaties."
 permalink: /news/lynestrenol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Lynestrenol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Lynestrenol?">
-<strong>Lynestrenol</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 4 voorspelde indicaties.
+<strong>Lynestrenol</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 4 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Lynestrenol met het
 <p><a href="{{ '/drugs/lynestrenol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (6)
 
 ### [Een tienerjongen had last van jeuk en slapeloosheid en ging naar de dokter. Daar bleek hij besmet te zijn met spoelwormen van honden en katten, en leverbotten.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktwSkdrc09ORk0tcmdWeDJ2NkR5VktYSnJRRVFJcF9RZkt5SXNPZ1hzWnhpeGd4TXdPU3FoUHc0UWRHZU83RWV4MTVicFd5QnhibUtJMFpCWU9maFV4WVBSalNxQTJNMlF6WTRxcWV0U1NtaHBwVjNIcy1YV1hUdnE4VnNnb2dvWno3cDEzSmN1MEZualV6QTVleTR4ZHJCTU1VbUp6b2VWS3B5?oc=5)
 
@@ -95,16 +95,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjBaTjF0
 <span class="news-basis">Verband: “lepra” → voorspelde indicatie “leprosy” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFxNUNVUU16NVhocTNaaFFVanA5ZGFmd3dkV0o5SXhHOTFJZEg0bGhYaFFRTDF4OHNPODVpbnUtdGw0MXgxVWJ4MXIyekYweGhrNDF2bFBCU0hnVklUd1pCYlZ4SE5qd3FSLXlqT2dseTIwQWlqbjVvbk5GRGlUSVc0QnRnMTZXQXpsSXVlU204UklGd0dlVERB?oc=5)
-
----
-
-### [Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">slapeloosheid</span>
-
-<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
 
 ---
 

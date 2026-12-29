@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vecuronium. 2 voorspelde indicaties."
 permalink: /news/vecuronium/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Vecuronium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Vecuronium?">
-<strong>Vecuronium</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Vecuronium</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vecuronium met het 
 <p><a href="{{ '/drugs/vecuronium/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (3)
 
 ### [Een tienerjongen had last van jeuk en slapeloosheid en ging naar de dokter. Daar bleek hij besmet te zijn met spoelwormen van honden en katten, en leverbotten.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktwSkdrc09ORk0tcmdWeDJ2NkR5VktYSnJRRVFJcF9RZkt5SXNPZ1hzWnhpeGd4TXdPU3FoUHc0UWRHZU83RWV4MTVicFd5QnhibUtJMFpCWU9maFV4WVBSalNxQTJNMlF6WTRxcWV0U1NtaHBwVjNIcy1YV1hUdnE4VnNnb2dvWno3cDEzSmN1MEZualV6QTVleTR4ZHJCTU1VbUp6b2VWS3B5?oc=5)
 
@@ -63,16 +63,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhRUy11
 <span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
 
 Bron: [GVA](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGZoRzIxNDBhaDI5N3BVS2oyX0RyTlhjTlVCbXc5Ylg4UzYtYUFJU2haaU5OaDNQN1BqelpudWFneEc4ODJ6elRmMThUblNyTmlDeEUtNkdLaklFaUI4eUIxcTVlZTJBMmptRS01Y0lBRlhFd1JVc0VfYklnUGJ2aV9GNXRydFVGVFJXX0ZMamhHcGJWaVhQQWk1ZXF4akR3WmZSa19jajBHUGtDcVp6X09mRXBRaHkxS3lLYUs5SHAyd1JjTWVlTkJjQUJoODBha1E?oc=5)
-
----
-
-### [Patiënten beschouwen magnesium als een 'wondermiddel' tegen slapeloosheid; arts geeft dringende waarschuwing af.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">slapeloosheid</span>
-
-<span class="news-basis">Verband: “slapeloosheid” → voorspelde indicatie “Insomnia (insomnia (disease))” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNENkeTRwaWpmS1YxRDRnQXotNnRJR2lTbzhoaDNFTTlXUFI1U3hBNkk0MmF2Vi1JSXRPVmt4cXVRakl2ZGpPbjRHdEc2TGlFMDY1aThocHVGZDM1QVVwQXB1WnBwSE9BZ01WT1lPYjdCaFdhYUpocFBTX0tDRnMxdmc0elZySzVGQ3Nja3V3U1ctRHZTcTM0?oc=5)
 
 ---
 

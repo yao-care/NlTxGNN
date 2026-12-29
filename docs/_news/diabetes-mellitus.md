@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over diabetes (diabetes mellitus)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 8 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over diabetes (diabetes mellitus). 7 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>diabetes (diabetes mellitus)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “diabetes” en toont a
 </ul>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (7)
 
 ### [Waterspinazie bevat weinig zetmeel, dus hoe kunnen mensen met diabetes het dan wel eten?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclVsanNrdWVjdHJUeGg1UF8xZ0JlU25fOU50NHJCeV9XOHl1TjBYeVBYNkhydFJPV2o1MjdQM1kyTHY0QXlzUmtqQURHQUUwYTFSbnlpS0tGaVpsZ215TU8yNGhuYklKeGpYZWpCNkpKVFJENHpoYTR4MVpGQlYzUjFxV3VfY3E3OHI0?oc=5)
 
@@ -85,14 +85,6 @@ Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0lhV2
 2026-12-06
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtBdFpVVDAyZzFKc0hnM05xa28wTWpTaHpUbEhzdW5kQnJVcFlUQ3VLV1plV1pkSHlLWkQtT1Jqam1FRlBFbVdkVEt2bGhLdWdUWmRRZFJKLUxYajNEZDcxUGJpd0JFdGN6UFJPSDJmUG1TQm1VT3NyZ2JCTVhmak5JcWNicHZnbW9aRGJmdEZVQmdubGdrOHVVcTNoeE5YSnVZYzJ0TThQcGVRV3pV?oc=5)
-
----
-
-### [Experts van het Bach Mai Ziekenhuis: 4 manieren om diabetes vast te stellen](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWZMa3hkbGNYb3h4Qlh6dHFjMnVVU3ltYnJOS0xENkU2Qks0Rnl1Zm5IVUJVSGtaOHp2bE9aUWZudE1Oa25XV0Jzdm1MQWdQNEdiNzdFRVc4dlltY3BUYVVHOGRsNFVyMFQ2MGRKSWVUV0taZDl6SUUzeUptVUxHNXZsc1BTNDNnblg3MHRXbGJEa0k?oc=5)
-
-2026-11-29
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWZMa3hkbGNYb3h4Qlh6dHFjMnVVU3ltYnJOS0xENkU2Qks0Rnl1Zm5IVUJVSGtaOHp2bE9aUWZudE1Oa25XV0Jzdm1MQWdQNEdiNzdFRVc4dlltY3BUYVVHOGRsNFVyMFQ2MGRKSWVUV0taZDl6SUUzeUptVUxHNXZsc1BTNDNnblg3MHRXbGJEa0k?oc=5)
 
 ---
 

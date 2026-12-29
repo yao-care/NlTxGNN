@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Glimepiride. 9 voorspelde indicaties."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Glimepiride?">
-<strong>Glimepiride</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Glimepiride</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Glimepiride met het
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (7)
 
 ### [Waterspinazie bevat weinig zetmeel, dus hoe kunnen mensen met diabetes het dan wel eten?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclVsanNrdWVjdHJUeGg1UF8xZ0JlU25fOU50NHJCeV9XOHl1TjBYeVBYNkhydFJPV2o1MjdQM1kyTHY0QXlzUmtqQURHQUUwYTFSbnlpS0tGaVpsZ215TU8yNGhuYklKeGpYZWpCNkpKVFJENHpoYTR4MVpGQlYzUjFxV3VfY3E3OHI0?oc=5)
 
@@ -110,16 +110,6 @@ Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0lhV2
 <span class="news-basis">Verband: “diabetes” → oorspronkelijke indicatie</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtBdFpVVDAyZzFKc0hnM05xa28wTWpTaHpUbEhzdW5kQnJVcFlUQ3VLV1plV1pkSHlLWkQtT1Jqam1FRlBFbVdkVEt2bGhLdWdUWmRRZFJKLUxYajNEZDcxUGJpd0JFdGN6UFJPSDJmUG1TQm1VT3NyZ2JCTVhmak5JcWNicHZnbW9aRGJmdEZVQmdubGdrOHVVcTNoeE5YSnVZYzJ0TThQcGVRV3pV?oc=5)
-
----
-
-### [Experts van het Bach Mai Ziekenhuis: 4 manieren om diabetes vast te stellen](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWZMa3hkbGNYb3h4Qlh6dHFjMnVVU3ltYnJOS0xENkU2Qks0Rnl1Zm5IVUJVSGtaOHp2bE9aUWZudE1Oa25XV0Jzdm1MQWdQNEdiNzdFRVc4dlltY3BUYVVHOGRsNFVyMFQ2MGRKSWVUV0taZDl6SUUzeUptVUxHNXZsc1BTNDNnblg3MHRXbGJEa0k?oc=5)
-
-2026-11-29 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Verband: “diabetes” → oorspronkelijke indicatie</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWZMa3hkbGNYb3h4Qlh6dHFjMnVVU3ltYnJOS0xENkU2Qks0Rnl1Zm5IVUJVSGtaOHp2bE9aUWZudE1Oa25XV0Jzdm1MQWdQNEdiNzdFRVc4dlltY3BUYVVHOGRsNFVyMFQ2MGRKSWVUV0taZDl6SUUzeUptVUxHNXZsc1BTNDNnblg3MHRXbGJEa0k?oc=5)
 
 ---
 

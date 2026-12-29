@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Dorzolamide. 7 voorspelde indicaties."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Dorzolamide?">
-<strong>Dorzolamide</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Dorzolamide</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Dorzolamide met het
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (13)
+## Gerelateerd nieuws (14)
 
 ### [Tijdige reanimatie redt premature baby met ernstig ademhalingsfalen.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ295eFowTl82YWdtMVdpU2VYRGpSTkxuQkpncXd3MmV2Z1JBTkloelpOZWlLN3lwRW92aG5CQS1pazE0R1ZLQllXcHlyR1FIYWlkSHRJUTlUZmdwNjNYeWhmSVgwNklKeDhUaTVDVnl1WUx0WXM3ZXRlcnE4Ukd1Xw?oc=5)
 
@@ -68,6 +68,16 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVptMGE1
 <span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUpZNVl0WnNkSS05Q3AxWWREMWRRZUdQY0ZLY1UwRnZ1OGZmTlFoUUU4d1hHTVpuc1JpelhRQlJjcFdIbDNucVlKdTRMWFpWeGoyNFJkY0lqWUNMWjY2UV9HUmVJYTg2WDFZNlBuZ01KTEZIYnpDbFFSVmtCT3VIOTVDSHJrdkl5SWp6OHN6X2I1U3F6WXdQOHowcS1BVW1LVG9oc3B6N3BmU3NMYTZvMW0tRXhabXdMdXNRQmlaMA?oc=5)
+
+---
+
+### [Cyanose, ademhalingsfalen, pneumothorax en hartstilstand bij een baby van 2 maanden oud.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2xmYVlYdi14bk9qbkZGWDZDWkhVTHBaS0ktaEk2Y1gxeGlNWC1pS1pfd3EyMjdVeHBPRGdIOGFZX2lyUHdoalFjSml3M196ZHBmYm5yWnhWeTZqV1lqcy0ycGhlY1RmeThhOWRPR2Q1NVdyOWd4TUtCa1lsNTduX2F5ZzhlOG1HR09VZUYwaE9kcTV5?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ademhalingsfalen</span>
+
+<span class="news-basis">Verband: “ademhalingsfalen” → voorspelde indicatie “respiratory failure” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2xmYVlYdi14bk9qbkZGWDZDWkhVTHBaS0ktaEk2Y1gxeGlNWC1pS1pfd3EyMjdVeHBPRGdIOGFZX2lyUHdoalFjSml3M196ZHBmYm5yWnhWeTZqV1lqcy0ycGhlY1RmeThhOWRPR2Q1NVdyOWd4TUtCa1lsNTduX2F5ZzhlOG1HR09VZUYwaE9kcTV5?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Azathioprine. 7 voorspelde indicaties."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Azathioprine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Azathioprine?">
-<strong>Azathioprine</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Azathioprine</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Azathioprine met he
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (6)
+
+### [Bejaarde vrouw met artrose baalt dat ze geen kerstkaarten kan schrijven – tot reumapen uitkomst biedt](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGdaa28wTmQwN1NtVW1SX0haSTFYcEtUbC1kUXY1VDZaUTkwNl9obWVQeFI4N3BMOGJqd2w0UE4zN2VuaExHUlpGR3NlYzQxeTlsMWtnd0lmQ3VoWGNOMzV6aDhpOFZ4ZElYWkdvNlRVY3p3SXJQWGpSN3ljNlBEb3ZhRnJPa3dDWFB4M3JsdHYwMHk5dUQxSnhHLXA2WGNpWmZVNGhYQmJpdW1iZmp2U21jbW45NGM2QW9BdlFzaklLbTA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [RD.nl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGdaa28wTmQwN1NtVW1SX0haSTFYcEtUbC1kUXY1VDZaUTkwNl9obWVQeFI4N3BMOGJqd2w0UE4zN2VuaExHUlpGR3NlYzQxeTlsMWtnd0lmQ3VoWGNOMzV6aDhpOFZ4ZElYWkdvNlRVY3p3SXJQWGpSN3ljNlBEb3ZhRnJPa3dDWFB4M3JsdHYwMHk5dUQxSnhHLXA2WGNpWmZVNGhYQmJpdW1iZmp2U21jbW45NGM2QW9BdlFzaklLbTA?oc=5)
+
+---
+
+### [Kniepijn bij koud weer: 5 waarschuwingssignalen van artrose.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTVFVkR3ZENYQUhQMm9nTEI0Vi1BVk9WMUQtaHlKVWJNdGoxUmpsV00tMUZTLVBfc1E4RGJRNmdxUC1zdFZyUnJPU0c5UFpsT3FMd25KMERMdlN1MU5MU3JfOFBxSHNsU09hQmVHVWc0YzVoYXZpV3NSalljM3VYY3lHQ2VObVpKTUFtZzhuOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTVFVkR3ZENYQUhQMm9nTEI0Vi1BVk9WMUQtaHlKVWJNdGoxUmpsV00tMUZTLVBfc1E4RGJRNmdxUC1zdFZyUnJPU0c5UFpsT3FMd25KMERMdlN1MU5MU3JfOFBxSHNsU09hQmVHVWc0YzVoYXZpV3NSalljM3VYY3lHQ2VObVpKTUFtZzhuOA?oc=5)
+
+---
 
 ### [Guerbet verkrijgt Europese status voor experimentele behandeling van artrose - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPclhyRVlDb21BS21SZXdJNE5LVHFpTXBKUXl1cUctS1RGdmU5SnRZY3dPZi0yNEJlT09kd0E5a1NTcjAtbThreExzVDNZcThVWlg1dmlNS05FN1lkbk5SQVAwX2NmdFpQOVZRWTgyZXI2YTRYQlJLSDEwc2ZocW9QTk92dXN3eFBqM3Fmal9ZbEVpLWlLcTExTW81eUFEUWRPZEtJclZRTFhqRWpiMlFzRUI0VXpHeEN6bWJ3NFVOd0xJWi1zcERkVy1MUV9Ka1g3?oc=5)
 

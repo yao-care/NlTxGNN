@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epirubicin. 7 voorspelde indicaties."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Epirubicin
@@ -40,6 +40,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epirubicin met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Broadway-veteranen lopen halve marathon ter nagedachtenis aan Bret Hanna-Shuford en voor onderzoek naar bloedkanker](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXU2U1AtaGFGREFFNEowcEJHc1NURW5NTkRjODg2MmxHOEY3RXlWcEQxVXhzWFl0SEFKM3M2a1BfYTJ0eWJZLWUwb1psTWZ4b0wzUG0yb2Nab09iOW5nMnFOdUxkQlV0VkJtMGhtVGtpMGpESFZQQllIcktpdVFnN2pEWDlMWXJ3R2dWbHRGZlpKUHFZcHVONlVaaklPYjhES2liMl9LbHV6a0s2Y1NwYTFoYzl1YWtCa3JQeE12alJGUnl2bG5vV0F1M3o0dEgzWnF1VFVBZ2lER0tWWlB0MDJxMWE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bloedkanker</span>
+
+<span class="news-basis">Verband: “bloedkanker” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [BroadwayWorld](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXU2U1AtaGFGREFFNEowcEJHc1NURW5NTkRjODg2MmxHOEY3RXlWcEQxVXhzWFl0SEFKM3M2a1BfYTJ0eWJZLWUwb1psTWZ4b0wzUG0yb2Nab09iOW5nMnFOdUxkQlV0VkJtMGhtVGtpMGpESFZQQllIcktpdVFnN2pEWDlMWXJ3R2dWbHRGZlpKUHFZcHVONlVaaklPYjhES2liMl9LbHV6a0s2Y1NwYTFoYzl1YWtCa3JQeE12alJGUnl2bG5vV0F1M3o0dEgzWnF1VFVBZ2lER0tWWlB0MDJxMWE?oc=5)
+
+---
 
 ### [De man dacht dat zijn jicht was teruggekeerd, maar was geschokt toen bleek dat hij leukemie had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
 
@@ -528,16 +538,6 @@ Bron: [De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19
 <span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
 
 Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndvSXBFUFA5R2tibmk3VUV4bEdyTzNHVE1aTXY5UjJQRlU5aW55N2dVYlZzMTVnaUxsaVFIdlBxWkRydWtOb0RtZHE2OFlQYUtoWkpIbmFDbGs3aFlZNXFrNTk0OUVSVHRrWWxqN2o2N2pSb2RxUFVydUVyVzdPQkJJSjFuT0EybWVUbmh5UVBxQnFiWEJ4N3BnMkVfa09IeUstYWFZa2Q?oc=5)
-
----
-
-### [Nieuwe behandeling houdt specifieke vorm van longkanker langer onder controle - De Specialist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0xYZF84RFZCbUpPZ3dJUU1RWjI5azkwa1F3b2RhVnAtY0tIN3dHQ0tQTDUzVzYzOEw4UXBwV1U1NW12eWlMUThKWXNIM2RnWU9yeWNHQUpQZmxiY2VqZUJzY3dFcXpTS1QtVUZQdnYydUpzR090azNUdHlXS2hrQk02QWVQbVdYMDFYLWxLWXJELUxubC0yNEZhc2dIb3ZkX3VBWVAzSjJfalZBMzdYenVKWE9NZk5SbUZibg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
-
-Bron: [De Specialist](https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0xYZF84RFZCbUpPZ3dJUU1RWjI5azkwa1F3b2RhVnAtY0tIN3dHQ0tQTDUzVzYzOEw4UXBwV1U1NW12eWlMUThKWXNIM2RnWU9yeWNHQUpQZmxiY2VqZUJzY3dFcXpTS1QtVUZQdnYydUpzR090azNUdHlXS2hrQk02QWVQbVdYMDFYLWxLWXJELUxubC0yNEZhc2dIb3ZkX3VBWVAzSjJfalZBMzdYenVKWE9NZk5SbUZibg?oc=5)
 
 ---
 

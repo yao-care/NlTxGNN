@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Clopidogrel. 7 voorspelde indicaties."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Clopidogrel?">
-<strong>Clopidogrel</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Clopidogrel</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Clopidogrel met het
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (8)
+
+### [Bejaarde vrouw met artrose baalt dat ze geen kerstkaarten kan schrijven – tot reumapen uitkomst biedt](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGdaa28wTmQwN1NtVW1SX0haSTFYcEtUbC1kUXY1VDZaUTkwNl9obWVQeFI4N3BMOGJqd2w0UE4zN2VuaExHUlpGR3NlYzQxeTlsMWtnd0lmQ3VoWGNOMzV6aDhpOFZ4ZElYWkdvNlRVY3p3SXJQWGpSN3ljNlBEb3ZhRnJPa3dDWFB4M3JsdHYwMHk5dUQxSnhHLXA2WGNpWmZVNGhYQmJpdW1iZmp2U21jbW45NGM2QW9BdlFzaklLbTA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [RD.nl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGdaa28wTmQwN1NtVW1SX0haSTFYcEtUbC1kUXY1VDZaUTkwNl9obWVQeFI4N3BMOGJqd2w0UE4zN2VuaExHUlpGR3NlYzQxeTlsMWtnd0lmQ3VoWGNOMzV6aDhpOFZ4ZElYWkdvNlRVY3p3SXJQWGpSN3ljNlBEb3ZhRnJPa3dDWFB4M3JsdHYwMHk5dUQxSnhHLXA2WGNpWmZVNGhYQmJpdW1iZmp2U21jbW45NGM2QW9BdlFzaklLbTA?oc=5)
+
+---
+
+### [Kniepijn bij koud weer: 5 waarschuwingssignalen van artrose.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTVFVkR3ZENYQUhQMm9nTEI0Vi1BVk9WMUQtaHlKVWJNdGoxUmpsV00tMUZTLVBfc1E4RGJRNmdxUC1zdFZyUnJPU0c5UFpsT3FMd25KMERMdlN1MU5MU3JfOFBxSHNsU09hQmVHVWc0YzVoYXZpV3NSalljM3VYY3lHQ2VObVpKTUFtZzhuOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">artrose</span>
+
+<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTVFVkR3ZENYQUhQMm9nTEI0Vi1BVk9WMUQtaHlKVWJNdGoxUmpsV00tMUZTLVBfc1E4RGJRNmdxUC1zdFZyUnJPU0c5UFpsT3FMd25KMERMdlN1MU5MU3JfOFBxSHNsU09hQmVHVWc0YzVoYXZpV3NSalljM3VYY3lHQ2VObVpKTUFtZzhuOA?oc=5)
+
+---
 
 ### [Bloedonderzoek auto-immuunziekten: reuma, lupus, coeliakie - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VTdU92dkJwbG5lNmJfcXZFVzFlWUZRNHlKMFJVcm45RUNqS1hzVTFrLUdkRVoyWjM0Q2RoSlVSM2lpdWJKNXo5d0RyU2o4b3JLSVBGeVRmSjZkQjNSUEM3X3hjWFBPVUtZb3d1QW02VU9RcWRJNHlwY2wwZ2NUM3JOd3R0a2hhb1RhdGw0M2pGNHN2a2x4UHM4OVdaYVRVNElROGQ4OA?oc=5)
 

@@ -1,27 +1,377 @@
 {
-  "generated": "2026-12-29T07:38:56.567569+00:00",
-  "count": 589,
+  "generated": "2026-12-29T20:25:52.198774+00:00",
+  "count": 606,
   "news": [
     {
-      "id": "8ef043231693",
-      "title": "Türkiye nadert verplichte behandeling voor drugsverslaving: hoofd van Yeilay",
-      "published": "2026-12-29T06:03:01+00:00",
+      "id": "8ebc1b1a222c",
+      "title": "Nieuwe horrorfilm 'Monitor' jaagt fans angst aan met wel heel bijzondere marketingcampagne",
+      "published": "2026-12-29T16:03:00+00:00",
       "sources": [
         {
-          "name": "Rudaw",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDUkdma1J3bll6OGJHYTBZNTFzNV9xaWxYd3hSbEtzck5BVmFfZTVZQVZncjdic04zZEdueVZSU2JWWUkzZmFFNFNHWVRBakRHcVhaUDlWcGhDekRRVmt3NzJqRDBOMnFjcGd2NEFSVTJHWnNzeHgyWTJDY0tKTk9vOHkzcy1fOUpnNUM4akc1eGZqakNfQ180LUJTdlFHc2hGVC00a00?oc=5"
+          "name": "MovieMeter",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1hJVzd3WkVhMHdLMk1qVi1HdVQ5MHZWT0Z2aFpMZmtJUEVPYVc4Y1ZrdUVDU3hpaDl5WXU2YzhidkxPRmlZZ19ZUVQ4MVQ5RC0wbG5WckhWYXlXakNWRHJteXIwd3hSSm0wWjVmTlB3UGNxNWNwZm1pUk5Bd1g1LS1IRjRsemp1SjNJODJ6aEM1UWN2THltSWRqM003RUhHX3lZVTlB?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drugsverslaving",
+          "name": "anxiety disorder",
+          "keyword": "angst",
           "related_drugs": [
             {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93c51cac81e3",
+      "title": "Het scenario waarin AI zonder menselijke tussenkomst zijn opvolgers ontwikkelt jaagt Silicon Valley steeds meer angst aan",
+      "published": "2026-12-29T15:58:10+00:00",
+      "sources": [
+        {
+          "name": "nrc.nl",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSnZBS2xfY2RfRHBtZU1FSkF6Sm5CN0RnQ3hRSW5Ic0JwcW5Tc2FNNzBROHZrSGpyTE8ta2hnbWhRX25JV2J2UklLelJWVGIyMmd1UGpFTkNpWmRJMEhIUXYxNWFzeVhGN0pnMDdDV2ZfYUpGWWNDeEdydWNmdVRYZVUxYWRsREVYSWdnQkxaY292aXNTUkNZTzdlU1pUaGc5eWN4SUFYdzc2cjBvQzNyeEswS2lCRllzQzFvcFRrX1pIMC0taFhwZ0JFRXdXWDYwR1lGRGIyY2dFSFhKT3VhNHZpWlBGU056N2gyVEMwVlJUSXFOeUVneXM1VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89942ea0d8f4",
+      "title": "Herman Brusselmans heeft na doodsbedreigingen één grote angst",
+      "published": "2026-12-29T14:57:00+00:00",
+      "sources": [
+        {
+          "name": "VoetbalNieuws.be",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbU9iSGxpYXhBUlFuSlAtNmFaSXFDQWMwNUQ1SElaRURWMTc4bGtGc0dXZU5GQnlXR01sY3M0bDRLLTAxRm9rQlNvSGRKZUowTlRNV2NtOTdBd183YWFUbmt2TVppb3lBY3FGMTJmRnVnWW01LWtxVGxsS3ZzQXV1eGEzU3daczVkWFdBb1ozMnpKWlRUWF9mX0JWR0hKYVd4ZEdHUnprSmk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9018f828f99b",
+      "title": "Rik Van de Walle na ‘Naza’: ‘Hoe zwak zijn we als maatschappij als dertien studenten ons al angst aanjagen?’ - De Morgen",
+      "published": "2026-12-29T13:00:28+00:00",
+      "sources": [
+        {
+          "name": "De Morgen",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUxMRVBDLWNkbFdwNHpxSWV2YWpPVU40eVVCLVR0LU1yU25mallMZ000OHVjYTZyUnphbk83eWpPY2h6VHRGVng2a3AteEZzaE0zWXBjNk9fRVhrM1hhcEhXY20xQUp1dXZZVDZnTEtPUkkzLW5VVFRCUl81dC1vWmV1Nm0yWlFiZDlJbkkwODcxbHFwZ2VNdXdoakhNZFA4bFpKcDlrMEdhaDdXbFlvV2IzYXZOd0hnTF81aGpCOGpLMnBpUEdwUXk1TWFHSnBoS1BZNzRaMWFrQVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5acc677666c",
+      "title": "Angst voor kwantumcomputers veranderde cryptomarkt ingrijpend in 2026 - Bitcoin News",
+      "published": "2026-12-29T11:34:17+00:00",
+      "sources": [
+        {
+          "name": "Bitcoin News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLW9oSzQ3Nm5vZ1E1dzlsT0xqS292SUxrRnVCU2Z6VU5FM0RFUHd4SDNwSm85aG9aWERxRlc2aFV0d250aUVGUEdzQ2tGcmt5Sm5JZk9wdlRZbzlaLXFpT29DenA0eTZpaktXWTZUMHFXeV8yLWhpWmwxREJmYWZjRkR2WmRNQ0R1b2FNY3NIb29UZkhiaG1XcktQWFFpZWlpNldUbVFoVXVGTzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dcd64f835cc5",
+      "title": "Chinese bedrijven koppelen computers af, uit angst voor cyberaanvallen",
+      "published": "2026-12-29T10:57:42+00:00",
+      "sources": [
+        {
+          "name": "Accountant.nl",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYnZmbUZaZnhhWmlOa1RBMXlvQmhfWm9veUpaQlFHVDhxdHd2REd1cy1vSWFKYTdyZ1dWX3pKYmNJSERiMU9MZ2MtMTRxUGl6RFZWeTh1TFU4VmZmTy1QenhaZnBRTHFfaDZtOGdZNWVpNVprNXF3VnZWblNtQTRXSjRhLW1TcVhpT0dsNVk2SnJWWXZyQ3VTakRpSTlZYm5HeF9CWmxwM3RrY3k0emEzZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32abcbe4640b",
+      "title": "Oud-schaatsster Cerise vindt na borstkanker een nieuwe uitdaging in fotografie: ‘Luister naar je lichaam’ - Het Kontakt",
+      "published": "2026-12-29T10:41:38+00:00",
+      "sources": [
+        {
+          "name": "Het Kontakt",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVS1RQ3FlV0llYjQ5ZGFrVi1QeTUtVGd5aGFwc195V0pPeGJmcUZpVnpTRjlBVEl3ZGJiWTRzaTZXVFRsM3JkV3hGVDFhOWg5Z3FTUFFTcGd3c1pIdXpfbVFJbUJmQTdrQXRnSHE3ajV5SDg1XzFqTUk3amI3dEh2OW5qaEJmVmk0b3BqbkJPMWl3LVY5dEg5aXZmTjVuWlJnVnJ2eDhqalR6S2xKQk1nWDhSWjJoWUlUNHBubkNtb1lJNHV4N0FRcjZsMU9ibGZNQzBNckpvNkJwbThTcnFaNzFFMVg1S2dtY2d6X1RLZFFpcEpicnRr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "borstkanker",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6515bff3267e",
+      "title": "'Als je zo doorwerkt, word je een gyurareru': De angst om door AI vervangen te worden, is het woord van het jaar in Japan.",
+      "published": "2026-12-29T08:33:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2NiMkdkTWQzODBRZy1NLVFaLVItbkJLaTFNS3l0YnRzWWxMZUtaVEJidzJQOW5OcHg1OTdXVWlUNGxuOWNCS3dfdXdOektCeEpzT3FzekZKeDNfTWZmMWtHcGRoRm5hdTlBOWlfZVNBX1RtNGNJQzBlb0RCcGFyLWtfMGpLbHhIOHBXR2RadDg1dHduR3NLb1cwbWktYWg1dGpPS1FQdGVyYmFnR1FzVWxqaU9KUnBJeEJOMDg4bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e641210fc3ac",
+      "title": "Traditionele landbouwwerktuigen en de angst om de herinneringen aan het plattelandsleven in Ha Tinh te verliezen.",
+      "published": "2026-12-29T04:45:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZV93TVJzdnJTeXBXMWVjbm0wcXdpalEtSnAycVpFb1YtbllxQnFMMFFNdWdhQ0NGOExsV3dJbHpMd0xwbmpZZUZ4a0JXaVNpM0twMWZiZkdKZnl4LWhHYXIxdnE4ZUYxQzloamxKci1JaHFFUk9SZDBScHVGMTVCX3pGNDhxSUFoZWlpOWZySTY3dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54f224e1cbe3",
+      "title": "Ziekenhuizen maken aangifte voor personeelsleden na agressie veiliger: “Angst wegnemen dat agressor voor de deur staat”",
+      "published": "2026-12-29T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Nieuwsblad",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWDNqaEgtNm1WZm5SZ3lDUHBRUFJSVVdLX1BpTzM0TkVxUkJ1Z0kwMEhHQXFnVGZ5OFF0cXlJUXFVWnhtWW4xZ3QtdWk2MDYxM18yd0VDYWVFSlF6VU1ISDdETG9LM2FtclpVMHNZenpCeDFIMVp3QUZfalRsQURZUUJBc3I0anhmcDhjMmxBX1dtVThYNkVtREJfMDNOWkpmV045SWFWcGRvbElSQ1RWd3Qxbkt2RXVLUS1qSUlPejNhbnpMc2F5bmM4aGc3eEZvRFdaUkhGblhpdFFQcVNiWTdoemIxWTFTSFRDVUwwaFhRNk5GYVVFSnJKaUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42cf2dce8e02",
+      "title": "Angst om kinderen na Amerikaanse aanval op Cuba: Zwolse stichting krijgt bezorgde berichten",
+      "published": "2026-12-28T21:07:00+00:00",
+      "sources": [
+        {
+          "name": "Drimble",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXpYSWIzcW1GTlNNaTNPZXlOMmthaUJCVmdfbEE5ZDBmVy15c2NodUpET1V0UWs2Nk0zQXlpbTl3Q1NKWkQzeXFJcVRwVjYzeGY2dF9RbExkVFl2YnNOMGRLZ0JDZWJ5SDh6YWduODczYVE1U2kwQzI4YnlWZjRZR3ItSWs1QmlRT2hzZ3dNTU9UZHBTdTNjM3NxcF9FOHdGQXM5Q1huUElNb3U1YnpLZFlsMmREVmlHaXE1RzRlRTlGdWxud3NkeFRYMkJmZWpOTlhkUWRUdF90eXQwV2dDaUtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db585bba0aed",
+      "title": "Bejaarde vrouw met artrose baalt dat ze geen kerstkaarten kan schrijven – tot reumapen uitkomst biedt",
+      "published": "2026-12-28T19:15:17+00:00",
+      "sources": [
+        {
+          "name": "RD.nl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGdaa28wTmQwN1NtVW1SX0haSTFYcEtUbC1kUXY1VDZaUTkwNl9obWVQeFI4N3BMOGJqd2w0UE4zN2VuaExHUlpGR3NlYzQxeTlsMWtnd0lmQ3VoWGNOMzV6aDhpOFZ4ZElYWkdvNlRVY3p3SXJQWGpSN3ljNlBEb3ZhRnJPa3dDWFB4M3JsdHYwMHk5dUQxSnhHLXA2WGNpWmZVNGhYQmJpdW1iZmp2U21jbW45NGM2QW9BdlFzaklLbTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
             }
           ]
         }
@@ -30,7 +380,7 @@
     {
       "id": "31203956756a",
       "title": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard",
-      "published": "2026-12-29T00:32:04+00:00",
+      "published": "2026-12-28T16:32:04+00:00",
       "sources": [
         {
           "name": "De Standaard",
@@ -82,6 +432,456 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29e5bea64fed",
+      "title": "Broadway-veteranen lopen halve marathon ter nagedachtenis aan Bret Hanna-Shuford en voor onderzoek naar bloedkanker",
+      "published": "2026-12-28T14:59:10+00:00",
+      "sources": [
+        {
+          "name": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXU2U1AtaGFGREFFNEowcEJHc1NURW5NTkRjODg2MmxHOEY3RXlWcEQxVXhzWFl0SEFKM3M2a1BfYTJ0eWJZLWUwb1psTWZ4b0wzUG0yb2Nab09iOW5nMnFOdUxkQlV0VkJtMGhtVGtpMGpESFZQQllIcktpdVFnN2pEWDlMWXJ3R2dWbHRGZlpKUHFZcHVONlVaaklPYjhES2liMl9LbHV6a0s2Y1NwYTFoYzl1YWtCa3JQeE12alJGUnl2bG5vV0F1M3o0dEgzWnF1VFVBZ2lER0tWWlB0MDJxMWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "bloedkanker",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4747a9a44782",
+      "title": "Zussen Linda (74) uit Aalst en Marlies (71) uit Haaltert schrijven boeken over leven met kanker: “Wij zijn zoveel meer dan patiënten”",
+      "published": "2026-12-28T10:36:00+00:00",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWU5pLU9oTTNtVHBvcjVRUE83RVFNeV8xT2ZrUXdZdWxhblJXRm8xMkN3b2cyRF95TWMxUHNxcUZwRGQ2YXhXQWhQOE5NLUJFc3NFOGVNQ1FZcGQtRWNPQ3pBcno5UHpVa3gzZW5PandOdzFpOV8ydTV4QmcxVEVLZ09TNF82c0pDUWVNLU5MZjFmcDlYUEhIa3RUQmlWY0gxNmVVQjg5VFNXUURRZ1JMQ0NyNVlQZHhId3A4b2ZPemF3U2QzLUpMM3dCTVNqSVFxdFZPS0tEY0RzOXJFTWR3cFhEcjFFYWhUYm9rVjdWMWN5Njg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "kanker",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "286d54af6b2e",
+      "title": "Kniepijn bij koud weer: 5 waarschuwingssignalen van artrose.",
+      "published": "2026-12-28T10:09:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTVFVkR3ZENYQUhQMm9nTEI0Vi1BVk9WMUQtaHlKVWJNdGoxUmpsV00tMUZTLVBfc1E4RGJRNmdxUC1zdFZyUnJPU0c5UFpsT3FMd25KMERMdlN1MU5MU3JfOFBxSHNsU09hQmVHVWc0YzVoYXZpV3NSalljM3VYY3lHQ2VObVpKTUFtZzhuOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "artrose",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7c0229696f1",
+      "title": "Psychologische behandeling depressie mogelijk ook gunstig voor lichamelijke gezondheid -",
+      "published": "2026-12-27T11:08:11+00:00",
+      "sources": [
+        {
+          "name": "ggznieuws.nl",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNandKbGdRNXpfMGVXSEZ0Q0dBaXpwTnlmek9NVXduNXNTMDZjZ01vTUItOWxyRUFwYjkwX3VpZ2pSR29qV3NUZWlBTFR5R28yQmJLdlVNVTI4cVdoTjZpM0t6Q2RVSnVrbHRyY043STdCZ3g5YjJET3dqVG50c0xsX19UZUYtQjNpbVR6WFZocUJEMjRKZVhQbGxrWm1PdUlnQlJEamp4MDFvZURlbzkxSWNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depressie",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cc18a9023c49",
+      "title": "Tijdige reanimatie redt premature baby met ernstig ademhalingsfalen.",
+      "published": "2026-12-26T10:24:56+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ295eFowTl82YWdtMVdpU2VYRGpSTkxuQkpncXd3MmV2Z1JBTkloelpOZWlLN3lwRW92aG5CQS1pazE0R1ZLQllXcHlyR1FIYWlkSHRJUTlUZmdwNjNYeWhmSVgwNklKeDhUaTVDVnl1WUx0WXM3ZXRlcnE4Ukd1Xw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab6ac5124902",
+      "title": "Bij droog weer is de kans op een opvlamming van atopische dermatitis groter: hoe moet medicatie dan worden gebruikt?",
+      "published": "2026-12-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHhzZnBFdVdQWVQ3UVRRVjRnTFdWaTFvYWV6WGIwcjdsSFBCQVNKM25UdnlTNzlBdEJ3QjBBX0VnYW1nZDAxdkd0c3lnQ0NMNVVOd1ZfaGJ1THpzUC1RR1JzeFpnak51V09oR1UzcnZROVB5cUVrbkNfdUdxeEpWQW1tT2dpWm40VXRsdHZ4UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis, atopic",
+          "keyword": "atopische dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c61815f77efd",
+      "title": "Het redden van een premature baby met RSV en ademhalingsfalen die zuurstofondersteuning nodig had.",
+      "published": "2026-12-26T02:05:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVptMGE1dDRDMzZvNkxiNDNvdEhkYTRFNkprZlo5S3liN1BZUmI2V096S2RZRjA5TVl5Y2NPRmRnQUNEZFdUV1lJMXFvSUl3eThQeEd1cXZaMU1HZmxKM2hPa19Sem82RkZMNkljWHo0U21rZm1tZm91NEVROFN5Z19CWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b573bb54aaf2",
+      "title": "Nu er meer behandelingsmogelijkheden voor leukemie zijn, moeten jongeren alert zijn op vroege signalen.",
+      "published": "2026-12-25T11:19:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leukemie",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad5df0c5589d",
+      "title": "Noord-Vietnam kampt met strenge kou: artsen van het Bach Mai-ziekenhuis waarschuwen dat een beroerte gemakkelijk kan worden aangezien voor een gewone verkoudheid.",
+      "published": "2026-12-25T03:18:16+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1FYeGZOUDduV2JPWWxqVWNDWlYxVU1iS1RDTlpFcURRdUJ5ZWxueTYyTEVqb1ZUNHUyYnRfend3QzFnclJ6Z1JzU01Vb0NCWDVlWHpfaVNNTVBwU1lXcUVNTVNFNHA1NktUWDQxaXBvNTVLdEhvSXhYaS1ESm1XRS1jeFZYQ1hkb2Q3RUk5SUQ4SFlZVnhJX3NjYm9SQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "verkoudheid",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef3f6ae227aa",
+      "title": "Een zwangere vrouw van 29 weken verkeert in kritieke toestand als gevolg van complicaties door influenza A, waaronder ernstige longontsteking.",
+      "published": "2026-12-25T02:25:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN6NVotSElzWmxRNHRodXlCWGQyUHF5ZEJLZzZqTUJ5NW9oc1piamRBcUlFaWhOT25nMHhkS2NZU3RFank4M0M1eFI4Z3ladlRHYXVsczFqX0xMRVhIREhIaDQtMEY5QlRUdGR3Z0xZT1ExOHhHMFFDSkx4TlBhVm9mRC1VSEZnTzFFTzNkYTlZZWMtemNyQzNPVjM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "longontsteking",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "165b05ae4536",
+      "title": "Seizoensgriepuitbraken nemen toe, risico op verspreiding tijdens de Tet-vakantie: proactieve preventie om longontsteking en ademhalingsfalen te voorkomen.",
+      "published": "2026-12-24T11:29:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUpZNVl0WnNkSS05Q3AxWWREMWRRZUdQY0ZLY1UwRnZ1OGZmTlFoUUU4d1hHTVpuc1JpelhRQlJjcFdIbDNucVlKdTRMWFpWeGoyNFJkY0lqWUNMWjY2UV9HUmVJYTg2WDFZNlBuZ01KTEZIYnpDbFFSVmtCT3VIOTVDSHJrdkl5SWp6OHN6X2I1U3F6WXdQOHowcS1BVW1LVG9oc3B6N3BmU3NMYTZvMW0tRXhabXdMdXNRQmlaMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "longontsteking",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cb114842341",
+      "title": "Herstel van depressie gaat samen met minder kans op chronische aandoeningen",
+      "published": "2026-12-23T14:06:38+00:00",
+      "sources": [
+        {
+          "name": "Scientias.nl",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0hXNmFpYy1KWHRuUFNWNnhMU1FXaHRqY3BiNzV6azJ1eGl3T2t6cXh6Z24xWDVQVEdEOERILWo5LTBoSEVhM29LcjliNmhvanB3NkNEYTJiQUwzNzJIeEE4TWxMb280R1Q3QUREdEk0NVJ1MWx3Wms4TVptZzBCYktQTXJCWTJoaUhRa3JiUWV4OFJ3MEM3MVVzZWJpUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depressie",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b27955deea24",
+      "title": "Cyanose, ademhalingsfalen, pneumothorax en hartstilstand bij een baby van 2 maanden oud.",
+      "published": "2026-12-23T07:55:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2xmYVlYdi14bk9qbkZGWDZDWkhVTHBaS0ktaEk2Y1gxeGlNWC1pS1pfd3EyMjdVeHBPRGdIOGFZX2lyUHdoalFjSml3M196ZHBmYm5yWnhWeTZqV1lqcy0ycGhlY1RmeThhOWRPR2Q1NVdyOWd4TUtCa1lsNTduX2F5ZzhlOG1HR09VZUYwaE9kcTV5?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "ademhalingsfalen",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ef043231693",
+      "title": "Türkiye nadert verplichte behandeling voor drugsverslaving: hoofd van Yeilay",
+      "published": "2026-12-29T06:03:01+00:00",
+      "sources": [
+        {
+          "name": "Rudaw",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDUkdma1J3bll6OGJHYTBZNTFzNV9xaWxYd3hSbEtzck5BVmFfZTVZQVZncjdic04zZEdueVZSU2JWWUkzZmFFNFNHWVRBakRHcVhaUDlWcGhDekRRVmt3NzJqRDBOMnFjcGd2NEFSVTJHWnNzeHgyWTJDY0tKTk9vOHkzcy1fOUpnNUM4akc1eGZqakNfQ180LUJTdlFHc2hGVC00a00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drugsverslaving",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
             }
           ]
         }
@@ -1929,71 +2729,6 @@
       ]
     },
     {
-      "id": "c61815f77efd",
-      "title": "Het redden van een premature baby met RSV en ademhalingsfalen die zuurstofondersteuning nodig had.",
-      "published": "2026-12-26T02:05:18+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVptMGE1dDRDMzZvNkxiNDNvdEhkYTRFNkprZlo5S3liN1BZUmI2V096S2RZRjA5TVl5Y2NPRmRnQUNEZFdUV1lJMXFvSUl3eThQeEd1cXZaMU1HZmxKM2hPa19Sem82RkZMNkljWHo0U21rZm1tZm91NEVROFN5Z19CWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b573bb54aaf2",
-      "title": "Nu er meer behandelingsmogelijkheden voor leukemie zijn, moeten jongeren alert zijn op vroege signalen.",
-      "published": "2026-12-25T11:19:55+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUFxbHJpb1gtS2Y1MmU5M0pZQjB1VW9ISE9aS2xaam9qTm55MHNIMjAxLVVmaTM2MTU3alp3NTRBWEVDUDRUSlBvUnJwNTNsYmFIelhnVWRTNE1TbEt2RUhpSDlpVmRlY1FvcWE5c2F3R2UtY3RqTmNXUnhvMW83c3o0anU3TGo5azFVNUpoX2VtR0JwNkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leukemie",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "epirubicin",
-              "name": "Epirubicin",
-              "url": "/drugs/epirubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f35bf5a965e5",
       "title": "Zijn familie nam al afscheid en zijn rechterbeen bleef verlamd, maar Dieter (38) overwon leukemie: “Ik leef nu alsof elke dag mijn laatste is” (Krant van West-Vlaanderen)",
       "published": "2026-12-24T06:00:00+00:00",
@@ -2497,41 +3232,6 @@
       ]
     },
     {
-      "id": "ad5df0c5589d",
-      "title": "Noord-Vietnam kampt met strenge kou: artsen van het Bach Mai-ziekenhuis waarschuwen dat een beroerte gemakkelijk kan worden aangezien voor een gewone verkoudheid.",
-      "published": "2026-12-25T03:18:16+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1FYeGZOUDduV2JPWWxqVWNDWlYxVU1iS1RDTlpFcURRdUJ5ZWxueTYyTEVqb1ZUNHUyYnRfend3QzFnclJ6Z1JzU01Vb0NCWDVlWHpfaVNNTVBwU1lXcUVNTVNFNHA1NktUWDQxaXBvNTVLdEhvSXhYaS1ESm1XRS1jeFZYQ1hkb2Q3RUk5SUQ4SFlZVnhJX3NjYm9SQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "verkoudheid",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0c9d4515ed38",
       "title": "Vroege herkenning van acute rhinosinusitis is cruciaal om verwarring met een gewone verkoudheid te voorkomen.",
       "published": "2026-12-25T00:38:58+00:00",
@@ -2731,31 +3431,6 @@
               "slug": "methadone",
               "name": "Methadone",
               "url": "/drugs/methadone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cc18a9023c49",
-      "title": "Tijdige reanimatie redt premature baby met ernstig ademhalingsfalen.",
-      "published": "2026-12-26T10:24:56+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ295eFowTl82YWdtMVdpU2VYRGpSTkxuQkpncXd3MmV2Z1JBTkloelpOZWlLN3lwRW92aG5CQS1pazE0R1ZLQllXcHlyR1FIYWlkSHRJUTlUZmdwNjNYeWhmSVgwNklKeDhUaTVDVnl1WUx0WXM3ZXRlcnE4Ukd1Xw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -3233,25 +3908,6 @@
       ]
     },
     {
-      "id": "ef3f6ae227aa",
-      "title": "Een zwangere vrouw van 29 weken verkeert in kritieke toestand als gevolg van complicaties door influenza A, waaronder ernstige longontsteking.",
-      "published": "2026-12-25T02:25:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN6NVotSElzWmxRNHRodXlCWGQyUHF5ZEJLZzZqTUJ5NW9oc1piamRBcUlFaWhOT25nMHhkS2NZU3RFank4M0M1eFI4Z3ladlRHYXVsczFqX0xMRVhIREhIaDQtMEY5QlRUdGR3Z0xZT1ExOHhHMFFDSkx4TlBhVm9mRC1VSEZnTzFFTzNkYTlZZWMtemNyQzNPVjM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "longontsteking",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "18a276cb7950",
       "title": "Schrik en angst in Hillegom na twee explosies - Head Topics",
       "published": "2026-12-24T22:49:17+00:00",
@@ -3372,37 +4028,6 @@
       ]
     },
     {
-      "id": "165b05ae4536",
-      "title": "Seizoensgriepuitbraken nemen toe, risico op verspreiding tijdens de Tet-vakantie: proactieve preventie om longontsteking en ademhalingsfalen te voorkomen.",
-      "published": "2026-12-24T11:29:23+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUpZNVl0WnNkSS05Q3AxWWREMWRRZUdQY0ZLY1UwRnZ1OGZmTlFoUUU4d1hHTVpuc1JpelhRQlJjcFdIbDNucVlKdTRMWFpWeGoyNFJkY0lqWUNMWjY2UV9HUmVJYTg2WDFZNlBuZ01KTEZIYnpDbFFSVmtCT3VIOTVDSHJrdkl5SWp6OHN6X2I1U3F6WXdQOHowcS1BVW1LVG9oc3B6N3BmU3NMYTZvMW0tRXhabXdMdXNRQmlaMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "longontsteking",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "ademhalingsfalen",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d89b8b9ef6f8",
       "title": "Opinie: Achter jouw pakketje van morgen schuilt een nacht vol angst en uitputting. Bestel #nachtwerkvrij - de Volkskrant",
       "published": "2026-12-24T11:00:32+00:00",
@@ -3429,25 +4054,6 @@
               "url": "/drugs/lormetazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6cb114842341",
-      "title": "Herstel van depressie gaat samen met minder kans op chronische aandoeningen",
-      "published": "2026-12-23T14:06:38+00:00",
-      "sources": [
-        {
-          "name": "Scientias.nl",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0hXNmFpYy1KWHRuUFNWNnhMU1FXaHRqY3BiNzV6azJ1eGl3T2t6cXh6Z24xWDVQVEdEOERILWo5LTBoSEVhM29LcjliNmhvanB3NkNEYTJiQUwzNzJIeEE4TWxMb280R1Q3QUREdEk0NVJ1MWx3Wms4TVptZzBCYktQTXJCWTJoaUhRa3JiUWV4OFJ3MEM3MVVzZWJpUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depressie",
-          "related_drugs": []
         }
       ]
     },
@@ -21900,41 +22506,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "498a381e74cf",
-      "title": "Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje? - RTV Drenthe",
-      "published": "2026-11-29T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "RTV Drenthe",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29ISk5UTkpMcUhqcUhrSnB1ZmItVWRvQ0lTSUJVRjRPcUpaOEdOWjJiRkgzR01MZnBLVUR1SWFiOGJnVGxYRmdrakI3dG04M19MYmpTNjBSRGpOY1hHTDZqS0RIWXh4YUN6T3lOakVIX3hSNEVQRURva2FLZXEyS3ZJa0k2Q280X1F5S1BYNEpsY1hZWEx0T1J3VlQxOEJFZjVpajNDenNISmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "verkoudheid",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

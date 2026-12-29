@@ -46,11 +46,21 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 
 ### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
 
-2026-12-29 <span class="news-indication-tag">kanker</span>
+2026-12-28 <span class="news-indication-tag">kanker</span>
 
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
+
+---
+
+### [Zussen Linda (74) uit Aalst en Marlies (71) uit Haaltert schrijven boeken over leven met kanker: “Wij zijn zoveel meer dan patiënten”](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWU5pLU9oTTNtVHBvcjVRUE83RVFNeV8xT2ZrUXdZdWxhblJXRm8xMkN3b2cyRF95TWMxUHNxcUZwRGQ2YXhXQWhQOE5NLUJFc3NFOGVNQ1FZcGQtRWNPQ3pBcno5UHpVa3gzZW5PandOdzFpOV8ydTV4QmcxVEVLZ09TNF82c0pDUWVNLU5MZjFmcDlYUEhIa3RUQmlWY0gxNmVVQjg5VFNXUURRZ1JMQ0NyNVlQZHhId3A4b2ZPemF3U2QzLUpMM3dCTVNqSVFxdFZPS0tEY0RzOXJFTWR3cFhEcjFFYWhUYm9rVjdWMWN5Njg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWU5pLU9oTTNtVHBvcjVRUE83RVFNeV8xT2ZrUXdZdWxhblJXRm8xMkN3b2cyRF95TWMxUHNxcUZwRGQ2YXhXQWhQOE5NLUJFc3NFOGVNQ1FZcGQtRWNPQ3pBcno5UHpVa3gzZW5PandOdzFpOV8ydTV4QmcxVEVLZ09TNF82c0pDUWVNLU5MZjFmcDlYUEhIa3RUQmlWY0gxNmVVQjg5VFNXUURRZ1JMQ0NyNVlQZHhId3A4b2ZPemF3U2QzLUpMM3dCTVNqSVFxdFZPS0tEY0RzOXJFTWR3cFhEcjFFYWhUYm9rVjdWMWN5Njg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Bron: [VRT](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk9TU3RFc0hsWTh
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTXJIc3R2UDZlSFh0eEhoSWxkUzJ5T0FDSVJzemZHQXIzNlBRQy1HYnAxUmNRcXU1MlF5X1d2dGJTcFNYUXlqeGY0ajJhMk9Yd0p0dWhCbUg2NFp1cjBDbzJuNUZhaGFyRmxmcTg3blJEMk5PaHRIZF9rQVNLcXdCN0dQUDQ4dEQ5UE5sUjVwZFBsLUhEdjQ3TFM1R1RrSG5Zb3NHVDFOdTZfeDJWcnRiaVdvTEI3N21admZVbzluOS1PN3pkck1xZ3Z5dHQ2enBPS2luWEhwUXBzaEZPU09sS2FNQUhmWHFmeWNYVQ?oc=5)
-
----
-
-### [Een 52-jarige vrouw heeft kanker in stadium 4; artsen waarschuwen voor haar "verkeerde spaargewoonten".](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RyaURKczVRZ05NQTlvUmJNMjZ0cm4wd0FhZVFUcFFBZGRsMDF3M0lQSWRfa3pmMnpYR0RkSXZKUmtjeXQ3dkV1NzBINW1aeEd5M0VocGpLNmp6VkYwQzhpSFdOM1kxMkVPVTYxaEFEUnZMMDBXbGZiOHJmVWMzYUhlQXpNcTN3cnJKME1lb3BJcWN5NHVhTFl1WkZKLTJTQjVGNWRUWUN0UHBBVXc?oc=5)
 
 ---
 

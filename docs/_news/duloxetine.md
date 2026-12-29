@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Duloxetine. 10 voorspelde indicaties."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Duloxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Duloxetine?">
-<strong>Duloxetine</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Duloxetine</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Duloxetine met het 
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Psychologische behandeling depressie mogelijk ook gunstig voor lichamelijke gezondheid -](https://news.google.com/rss/articles/CBMisgFBVV95cUxNandKbGdRNXpfMGVXSEZ0Q0dBaXpwTnlmek9NVXduNXNTMDZjZ01vTUItOWxyRUFwYjkwX3VpZ2pSR29qV3NUZWlBTFR5R28yQmJLdlVNVTI4cVdoTjZpM0t6Q2RVSnVrbHRyY043STdCZ3g5YjJET3dqVG50c0xsX19UZUYtQjNpbVR6WFZocUJEMjRKZVhQbGxrWm1PdUlnQlJEamp4MDFvZURlbzkxSWNR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depressie</span>
+
+<span class="news-basis">Verband: “depressie” → oorspronkelijke indicatie</span>
+
+Bron: [ggznieuws.nl](https://news.google.com/rss/articles/CBMisgFBVV95cUxNandKbGdRNXpfMGVXSEZ0Q0dBaXpwTnlmek9NVXduNXNTMDZjZ01vTUItOWxyRUFwYjkwX3VpZ2pSR29qV3NUZWlBTFR5R28yQmJLdlVNVTI4cVdoTjZpM0t6Q2RVSnVrbHRyY043STdCZ3g5YjJET3dqVG50c0xsX19UZUYtQjNpbVR6WFZocUJEMjRKZVhQbGxrWm1PdUlnQlJEamp4MDFvZURlbzkxSWNR?oc=5)
+
+---
 
 ### [Herstel van depressie gaat samen met minder kans op chronische aandoeningen](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0hXNmFpYy1KWHRuUFNWNnhMU1FXaHRqY3BiNzV6azJ1eGl3T2t6cXh6Z24xWDVQVEdEOERILWo5LTBoSEVhM29LcjliNmhvanB3NkNEYTJiQUwzNzJIeEE4TWxMb280R1Q3QUREdEk0NVJ1MWx3Wms4TVptZzBCYktQTXJCWTJoaUhRa3JiUWV4OFJ3MEM3MVVzZWJpUQ?oc=5)
 

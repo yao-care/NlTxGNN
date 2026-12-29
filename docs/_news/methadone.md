@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Methadone. 7 voorspelde indicaties."
 permalink: /news/methadone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Methadone?">
-<strong>Methadone</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 7 voorspelde indicaties.
+<strong>Methadone</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 7 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Methadone met het l
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (17)
+## Gerelateerd nieuws (16)
 
 ### [Last van een verkoudheid? Het kan zomaar hooikoorts zijn!](https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0ZXZUE3b3NrTmNDTV9GWExuSnZWck1rczY5b3dvaGU3cXV1ZWRqZDd3THNoV1kyMU41M2FVZFRSVzd0XzJ1SUhhZ0x0empueDA5QjNQMkhFeks0dmpFU2cxY1VzRUVVUnNmWVFQUGdOUVhqU2tQOEZBUThXVTZvZnprVjFmUnJqQ0hTQmMzbnJDTFdTVUE?oc=5)
 
@@ -198,16 +198,6 @@ Bron: [CNNBS.nl](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTBiZ0gwUF
 <span class="news-basis">Verband: “Tourette” → voorspelde indicatie “Tourette-syndroom (Tourette syndrome)” (L4)</span>
 
 Bron: [RTV Oost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpGOTBBWGhIOHFBMFlwcFRTaGtGWTdGWDBhNTZCVElyTlhOTTExd0VQcE01cnYzZmtMQTRtNmdpOVhwYWhONFVOelM4TVBYRWNzUFhXTmswTzRvZGhPb1pCTC1jcUtscV9KcWp1ZzJVZ0FKNEFRMlJOSTRLZm44MUVua1V5YlZRSzdrYXg4b2tMM2dYcUFVRnFWNTdmQ0swdjJKdnFfRWVsXzk1TGU1aGh0dlE1QkZCNGRMU205TG9CU2hvbWdOYQ?oc=5)
-
----
-
-### [Kippensoep tegen verkoudheid en griep: oma's wondermiddel of fabeltje? - RTV Drenthe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29ISk5UTkpMcUhqcUhrSnB1ZmItVWRvQ0lTSUJVRjRPcUpaOEdOWjJiRkgzR01MZnBLVUR1SWFiOGJnVGxYRmdrakI3dG04M19MYmpTNjBSRGpOY1hHTDZqS0RIWXh4YUN6T3lOakVIX3hSNEVQRURva2FLZXEyS3ZJa0k2Q280X1F5S1BYNEpsY1hZWEx0T1J3VlQxOEJFZjVpajNDenNISmc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">verkoudheid</span>
-
-<span class="news-basis">Verband: “verkoudheid” → voorspelde indicatie “common cold” (L5)</span>
-
-Bron: [RTV Drenthe](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDBsd29ISk5UTkpMcUhqcUhrSnB1ZmItVWRvQ0lTSUJVRjRPcUpaOEdOWjJiRkgzR01MZnBLVUR1SWFiOGJnVGxYRmdrakI3dG04M19MYmpTNjBSRGpOY1hHTDZqS0RIWXh4YUN6T3lOakVIX3hSNEVQRURva2FLZXEyS3ZJa0k2Q280X1F5S1BYNEpsY1hZWEx0T1J3VlQxOEJFZjVpajNDenNISmc?oc=5)
 
 ---
 

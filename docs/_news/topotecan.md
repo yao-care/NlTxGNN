@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Topotecan. 2 voorspelde indicaties."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Topotecan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Topotecan?">
-<strong>Topotecan</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Topotecan</strong> heeft momenteel <strong>27 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Topotecan met het l
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (26)
+## Gerelateerd nieuws (27)
+
+### [Oud-schaatsster Cerise vindt na borstkanker een nieuwe uitdaging in fotografie: ‘Luister naar je lichaam’ - Het Kontakt](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVS1RQ3FlV0llYjQ5ZGFrVi1QeTUtVGd5aGFwc195V0pPeGJmcUZpVnpTRjlBVEl3ZGJiWTRzaTZXVFRsM3JkV3hGVDFhOWg5Z3FTUFFTcGd3c1pIdXpfbVFJbUJmQTdrQXRnSHE3ajV5SDg1XzFqTUk3amI3dEh2OW5qaEJmVmk0b3BqbkJPMWl3LVY5dEg5aXZmTjVuWlJnVnJ2eDhqalR6S2xKQk1nWDhSWjJoWUlUNHBubkNtb1lJNHV4N0FRcjZsMU9ibGZNQzBNckpvNkJwbThTcnFaNzFFMVg1S2dtY2d6X1RLZFFpcEpicnRr?oc=5)
+
+2026-12-29 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Het Kontakt](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVS1RQ3FlV0llYjQ5ZGFrVi1QeTUtVGd5aGFwc195V0pPeGJmcUZpVnpTRjlBVEl3ZGJiWTRzaTZXVFRsM3JkV3hGVDFhOWg5Z3FTUFFTcGd3c1pIdXpfbVFJbUJmQTdrQXRnSHE3ajV5SDg1XzFqTUk3amI3dEh2OW5qaEJmVmk0b3BqbkJPMWl3LVY5dEg5aXZmTjVuWlJnVnJ2eDhqalR6S2xKQk1nWDhSWjJoWUlUNHBubkNtb1lJNHV4N0FRcjZsMU9ibGZNQzBNckpvNkJwbThTcnFaNzFFMVg1S2dtY2d6X1RLZFFpcEpicnRr?oc=5)
+
+---
 
 ### [Megan (39) moest door borstkanker stoppen met haar hardloopchallenge, maar anderen liepen voor haar door](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYmlvNHlhOTc1T3BvRHJpeEo0MGxDcDYydmljRUx6aEtRZmN1U0pyYl81ZXJvYmdTYmpUblg2OFQxb244SGhNTzNzZkFabWhWSURLVHZwdVctTEZKS2tCeklVcmNPU2I2NmhtUDgzUXF0Y3RlbWxwVVViUm5wOHdjbktsaFNuQ0pqVE1rTGZYdkhfRjRtZ1VvbkpCQ0RXWmhteHA0NEpzRTg2WjE4MDdjc1hOaG02YnFRcldVWW9OMHRGS1l4cTJwWm5jWWhjWTBGRGtXelZ5Q2ZJRTJpbWFVbEdDTXR4QU5SbldpX1gtV19zc05hbWRNcVN4YVFCUQ?oc=5)
 

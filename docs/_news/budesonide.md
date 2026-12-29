@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Budesonide. 10 voorspelde indicaties."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-29
 ---
 
 # Nieuws over Budesonide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Budesonide?">
-<strong>Budesonide</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Budesonide</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Budesonide met het 
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [Bij droog weer is de kans op een opvlamming van atopische dermatitis groter: hoe moet medicatie dan worden gebruikt?](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHhzZnBFdVdQWVQ3UVRRVjRnTFdWaTFvYWV6WGIwcjdsSFBCQVNKM25UdnlTNzlBdEJ3QjBBX0VnYW1nZDAxdkd0c3lnQ0NMNVVOd1ZfaGJ1THpzUC1RR1JzeFpnak51V09oR1UzcnZROVB5cUVrbkNfdUdxeEpWQW1tT2dpWm40VXRsdHZ4UQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">atopische dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Verband: “atopische dermatitis” → voorspelde indicatie “dermatitis, atopic” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHhzZnBFdVdQWVQ3UVRRVjRnTFdWaTFvYWV6WGIwcjdsSFBCQVNKM25UdnlTNzlBdEJ3QjBBX0VnYW1nZDAxdkd0c3lnQ0NMNVVOd1ZfaGJ1THpzUC1RR1JzeFpnak51V09oR1UzcnZROVB5cUVrbkNfdUdxeEpWQW1tT2dpWm40VXRsdHZ4UQ?oc=5)
+
+---
 
 ### [Toegang tot oplossingen ter ondersteuning van de behandeling van atopische dermatitis bij kinderen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxObklTVy11V1pwNElhdUwwdUctaDE2eVh0YUJkVnlSUzVlbWJjd0U2STNMT2JhV0dkMlYxbXB3WFJfdkQxckd4MTBNWnFkZ1piN0k4TnRSajFPVms2X2FnVF8wSm1sZXVOMEJIdkVsQlM1RXVibmNSYmExeVpPLXJjbkQ3WXBqZk91RWdPbWZ3SUZBVHM?oc=5)
 

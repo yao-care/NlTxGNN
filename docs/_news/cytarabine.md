@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cytarabine. 9 voorspelde indicaties."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Cytarabine
@@ -43,6 +43,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cytarabine met het 
 
 ## Gerelateerd nieuws (50)
 
+### [Klimmen tegen Kanker helpt vier veelbelovende kankeronderzoeken vooruit - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekh6dkZCMUdlVlRmeXc1U2c1dldZNDVZSzNKcXkyU3hvQ1dFUnEtYnZZekVrc1R2VVpzOGFobnJjU012MGJzcjk4OE1JbDNFaVBGcUoyTnRUcTZoeHBCNm44TnBLUDVzVU9ydWpTd3FEX1FkaEZwNnVZTjlJekRwc2o5azBfUFNlaV93WW1paGdiN1l0azdLdm9LbTZUQV95bFBLQVRBX3pzTms?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekh6dkZCMUdlVlRmeXc1U2c1dldZNDVZSzNKcXkyU3hvQ1dFUnEtYnZZekVrc1R2VVpzOGFobnJjU012MGJzcjk4OE1JbDNFaVBGcUoyTnRUcTZoeHBCNm44TnBLUDVzVU9ydWpTd3FEX1FkaEZwNnVZTjlJekRwc2o5azBfUFNlaV93WW1paGdiN1l0azdLdm9LbTZUQV95bFBLQVRBX3pzTms?oc=5)
+
+---
+
 ### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">kanker</span>
@@ -60,6 +70,16 @@ Bron: [De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [HLN](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWU5pLU9oTTNtVHBvcjVRUE83RVFNeV8xT2ZrUXdZdWxhblJXRm8xMkN3b2cyRF95TWMxUHNxcUZwRGQ2YXhXQWhQOE5NLUJFc3NFOGVNQ1FZcGQtRWNPQ3pBcno5UHpVa3gzZW5PandOdzFpOV8ydTV4QmcxVEVLZ09TNF82c0pDUWVNLU5MZjFmcDlYUEhIa3RUQmlWY0gxNmVVQjg5VFNXUURRZ1JMQ0NyNVlQZHhId3A4b2ZPemF3U2QzLUpMM3dCTVNqSVFxdFZPS0tEY0RzOXJFTWR3cFhEcjFFYWhUYm9rVjdWMWN5Njg?oc=5)
+
+---
+
+### [Bevolkingsonderzoeken naar kanker richten zich vanaf 2027 op mensen die nog nooit deelnamen](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUzBwZk1jUkhhRDhCRVRXTkJ3SXNSaThyVnFobDdnd2lCeW5fdld2Y1U3WUItbVVoTFJXVVdBV2xLWFlVQzZXNXp5R2VBTnBRbWVRbWJVQ2QyS0xHMi1UQlF5a25GaTFYWUN1ZTFZRzBCM1UyaE90YWJLSGRseFFPNThNQ2hPaUE1OWtRZUdMZmhOWTctcGFIZ0hoYk1kWWFMNWhBdmstZTBnLWZNZEF5WXJJRVBDbFUwVDAwX0c5Sks5T25yelp3cmhuRQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUzBwZk1jUkhhRDhCRVRXTkJ3SXNSaThyVnFobDdnd2lCeW5fdld2Y1U3WUItbVVoTFJXVVdBV2xLWFlVQzZXNXp5R2VBTnBRbWVRbWJVQ2QyS0xHMi1UQlF5a25GaTFYWUN1ZTFZRzBCM1UyaE90YWJLSGRseFFPNThNQ2hPaUE1OWtRZUdMZmhOWTctcGFIZ0hoYk1kWWFMNWhBdmstZTBnLWZNZEF5WXJJRVBDbFUwVDAwX0c5Sks5T25yelp3cmhuRQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Bron: [Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2p
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [L1](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5)
-
----
-
-### [Kanker door stress en een verbrande huid door zonnebrandcrème? Ook Limburgers verkopen onwaarheden online: ‘Veel mensen hebben een slechte bullshitdetector’ - De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
-
----
-
-### [Amerika keurt nieuwe bloedtest goed die meerdere vormen van kanker kan opsporen](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Bright](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
 
 ---
 

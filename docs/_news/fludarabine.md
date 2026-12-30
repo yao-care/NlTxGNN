@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fludarabine. 10 voorspelde indicaties."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Fludarabine
@@ -44,6 +44,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 
 ## Gerelateerd nieuws (50)
 
+### [Klimmen tegen Kanker helpt vier veelbelovende kankeronderzoeken vooruit - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekh6dkZCMUdlVlRmeXc1U2c1dldZNDVZSzNKcXkyU3hvQ1dFUnEtYnZZekVrc1R2VVpzOGFobnJjU012MGJzcjk4OE1JbDNFaVBGcUoyTnRUcTZoeHBCNm44TnBLUDVzVU9ydWpTd3FEX1FkaEZwNnVZTjlJekRwc2o5azBfUFNlaV93WW1paGdiN1l0azdLdm9LbTZUQV95bFBLQVRBX3pzTms?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekh6dkZCMUdlVlRmeXc1U2c1dldZNDVZSzNKcXkyU3hvQ1dFUnEtYnZZekVrc1R2VVpzOGFobnJjU012MGJzcjk4OE1JbDNFaVBGcUoyTnRUcTZoeHBCNm44TnBLUDVzVU9ydWpTd3FEX1FkaEZwNnVZTjlJekRwc2o5azBfUFNlaV93WW1paGdiN1l0azdLdm9LbTZUQV95bFBLQVRBX3pzTms?oc=5)
+
+---
+
 ### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">kanker</span>
@@ -61,6 +71,16 @@ Bron: [De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [HLN](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWU5pLU9oTTNtVHBvcjVRUE83RVFNeV8xT2ZrUXdZdWxhblJXRm8xMkN3b2cyRF95TWMxUHNxcUZwRGQ2YXhXQWhQOE5NLUJFc3NFOGVNQ1FZcGQtRWNPQ3pBcno5UHpVa3gzZW5PandOdzFpOV8ydTV4QmcxVEVLZ09TNF82c0pDUWVNLU5MZjFmcDlYUEhIa3RUQmlWY0gxNmVVQjg5VFNXUURRZ1JMQ0NyNVlQZHhId3A4b2ZPemF3U2QzLUpMM3dCTVNqSVFxdFZPS0tEY0RzOXJFTWR3cFhEcjFFYWhUYm9rVjdWMWN5Njg?oc=5)
+
+---
+
+### [Bevolkingsonderzoeken naar kanker richten zich vanaf 2027 op mensen die nog nooit deelnamen](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUzBwZk1jUkhhRDhCRVRXTkJ3SXNSaThyVnFobDdnd2lCeW5fdld2Y1U3WUItbVVoTFJXVVdBV2xLWFlVQzZXNXp5R2VBTnBRbWVRbWJVQ2QyS0xHMi1UQlF5a25GaTFYWUN1ZTFZRzBCM1UyaE90YWJLSGRseFFPNThNQ2hPaUE1OWtRZUdMZmhOWTctcGFIZ0hoYk1kWWFMNWhBdmstZTBnLWZNZEF5WXJJRVBDbFUwVDAwX0c5Sks5T25yelp3cmhuRQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUzBwZk1jUkhhRDhCRVRXTkJ3SXNSaThyVnFobDdnd2lCeW5fdld2Y1U3WUItbVVoTFJXVVdBV2xLWFlVQzZXNXp5R2VBTnBRbWVRbWJVQ2QyS0xHMi1UQlF5a25GaTFYWUN1ZTFZRzBCM1UyaE90YWJLSGRseFFPNThNQ2hPaUE1OWtRZUdMZmhOWTctcGFIZ0hoYk1kWWFMNWhBdmstZTBnLWZNZEF5WXJJRVBDbFUwVDAwX0c5Sks5T25yelp3cmhuRQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWtkQlRp
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Haarlems Dagblad](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNNU5TeVBES09RNXFMUGx2bFAwWS1weXlSTm9GenZ3aER5eU1PZHBaSld3c29JMi1DMkFPWTlRaktRSFl4ZGh3T3JnYml4aTVBXzN3VU54VGhuVC14bWpWVWs4VHVGODZ2RGlEX0tGUFJtMnJlZjQxbUJTajlDeVkzWVNZR1B2YTZiekFDZmNqZlA1T0xqS0Q4RDBtS0p2bmxWd0xWU2t4V3lrYUlEeHNodWZNbE8wX25qSUtZMDRzRWNSXzdoMkVkMFR2X2tDTl9aZWR3X2s5VVJsVV9td1AxTFRGRUhubmZncGppdEpTek83cFlxT1F0eno2RUZlbnFYZ3ZfVE42YVlEWTU5cmp0SWdOeWJ3Xy1MOUNKRkdZWk44Z3A2YUtaSTkzM0paYnhZSDhBaTh2UzhoSUtoYmRTSlNpaE9CTHFFTUlVekJ2eUhTRHZlemc?oc=5)
-
----
-
-### [Burgemeester van Dilbeek zet even stap terug omdat hij kanker heeft](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk9TU3RFc0hsWThuODZHTF9yYmExZC1SdHhMbENFMkJNQmxXTDZTOTJkemt2Wm1GS3luNS1NSlRXX2VvT2pQeVA5aWloZDFkR0tuQm9HVnhNbWR1VGdxN3JIZElid0lpdVh2R1hDZ3B0RzNGR3M1NUROOVFaSGlzV1NXMFZjSmlHRUdWMUZfS0FwaUhO?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [VRT](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk9TU3RFc0hsWThuODZHTF9yYmExZC1SdHhMbENFMkJNQmxXTDZTOTJkemt2Wm1GS3luNS1NSlRXX2VvT2pQeVA5aWloZDFkR0tuQm9HVnhNbWR1VGdxN3JIZElid0lpdVh2R1hDZ3B0RzNGR3M1NUROOVFaSGlzV1NXMFZjSmlHRUdWMUZfS0FwaUhO?oc=5)
-
----
-
-### [Voor naasten van kankerpatiënten: Eenmalig gratis zorgmassage (herbalanceringsmassage) - Huis 9 - Hasselt - Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTXJIc3R2UDZlSFh0eEhoSWxkUzJ5T0FDSVJzemZHQXIzNlBRQy1HYnAxUmNRcXU1MlF5X1d2dGJTcFNYUXlqeGY0ajJhMk9Yd0p0dWhCbUg2NFp1cjBDbzJuNUZhaGFyRmxmcTg3blJEMk5PaHRIZF9rQVNLcXdCN0dQUDQ4dEQ5UE5sUjVwZFBsLUhEdjQ3TFM1R1RrSG5Zb3NHVDFOdTZfeDJWcnRiaVdvTEI3N21admZVbzluOS1PN3pkck1xZ3Z5dHQ2enBPS2luWEhwUXBzaEZPU09sS2FNQUhmWHFmeWNYVQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Alles over kanker](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTXJIc3R2UDZlSFh0eEhoSWxkUzJ5T0FDSVJzemZHQXIzNlBRQy1HYnAxUmNRcXU1MlF5X1d2dGJTcFNYUXlqeGY0ajJhMk9Yd0p0dWhCbUg2NFp1cjBDbzJuNUZhaGFyRmxmcTg3blJEMk5PaHRIZF9rQVNLcXdCN0dQUDQ4dEQ5UE5sUjVwZFBsLUhEdjQ3TFM1R1RrSG5Zb3NHVDFOdTZfeDJWcnRiaVdvTEI3N21admZVbzluOS1PN3pkck1xZ3Z5dHQ2enBPS2luWEhwUXBzaEZPU09sS2FNQUhmWHFmeWNYVQ?oc=5)
 
 ---
 

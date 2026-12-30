@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Carboplatin. 9 voorspelde indicaties."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Carboplatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Carboplatin?">
-<strong>Carboplatin</strong> heeft momenteel <strong>19 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Carboplatin</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Deze pagina combineert de door AI voorspelde indicaties voor Carboplatin met het
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (19)
+## Gerelateerd nieuws (22)
+
+### [Darmkanker treft steeds vaker jongere mensen; artsen waarschuwen voor symptomen die gemakkelijk over het hoofd gezien kunnen worden.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmNTZlZKN2pDNHRWQ0xPRU5CNnhpWFhBay15RHhlazdCdHV2azNCLWZaQmxGTUtnbWkydnZnd0NVR2x4SGdfQzZGcktXYjFXVUw5U1l1Z3FvT3ZaMmtMbVdRaWI1aFpWQVhUVjA0bVFkY2w2ZGFnTlFoN2NGQXN5VEVtUzNXZVRTN3VSSUtadUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmNTZlZKN2pDNHRWQ0xPRU5CNnhpWFhBay15RHhlazdCdHV2azNCLWZaQmxGTUtnbWkydnZnd0NVR2x4SGdfQzZGcktXYjFXVUw5U1l1Z3FvT3ZaMmtMbVdRaWI1aFpWQVhUVjA0bVFkY2w2ZGFnTlFoN2NGQXN5VEVtUzNXZVRTN3VSSUtadUE?oc=5)
+
+---
+
+### [School in Venray haalt twaalf mille op voor onderzoek naar darmkanker, lichtpuntje voor ouders Tycho in donkere dagen: ‘Het gemis voelt extra zwaar’ - De Limburger](https://news.google.com/rss/articles/CBMiowJBVV95cUxPLWp0STZEVjhKV0F3WFpXb2YydVhKVnNpbFVKMDhCY05hRDRYdUxKcXZVRFRrVkRwZ0FxYWExT0dHYXpCVTJjNkpaR0hvTkU4RGJoWmd3VGlHTVExaEdDTlQ2WkhNaWVpdHQ3d25DOVowQUR6YkR2WHAtRERkR2txNG9NTlljZmpwR0U2a1FXV0Jfb25vcDRKeXBibkh0QkE2T19RYmZLc2tORlAzaXVkaFp4WGtMb09Kd05TWkpuN1YyYklpQXdpUmxxV0NnSmt3Qm5uZGNibEIwcmEzTnhucUY3YVhNM0JCSm5jc0hfSk9WREwxVm5RaHp3ZnJXb0RlbWJjWXI2MkxDZVNtU3VjaGdZRkp3MDY1NVdST3R3LUpJX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [De Limburger](https://news.google.com/rss/articles/CBMiowJBVV95cUxPLWp0STZEVjhKV0F3WFpXb2YydVhKVnNpbFVKMDhCY05hRDRYdUxKcXZVRFRrVkRwZ0FxYWExT0dHYXpCVTJjNkpaR0hvTkU4RGJoWmd3VGlHTVExaEdDTlQ2WkhNaWVpdHQ3d25DOVowQUR6YkR2WHAtRERkR2txNG9NTlljZmpwR0U2a1FXV0Jfb25vcDRKeXBibkh0QkE2T19RYmZLc2tORlAzaXVkaFp4WGtMb09Kd05TWkpuN1YyYklpQXdpUmxxV0NnSmt3Qm5uZGNibEIwcmEzTnhucUY3YVhNM0JCSm5jc0hfSk9WREwxVm5RaHp3ZnJXb0RlbWJjWXI2MkxDZVNtU3VjaGdZRkp3MDY1NVdST3R3LUpJX00?oc=5)
+
+---
+
+### [Maag-darmkanker: wanneer waarschuwingssignalen over het hoofd worden gezien.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNENNOC1vQUo4cG96RnVPUmdVT2R1alNuVUN4Nml1MlRXUTZ0SnBkcWgwc2t1UnlzQnFoZVNtV2FyOHJlcmZRTVQxdmRWTkN3YU9lY2ZyWXN4MFE1YnFLMU1fdHRSajhkWl91M2dJZGg4Q2Joa1hqUHlvckExamdTckhvTXFZQUJO?oc=5)
+
+2026-12-28 <span class="news-indication-tag">darmkanker</span>
+
+<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNENNOC1vQUo4cG96RnVPUmdVT2R1alNuVUN4Nml1MlRXUTZ0SnBkcWgwc2t1UnlzQnFoZVNtV2FyOHJlcmZRTVQxdmRWTkN3YU9lY2ZyWXN4MFE1YnFLMU1fdHRSajhkWl91M2dJZGg4Q2Joa1hqUHlvckExamdTckhvTXFZQUJO?oc=5)
+
+---
 
 ### [Artsen waarschuwen, op basis van het geval van een 17-jarige patiënt, dat je niet tot je middelbare leeftijd moet wachten om je zorgen te maken over darmkanker.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDBqSHhYdEV2N21xbnpYUzV3RlduRTMxc2Rvdm4ydEtBekJkVTZJSUZrZVVWVHBnLVg5X1JpWEk0Y01sMGRQbGJCbTlWaW9fVVNpc3hZZWdRZ2ZYNUJsUC0zejhVeVYya1BOLUEzd0wzMEowYm9hRUFXUXJ6SUVNTmg0bmFDX1ZSdHg4dlJZUlJGU1RzeGhJWEVMaGd6RGNpZWxScjZyWFg0SkFNM3U0?oc=5)
 

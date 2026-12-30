@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Acetylcysteine. 10 voorspelde indicaties."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Acetylcysteine?">
-<strong>Acetylcysteine</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Acetylcysteine</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Acetylcysteine met 
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (5)
+
+### [Oogarts beoordeelt 10 middeltjes tegen droge ogen: “Moet je ze meer vier keer per dag gebruiken, dan zijn je oogdruppels niet de juiste keuze”](https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ3N2d3dBLVVnZGp4YjNMQmxZR3dmcjNNVUdXZmlQeGs0bkRZMjd4THJxSGJKQWs0WkdKdlkwdkZwVmx1dVFUQWtBRFRnU25kWnRXcVc2SVJFSWhqaVhkQzY2emctUnR3OTVLdFJ0NDJtLUUwRmJCVF9jOHdmcWhvbXgzbHgtdkdvdXVtSkFNSGxvbkw1bnR4b0ZhRlMtUnRiR1J5d3kxZElrZnBnMTFiaEtZdV83alZDTTkwaTczVV92ak5WZFNyQ200cU9ReFdtT2hPR0dqSno4RXQtZWtta0xMNlBydFhNel9TZU0xbzBjMXBoUVU5TGFTTDBPVjNBYmdFMU45YUItdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">droge ogen</span>
+
+<span class="news-basis">Verband: “droge ogen” → voorspelde indicatie “dry eye syndrome” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ3N2d3dBLVVnZGp4YjNMQmxZR3dmcjNNVUdXZmlQeGs0bkRZMjd4THJxSGJKQWs0WkdKdlkwdkZwVmx1dVFUQWtBRFRnU25kWnRXcVc2SVJFSWhqaVhkQzY2emctUnR3OTVLdFJ0NDJtLUUwRmJCVF9jOHdmcWhvbXgzbHgtdkdvdXVtSkFNSGxvbkw1bnR4b0ZhRlMtUnRiR1J5d3kxZElrZnBnMTFiaEtZdV83alZDTTkwaTczVV92ak5WZFNyQ200cU9ReFdtT2hPR0dqSno4RXQtZWtta0xMNlBydFhNel9TZU0xbzBjMXBoUVU5TGFTTDBPVjNBYmdFMU45YUItdw?oc=5)
+
+---
+
+### [“Droge ogen zijn hét probleem van de 21e eeuw”: oogexpert legt uit welke middeltjes (niet) helpen](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTXI4UE1rd3JCMkhiVy1BaENGRV82RnJGd0lubTJaSFZtTGliWFZBTnVaNmQ4UHFRQVdYOEFNYmtJSnBxaXpPT2RfMmpnNmRwbkNMYjVYYzNPZ0pHeTljX1JEUHBvNkxUNl9fT1VFTGFFYlFHYkxydFhMM1IydDR2bE1WVFVYVmtyb3lNQy1UTHNQNmE5Q243ZXdLclJ4cGszb3FoTzU4ZnVnY2NNQ0daaElKQkQ2LU14ODVseGxaWGFPdTN5T0lHWlhKcDU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">droge ogen</span>
+
+<span class="news-basis">Verband: “droge ogen” → voorspelde indicatie “dry eye syndrome” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTXI4UE1rd3JCMkhiVy1BaENGRV82RnJGd0lubTJaSFZtTGliWFZBTnVaNmQ4UHFRQVdYOEFNYmtJSnBxaXpPT2RfMmpnNmRwbkNMYjVYYzNPZ0pHeTljX1JEUHBvNkxUNl9fT1VFTGFFYlFHYkxydFhMM1IydDR2bE1WVFVYVmtyb3lNQy1UTHNQNmE5Q243ZXdLclJ4cGszb3FoTzU4ZnVnY2NNQ0daaElKQkQ2LU14ODVseGxaWGFPdTN5T0lHWlhKcDU?oc=5)
+
+---
 
 ### [Studie voor de behandeling van droge ogen bij honden - info voor dierenartsen — Vakgroep Kleine Huisdieren - Universiteit Gent](https://news.google.com/rss/articles/CBMihwFBVV95cUxObVZVaFpNTGZoRjRmYndJLTNocFBBOFhmZjkwXzVhVi1XUUI0elZiQ19rUkoyNnZ4SzFKd2FzY3NoX0MxTUtJZTJLZFA0U2dOYWN3RjIwaHVlTmtnLUUzc21Gb3g3c2wzRmZKM0pRMDA2ZS14N09EcGNHOGxDdTd5ZnNMdmVoSHc?oc=5)
 

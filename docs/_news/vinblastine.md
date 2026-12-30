@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vinblastine. 10 voorspelde indicaties."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Vinblastine
@@ -44,6 +44,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vinblastine met het
 
 ## Gerelateerd nieuws (50)
 
+### [Klimmen tegen Kanker helpt vier veelbelovende kankeronderzoeken vooruit - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekh6dkZCMUdlVlRmeXc1U2c1dldZNDVZSzNKcXkyU3hvQ1dFUnEtYnZZekVrc1R2VVpzOGFobnJjU012MGJzcjk4OE1JbDNFaVBGcUoyTnRUcTZoeHBCNm44TnBLUDVzVU9ydWpTd3FEX1FkaEZwNnVZTjlJekRwc2o5azBfUFNlaV93WW1paGdiN1l0azdLdm9LbTZUQV95bFBLQVRBX3pzTms?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekh6dkZCMUdlVlRmeXc1U2c1dldZNDVZSzNKcXkyU3hvQ1dFUnEtYnZZekVrc1R2VVpzOGFobnJjU012MGJzcjk4OE1JbDNFaVBGcUoyTnRUcTZoeHBCNm44TnBLUDVzVU9ydWpTd3FEX1FkaEZwNnVZTjlJekRwc2o5azBfUFNlaV93WW1paGdiN1l0azdLdm9LbTZUQV95bFBLQVRBX3pzTms?oc=5)
+
+---
+
 ### [Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">kanker</span>
@@ -71,6 +81,16 @@ Bron: [BroadwayWorld](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXU2U
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Bron: [HLN](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWU5pLU9oTTNtVHBvcjVRUE83RVFNeV8xT2ZrUXdZdWxhblJXRm8xMkN3b2cyRF95TWMxUHNxcUZwRGQ2YXhXQWhQOE5NLUJFc3NFOGVNQ1FZcGQtRWNPQ3pBcno5UHpVa3gzZW5PandOdzFpOV8ydTV4QmcxVEVLZ09TNF82c0pDUWVNLU5MZjFmcDlYUEhIa3RUQmlWY0gxNmVVQjg5VFNXUURRZ1JMQ0NyNVlQZHhId3A4b2ZPemF3U2QzLUpMM3dCTVNqSVFxdFZPS0tEY0RzOXJFTWR3cFhEcjFFYWhUYm9rVjdWMWN5Njg?oc=5)
+
+---
+
+### [Bevolkingsonderzoeken naar kanker richten zich vanaf 2027 op mensen die nog nooit deelnamen](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUzBwZk1jUkhhRDhCRVRXTkJ3SXNSaThyVnFobDdnd2lCeW5fdld2Y1U3WUItbVVoTFJXVVdBV2xLWFlVQzZXNXp5R2VBTnBRbWVRbWJVQ2QyS0xHMi1UQlF5a25GaTFYWUN1ZTFZRzBCM1UyaE90YWJLSGRseFFPNThNQ2hPaUE1OWtRZUdMZmhOWTctcGFIZ0hoYk1kWWFMNWhBdmstZTBnLWZNZEF5WXJJRVBDbFUwVDAwX0c5Sks5T25yelp3cmhuRQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUzBwZk1jUkhhRDhCRVRXTkJ3SXNSaThyVnFobDdnd2lCeW5fdld2Y1U3WUItbVVoTFJXVVdBV2xLWFlVQzZXNXp5R2VBTnBRbWVRbWJVQ2QyS0xHMi1UQlF5a25GaTFYWUN1ZTFZRzBCM1UyaE90YWJLSGRseFFPNThNQ2hPaUE1OWtRZUdMZmhOWTctcGFIZ0hoYk1kWWFMNWhBdmstZTBnLWZNZEF5WXJJRVBDbFUwVDAwX0c5Sks5T25yelp3cmhuRQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdq
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzlEX0dyRzBMV3pGNVBqWjdtMnh3SEZqZkNsQ3ctaFFuNEdYazR2T01ZUnJxckkzMnBjUjI5MXJ4OWQzVlRSSjN2UWIxOHdNd2RoNHNTMVNxU1A0YV9yaWl5ZU03VVNoRE5JdXZycGtQbVRJWUl4THBoZlVUWkxjSW5xNzRLZUthT0hRSW9hRWxzeVMzV2pORA?oc=5)
-
----
-
-### [Na agressieve longkanker bakt Guido (76) brood voor Kom op tegen Kanker: “Ik dacht niet het eindejaar te halen”](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elpfYW5zRmV0a0FoRWd5a1ZxdjMtU2E5MzUwM0VMam05MVkxcHMyTlBPRzZHc2g0Qm82VVdQbWNYUkxJMWhiME1PSUdpeHdZZWpKMVpiVlg4dEFiMDlPWHQ2Q0lUMGNxbUl0N3IzZ0lJREhGLXZYOVFLWS1BLVhySll1T3QxazBUUFJsV0x1YmtCTFdLZ0pDZkxyVWJyeTdKUzlZR1c0UTJVbGVzajdPNGpBb1RjTkI2a3Z5dUY4QzIyYTFWZnFvZ1Uxa1JzUkxCRmV0RVA4YmY5SzlSTTdrNDdGbks4ZUV2dlJvaGJnVlkzeXQ0MjJNQk8tS1RtTzZhcTFuaDZN?oc=5)
-
-2026-12-20 <span class="news-indication-tag">kanker</span> <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [GVA](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elpfYW5zRmV0a0FoRWd5a1ZxdjMtU2E5MzUwM0VMam05MVkxcHMyTlBPRzZHc2g0Qm82VVdQbWNYUkxJMWhiME1PSUdpeHdZZWpKMVpiVlg4dEFiMDlPWHQ2Q0lUMGNxbUl0N3IzZ0lJREhGLXZYOVFLWS1BLVhySll1T3QxazBUUFJsV0x1YmtCTFdLZ0pDZkxyVWJyeTdKUzlZR1c0UTJVbGVzajdPNGpBb1RjTkI2a3Z5dUY4QzIyYTFWZnFvZ1Uxa1JzUkxCRmV0RVA4YmY5SzlSTTdrNDdGbks4ZUV2dlJvaGJnVlkzeXQ0MjJNQk8tS1RtTzZhcTFuaDZN?oc=5)
-
----
-
-### [Josefien heeft kanker en moest hondje laten inslapen: 'Het is een leeg gevoel' - Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
-
-2026-12-20 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Rabdomyosarcoom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Bron: [Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
 
 ---
 

@@ -1,29 +1,17 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-29T20:24:22.494257+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-30T07:08:56.251482+00:00",
+  "count": 5,
   "news": [
     {
       "id": "f551de2f460b",
       "title": "In Congo zijn al meer dan 7000 mensen overleden aan ebola, virus verspreidt zich sneller dan bij eerdere uitbraken - AD.nl",
-      "published": "2026-12-26T10:34:00+00:00",
-      "summary": "In Congo zijn al meer dan 7000 mensen overleden aan ebola, virus verspreidt zich sneller dan bij eerdere uitbraken&nbsp;&nbsp;AD.nlTexelse arts in Congo: „Met ebolapak aan ben ik op de veiligste plek”&nbsp;&nbsp;RD.nlEbola blijft woeden in Congo: “Sense of urgency ontbreekt volledig”&nbsp;&nbsp;De StandaardCongo telt dit jaar 7000 doden door uitbraak van ebola&nbsp;&nbsp;Leidsch DagbladEbola bereikt Congolese rivierhaven Kisangani, vrees voor Kinshasa neemt toe&nbsp;&nbsp;upday News",
+      "published": "2026-12-27T18:53:58+00:00",
+      "summary": "In Congo zijn al meer dan 7000 mensen overleden aan ebola, virus verspreidt zich sneller dan bij eerdere uitbraken&nbsp;&nbsp;AD.nlTexelse arts in Congo: „Met ebolapak aan ben ik op de veiligste plek”&nbsp;&nbsp;Reformatorisch DagbladEbola blijft woeden in Congo: “Sense of urgency ontbreekt volledig”&nbsp;&nbsp;De StandaardCongo telt dit jaar 7000 doden door uitbraak van ebola&nbsp;&nbsp;Leidsch DagbladEbola bereikt Congolese rivierhaven Kisangani, vrees voor Kinshasa neemt toe&nbsp;&nbsp;upday ",
       "sources": [
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeWhvTVdVak0wTHlxNzh0TV9wUGdqT0NKRjBQS0w1N0pnLTB1YWh3OV9ONl9PU3J0dWY0VW1wZk1mTm1KWm9rbUZUalM0c0pScFh1ZGcwdTBhN2ZrbzdlcDdyR09aU1FNUkpEZHNaQmRSRExiSGhqd2hRbFUwZGVsUmQ1SzNBN1R5MWpnQk9MVzF6TFF0b3JGanVjMzItNkZ2aFJYbEtNREJrUTRTT2RlaXVFenZkaktNc1VoWWlrY0JGaUpHVGthVUd3TjI3UVV3amFzMHhOcUItTjRfY3ZQSk9CMm5vUkU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f65e2209f8e1",
-      "title": "Groter risico op hartaanval rond jaarwisseling: zo zit dat - RTL.nl",
-      "published": "2026-12-29T15:18:21+00:00",
-      "summary": "Groter risico op hartaanval rond jaarwisseling: zo zit dat&nbsp;&nbsp;RTL.nlHoliday heart syndrome: hoe comazuipen hartritmestoornissen kan veroorzaken&nbsp;&nbsp;upday NewsMeer hartinfarcten rond kerst: cardioloog legt uit waarom&nbsp;&nbsp;MargrietCardioloog heeft grote waarschuwing voor iets wat we allemaal doen tijdens de feestdagen&nbsp;&nbsp;Redactie24",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlVfS1VUbzJIcWtUWk41eUtPMDdZN1NDOG1vWDN2dGR1SGhLWE5QaXdpRXBEWVZZRDIySE1LXzhEek0tQmJoRVBfWGZCeHQ4d3l1OFpZTVdlQjB1WUQ5VVpqT3dFek5qQkl5dlhJWE1FRFQyckJ5d2xUWUt6SjI3eWVSMUE5UWpLU2htd2RtUWpkLUVjeXVPZUVBalhSTVdEV3diZw?oc=5"
         }
       ]
     },
@@ -36,6 +24,18 @@
         {
           "name": "AD.nl",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT29yUExuOHVYLWc2OVVEMmpNenFiUVcwTmRKUXR6X19TcURIRzRDbVVweUlyaXNrcUt1WGFBZ1NqaWRjdERYd0ZVbFNsaXdRSGM2ZGh3ZEZlWEpCTF9ZOTh4bW4yRXducm1nTmdMVDNUV05LUC1qMzFOc002ckoxVXRjSXZTN2ZZZUpyUjlveUlINlN5OTM5REhpWm1rV19OcU85OTJvNDNGNmZYZDd5NklKZjRpUjA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f65e2209f8e1",
+      "title": "Groter risico op hartaanval rond jaarwisseling: zo zit dat - RTL.nl",
+      "published": "2026-12-29T15:18:21+00:00",
+      "summary": "Groter risico op hartaanval rond jaarwisseling: zo zit dat&nbsp;&nbsp;RTL.nlHartproblemen pieken op 30 en 31 december: dit moet u weten over het ‘holiday heart syndrome’&nbsp;&nbsp;De MorgenHoliday heart syndrome: hoe comazuipen hartritmestoornissen kan veroorzaken&nbsp;&nbsp;upday NewsMeer hartinfarcten rond kerst: cardioloog legt uit waarom&nbsp;&nbsp;MargrietCardioloog heeft grote waarschuwing voor iets wat we allemaal doen tijdens de feestdagen&nbsp;&nbsp;Redactie24",
+      "sources": [
+        {
+          "name": "RTL.nl",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlVfS1VUbzJIcWtUWk41eUtPMDdZN1NDOG1vWDN2dGR1SGhLWE5QaXdpRXBEWVZZRDIySE1LXzhEek0tQmJoRVBfWGZCeHQ4d3l1OFpZTVdlQjB1WUQ5VVpqT3dFek5qQkl5dlhJWE1FRFQyckJ5d2xUWUt6SjI3eWVSMUE5UWpLU2htd2RtUWpkLUVjeXVPZUVBalhSTVdEV3diZw?oc=5"
         }
       ]
     },
@@ -60,18 +60,6 @@
         {
           "name": "De Standaard",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4747a9a44782",
-      "title": "Zussen Linda (74) uit Aalst en Marlies (71) uit Haaltert schrijven boeken over leven met kanker: “Wij zijn zoveel meer dan patiënten” - HLN",
-      "published": "2026-12-28T10:36:00+00:00",
-      "summary": "Zussen Linda (74) uit Aalst en Marlies (71) uit Haaltert schrijven boeken over leven met kanker: “Wij zijn zoveel meer dan patiënten”&nbsp;&nbsp;HLN",
-      "sources": [
-        {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWU5pLU9oTTNtVHBvcjVRUE83RVFNeV8xT2ZrUXdZdWxhblJXRm8xMkN3b2cyRF95TWMxUHNxcUZwRGQ2YXhXQWhQOE5NLUJFc3NFOGVNQ1FZcGQtRWNPQ3pBcno5UHpVa3gzZW5PandOdzFpOV8ydTV4QmcxVEVLZ09TNF82c0pDUWVNLU5MZjFmcDlYUEhIa3RUQmlWY0gxNmVVQjg5VFNXUURRZ1JMQ0NyNVlQZHhId3A4b2ZPemF3U2QzLUpMM3dCTVNqSVFxdFZPS0tEY0RzOXJFTWR3cFhEcjFFYWhUYm9rVjdWMWN5Njg?oc=5"
         }
       ]
     }

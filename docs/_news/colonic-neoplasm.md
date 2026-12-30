@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over darmkanker (colonic neoplasm)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 18 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over darmkanker (colonic neoplasm). 21 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over darmkanker (colonic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over darmkanker (colonic neoplasm)?">
-<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>18 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>darmkanker (colonic neoplasm)</strong> heeft momenteel <strong>21 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “darmkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (18)
+## Gerelateerd nieuws (21)
+
+### [Darmkanker treft steeds vaker jongere mensen; artsen waarschuwen voor symptomen die gemakkelijk over het hoofd gezien kunnen worden.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmNTZlZKN2pDNHRWQ0xPRU5CNnhpWFhBay15RHhlazdCdHV2azNCLWZaQmxGTUtnbWkydnZnd0NVR2x4SGdfQzZGcktXYjFXVUw5U1l1Z3FvT3ZaMmtMbVdRaWI1aFpWQVhUVjA0bVFkY2w2ZGFnTlFoN2NGQXN5VEVtUzNXZVRTN3VSSUtadUE?oc=5)
+
+2026-12-29
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmNTZlZKN2pDNHRWQ0xPRU5CNnhpWFhBay15RHhlazdCdHV2azNCLWZaQmxGTUtnbWkydnZnd0NVR2x4SGdfQzZGcktXYjFXVUw5U1l1Z3FvT3ZaMmtMbVdRaWI1aFpWQVhUVjA0bVFkY2w2ZGFnTlFoN2NGQXN5VEVtUzNXZVRTN3VSSUtadUE?oc=5)
+
+---
+
+### [School in Venray haalt twaalf mille op voor onderzoek naar darmkanker, lichtpuntje voor ouders Tycho in donkere dagen: ‘Het gemis voelt extra zwaar’ - De Limburger](https://news.google.com/rss/articles/CBMiowJBVV95cUxPLWp0STZEVjhKV0F3WFpXb2YydVhKVnNpbFVKMDhCY05hRDRYdUxKcXZVRFRrVkRwZ0FxYWExT0dHYXpCVTJjNkpaR0hvTkU4RGJoWmd3VGlHTVExaEdDTlQ2WkhNaWVpdHQ3d25DOVowQUR6YkR2WHAtRERkR2txNG9NTlljZmpwR0U2a1FXV0Jfb25vcDRKeXBibkh0QkE2T19RYmZLc2tORlAzaXVkaFp4WGtMb09Kd05TWkpuN1YyYklpQXdpUmxxV0NnSmt3Qm5uZGNibEIwcmEzTnhucUY3YVhNM0JCSm5jc0hfSk9WREwxVm5RaHp3ZnJXb0RlbWJjWXI2MkxDZVNtU3VjaGdZRkp3MDY1NVdST3R3LUpJX00?oc=5)
+
+2026-12-28
+
+Bron: [De Limburger](https://news.google.com/rss/articles/CBMiowJBVV95cUxPLWp0STZEVjhKV0F3WFpXb2YydVhKVnNpbFVKMDhCY05hRDRYdUxKcXZVRFRrVkRwZ0FxYWExT0dHYXpCVTJjNkpaR0hvTkU4RGJoWmd3VGlHTVExaEdDTlQ2WkhNaWVpdHQ3d25DOVowQUR6YkR2WHAtRERkR2txNG9NTlljZmpwR0U2a1FXV0Jfb25vcDRKeXBibkh0QkE2T19RYmZLc2tORlAzaXVkaFp4WGtMb09Kd05TWkpuN1YyYklpQXdpUmxxV0NnSmt3Qm5uZGNibEIwcmEzTnhucUY3YVhNM0JCSm5jc0hfSk9WREwxVm5RaHp3ZnJXb0RlbWJjWXI2MkxDZVNtU3VjaGdZRkp3MDY1NVdST3R3LUpJX00?oc=5)
+
+---
+
+### [Maag-darmkanker: wanneer waarschuwingssignalen over het hoofd worden gezien.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNENNOC1vQUo4cG96RnVPUmdVT2R1alNuVUN4Nml1MlRXUTZ0SnBkcWgwc2t1UnlzQnFoZVNtV2FyOHJlcmZRTVQxdmRWTkN3YU9lY2ZyWXN4MFE1YnFLMU1fdHRSajhkWl91M2dJZGg4Q2Joa1hqUHlvckExamdTckhvTXFZQUJO?oc=5)
+
+2026-12-28
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNENNOC1vQUo4cG96RnVPUmdVT2R1alNuVUN4Nml1MlRXUTZ0SnBkcWgwc2t1UnlzQnFoZVNtV2FyOHJlcmZRTVQxdmRWTkN3YU9lY2ZyWXN4MFE1YnFLMU1fdHRSajhkWl91M2dJZGg4Q2Joa1hqUHlvckExamdTckhvTXFZQUJO?oc=5)
+
+---
 
 ### [Artsen waarschuwen, op basis van het geval van een 17-jarige patiënt, dat je niet tot je middelbare leeftijd moet wachten om je zorgen te maken over darmkanker.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDBqSHhYdEV2N21xbnpYUzV3RlduRTMxc2Rvdm4ydEtBekJkVTZJSUZrZVVWVHBnLVg5X1JpWEk0Y01sMGRQbGJCbTlWaW9fVVNpc3hZZWdRZ2ZYNUJsUC0zejhVeVYya1BOLUEzd0wzMEowYm9hRUFXUXJ6SUVNTmg0bmFDX1ZSdHg4dlJZUlJGU1RzeGhJWEVMaGd6RGNpZWxScjZyWFg0SkFNM3U0?oc=5)
 

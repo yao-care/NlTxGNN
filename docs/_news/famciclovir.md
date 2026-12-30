@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>32 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (32)
+## Gerelateerd nieuws (30)
 
 ### [Hans de Booij (68) leeft na ‘Annabel’-roem met long covid en 420 euro pensioen op Malta: “Nederland is onbetaalbaar geworden”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON3VEUlpZX2ZhNHlEc2NZbzd1VWpHZGM0Vzlhb2Q5U2Vwd19sc0JvdTN4dWZKYmpBWkp1aGtzR0tfYzR0X2l0LXVzX3cxVGVKbVp2Tm1UZEk5RG1nT290RzRmNkdfSTczbWJmZlFvbzdfZlNOUEVmcFNPMXY5TkxfdTFWdng1REkwT2NNeFkteFFtZWJ2QUNkOGp5TlRRNXpwMFR3R18wV0MwRl9wNElQZWgwTk5yRnhvRkVoR0prNEVQYTdYYUozdWlCT3VrUzl6MUVzMUFkVldPMV9lTmxSRWZMSkdNckk4RUE?oc=5)
 
@@ -340,26 +340,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5
 <span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TNnFEdmlLWHNudGY0M004dDFTeHBfQlpHWG9fcDh6bkVWVnBRMjlJUHQ1QVFGUVBJVVo2MzJfcjFaT2ozMkhLMUhtOGpzTHhXeUpEZml1a1pfUWlJVlZiWndObWlYNVlmWTE0eUpvZFp3VVNfaGUxSDVqbw?oc=5)
-
----
-
-### [Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
-
-2026-11-30 <span class="news-indication-tag">longontsteking</span> <span class="news-indication-tag">waterpokken</span>
-
-<span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
-
----
-
-### [Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ademhalingsfalen</span> <span class="news-indication-tag">waterpokken</span>
-
-<span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5)
 
 ---
 

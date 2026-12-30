@@ -3,17 +3,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Nieuws over Acetylcysteine",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Nieuws over droge ogen (dry eye syndrome)",
       "count": 4
-    },
-    {
-      "url": "/news/laryngotracheitis/",
-      "title": "Nieuws over pseudokroep (laryngotracheitis)",
-      "count": 1
     }
   ],
   "/drugs/acitretin/": [
@@ -157,12 +152,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Nieuws over Azathioprine",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/baclofen/": [
@@ -309,24 +304,24 @@
     {
       "url": "/news/cefazolin/",
       "title": "Nieuws over Cefazolin",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/pneumonia/",
       "title": "Nieuws over longontsteking (pneumonia)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/chlorambucil/": [
     {
       "url": "/news/chlorambucil/",
       "title": "Nieuws over Chlorambucil",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -449,12 +444,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nieuws over Clopidogrel",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -546,7 +541,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -616,12 +611,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nieuws over Dorzolamide",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nieuws over ademhalingsfalen (respiratory failure)",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -730,7 +725,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "Nieuws over longkanker (small cell lung carcinoma)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -795,7 +790,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 32
+      "count": 30
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -805,7 +800,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "Nieuws over waterpokken (chickenpox)",
-      "count": 7
+      "count": 5
     }
   ],
   "/drugs/felbamate/": [
@@ -993,12 +988,12 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nieuws over Ibuprofen",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1062,6 +1057,11 @@
       "url": "/news/trigeminal-neuralgia/",
       "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
       "count": 2
+    },
+    {
+      "url": "/news/epilepsy/",
+      "title": "Nieuws over epilepsie (epilepsy)",
+      "count": 1
     }
   ],
   "/drugs/levocarnitine/": [
@@ -1203,12 +1203,12 @@
     {
       "url": "/news/mesalazine/",
       "title": "Nieuws over Mesalazine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1586,12 +1586,12 @@
     {
       "url": "/news/sulfasalazine/",
       "title": "Nieuws over Sulfasalazine",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/tamsulosin/": [
@@ -1654,6 +1654,18 @@
       "count": 3
     }
   ],
+  "/drugs/topiramate/": [
+    {
+      "url": "/news/topiramate/",
+      "title": "Nieuws over Topiramate",
+      "count": 1
+    },
+    {
+      "url": "/news/epilepsy/",
+      "title": "Nieuws over epilepsie (epilepsy)",
+      "count": 1
+    }
+  ],
   "/drugs/topotecan/": [
     {
       "url": "/news/topotecan/",
@@ -1670,12 +1682,12 @@
     {
       "url": "/news/tramadol/",
       "title": "Nieuws over Tramadol",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/travoprost/": [
@@ -1694,12 +1706,12 @@
     {
       "url": "/news/tretinoin/",
       "title": "Nieuws over Tretinoin",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "Nieuws over artrose (osteoarthritis)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/tryptophan/": [

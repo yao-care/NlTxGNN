@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over ademhalingsfalen (respiratory failure)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 11 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over ademhalingsfalen (respiratory failure). 10 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over ademhalingsfalen (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over ademhalingsfalen (respiratory failure)?">
-<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>11 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>ademhalingsfalen (respiratory failure)</strong> heeft momenteel <strong>10 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “ademhalingsfalen” en
 </ul>
 </div>
 
-## Gerelateerd nieuws (11)
+## Gerelateerd nieuws (10)
 
 ### [Tijdige reanimatie redt premature baby met ernstig ademhalingsfalen.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ295eFowTl82YWdtMVdpU2VYRGpSTkxuQkpncXd3MmV2Z1JBTkloelpOZWlLN3lwRW92aG5CQS1pazE0R1ZLQllXcHlyR1FIYWlkSHRJUTlUZmdwNjNYeWhmSVgwNklKeDhUaTVDVnl1WUx0WXM3ZXRlcnE4Ukd1Xw?oc=5)
 
@@ -109,14 +109,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjE1NFA5
 2026-12-11
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fMC1zMWlnUDJoa05NbUQzMi1hS3l1NUxRTjNBSFNkS1Nxc2prN1F3NTdKb0tKd1VNYUtBR2dydmZZWU9KY0htNWxneGJHQk5VekRybTFPeVZWQkVIVTlzaWtTMkVVU1pDZ00xa2VB?oc=5)
-
----
-
-### [Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5)
-
-2026-11-30
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Sulfasalazine. 8 voorspelde indicaties."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Sulfasalazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Sulfasalazine?">
-<strong>Sulfasalazine</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Sulfasalazine</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Sulfasalazine met h
 <p><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (5)
 
 ### [Bejaarde vrouw met artrose baalt dat ze geen kerstkaarten kan schrijven – tot reumapen uitkomst biedt](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGdaa28wTmQwN1NtVW1SX0haSTFYcEtUbC1kUXY1VDZaUTkwNl9obWVQeFI4N3BMOGJqd2w0UE4zN2VuaExHUlpGR3NlYzQxeTlsMWtnd0lmQ3VoWGNOMzV6aDhpOFZ4ZElYWkdvNlRVY3p3SXJQWGpSN3ljNlBEb3ZhRnJPa3dDWFB4M3JsdHYwMHk5dUQxSnhHLXA2WGNpWmZVNGhYQmJpdW1iZmp2U21jbW45NGM2QW9BdlFzaklLbTA?oc=5)
 
@@ -89,16 +89,6 @@ Bron: [Delft op zondag](https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0d
 <span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOURRR2JtZlM1b1NyX1BFd21sMUo4SnhOaWRSZ3lNVlItZUtXMGw1TnNPWS10LXU0ZW5TT2hKYU9oc1BZSHpDQXpTVGw4cDRhRGZ4Vm03eGIwZGNZdHZrbFB5eEx3VVltcTBscTNKLW9vTm9hVVNvcEc5S21ZSmRQRnFJWUhZMUNydGtVell4SExsem9DRHd5NkhVMGc1SkpLSXhRM0FyTTU5U19o?oc=5)
-
----
-
-### [Nieuw Artrose Netwerk West-Friesland moet patiënten (langer) uit de operatiekamer houden. ’Als er niet geopereerd hoeft te worden, is dat voor iedereen een win-winsituatie’ - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">artrose</span>
-
-<span class="news-basis">Verband: “artrose” → voorspelde indicatie “osteoarthritis” (L5)</span>
-
-Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZUtaelJqQnJlSFhTdmRRU0ZVX0h3QWNJQ1dwRHZ2Mi1BOENkNFR4bVNvQWR2aVhDWkEwRGJPa21SWTVwUGJLUlRJMnMtdE9rTE00T0J0MFUwRzlXaGpTUWFFamtJR1ZPcVotT0IyX1N5UHBNSGVybkNvdUY3ZXdpWFZzUkZCb1E1UHAyTV8tT2htRVlpRDVzbTZneEdOeUktWlk1TjdkT1NmcmVTTEFGeFlWalhMYUhwNWRTaWJLbmVqakNaRlAycGhnM1FjMHZCeDZ5Um1RazZ6N0xpVHlxdF9iTlpUNXd0U3k5TEV3cExXUi01V3F5dVRlWFozYVJSdmdwdjNmUEZvdS1NbmlvRFpUdTRXU2tkOWt2a05lNUloZFRhR0dPbkpXdmFzbGlEWDRQZkFzQUYyUGtyRHowZ0NScWYxWHdObnRWRkNIdXdEYXJ4dkxIZnhXVQ?oc=5)
 
 ---
 

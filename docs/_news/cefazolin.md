@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cefazolin. 8 voorspelde indicaties."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cefazolin?">
-<strong>Cefazolin</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Cefazolin</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cefazolin met het l
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (6)
+## Gerelateerd nieuws (5)
 
 ### [Een zwangere vrouw van 29 weken verkeert in kritieke toestand als gevolg van complicaties door influenza A, waaronder ernstige longontsteking.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN6NVotSElzWmxRNHRodXlCWGQyUHF5ZEJLZzZqTUJ5NW9oc1piamRBcUlFaWhOT25nMHhkS2NZU3RFank4M0M1eFI4Z3ladlRHYXVsczFqX0xMRVhIREhIaDQtMEY5QlRUdGR3Z0xZT1ExOHhHMFFDSkx4TlBhVm9mRC1VSEZnTzFFTzNkYTlZZWMtemNyQzNPVjM?oc=5)
 
@@ -89,16 +89,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQR3V5ckcx
 <span class="news-basis">Verband: “longontsteking” → oorspronkelijke indicatie</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMDEwd0J5eU5RZU5kQnp2d21zNlhVV3NnYkpoZ3FBUzQ0a3huTXVpT1lMbDcxb1lNMkZUZkdpdXdmN2xPS0V4cXRiM3YxMVRrUVpBUFZJb1RhNF9fMlhvdHR4aUhTTXNjV1VUUGlFbU82TWFrUFNNTTVmeko?oc=5)
-
----
-
-### [Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
-
-2026-11-30 <span class="news-indication-tag">longontsteking</span> <span class="news-indication-tag">waterpokken</span>
-
-<span class="news-basis">Verband: “longontsteking” → oorspronkelijke indicatie</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
 
 ---
 

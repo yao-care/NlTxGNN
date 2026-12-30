@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epirubicin. 7 voorspelde indicaties."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over Epirubicin
@@ -40,6 +40,26 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epirubicin met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Vervuilde binnenlucht veroorzaakt jaarlijks miljoenen sterfgevallen en verhoogt risico op longkanker - Newsmonkey -](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWFOZndwd054WGpDY1JTd0tMRWoxcmNpYUxQeVZlMy1vSTFWV1ByYV9kZFNzOHhCM1g5eV9YQ3pZSS1EdHVCZ3piT0t6T19SZThRdVV1WTdySU5aS1BYYjRjZkF1a2h3eUJfd1FxZEtvS3MwQllTckItNy1QT1VnS1BrZUFhQWlUSU04dk5yamtYZFFLd1NpM0w3cGNJZ2thRjNPUGhqaU9mN1hONUhOOERrTVowOTF0bEFwcnNzcGY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWFOZndwd054WGpDY1JTd0tMRWoxcmNpYUxQeVZlMy1vSTFWV1ByYV9kZFNzOHhCM1g5eV9YQ3pZSS1EdHVCZ3piT0t6T19SZThRdVV1WTdySU5aS1BYYjRjZkF1a2h3eUJfd1FxZEtvS3MwQllTckItNy1QT1VnS1BrZUFhQWlUSU04dk5yamtYZFFLd1NpM0w3cGNJZ2thRjNPUGhqaU9mN1hONUhOOERrTVowOTF0bEFwcnNzcGY?oc=5)
+
+---
+
+### [Terugblik op 2026: een bijzonder jubileumjaar - Longkanker Nederland](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0ZweHN2ZXI1VUtmcWczSVlJUTFfNFp6djM1LXhuMC1odlo4UW9DM2RnRVk0ZzdMd1NNdHBKbE1sa1FlOGkxRGRzakUydmR4cVI4ZV9Xc1hXYXdscEo5VUlteWI3a1FjRUVobTJkMVc4Si1XcHFtWWdTSzg1NFp4NGpHUW1qeFlkRkc2LVRrNA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">longkanker</span>
+
+<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
+
+Bron: [Longkanker Nederland](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0ZweHN2ZXI1VUtmcWczSVlJUTFfNFp6djM1LXhuMC1odlo4UW9DM2RnRVk0ZzdMd1NNdHBKbE1sa1FlOGkxRGRzakUydmR4cVI4ZV9Xc1hXYXdscEo5VUlteWI3a1FjRUVobTJkMVc4Si1XcHFtWWdTSzg1NFp4NGpHUW1qeFlkRkc2LVRrNA?oc=5)
+
+---
 
 ### [Broadway-veteranen lopen halve marathon ter nagedachtenis aan Bret Hanna-Shuford en voor onderzoek naar bloedkanker](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXU2U1AtaGFGREFFNEowcEJHc1NURW5NTkRjODg2MmxHOEY3RXlWcEQxVXhzWFl0SEFKM3M2a1BfYTJ0eWJZLWUwb1psTWZ4b0wzUG0yb2Nab09iOW5nMnFOdUxkQlV0VkJtMGhtVGtpMGpESFZQQllIcktpdVFnN2pEWDlMWXJ3R2dWbHRGZlpKUHFZcHVONlVaaklPYjhES2liMl9LbHV6a0s2Y1NwYTFoYzl1YWtCa3JQeE12alJGUnl2bG5vV0F1M3o0dEgzWnF1VFVBZ2lER0tWWlB0MDJxMWE?oc=5)
 
@@ -518,26 +538,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTms5OVFY
 <span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTThsb2hvUmFYWHFxbXpfRnMyRDJDV3VHLVpCTHFwVDBkaUJuMVBwc3M0RDlBRUMwUHJMcUVlMHJRdEFVRU14NXFzdHBMVXBfVGEwel9XbHhrTkVwQl83bmM4bE9zaEN6V2tnX3BGSzEtVDdjVUExYUQ4VG9HQVczQzdMeEQtbm1seXRuWTg4S1JoMzJSTm5n?oc=5)
-
----
-
-### [Belgen leiden investering van 84 miljoen euro in medicijn tegen leukemie - De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
-
-Bron: [De Tijd](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0VXSk02a19PTzJxcjhRR0VlQ1o4aEJkMkxLTU9lR3VQSkoxZXNWZ2pjVTYxazFxUFhhVE9FUEI1b2RiMmx5WmlYbmp4Q1pJOWtmUW9xYUJNcEN4cEFjaWZqV2ZzM1o2UVRlTlQzV1VDUTRzU2U0UjNFNVo2cFM4X1hqaHhkZTE4RVF5UDNaa21BWG5tcmd2bUxIRFR3SzBIV3V0RjJBODBYVHkzdnlfU1JOV3RGZjJpMkQ0UHR5QkE3MDhuVTltd0EzSQ?oc=5)
-
----
-
-### [Aantal gevallen van longkanker stijgt onder niet-rokers, blijkt uit nieuw onderzoek - Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndvSXBFUFA5R2tibmk3VUV4bEdyTzNHVE1aTXY5UjJQRlU5aW55N2dVYlZzMTVnaUxsaVFIdlBxWkRydWtOb0RtZHE2OFlQYUtoWkpIbmFDbGs3aFlZNXFrNTk0OUVSVHRrWWxqN2o2N2pSb2RxUFVydUVyVzdPQkJJSjFuT0EybWVUbmh5UVBxQnFiWEJ4N3BnMkVfa09IeUstYWFZa2Q?oc=5)
-
-2026-12-11 <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
-
-Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndvSXBFUFA5R2tibmk3VUV4bEdyTzNHVE1aTXY5UjJQRlU5aW55N2dVYlZzMTVnaUxsaVFIdlBxWkRydWtOb0RtZHE2OFlQYUtoWkpIbmFDbGs3aFlZNXFrNTk0OUVSVHRrWWxqN2o2N2pSb2RxUFVydUVyVzdPQkJJSjFuT0EybWVUbmh5UVBxQnFiWEJ4N3BnMkVfa09IeUstYWFZa2Q?oc=5)
 
 ---
 

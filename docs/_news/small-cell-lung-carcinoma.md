@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over longkanker (small cell lung carcinoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 26 berichten, 3 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over longkanker (small cell lung carcinoma). 28 berichten, 3 gerelateerde geneesmiddelen."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over longkanker (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over longkanker (small cell lung carcinoma)?">
-<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
+<strong>longkanker (small cell lung carcinoma)</strong> heeft momenteel <strong>28 nieuwsberichten</strong> en 3 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “longkanker” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (26)
+## Gerelateerd nieuws (28)
+
+### [Vervuilde binnenlucht veroorzaakt jaarlijks miljoenen sterfgevallen en verhoogt risico op longkanker - Newsmonkey -](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWFOZndwd054WGpDY1JTd0tMRWoxcmNpYUxQeVZlMy1vSTFWV1ByYV9kZFNzOHhCM1g5eV9YQ3pZSS1EdHVCZ3piT0t6T19SZThRdVV1WTdySU5aS1BYYjRjZkF1a2h3eUJfd1FxZEtvS3MwQllTckItNy1QT1VnS1BrZUFhQWlUSU04dk5yamtYZFFLd1NpM0w3cGNJZ2thRjNPUGhqaU9mN1hONUhOOERrTVowOTF0bEFwcnNzcGY?oc=5)
+
+2026-12-30
+
+Bron: [Newsmonkey -](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWFOZndwd054WGpDY1JTd0tMRWoxcmNpYUxQeVZlMy1vSTFWV1ByYV9kZFNzOHhCM1g5eV9YQ3pZSS1EdHVCZ3piT0t6T19SZThRdVV1WTdySU5aS1BYYjRjZkF1a2h3eUJfd1FxZEtvS3MwQllTckItNy1QT1VnS1BrZUFhQWlUSU04dk5yamtYZFFLd1NpM0w3cGNJZ2thRjNPUGhqaU9mN1hONUhOOERrTVowOTF0bEFwcnNzcGY?oc=5)
+
+---
+
+### [Terugblik op 2026: een bijzonder jubileumjaar - Longkanker Nederland](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0ZweHN2ZXI1VUtmcWczSVlJUTFfNFp6djM1LXhuMC1odlo4UW9DM2RnRVk0ZzdMd1NNdHBKbE1sa1FlOGkxRGRzakUydmR4cVI4ZV9Xc1hXYXdscEo5VUlteWI3a1FjRUVobTJkMVc4Si1XcHFtWWdTSzg1NFp4NGpHUW1qeFlkRkc2LVRrNA?oc=5)
+
+2026-12-30
+
+Bron: [Longkanker Nederland](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0ZweHN2ZXI1VUtmcWczSVlJUTFfNFp6djM1LXhuMC1odlo4UW9DM2RnRVk0ZzdMd1NNdHBKbE1sa1FlOGkxRGRzakUydmR4cVI4ZV9Xc1hXYXdscEo5VUlteWI3a1FjRUVobTJkMVc4Si1XcHFtWWdTSzg1NFp4NGpHUW1qeFlkRkc2LVRrNA?oc=5)
+
+---
 
 ### [Longkanker kan in het geheim gevaarlijke complicaties veroorzaken die het hart onder druk zetten.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVyS3hFQWRaRHBaNkVrYm8zVDd3NXhnTy1oOEZLMjNVMnVSYUdaRkxQRC1Hd01UdVR5dVlxVTJGRHpaeFdoVjZiM3dmc1NtWWxPd0NXdzJWN2VxMk1PQ3JEbWVfejZOUEljYS1QbE9CN1VzNzl0R2cyU0V3Q2xOcmlYQnNLWjNuZXRR?oc=5)
 

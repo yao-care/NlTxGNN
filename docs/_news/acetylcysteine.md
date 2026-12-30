@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Acetylcysteine?">
-<strong>Acetylcysteine</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Acetylcysteine</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ Deze pagina combineert de door AI voorspelde indicaties voor Acetylcysteine met 
 <li>acute laryngopharyngitis</li>
 <li>tracheal disease</li>
 <li>transient ischemic attack (disease)</li>
-<li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 pseudokroep</span></li>
+<li>laryngotracheitis</li>
 <li>angle-closure glaucoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (4)
 
 ### [Oogarts beoordeelt 10 middeltjes tegen droge ogen: “Moet je ze meer vier keer per dag gebruiken, dan zijn je oogdruppels niet de juiste keuze”](https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ3N2d3dBLVVnZGp4YjNMQmxZR3dmcjNNVUdXZmlQeGs0bkRZMjd4THJxSGJKQWs0WkdKdlkwdkZwVmx1dVFUQWtBRFRnU25kWnRXcVc2SVJFSWhqaVhkQzY2emctUnR3OTVLdFJ0NDJtLUUwRmJCVF9jOHdmcWhvbXgzbHgtdkdvdXVtSkFNSGxvbkw1bnR4b0ZhRlMtUnRiR1J5d3kxZElrZnBnMTFiaEtZdV83alZDTTkwaTczVV92ak5WZFNyQ200cU9ReFdtT2hPR0dqSno4RXQtZWtta0xMNlBydFhNel9TZU0xbzBjMXBoUVU5TGFTTDBPVjNBYmdFMU45YUItdw?oc=5)
 
@@ -81,16 +81,6 @@ Bron: [Universiteit Gent](https://news.google.com/rss/articles/CBMihwFBVV95cUxOb
 <span class="news-basis">Verband: “droge ogen” → voorspelde indicatie “dry eye syndrome” (L5)</span>
 
 Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iejB5Y2tkakxyci1NNk9lU3ctS21vdElKWHNyMXpLTXF4ZFAxMU84ekRTbUxqOW9XSGFSQl9XaEFFQ0JmaHRLaUliS1FGR0d6bUp6YVFnZk5fVlBIdXdEZU1GN29QUQ?oc=5)
-
----
-
-### [De weekendbijlage: geweld tegen vrouwen, pseudokroep bij kinderen en meer](https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2UzQ0NZMUo3VEVBTUR3UGFMTXVCaGlBdkRrQmRyNFZtZEk4VlNTbVprM1lCQ2ZYM1ZOMmp6c3RnQjB5eS1HYVVhLVBlNklXRDZrUkoyX3BfNzJhdW92T0xuYUtvNzg2cUVrTmY3WXpZeFc5RFhmbEhOcWp3SzJYdkYwbV9QcmNuS0hWRW45cnk1X2M4VDFIczJJejVUN0R4OG84MDRYc3VBVnNlenN6VFpMV3FOdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">pseudokroep</span>
-
-<span class="news-basis">Verband: “pseudokroep” → voorspelde indicatie “laryngotracheitis” (L5)</span>
-
-Bron: [Nieuwsplein33](https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2UzQ0NZMUo3VEVBTUR3UGFMTXVCaGlBdkRrQmRyNFZtZEk4VlNTbVprM1lCQ2ZYM1ZOMmp6c3RnQjB5eS1HYVVhLVBlNklXRDZrUkoyX3BfNzJhdW92T0xuYUtvNzg2cUVrTmY3WXpZeFc5RFhmbEhOcWp3SzJYdkYwbV9QcmNuS0hWRW45cnk1X2M4VDFIczJJejVUN0R4OG84MDRYc3VBVnNlenN6VFpMV3FOdw?oc=5)
 
 ---
 

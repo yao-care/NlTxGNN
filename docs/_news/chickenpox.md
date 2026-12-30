@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over waterpokken (chickenpox)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over waterpokken (chickenpox). 7 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over waterpokken (chickenpox). 5 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Nieuws over waterpokken (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over waterpokken (chickenpox)?">
-<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>7 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “waterpokken” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (7)
+## Gerelateerd nieuws (5)
 
 ### [Het Centrum voor Ziektebestrijding en -preventie houdt de inspanningen ter preventie en bestrijding van waterpokken op de Hoang Tung basisschool en middelbare school in de gaten.](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEYzTzlCZ3FoTzJhV2lCU0VBcmM3V0lrYVlKYUFiaFFOQTRNTlFYYWxJT095aHRQM2lfNDViVVJvbE1iRmFMX1FqZC1HUHdZdk5aX2xzSTczNG5BcjNiNVBwclpEOWpXVXBqZVh4V0ptX3FSYzlGSndrTVpzY2dpMHZFVzdvejVYdXBqS3VBdU9WTzJsYWtIYllRdlk3UE5RSXY4OFlkS2RvQ1VRbDRyMXExTnlKVWJYTmxoc3FsbjBrSUZZOHdJMVlrSFZfLTQ4dTlj?oc=5)
 
@@ -69,22 +69,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5
 2026-11-30
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TNnFEdmlLWHNudGY0M004dDFTeHBfQlpHWG9fcDh6bkVWVnBRMjlJUHQ1QVFGUVBJVVo2MzJfcjFaT2ozMkhLMUhtOGpzTHhXeUpEZml1a1pfUWlJVlZiWndObWlYNVlmWTE0eUpvZFp3VVNfaGUxSDVqbw?oc=5)
-
----
-
-### [Waterpokken kunnen bij volwassenen longontsteking en bloedstollingsstoornissen veroorzaken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
-
-2026-11-30
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZiZmU1QmdFam9ZNXA1NlJuQk9XaDhhaXFLSVJfSE1pTEFlbTlSZ2tDclo3cmdsOTF4cFVqc1lBMVBYZmNuT3lIbjVadGFUOVF5bEJWUVlNYVFDRjZZZmFfdkdubm10S3Q2OUZYQjVLWWNSamx1T2d1ZjlwZmxhT01UYlFLWi1UbXA5T2xDVEo?oc=5)
-
----
-
-### [Een 44-jarige man negeerde waterpokken en ontwikkelde acute complicaties door ademhalingsfalen.](https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5)
-
-2026-11-30
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxObWx3bnBYQXMySWt0QzFYcmVlQ3F1WnpnMDlORTlUZnJXNndpb0xhd3FtZmtuMnJaTGJPUnBEQUo4Tm54OVEtcWt6T3hoQnZSRVpWMkw1WWdmeF83eW5BaFF6ZTdWOUUxRl9kd3o2dWpPVTk3STNtMkZXcWJvQ1dQTmlsNDJZbUtjNzZGV3RBSzRBNTlKaWpWeFRUQQ?oc=5)
 
 ---
 

@@ -1,8 +1,20 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-30T07:08:56.251482+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-30T19:51:41.446320+00:00",
+  "count": 7,
   "news": [
+    {
+      "id": "e0b5ba38da04",
+      "title": "Meer luchtweginfecties in Suriname vlak voor jaarwisseling, ministerie adviseert mondkapje bij drukte - Waterkant",
+      "published": "2026-12-30T04:30:00+00:00",
+      "summary": "Meer luchtweginfecties in Suriname vlak voor jaarwisseling, ministerie adviseert mondkapje bij drukte&nbsp;&nbsp;WaterkantRIVM ziet vroege griepgolf in Nederland: griepvaccin beschermt mogelijk minder goed&nbsp;&nbsp;Transport OnlineVolksgezondheid waarschuwt voor toename luchtweginfecties&nbsp;&nbsp;Sun News SurinameZiekenhuisopnames voor luchtweginfecties al op piekniveau van vorige winters&nbsp;&nbsp;ArtsenkrantGriepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;West",
+      "sources": [
+        {
+          "name": "Waterkant",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZlpQcFFoN3pTMk1KdFhxWjJ2eGdfd19wZE1pYVVfMmRNalQ1N1k2TFFBSjRWc2JPQ0FCVXhBNHpHdTZZb2hrQm5pVUtLdWRac181T1FrZTVGQS1xQjBJclBFNm5aekRCUnFraVRmZU00eU0zNUdfbFlEbW9mOHJ2Q0t2UmNxRU1BUjM1anFZR1RwWnZyRFdQWi0yWF9HM0xDcFA5cmlhYU82ZkZoRmlTamg1d0xPREhwR0NYSFk3bnh3ZDNueVdmT1FsMW4ycW9BY0F6Y2cxVjc4YVdla0MzQQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "f551de2f460b",
       "title": "In Congo zijn al meer dan 7000 mensen overleden aan ebola, virus verspreidt zich sneller dan bij eerdere uitbraken - AD.nl",
@@ -28,18 +40,6 @@
       ]
     },
     {
-      "id": "f65e2209f8e1",
-      "title": "Groter risico op hartaanval rond jaarwisseling: zo zit dat - RTL.nl",
-      "published": "2026-12-29T15:18:21+00:00",
-      "summary": "Groter risico op hartaanval rond jaarwisseling: zo zit dat&nbsp;&nbsp;RTL.nlHartproblemen pieken op 30 en 31 december: dit moet u weten over het ‘holiday heart syndrome’&nbsp;&nbsp;De MorgenHoliday heart syndrome: hoe comazuipen hartritmestoornissen kan veroorzaken&nbsp;&nbsp;upday NewsMeer hartinfarcten rond kerst: cardioloog legt uit waarom&nbsp;&nbsp;MargrietCardioloog heeft grote waarschuwing voor iets wat we allemaal doen tijdens de feestdagen&nbsp;&nbsp;Redactie24",
-      "sources": [
-        {
-          "name": "RTL.nl",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlVfS1VUbzJIcWtUWk41eUtPMDdZN1NDOG1vWDN2dGR1SGhLWE5QaXdpRXBEWVZZRDIySE1LXzhEek0tQmJoRVBfWGZCeHQ4d3l1OFpZTVdlQjB1WUQ5VVpqT3dFek5qQkl5dlhJWE1FRFQyckJ5d2xUWUt6SjI3eWVSMUE5UWpLU2htd2RtUWpkLUVjeXVPZUVBalhSTVdEV3diZw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "223b2c1f2fe3",
       "title": "Stamceltherapie bij spierziekten: zo werkt het en dit zijn de mogelijkheden - L1",
       "published": "2026-12-28T18:55:55+00:00",
@@ -52,6 +52,18 @@
       ]
     },
     {
+      "id": "c9562ffa26d6",
+      "title": "“De bloedtest kan de ziekte al opsporen 10 jaar voor de éérste symptomen”: neuroloog over 4 doorbraken in de strijd tegen alzheimer - HLN",
+      "published": "2026-12-29T08:00:00+00:00",
+      "summary": "“De bloedtest kan de ziekte al opsporen 10 jaar voor de éérste symptomen”: neuroloog over 4 doorbraken in de strijd tegen alzheimer&nbsp;&nbsp;HLN",
+      "sources": [
+        {
+          "name": "HLN",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQTdNY3k4VTVLY1NFM29kVGtFd2FyWFhQWkhTcUpRT0ZpQnd5UE5FTjdLUTRtVy1fd0JDajBHQzZFYlNvbjhLV2VhRGliRGNrNkFuNTZJejB5VXo2ZEhaTjRKenlaOGZWZTQ4T2RGM0gtSFNWNkdiTFgxNkJ0TmlxeEJMTHZDa291VGE5cHNRc3RVaDJlU2s0SDAzeXZJbGo4WjYyYnBYcEgyUHh0aHVzVVYxaTQtNzVYNzhjNUVSd0JscFViUzZiRWNqZjg1aVlMZG5ydVBrUUl5dHNlTTlTY3NBU25QT3Q0RXZVcnBXR0M4THJJWXZudi13ZUE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "31203956756a",
       "title": "Huisartsen krijgen lijst van patiënten die zich niet laten screenen op kanker om hen alsnog te overtuigen - De Standaard",
       "published": "2026-12-28T16:32:04+00:00",
@@ -60,6 +72,18 @@
         {
           "name": "De Standaard",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONTFKS19ndGptVE9sX2VKQmtKQXhzeGxWOFBZZTlMZnIxM1prTjJRS19wSG1fQlNuc1ZzRzdDblpEUjJScHZydWNHMXk2SmI3Y05lOEdSdlZnVnpWZ1c2MXdrdS1yY2E4Uk1VOEQ4SlJVa1hMWkdHSGZ5bDJpb0xiZmpBTWpLakVlSkJrWWNOalJSUzB3eGozd044T3RoQ1hlSlFrTEpESW9fZmx2eXVhSXNxYTZFOGVtR3Q4eHBKWVdFWnhOdjlLa2NRWW5aSmVBdVBaODZRcjBrVnYxWVNUZDNsSmx0LVNwalh2Rw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ab39d9da1a0f",
+      "title": "Zowel huisartsen als spoeddiensten overstelpt: “Patiënten blijven maar bellen” - HBVL",
+      "published": "2026-12-28T23:59:00+00:00",
+      "summary": "Zowel huisartsen als spoeddiensten overstelpt: “Patiënten blijven maar bellen”&nbsp;&nbsp;HBVL",
+      "sources": [
+        {
+          "name": "HBVL",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUDdDejRZZkVISm1Pclc2N0x6UklFSmg0bVVfT3lCRDJqby1fN1lpRlczYjFkNlBhS252d2xoSWVVa1NzQTA1RUdSTHlNVG1SVGNXQzZLUGlmZzZneUlTT3BST2V5NjlyMDJIVF81SGRuLTdkMGNVNGxuSkpGVGF3VTBnUGctWnVMYWhHbEc5U2g5bGV1U3FtSk9IR3dMdWhRRW95RzJNemxodGhZWFFpUTFmREpaUVFIc043emNyZEpSTDdUbWhYczhNMzM?oc=5"
         }
       ]
     }

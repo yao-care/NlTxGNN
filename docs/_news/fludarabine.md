@@ -44,6 +44,56 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fludarabine met het
 
 ## Gerelateerd nieuws (50)
 
+### [Drie jonge meiden bakken honderden oliebollen voor het goede doel: ‘We hopen dat kanker ooit verdwijnt’ - De Gelderlander](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZFlkVTRqaGwzVzNLMFNIT0JWTXNKZ2t1TTczdDlFVUQ0cEdUWXlISF9aUmxlZ0pMeGNYM0YyR2I0M2ZVWTVNYmk3WUJfejVDSFkyck9hd19oNnFuUnNyUkNncmltMl8xa01RRjB1dHM5SFpmY01hOXlIMnBRRXh4NzhnVjc2Q3I2Y1dpVDlGWUFuZ0tuYlh1LURBR2gzLWJtWWdDY0pwSGY2TmR5SHBvaDNfU3VoQXowTUtuQ1hJRS10NUdYM2tqcnpCZXlzSEl1MFpsbEJ0N3BoM2dhVmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [De Gelderlander](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZFlkVTRqaGwzVzNLMFNIT0JWTXNKZ2t1TTczdDlFVUQ0cEdUWXlISF9aUmxlZ0pMeGNYM0YyR2I0M2ZVWTVNYmk3WUJfejVDSFkyck9hd19oNnFuUnNyUkNncmltMl8xa01RRjB1dHM5SFpmY01hOXlIMnBRRXh4NzhnVjc2Q3I2Y1dpVDlGWUFuZ0tuYlh1LURBR2gzLWJtWWdDY0pwSGY2TmR5SHBvaDNfU3VoQXowTUtuQ1hJRS10NUdYM2tqcnpCZXlzSEl1MFpsbEJ0N3BoM2dhVmc?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeTlFQ2tCRGpIWnNCRXNvQmM3T1lZRkg5bk9QT0VBckVPeEhUZF9yTDJwenFZTnZoTDRmTFdlcnZRaklqcTlrSm5jQzNLWElsTUZNR0xCZk9rNEVPZEhqU2lVRlVtZG1vMTR0T2N4bVIzQ3lrdWtTV0JJRjg1Q1ZmNVR0VVYtaU5iNFY0VkFaUXYwb1duZk9xVEJFZnZvM0Nod0lYR2hqdXJ5WDdxVjJlUXV2WXl0T0dDekFIRU9CUk5DcGFuNzRLaE1qUlFiY0FZanJYY1VQaVFrdw?oc=5)
+
+---
+
+### [Wintercorrida brengt feestelijk uitgedoste lopers op de been voor Kom op tegen Kanker](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTDYySmZuajRhVnFJNVhkMDhtVmtGX1ozQUJMOVplaE5kek1OM2tsc3QzOWhudFdKaHhGbTg0MUVHNlNNbVZBVktmd2dDcHduSUFOQl85Z1ZzWllNRXFDSUs1NlNKZUFXcU44WUJNOEozczVRUEM1c0hOdVNkYlBmMndPWFhCQkdaSE8tSHdFeWYtWkp5Y0wtekZsODZCYnAwWnVuaWVWMTAxVXFFQzdiLXdSMGcyd1RVV0sxLWRxNzZvcjNJNUlLSjV0UG1RMEE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Persinfo](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTDYySmZuajRhVnFJNVhkMDhtVmtGX1ozQUJMOVplaE5kek1OM2tsc3QzOWhudFdKaHhGbTg0MUVHNlNNbVZBVktmd2dDcHduSUFOQl85Z1ZzWllNRXFDSUs1NlNKZUFXcU44WUJNOEozczVRUEM1c0hOdVNkYlBmMndPWFhCQkdaSE8tSHdFeWYtWkp5Y0wtekZsODZCYnAwWnVuaWVWMTAxVXFFQzdiLXdSMGcyd1RVV0sxLWRxNzZvcjNJNUlLSjV0UG1RMEE?oc=5)
+
+---
+
+### [Oncoloog vertelt: zó houd je grip op je energie tijdens kanker](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWFfZ1oycDBsekQxSnh0WnFDNTFKcHJCZ1BQT3ZQWGFJbGcweEhuT2FrVEpFUHhWR0kwMWdWblhVQ2NtOVRfQ1VIejBiQXR3WkxoazNmZnludUlpU1F0Y3VuTEh6VVh5eVNtSER0Uzc3OENrYV9YUkpKTkxDTE1xWVZ3T0h4UDBvODFBakphWWNqTHlMMzlHS2pB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Libelle](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWFfZ1oycDBsekQxSnh0WnFDNTFKcHJCZ1BQT3ZQWGFJbGcweEhuT2FrVEpFUHhWR0kwMWdWblhVQ2NtOVRfQ1VIejBiQXR3WkxoazNmZnludUlpU1F0Y3VuTEh6VVh5eVNtSER0Uzc3OENrYV9YUkpKTkxDTE1xWVZ3T0h4UDBvODFBakphWWNqTHlMMzlHS2pB?oc=5)
+
+---
+
+### [Gasten die te maken hebben met kanker, zeggen tegen Annemieke: ‘Jullie maken me niet beter, maar ik voel me wel lichter’ - de Stentor](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVhMUXB1MjZjdGtaMmN6bnBYQmhjOEo0R3V0bTJmczZYaGlEeUlzUTFoWTNkWFRsTmlUWGxoVWVxRmhROGRETFRhcmVfVEt5enhYUXpaSnMwOGFTY21HbDV3dHdSZmRuU2N1R0ZBSS1zRXhOanp2S1lFSy1uelBMcjRXbUFNZ1loTGZhREZycmRLY2xtWFdUeE1MaFRYUDFQcGktSTMtZXpDRjczN3NXdUJpWWhDTWVDSWVQandqdGNVQ2FNX1p5anpDRHFhekV4UE15VXZ4azdBdk9HZ3lSbDVxUVZFSk9jWFpRcWdhLW9EQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [de Stentor](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVhMUXB1MjZjdGtaMmN6bnBYQmhjOEo0R3V0bTJmczZYaGlEeUlzUTFoWTNkWFRsTmlUWGxoVWVxRmhROGRETFRhcmVfVEt5enhYUXpaSnMwOGFTY21HbDV3dHdSZmRuU2N1R0ZBSS1zRXhOanp2S1lFSy1uelBMcjRXbUFNZ1loTGZhREZycmRLY2xtWFdUeE1MaFRYUDFQcGktSTMtZXpDRjczN3NXdUJpWWhDTWVDSWVQandqdGNVQ2FNX1p5anpDRHFhekV4UE15VXZ4azdBdk9HZ3lSbDVxUVZFSk9jWFpRcWdhLW9EQQ?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTEdKc0NtYU9idjBTSTczNl9MY01BYkpuX2RqNkgyLTJWRDI5Vm42LXNLMnIzS2NnXzQ0SmRVVXdDRUEzaGZmQlNsN0NvVk5YU1o3M2NLMVNTOUFfTEhhalZZUDBQWnItTUlVckh1eW1DSEx1SFNKbU14dWdnanNQUWM3Y2RYY1lpN1hqQzFiS1g1VjJ4LUdvczVzTHFOWldDdWktbVR5QnVHNzhkb1pnMlBUa0dVRkFZMUVWRnprTnN3ZV84V3NTckE1SWFVNTlTUzVidVZObmREcFppQ3VLZUluOUtJRzY4TFJlOTJzU0U?oc=5)
+
+---
+
+### [Bacteriën in je mond hangen mogelijk samen met kanker. Wat kan je mond vertellen over je gezondheid? - National Geographic](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0d2MU5QYVBQLWpDQkFnRU1nZUQzX2JWMHBDS1ZmYVcwQWtaMUlIVVNvOGhnd0lvVUFOU0NjbXZrbWpHUlBvVHNpRk9SU0pIM2s0UHZNTGItTy14bDRacGN4Y2RtWmVJNlJoYlZzUGc0aWs1OGRLNDhncVA0Y0tKRHEzVll5Z1VQTkE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [National Geographic](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0d2MU5QYVBQLWpDQkFnRU1nZUQzX2JWMHBDS1ZmYVcwQWtaMUlIVVNvOGhnd0lvVUFOU0NjbXZrbWpHUlBvVHNpRk9SU0pIM2s0UHZNTGItTy14bDRacGN4Y2RtWmVJNlJoYlZzUGc0aWs1OGRLNDhncVA0Y0tKRHEzVll5Z1VQTkE?oc=5)
+
+---
+
 ### [Klimmen tegen Kanker helpt vier veelbelovende kankeronderzoeken vooruit - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekh6dkZCMUdlVlRmeXc1U2c1dldZNDVZSzNKcXkyU3hvQ1dFUnEtYnZZekVrc1R2VVpzOGFobnJjU012MGJzcjk4OE1JbDNFaVBGcUoyTnRUcTZoeHBCNm44TnBLUDVzVU9ydWpTd3FEX1FkaEZwNnVZTjlJekRwc2o5azBfUFNlaV93WW1paGdiN1l0azdLdm9LbTZUQV95bFBLQVRBX3pzTms?oc=5)
 
 2026-12-29 <span class="news-indication-tag">kanker</span>
@@ -491,56 +541,6 @@ Bron: [L1](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3Nu
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
-
----
-
-### [Amerika keurt nieuwe bloedtest goed die meerdere vormen van kanker kan opsporen](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Bright](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
-
----
-
-### [Dr. Fenna Floortje Feenstra (31) uit Middenbeemster is DJ Fennergy én doet onderzoek naar kanker - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPNnRyUFRjNm9wc3hPVDBaajJrVmFyelNINWVqaVJvTFBoZGdiekxhakdOaG9XNnBYSFdBbFh3VzdkNkNLdXE5cHBVLVJhc3BsekxNOE5yOEJYOUJETXNOYWc1WHNRWXFRNlVxYy1ma0UweEc1MGFPYlNwMTVkQm5GRlkwdW1kdzMtSlg1Y2NxU0lUdzNKa1Y0SnlxNXJtQ0k5UXV6TnBaTTdtZXU4N2ZtMkV4Q3dTc1owNGNCbml4VklWOHE2bWtWUEFwMXhSLUN2UF9wcUdPRTdJa0ZwQ0VieVhGNDB4Ym8xU2QwSk5wbzMzbVpRZ2NvRkpDWkEyMUNONUF5bFpRNXh0SEhTYUVF?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPNnRyUFRjNm9wc3hPVDBaajJrVmFyelNINWVqaVJvTFBoZGdiekxhakdOaG9XNnBYSFdBbFh3VzdkNkNLdXE5cHBVLVJhc3BsekxNOE5yOEJYOUJETXNOYWc1WHNRWXFRNlVxYy1ma0UweEc1MGFPYlNwMTVkQm5GRlkwdW1kdzMtSlg1Y2NxU0lUdzNKa1Y0SnlxNXJtQ0k5UXV6TnBaTTdtZXU4N2ZtMkV4Q3dTc1owNGNCbml4VklWOHE2bWtWUEFwMXhSLUN2UF9wcUdPRTdJa0ZwQ0VieVhGNDB4Ym8xU2QwSk5wbzMzbVpRZ2NvRkpDWkEyMUNONUF5bFpRNXh0SEhTYUVF?oc=5)
-
----
-
-### [Tom veilt truitjes van bekende wielrenners voor Kom op tegen Kanker](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkMzRTB1UFdqLTh5R2dzelNDMnhwb3BkZW9TdUdUYi1oTEhnb2VBOEJPaUxqQmVnZC1zdGZ2MWNlUlVfRDVGbWJ6cVQ1ZWdmS2xLelQzVVcxcDU4UGhWZkUwX0JIMGU1QVpNVjIwOUE1TnBKdnpMRjV2T0ZIRXY1U3d5a2xQVk45dS1lWE9yZ1RSRi1zWE02elg0YkF2NExZd0o4?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [pzc.nl](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkMzRTB1UFdqLTh5R2dzelNDMnhwb3BkZW9TdUdUYi1oTEhnb2VBOEJPaUxqQmVnZC1zdGZ2MWNlUlVfRDVGbWJ6cVQ1ZWdmS2xLelQzVVcxcDU4UGhWZkUwX0JIMGU1QVpNVjIwOUE1TnBKdnpMRjV2T0ZIRXY1U3d5a2xQVk45dS1lWE9yZ1RSRi1zWE02elg0YkF2NExZd0o4?oc=5)
-
----
-
-### [VIDEO. Hoe gaat het intussen met Inge sinds ze kanker kreeg - Joris Herregods](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWtkQlRpWVI4WHBsMThvWVpESGMzTkYxZzlDdmczOVRpWGpYSHBfS2VyZTBZQU05cGw3NUpLRl8wYW5TNnpJSnBIQTlUSnQ4eWZzdHpXY3laaWhoSW9sMnU4QTFOTHFQNVc2ay1uT01XRWJjWEx1d20zdzdpSndQLUx6cy1rWnFMQm1oa040c0ZfZm5nZzl1MXRVN3pqOFFIc0d1bXRFREZkZktuMkp4eVVNVThSbklJOXV6RGhic3ZNeVVLSnJV?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWtkQlRpWVI4WHBsMThvWVpESGMzTkYxZzlDdmczOVRpWGpYSHBfS2VyZTBZQU05cGw3NUpLRl8wYW5TNnpJSnBIQTlUSnQ4eWZzdHpXY3laaWhoSW9sMnU4QTFOTHFQNVc2ay1uT01XRWJjWEx1d20zdzdpSndQLUx6cy1rWnFMQm1oa040c0ZfZm5nZzl1MXRVN3pqOFFIc0d1bXRFREZkZktuMkp4eVVNVThSbklJOXV6RGhic3ZNeVVLSnJV?oc=5)
-
----
-
-### [Jasper Molenaar werd als kind seksueel misbruikt, zag als militair oorlogsleed en kreeg terminale kanker. Hij zet zich in voor lotgenoten. ’Erover praten is belangrijk, dat helpt’ - Haarlems Dagblad](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNNU5TeVBES09RNXFMUGx2bFAwWS1weXlSTm9GenZ3aER5eU1PZHBaSld3c29JMi1DMkFPWTlRaktRSFl4ZGh3T3JnYml4aTVBXzN3VU54VGhuVC14bWpWVWs4VHVGODZ2RGlEX0tGUFJtMnJlZjQxbUJTajlDeVkzWVNZR1B2YTZiekFDZmNqZlA1T0xqS0Q4RDBtS0p2bmxWd0xWU2t4V3lrYUlEeHNodWZNbE8wX25qSUtZMDRzRWNSXzdoMkVkMFR2X2tDTl9aZWR3X2s5VVJsVV9td1AxTFRGRUhubmZncGppdEpTek83cFlxT1F0eno2RUZlbnFYZ3ZfVE42YVlEWTU5cmp0SWdOeWJ3Xy1MOUNKRkdZWk44Z3A2YUtaSTkzM0paYnhZSDhBaTh2UzhoSUtoYmRTSlNpaE9CTHFFTUlVekJ2eUhTRHZlemc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Haarlems Dagblad](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNNU5TeVBES09RNXFMUGx2bFAwWS1weXlSTm9GenZ3aER5eU1PZHBaSld3c29JMi1DMkFPWTlRaktRSFl4ZGh3T3JnYml4aTVBXzN3VU54VGhuVC14bWpWVWs4VHVGODZ2RGlEX0tGUFJtMnJlZjQxbUJTajlDeVkzWVNZR1B2YTZiekFDZmNqZlA1T0xqS0Q4RDBtS0p2bmxWd0xWU2t4V3lrYUlEeHNodWZNbE8wX25qSUtZMDRzRWNSXzdoMkVkMFR2X2tDTl9aZWR3X2s5VVJsVV9td1AxTFRGRUhubmZncGppdEpTek83cFlxT1F0eno2RUZlbnFYZ3ZfVE42YVlEWTU5cmp0SWdOeWJ3Xy1MOUNKRkdZWk44Z3A2YUtaSTkzM0paYnhZSDhBaTh2UzhoSUtoYmRTSlNpaE9CTHFFTUlVekJ2eUhTRHZlemc?oc=5)
 
 ---
 

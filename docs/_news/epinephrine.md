@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epinephrine. 3 voorspelde indicaties."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Epinephrine
@@ -36,6 +36,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epinephrine met het
 </div>
 
 ## Gerelateerd nieuws (7)
+
+### [Chronische obstructieve longziekte (COPD) veroorzaakt jaarlijks een economische last van 2,6 biljoen VND.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWlmNHFQRDl2MGE1X2ktNEtZN3NkTlJLY2M5bTdZTE9Bd1pYRER0OTlXYk85WW5YUDI4SGozZlVGTllPcFhFckR4TWNKLTNkdWdMemhheHhsRnJudGJDQVNWT1lWYU1BU0p3aDZ5bHRnS19NT2JCSXhTeXlhMWNValVtZ0JONEh5VXJ3NlB1S25ZNTZ2MS1fTk5HT2tEdzg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Obstructieve longziekte</span>
+
+<span class="news-basis">Verband: “Obstructieve longziekte” → voorspelde indicatie “Obstructieve longziekte (obstructive lung disease)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWlmNHFQRDl2MGE1X2ktNEtZN3NkTlJLY2M5bTdZTE9Bd1pYRER0OTlXYk85WW5YUDI4SGozZlVGTllPcFhFckR4TWNKLTNkdWdMemhheHhsRnJudGJDQVNWT1lWYU1BU0p3aDZ5bHRnS19NT2JCSXhTeXlhMWNValVtZ0JONEh5VXJ3NlB1S25ZNTZ2MS1fTk5HT2tEdzg?oc=5)
+
+---
 
 ### [Bij strenge kou lopen mensen met chronische obstructieve longziekte (COPD) het risico op ademhalingsfalen en overlijden.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmlIeEpRd2tyRENNN09nLTc0eWMyZWhlZlFKNFVSZnE1WnlNTmZxS2FaREJtSlRkUDRmbjJiOS11ZTBIcXVHV1lmZWdTZE9NRGI0dU1LaEViWVFMeFRoMFZMbC12Q1d4S290RHFPb0xreDhYTU5ONml0RHNQMjdrY29acWkyUGdXMVBEMVJXMnJSNHlVb1dqVzBHYmtUSlJtWklFbQ?oc=5)
 
@@ -94,16 +104,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjlPR1F6
 <span class="news-basis">Verband: “Obstructieve longziekte” → voorspelde indicatie “Obstructieve longziekte (obstructive lung disease)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzdzalFYTXFUb2lNNkN0SXd0eU5GSHg2TExsYTlTQXpvZlFIVzhOdWc1OGtTVzd6Zm5Edm5rVFRyR2hfSE5FTDJ1R19PZDNSTjl6Y2FXSnlMc2c5ZDJOVFFFU2RReUFMR1ZBTl9kU3g1SDdQNHRNZmJKc3o2dWdXRzlVdUFjOG1qaENXanE4RQ?oc=5)
-
----
-
-### [Gevaarlijke complicaties voor mensen met chronische obstructieve longziekte.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Obstructieve longziekte</span>
-
-<span class="news-basis">Verband: “Obstructieve longziekte” → voorspelde indicatie “Obstructieve longziekte (obstructive lung disease)” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzZpc0JzUHR0bjJyWTVfMXJfaWVla2l4SVpZZE5RY01WVFlKVDRIemI0RUhGblY3OENpNUZyZlktNkVIQTJZYWxNd1FnWlR4cGh4alJmc2hiNUREZjdNa0J3UHdrRkFMUmtYeHNEUFFqYVdIOEd1d2ZETUlEWE4yYm1jcE90OElGY0FjdWFqRWFENHlTWVNMeA?oc=5)
 
 ---
 

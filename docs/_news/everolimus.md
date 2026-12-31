@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Everolimus. 8 voorspelde indicaties."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Everolimus
@@ -89,6 +89,16 @@ Bron: [de Stentor](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVhMUXB1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
 
 Bron: [National Geographic](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0d2MU5QYVBQLWpDQkFnRU1nZUQzX2JWMHBDS1ZmYVcwQWtaMUlIVVNvOGhnd0lvVUFOU0NjbXZrbWpHUlBvVHNpRk9SU0pIM2s0UHZNTGItTy14bDRacGN4Y2RtWmVJNlJoYlZzUGc0aWs1OGRLNDhncVA0Y0tKRHEzVll5Z1VQTkE?oc=5)
+
+---
+
+### [De leiding van het Bach Mai-ziekenhuis maakt zich zorgen over de 'boosdoeners' die kanker en hart- en vaatziekten veroorzaken.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Bron: [De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYV
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
 
 Bron: [Bright](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
-
----
-
-### [Dr. Fenna Floortje Feenstra (31) uit Middenbeemster is DJ Fennergy én doet onderzoek naar kanker - Noordhollands Dagblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPNnRyUFRjNm9wc3hPVDBaajJrVmFyelNINWVqaVJvTFBoZGdiekxhakdOaG9XNnBYSFdBbFh3VzdkNkNLdXE5cHBVLVJhc3BsekxNOE5yOEJYOUJETXNOYWc1WHNRWXFRNlVxYy1ma0UweEc1MGFPYlNwMTVkQm5GRlkwdW1kdzMtSlg1Y2NxU0lUdzNKa1Y0SnlxNXJtQ0k5UXV6TnBaTTdtZXU4N2ZtMkV4Q3dTc1owNGNCbml4VklWOHE2bWtWUEFwMXhSLUN2UF9wcUdPRTdJa0ZwQ0VieVhGNDB4Ym8xU2QwSk5wbzMzbVpRZ2NvRkpDWkEyMUNONUF5bFpRNXh0SEhTYUVF?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Liposarcoom (liposarcoma)” (L2)</span>
-
-Bron: [Noordhollands Dagblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPNnRyUFRjNm9wc3hPVDBaajJrVmFyelNINWVqaVJvTFBoZGdiekxhakdOaG9XNnBYSFdBbFh3VzdkNkNLdXE5cHBVLVJhc3BsekxNOE5yOEJYOUJETXNOYWc1WHNRWXFRNlVxYy1ma0UweEc1MGFPYlNwMTVkQm5GRlkwdW1kdzMtSlg1Y2NxU0lUdzNKa1Y0SnlxNXJtQ0k5UXV6TnBaTTdtZXU4N2ZtMkV4Q3dTc1owNGNCbml4VklWOHE2bWtWUEFwMXhSLUN2UF9wcUdPRTdJa0ZwQ0VieVhGNDB4Ym8xU2QwSk5wbzMzbVpRZ2NvRkpDWkEyMUNONUF5bFpRNXh0SEhTYUVF?oc=5)
 
 ---
 

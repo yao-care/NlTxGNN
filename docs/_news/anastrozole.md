@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Anastrozole. 5 voorspelde indicaties."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Anastrozole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Anastrozole?">
-<strong>Anastrozole</strong> heeft momenteel <strong>46 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Anastrozole</strong> heeft momenteel <strong>45 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (46)
+## Gerelateerd nieuws (45)
 
 ### [Broadway-veteranen lopen halve marathon ter nagedachtenis aan Bret Hanna-Shuford en voor onderzoek naar bloedkanker](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXU2U1AtaGFGREFFNEowcEJHc1NURW5NTkRjODg2MmxHOEY3RXlWcEQxVXhzWFl0SEFKM3M2a1BfYTJ0eWJZLWUwb1psTWZ4b0wzUG0yb2Nab09iOW5nMnFOdUxkQlV0VkJtMGhtVGtpMGpESFZQQllIcktpdVFnN2pEWDlMWXJ3R2dWbHRGZlpKUHFZcHVONlVaaklPYjhES2liMl9LbHV6a0s2Y1NwYTFoYzl1YWtCa3JQeE12alJGUnl2bG5vV0F1M3o0dEgzWnF1VFVBZ2lER0tWWlB0MDJxMWE?oc=5)
 
@@ -486,16 +486,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzh0WlV3
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlo5NW12RDJtWjJWQjVobWVPcEdMN0dvZ3FFT1ppeDJ6WkJyNXRhdHRwVVR5MUF4VXNCbFFCeDZ2cVdVQlBFR19qbTMtLVVKQXRhSEZsSDdpZ05Va3d2R01qLUctMEdRdFB4dm9ISkg4czZZNVlodFpfcGpXaXE5QnZiQWlvQVJJNDBfb09ER091cC1HUGxTVy1R?oc=5)
-
----
-
-### [Er is meer dan 330 miljoen VND gedoneerd ter ondersteuning van een mannelijke student uit de provincie Nghe An die aan leukemie lijdt.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3U3Y0NCd0E1N0I4YUp5ajhiQk1jUDZuYlpHMUFoZjhiWldVOEZoc2Q4NlRSY2lENHgxTjFDbE9remVJa01vQ3JQeGhENDBfMEZUb3ltWmlpNFVfbVN3U3RPSlI3YTAxVGE4SHI2RURQak1KNFZKYmMySy1qNFFTWUlTNmVTM25zNEpyOFNzd09mWGho?oc=5)
-
-2026-12-01 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3U3Y0NCd0E1N0I4YUp5ajhiQk1jUDZuYlpHMUFoZjhiWldVOEZoc2Q4NlRSY2lENHgxTjFDbE9remVJa01vQ3JQeGhENDBfMEZUb3ltWmlpNFVfbVN3U3RPSlI3YTAxVGE4SHI2RURQak1KNFZKYmMySy1qNFFTWUlTNmVTM25zNEpyOFNzd09mWGho?oc=5)
 
 ---
 

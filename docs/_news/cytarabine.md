@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cytarabine. 9 voorspelde indicaties."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Cytarabine
@@ -90,6 +90,16 @@ Bron: [de Stentor](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVhMUXB1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [National Geographic](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0d2MU5QYVBQLWpDQkFnRU1nZUQzX2JWMHBDS1ZmYVcwQWtaMUlIVVNvOGhnd0lvVUFOU0NjbXZrbWpHUlBvVHNpRk9SU0pIM2s0UHZNTGItTy14bDRacGN4Y2RtWmVJNlJoYlZzUGc0aWs1OGRLNDhncVA0Y0tKRHEzVll5Z1VQTkE?oc=5)
+
+---
+
+### [De leiding van het Bach Mai-ziekenhuis maakt zich zorgen over de 'boosdoeners' die kanker en hart- en vaatziekten veroorzaken.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMihwJBVV95cUxNME56RXo1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [Nieuws.nl](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXNDbU1iQU1HYmNJRHAwTjJPMWJJTFdwUDBHNTU0TnBVTW5haEw2QmpYMkRGdm8tRGUyWEVNWGdoMGJlalVSdExmVk1LZzFGQWlqVHVNd3ZGczBmb05XTmxQLWZQeVFzUWluSXFmS0VlU2tNYnNFMVl1VDFDNVRabG83V0FIRnl3OEdmd0N0MjQ5S1B3UVVhUUlaR1F1WktXTmVIX21OUlZSanJJM1E?oc=5)
-
----
-
-### [Kan Viagra voorkomen dat kanker uitzaait? Wetenschappers zien kansen - Men's Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFF0VTRSX1N3OVJEM1V4VXRoZ3FfQ0MtYlFvVzR2WnlRRVNtRHg1c0FvalhzaTZDcVdtVjBqbXc3VVhTaHJ4YVBvRVdsVWJhVEpNa05IaTV0RHA0ck9PMlBUbTlSMzk3Vkw1Q1BpbG1zWnNNMUpCcmRwdGJESVVhMGZadHZsQkVEbUZmZFMxeExWOS15WXJseWtnNEV6NENKSnNRS2VOaGkzNjdjbmRv?oc=5)
-
-2026-12-22 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Men's Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFF0VTRSX1N3OVJEM1V4VXRoZ3FfQ0MtYlFvVzR2WnlRRVNtRHg1c0FvalhzaTZDcVdtVjBqbXc3VVhTaHJ4YVBvRVdsVWJhVEpNa05IaTV0RHA0ck9PMlBUbTlSMzk3Vkw1Q1BpbG1zWnNNMUpCcmRwdGJESVVhMGZadHZsQkVEbUZmZFMxeExWOS15WXJseWtnNEV6NENKSnNRS2VOaGkzNjdjbmRv?oc=5)
 
 ---
 

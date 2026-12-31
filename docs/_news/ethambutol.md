@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Ethambutol. 5 voorspelde indicaties."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Ethambutol?">
-<strong>Ethambutol</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Ethambutol</strong> heeft momenteel <strong>17 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Ethambutol met het 
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (16)
+## Gerelateerd nieuws (17)
+
+### [Proactieve screening en verbeterde diagnostische en behandelingsmogelijkheden voor tuberculose en longziekten.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0c0dFVwelNqcFBFaDNGaXM0Q3VTdFU0bkZpZFEtc0Z5UFlGMU5lamV1SzlYZzVLWVpKSVZvQXpqamxaZnJxRkg2VXFndmpILUJ0MkdFNFdGWlM1dFU1Y0YtSmhMSzlBLXdXaEczT0haWVRnaW9IemwwSm8xWl92M1RWSDRBMnJTVVlpMU4xa0paUkRVWHpNQlp1MVptQUFRdXBHanJKTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tuberculose</span>
+
+<span class="news-basis">Verband: “tuberculose” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0c0dFVwelNqcFBFaDNGaXM0Q3VTdFU0bkZpZFEtc0Z5UFlGMU5lamV1SzlYZzVLWVpKSVZvQXpqamxaZnJxRkg2VXFndmpILUJ0MkdFNFdGWlM1dFU1Y0YtSmhMSzlBLXdXaEczT0haWVRnaW9IemwwSm8xWl92M1RWSDRBMnJTVVlpMU4xa0paUkRVWHpNQlp1MVptQUFRdXBHanJKTQ?oc=5)
+
+---
 
 ### [Meningokokkenziekte is gevaarlijk omdat de symptomen, zoals koorts en hoofdpijn, gemakkelijk over het hoofd worden gezien.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmlNYndKS3VQNjEzRjJka0gzSnh5VzVyUWZzTlJZcUxXTkdjb0p1VG1TamVwOVN4RlFCR04zRERxMlhJbzhGVGNhR05xN0x5YXh3T3hOTXhiMzlub3RSMkdYZWpLSFNEakt2ZjV1R09pcVhHQkNla0NKNGpHd3hySTd2RU5heGRuLWhRdWctRGc0R19MVk1fWQ?oc=5)
 

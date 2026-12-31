@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over bloedkanker (myeloid leukemia)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over bloedkanker (myeloid leukemia). 45 berichten, 4 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over bloedkanker (myeloid leukemia). 44 berichten, 4 gerelateerde geneesmiddelen."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over bloedkanker (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over bloedkanker (myeloid leukemia)?">
-<strong>bloedkanker (myeloid leukemia)</strong> heeft momenteel <strong>45 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
+<strong>bloedkanker (myeloid leukemia)</strong> heeft momenteel <strong>44 nieuwsberichten</strong> en 4 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “bloedkanker” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (45)
+## Gerelateerd nieuws (44)
 
 ### [Broadway-veteranen lopen halve marathon ter nagedachtenis aan Bret Hanna-Shuford en voor onderzoek naar bloedkanker](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXU2U1AtaGFGREFFNEowcEJHc1NURW5NTkRjODg2MmxHOEY3RXlWcEQxVXhzWFl0SEFKM3M2a1BfYTJ0eWJZLWUwb1psTWZ4b0wzUG0yb2Nab09iOW5nMnFOdUxkQlV0VkJtMGhtVGtpMGpESFZQQllIcktpdVFnN2pEWDlMWXJ3R2dWbHRGZlpKUHFZcHVONlVaaklPYjhES2liMl9LbHV6a0s2Y1NwYTFoYzl1YWtCa3JQeE12alJGUnl2bG5vV0F1M3o0dEgzWnF1VFVBZ2lER0tWWlB0MDJxMWE?oc=5)
 
@@ -384,14 +384,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzh0WlV3
 2026-12-02
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlo5NW12RDJtWjJWQjVobWVPcEdMN0dvZ3FFT1ppeDJ6WkJyNXRhdHRwVVR5MUF4VXNCbFFCeDZ2cVdVQlBFR19qbTMtLVVKQXRhSEZsSDdpZ05Va3d2R01qLUctMEdRdFB4dm9ISkg4czZZNVlodFpfcGpXaXE5QnZiQWlvQVJJNDBfb09ER091cC1HUGxTVy1R?oc=5)
-
----
-
-### [Er is meer dan 330 miljoen VND gedoneerd ter ondersteuning van een mannelijke student uit de provincie Nghe An die aan leukemie lijdt.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3U3Y0NCd0E1N0I4YUp5ajhiQk1jUDZuYlpHMUFoZjhiWldVOEZoc2Q4NlRSY2lENHgxTjFDbE9remVJa01vQ3JQeGhENDBfMEZUb3ltWmlpNFVfbVN3U3RPSlI3YTAxVGE4SHI2RURQak1KNFZKYmMySy1qNFFTWUlTNmVTM25zNEpyOFNzd09mWGho?oc=5)
-
-2026-12-01
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3U3Y0NCd0E1N0I4YUp5ajhiQk1jUDZuYlpHMUFoZjhiWldVOEZoc2Q4NlRSY2lENHgxTjFDbE9remVJa01vQ3JQeGhENDBfMEZUb3ltWmlpNFVfbVN3U3RPSlI3YTAxVGE4SHI2RURQak1KNFZKYmMySy1qNFFTWUlTNmVTM25zNEpyOFNzd09mWGho?oc=5)
 
 ---
 

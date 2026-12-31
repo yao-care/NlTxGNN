@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over Mantelcellymfoom (mantle cell lymphoma)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over Mantelcellymfoom (mantle cell lymphoma). 1 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over Mantelcellymfoom (mantle cell lymphoma). 2 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Mantelcellymfoom (mantle cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Mantelcellymfoom (mantle cell lymphoma)?">
-<strong>Mantelcellymfoom (mantle cell lymphoma)</strong> heeft momenteel <strong>1 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>Mantelcellymfoom (mantle cell lymphoma)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “Mantelcellymfoom” en
 </ul>
 </div>
 
-## Gerelateerd nieuws (1)
+## Gerelateerd nieuws (2)
+
+### [TransThera Sciences dient eerste patiënt dosis toe in klinische studie naar geneesmiddel tegen mantelcellymfoom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYzk5eHk3NmI4WG9NTmRmb3ppQUFpNlVKY05CeUJYcXpnVjV0VUhmQ0lIcS14LVFUckNmVEltM2pLUFliYlpIMnZfWjdfTEI0MF9LTW1OVUx5Wm8ySDVTenp4endlX1dGLUJ2VU9IR3JUWURodjhNSVc2YkRmcmU1Sy1WNjdrdE93SUNlNFJnSnFBMTlqTHFxdkowOW9MUUthc2szZHdfa2stVVVLYUpUYTB3ZFJuYzdjdWx2ZE90dlgxc0IwSjktVF9Yd093QXMwMDVzS0Rzc21xX0lqZVhUTU02ZE9WSEFJUnZjZ21UdEE?oc=5)
+
+2026-12-28
+
+Bron: [MarketScreener Nederland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYzk5eHk3NmI4WG9NTmRmb3ppQUFpNlVKY05CeUJYcXpnVjV0VUhmQ0lIcS14LVFUckNmVEltM2pLUFliYlpIMnZfWjdfTEI0MF9LTW1OVUx5Wm8ySDVTenp4endlX1dGLUJ2VU9IR3JUWURodjhNSVc2YkRmcmU1Sy1WNjdrdE93SUNlNFJnSnFBMTlqTHFxdkowOW9MUUthc2szZHdfa2stVVVLYUpUYTB3ZFJuYzdjdWx2ZE90dlgxc0IwSjktVF9Yd093QXMwMDVzS0Rzc21xX0lqZVhUTU02ZE9WSEFJUnZjZ21UdEE?oc=5)
+
+---
 
 ### [BeOne Medicines Ltd. kondigt resultaten aan van de fase 3-MANGROVE-studie waarin BRUKINSA plus rituximab wordt geëvalueerd tegenover bendamustine plus rituximab bij volwassenen met niet eerder behandeld mantelcellymfoom - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnVXakstci1nejNBeGh4Nk5ETU9zSHRLZ3dVMVk1VXFYWFB5R0JmaGZ1Wjg2THB4V3YwRFFVU1BKcS05TnktZ0pTbXZDNzV0MEE3UTJuVzdvdzlKTmFmVHM0aGdsbExPNnotVXNfdEZUMS1tY04wMTZ2V2NjSTh3bExYMzJ6ZmY1RFY3UTh2RjJ0MWg2bXIyVXdab0lpX25zd0MxV2s2UFJJeDJ4Z2gzYmUxcUhxUk9LMXlic0dqY0VDaEs0N1o0cDZ1d0ZtVW44V010WWQ3ak03eEtibHUtWjRkUHhnZGlaZFRkN2o3TQ?oc=5)
 

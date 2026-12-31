@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Doxorubicin. 8 voorspelde indicaties."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Doxorubicin
@@ -89,6 +89,16 @@ Bron: [de Stentor](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVhMUXB1
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [National Geographic](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0d2MU5QYVBQLWpDQkFnRU1nZUQzX2JWMHBDS1ZmYVcwQWtaMUlIVVNvOGhnd0lvVUFOU0NjbXZrbWpHUlBvVHNpRk9SU0pIM2s0UHZNTGItTy14bDRacGN4Y2RtWmVJNlJoYlZzUGc0aWs1OGRLNDhncVA0Y0tKRHEzVll5Z1VQTkE?oc=5)
+
+---
+
+### [De leiding van het Bach Mai-ziekenhuis maakt zich zorgen over de 'boosdoeners' die kanker en hart- en vaatziekten veroorzaken.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Bron: [Nieuws.nl](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXNDbU1iQ
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
 
 Bron: [Men's Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFF0VTRSX1N3OVJEM1V4VXRoZ3FfQ0MtYlFvVzR2WnlRRVNtRHg1c0FvalhzaTZDcVdtVjBqbXc3VVhTaHJ4YVBvRVdsVWJhVEpNa05IaTV0RHA0ck9PMlBUbTlSMzk3Vkw1Q1BpbG1zWnNNMUpCcmRwdGJESVVhMGZadHZsQkVEbUZmZFMxeExWOS15WXJseWtnNEV6NENKSnNRS2VOaGkzNjdjbmRv?oc=5)
-
----
-
-### [Marie Moreale, vrouw van Anderlecht-speler Bertaccini, vecht terug na haatberichten: “Iemand kanker toewensen, vinden we dat normaal?”](https://news.google.com/rss/articles/CBMijwJBVV95cUxPVlEzVmRncmZIbHVWOGxCNHlIZElfbldnOGNkV2JPaWYzbTNxYkI0Z0c2UlRONFZIaV93MVNGNnA5OFBaS005bHBlaEdoc3dLRkdPaWJGR2dVRFloSFpoWjhZQ2t0N09TdzVmLVA1cHhRQllCeWNIRDd2cXhnX01wQy02SDZLOG5TR2NFNE50RThpcUUyaG1JYVJSb21EX1dVUjZ5a2Z6UkRUMmk3Sk5KVXhzcnBTSThyVmdfc2Q4bmhjazlOR1dDQ1VIVFQtTFRwLWhDQ1ZhUVozX01tbXZLQUJHOHBySGJ5VDNrNGUwY2stV3d1cE92c3R4aVcxVkpoU09rRXdKMTZuMVdUbUg4?oc=5)
-
-2026-12-22 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Ewing-sarcoom (Ewing sarcoma)” (L2)</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMijwJBVV95cUxPVlEzVmRncmZIbHVWOGxCNHlIZElfbldnOGNkV2JPaWYzbTNxYkI0Z0c2UlRONFZIaV93MVNGNnA5OFBaS005bHBlaEdoc3dLRkdPaWJGR2dVRFloSFpoWjhZQ2t0N09TdzVmLVA1cHhRQllCeWNIRDd2cXhnX01wQy02SDZLOG5TR2NFNE50RThpcUUyaG1JYVJSb21EX1dVUjZ5a2Z6UkRUMmk3Sk5KVXhzcnBTSThyVmdfc2Q4bmhjazlOR1dDQ1VIVFQtTFRwLWhDQ1ZhUVozX01tbXZLQUJHOHBySGJ5VDNrNGUwY2stV3d1cE92c3R4aVcxVkpoU09rRXdKMTZuMVdUbUg4?oc=5)
 
 ---
 

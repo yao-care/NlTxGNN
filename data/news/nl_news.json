@@ -1,29 +1,41 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-31T07:12:15.362875+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-31T20:09:16.125577+00:00",
+  "count": 7,
   "news": [
     {
-      "id": "f551de2f460b",
-      "title": "In Congo zijn al meer dan 7000 mensen overleden aan ebola, virus verspreidt zich sneller dan bij eerdere uitbraken - AD.nl",
-      "published": "2026-12-27T18:53:58+00:00",
-      "summary": "In Congo zijn al meer dan 7000 mensen overleden aan ebola, virus verspreidt zich sneller dan bij eerdere uitbraken&nbsp;&nbsp;AD.nlTexelse arts in Congo: „Met ebolapak aan ben ik op de veiligste plek”&nbsp;&nbsp;Reformatorisch DagbladEbola blijft woeden in Congo: “Sense of urgency ontbreekt volledig”&nbsp;&nbsp;De StandaardCongo telt dit jaar 7000 doden door uitbraak van ebola&nbsp;&nbsp;Leidsch DagbladEbola bereikt Congolese rivierhaven Kisangani, vrees voor Kinshasa neemt toe&nbsp;&nbsp;upday ",
+      "id": "69efb5841c61",
+      "title": "Na de feestdagen meer hartproblemen: 'Één keer een hele snelle hartritmestoornis' - NPO Radio 1",
+      "published": "2026-12-30T15:16:59+00:00",
+      "summary": "Na de feestdagen meer hartproblemen: 'Één keer een hele snelle hartritmestoornis'&nbsp;&nbsp;NPO Radio 1Tussen kerst en oud en nieuw zijn de meeste ziekenhuisopnames vanwege hartproblemen: hoe dat zit&nbsp;&nbsp;EenVandaagGroter risico op hartaanval rond jaarwisseling: zo zit dat&nbsp;&nbsp;RTL.nlHartproblemen pieken op 30 en 31 december: dit moet u weten over het ‘holiday heart syndrome’&nbsp;&nbsp;De Morgen",
       "sources": [
         {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeWhvTVdVak0wTHlxNzh0TV9wUGdqT0NKRjBQS0w1N0pnLTB1YWh3OV9ONl9PU3J0dWY0VW1wZk1mTm1KWm9rbUZUalM0c0pScFh1ZGcwdTBhN2ZrbzdlcDdyR09aU1FNUkpEZHNaQmRSRExiSGhqd2hRbFUwZGVsUmQ1SzNBN1R5MWpnQk9MVzF6TFF0b3JGanVjMzItNkZ2aFJYbEtNREJrUTRTT2RlaXVFenZkaktNc1VoWWlrY0JGaUpHVGthVUd3TjI3UVV3amFzMHhOcUItTjRfY3ZQSk9CMm5vUkU?oc=5"
+          "name": "NPO Radio 1",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMThNVFc5V1VHNDZOWGU2VnJBcE85bEtGeDNnM0d1b1JQeVZaQ0lOeEZsY0t3SU9ZUnhRejZMc1dVMDZNc1pHNU5ZRFMtYWNWRmhNQkVhQjZoZ1R6cGlYNENia1ZOaml0Yy1hZXZmaEgyajlEc0NuT01iWGFoMzg3azJmSy1vY3pUalBoaHBybjhNZDN5YnFRTjR3M25RVnBfeTVDcjdlTUM4eXRTaUNBcGIzQnA1QnJpQjBrcUFTSElCUE1ZZHpjMFBmRUVWWk9UdFE?oc=5"
         }
       ]
     },
     {
-      "id": "3a3d91e4e56e",
-      "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen - AD.nl",
-      "published": "2026-12-24T11:44:42+00:00",
-      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlArtsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUNieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen&nbsp;&nbsp;NOSGeboortezorg wil dat baby’s in de toekomst drie grote doses vitamine K krijgen&nbsp;&nbsp;Nationale ZorggidsAdvies aan minister: geef baby drie keer een hoge dosis vitamine K&nbsp;&nbsp;RTL.nl",
+      "id": "9c26b751f82d",
+      "title": "Opinie: Waarom sociaal contact net zo belangrijk is als bewegen - de Volkskrant",
+      "published": "2026-12-30T19:01:02+00:00",
+      "summary": "Opinie: Waarom sociaal contact net zo belangrijk is als bewegen&nbsp;&nbsp;de VolkskrantNiet alleen gezond eten en voldoende bewegen: ook sociale contacten hangen samen met een gezonder hart op latere leeftijd&nbsp;&nbsp;GezondnuSterke sociale contacten beschermen de hartgezondheid.&nbsp;&nbsp;The European Times",
       "sources": [
         {
-          "name": "AD.nl",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT29yUExuOHVYLWc2OVVEMmpNenFiUVcwTmRKUXR6X19TcURIRzRDbVVweUlyaXNrcUt1WGFBZ1NqaWRjdERYd0ZVbFNsaXdRSGM2ZGh3ZEZlWEpCTF9ZOTh4bW4yRXducm1nTmdMVDNUV05LUC1qMzFOc002ckoxVXRjSXZTN2ZZZUpyUjlveUlINlN5OTM5REhpWm1rV19OcU85OTJvNDNGNmZYZDd5NklKZjRpUjA?oc=5"
+          "name": "de Volkskrant",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1FncTB5NWZTMF91UnV5Qm9SdnI5TE9ZSzNNSkZ3VHE4bVpQcEZqNW1yMGNVR1dtVTBncERoa0gzUWpBYTNINHdaeUo5blRhSmU4Z0VYYjVjUjkxQjVkSkJTNmNxZ3ZveVhLd0d3a3cxRmRPMUtPUG5scmxjbUJHOWpnX2NXOGZCMkRqR3NxZ3dNY0xJS3RVVTVXRXNLck8xLTRVYXRoNUw3N0pVc0hfQzY5NA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f21536f8103f",
+      "title": "Groot deel van vrouwen heeft een ijzertekort, te weinig mediche kennis bij artsen - NPO Radio 1",
+      "published": "2026-12-30T16:36:37+00:00",
+      "summary": "Groot deel van vrouwen heeft een ijzertekort, te weinig mediche kennis bij artsen&nbsp;&nbsp;NPO Radio 1",
+      "sources": [
+        {
+          "name": "NPO Radio 1",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdU9hTXlVVlZOMWpPdXZQdmZnV19SWnVVN2R1VEFQQWVRNjRpN3JiN2V6anJSaXJKRVhHcUd0bjVOYzY4RFpmd2tFUk9WWW85ZWREQW9XcktnaWxzLWY5WnhHemlXdmVoOGZtSWs4RDZQUXpVQmRzajZIS3VFS3pGSEhSSERQa1ZaT0hZSmd2MkhLSVczNnh5QU1neFQ3dHVnRlVuZHRRQjRtNGhES3hlWWptd210OXlOU3ZicWdhMlpMeDFUNTBZZmR2REhQSC1fTU81MzRYNWRad3gzQnVIcVMwWG5COEZKdGFENG1TLThITWxyTVl2SVdZYlZKYmpXTHlsZW5zZGJPdUVneTkwYlVLT0VoS0xuSWlQRTdn?oc=5"
         }
       ]
     },
@@ -40,14 +52,14 @@
       ]
     },
     {
-      "id": "c9562ffa26d6",
-      "title": "“De bloedtest kan de ziekte al opsporen 10 jaar voor de éérste symptomen”: neuroloog over 4 doorbraken in de strijd tegen alzheimer - HLN",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "“De bloedtest kan de ziekte al opsporen 10 jaar voor de éérste symptomen”: neuroloog over 4 doorbraken in de strijd tegen alzheimer&nbsp;&nbsp;HLN",
+      "id": "2cede29dfad6",
+      "title": "Bacteriën in je mond hangen mogelijk samen met kanker. Wat kan je mond vertellen over je gezondheid? - National Geographic",
+      "published": "2026-12-30T09:37:01+00:00",
+      "summary": "Bacteriën in je mond hangen mogelijk samen met kanker. Wat kan je mond vertellen over je gezondheid?&nbsp;&nbsp;National Geographic",
       "sources": [
         {
-          "name": "HLN",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQTdNY3k4VTVLY1NFM29kVGtFd2FyWFhQWkhTcUpRT0ZpQnd5UE5FTjdLUTRtVy1fd0JDajBHQzZFYlNvbjhLV2VhRGliRGNrNkFuNTZJejB5VXo2ZEhaTjRKenlaOGZWZTQ4T2RGM0gtSFNWNkdiTFgxNkJ0TmlxeEJMTHZDa291VGE5cHNRc3RVaDJlU2s0SDAzeXZJbGo4WjYyYnBYcEgyUHh0aHVzVVYxaTQtNzVYNzhjNUVSd0JscFViUzZiRWNqZjg1aVlMZG5ydVBrUUl5dHNlTTlTY3NBU25QT3Q0RXZVcnBXR0M4THJJWXZudi13ZUE?oc=5"
+          "name": "National Geographic",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0d2MU5QYVBQLWpDQkFnRU1nZUQzX2JWMHBDS1ZmYVcwQWtaMUlIVVNvOGhnd0lvVUFOU0NjbXZrbWpHUlBvVHNpRk9SU0pIM2s0UHZNTGItTy14bDRacGN4Y2RtWmVJNlJoYlZzUGc0aWs1OGRLNDhncVA0Y0tKRHEzVll5Z1VQTkE?oc=5"
         }
       ]
     },

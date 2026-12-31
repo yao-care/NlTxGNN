@@ -63,12 +63,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Nieuws over Amantadine",
-      "count": 41
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 41
+      "count": 50
     }
   ],
   "/drugs/amiodarone/": [
@@ -104,12 +104,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/neuroblastoma/",
@@ -186,7 +186,7 @@
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Nieuws over Mantelcellymfoom (mantle cell lymphoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bicalutamide/": [
@@ -638,7 +638,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 45
+      "count": 44
     }
   ],
   "/drugs/droperidol/": [
@@ -675,28 +675,16 @@
       "count": 3
     }
   ],
-  "/drugs/emtricitabine/": [
-    {
-      "url": "/news/emtricitabine/",
-      "title": "Nieuws over Emtricitabine",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infection/",
-      "title": "Nieuws over aids (HIV infection)",
-      "count": 1
-    }
-  ],
   "/drugs/entacapone/": [
     {
       "url": "/news/entacapone/",
       "title": "Nieuws over Entacapone",
-      "count": 41
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nieuws over PLAN (pla2g6-associated neurodegeneration)",
-      "count": 41
+      "count": 50
     }
   ],
   "/drugs/epinephrine/": [
@@ -720,7 +708,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -737,12 +725,17 @@
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
       "count": 15
+    },
+    {
+      "url": "/news/tuberculosis/",
+      "title": "Nieuws over tuberculose (tuberculosis)",
+      "count": 1
     },
     {
       "url": "/news/peritonitis/",
@@ -1011,6 +1004,18 @@
       "url": "/news/insomnia/",
       "title": "Nieuws over slapeloosheid (insomnia)",
       "count": 3
+    }
+  ],
+  "/drugs/isoniazid/": [
+    {
+      "url": "/news/isoniazid/",
+      "title": "Nieuws over Isoniazid",
+      "count": 1
+    },
+    {
+      "url": "/news/tuberculosis/",
+      "title": "Nieuws over tuberculose (tuberculosis)",
+      "count": 1
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1788,7 +1793,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over bloedkanker (myeloid leukemia)",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/liver-sarcoma/",

@@ -379,12 +379,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nieuws over Cilastatin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nieuws over salmonella (salmonellosis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -790,7 +790,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nieuws over Famciclovir",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -800,7 +800,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "Nieuws over waterpokken (chickenpox)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/felbamate/": [
@@ -1415,12 +1415,12 @@
     {
       "url": "/news/pimecrolimus/",
       "title": "Nieuws over Pimecrolimus",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "Nieuws over roos (seborrheic dermatitis)",
-      "count": 30
+      "count": 31
     }
   ],
   "/drugs/pimozide/": [
@@ -1569,12 +1569,12 @@
     {
       "url": "/news/spironolactone/",
       "title": "Nieuws over Spironolactone",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nieuws over hypertensie (hypertension)",
-      "count": 5
+      "title": "Nieuws over hoge bloeddruk (hypertension)",
+      "count": 6
     },
     {
       "url": "/news/heart-failure/",
@@ -1754,12 +1754,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nieuws over Vancomycin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nieuws over salmonella (salmonellosis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/vecuronium/": [

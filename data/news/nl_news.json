@@ -1,20 +1,8 @@
 {
   "source": "nl_news",
-  "fetched_at": "2026-12-30T19:51:41.446320+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-31T07:12:15.362875+00:00",
+  "count": 6,
   "news": [
-    {
-      "id": "e0b5ba38da04",
-      "title": "Meer luchtweginfecties in Suriname vlak voor jaarwisseling, ministerie adviseert mondkapje bij drukte - Waterkant",
-      "published": "2026-12-30T04:30:00+00:00",
-      "summary": "Meer luchtweginfecties in Suriname vlak voor jaarwisseling, ministerie adviseert mondkapje bij drukte&nbsp;&nbsp;WaterkantRIVM ziet vroege griepgolf in Nederland: griepvaccin beschermt mogelijk minder goed&nbsp;&nbsp;Transport OnlineVolksgezondheid waarschuwt voor toename luchtweginfecties&nbsp;&nbsp;Sun News SurinameZiekenhuisopnames voor luchtweginfecties al op piekniveau van vorige winters&nbsp;&nbsp;ArtsenkrantGriepvirus neemt verder toe, corona blijft op hoog niveau aanwezig&nbsp;&nbsp;West",
-      "sources": [
-        {
-          "name": "Waterkant",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZlpQcFFoN3pTMk1KdFhxWjJ2eGdfd19wZE1pYVVfMmRNalQ1N1k2TFFBSjRWc2JPQ0FCVXhBNHpHdTZZb2hrQm5pVUtLdWRac181T1FrZTVGQS1xQjBJclBFNm5aekRCUnFraVRmZU00eU0zNUdfbFlEbW9mOHJ2Q0t2UmNxRU1BUjM1anFZR1RwWnZyRFdQWi0yWF9HM0xDcFA5cmlhYU82ZkZoRmlTamg1d0xPREhwR0NYSFk3bnh3ZDNueVdmT1FsMW4ycW9BY0F6Y2cxVjc4YVdla0MzQQ?oc=5"
-        }
-      ]
-    },
     {
       "id": "f551de2f460b",
       "title": "In Congo zijn al meer dan 7000 mensen overleden aan ebola, virus verspreidt zich sneller dan bij eerdere uitbraken - AD.nl",
@@ -31,7 +19,7 @@
       "id": "3a3d91e4e56e",
       "title": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen - AD.nl",
       "published": "2026-12-24T11:44:42+00:00",
-      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlArtsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUNieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen&nbsp;&nbsp;NOSGeef pasgeboren baby’s drie keer een hoge dosis vitamine K om hersenbloedingen te voorkomen, luidt nieuw advies&nbsp;&nbsp;de VolkskrantGeboortezorg wil dat baby’s in de toekomst drie grote doses vitamine K krijgen&nbsp;&nbsp;Nationale Zor",
+      "summary": "Artsen adviseren: pasgeboren baby’s moeten veel hogere dosis vitamine K krijgen&nbsp;&nbsp;AD.nlArtsen adviseren baby's drie hoge doses vitamine K-druppels te geven&nbsp;&nbsp;NUNieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen&nbsp;&nbsp;NOSGeboortezorg wil dat baby’s in de toekomst drie grote doses vitamine K krijgen&nbsp;&nbsp;Nationale ZorggidsAdvies aan minister: geef baby drie keer een hoge dosis vitamine K&nbsp;&nbsp;RTL.nl",
       "sources": [
         {
           "name": "AD.nl",

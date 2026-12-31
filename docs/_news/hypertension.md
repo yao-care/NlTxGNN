@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nieuws over hypertensie (hypertension)"
+title: "Nieuws over hoge bloeddruk (hypertension)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over hypertensie (hypertension). 5 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over hoge bloeddruk (hypertension). 6 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
-# Nieuws over hypertensie (hypertension)
+# Nieuws over hoge bloeddruk (hypertension)
 
 [← Terug naar nieuwsoverzicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welk nieuws is er over hypertensie (hypertension)?">
-<strong>hypertensie (hypertension)</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<p class="key-answer" data-question="Welk nieuws is er over hoge bloeddruk (hypertension)?">
+<strong>hoge bloeddruk (hypertension)</strong> heeft momenteel <strong>6 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
-Deze pagina bundelt het laatste gezondheidsnieuws over “hypertensie” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
+Deze pagina bundelt het laatste gezondheidsnieuws over “hoge bloeddruk” en toont afzonderlijk de geneesmiddelen in de NlTxGNN-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “hypertensie” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (5)
+## Gerelateerd nieuws (6)
+
+### [Wat kun je zelf doen tegen een hoge bloeddruk? - Quest NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxQajBEUUd3bjJvU1hkVmdqZXZwTlNZRmxWZ2JaR2Jvd1JNZVA2UkJ0N21kWFFpQVhPN3U3RTBZbzhGckF6Q1ZjSHktMFEwVGZsc0I3RFFSbDIycnRYTUxwRlBoNWszMllZMFlBU1lqVFg2aHVxV18tVWs4SXdETExwcG9B?oc=5)
+
+2026-12-25
+
+Bron: [Quest NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxQajBEUUd3bjJvU1hkVmdqZXZwTlNZRmxWZ2JaR2Jvd1JNZVA2UkJ0N21kWFFpQVhPN3U3RTBZbzhGckF6Q1ZjSHktMFEwVGZsc0I3RFFSbDIycnRYTUxwRlBoNWszMllZMFlBU1lqVFg2aHVxV18tVWs4SXdETExwcG9B?oc=5)
+
+---
 
 ### [Nieuwe aanbevelingen voor de behandeling van hypertensie.](https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUFdfMFJHQy1tdnJid29MeUJnU0QwZ0lwdVI3dFV6WFVob202YlQ0Wk9NTEZkQ21VQ2ltSWs1WWhXdXIyZm1CcWJFZ1BkeXBvWXZiWXA4cjhhWnVKT0UzLTVUcUEwUUdoMDNaN1pxTER2a2QtYWhQRA?oc=5)
 

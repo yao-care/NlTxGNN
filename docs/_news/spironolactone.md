@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Spironolactone. 2 voorspelde indicaties."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Spironolactone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Spironolactone?">
-<strong>Spironolactone</strong> heeft momenteel <strong>8 nieuwsberichten</strong> en 2 voorspelde indicaties.
+<strong>Spironolactone</strong> heeft momenteel <strong>9 nieuwsberichten</strong> en 2 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Spironolactone met 
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (8)
+## Gerelateerd nieuws (9)
+
+### [Wat kun je zelf doen tegen een hoge bloeddruk? - Quest NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxQajBEUUd3bjJvU1hkVmdqZXZwTlNZRmxWZ2JaR2Jvd1JNZVA2UkJ0N21kWFFpQVhPN3U3RTBZbzhGckF6Q1ZjSHktMFEwVGZsc0I3RFFSbDIycnRYTUxwRlBoNWszMllZMFlBU1lqVFg2aHVxV18tVWs4SXdETExwcG9B?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hoge bloeddruk</span>
+
+<span class="news-basis">Verband: “hoge bloeddruk” → oorspronkelijke indicatie</span>
+
+Bron: [Quest NL](https://news.google.com/rss/articles/CBMiggFBVV95cUxQajBEUUd3bjJvU1hkVmdqZXZwTlNZRmxWZ2JaR2Jvd1JNZVA2UkJ0N21kWFFpQVhPN3U3RTBZbzhGckF6Q1ZjSHktMFEwVGZsc0I3RFFSbDIycnRYTUxwRlBoNWszMllZMFlBU1lqVFg2aHVxV18tVWs4SXdETExwcG9B?oc=5)
+
+---
 
 ### [Nieuwe aanbevelingen voor de behandeling van hypertensie.](https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUFdfMFJHQy1tdnJid29MeUJnU0QwZ0lwdVI3dFV6WFVob202YlQ0Wk9NTEZkQ21VQ2ltSWs1WWhXdXIyZm1CcWJFZ1BkeXBvWXZiWXA4cjhhWnVKT0UzLTVUcUEwUUdoMDNaN1pxTER2a2QtYWhQRA?oc=5)
 

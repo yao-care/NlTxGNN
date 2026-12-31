@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over roos (seborrheic dermatitis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 30 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over roos (seborrheic dermatitis). 31 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over roos (seborrheic dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over roos (seborrheic dermatitis)?">
-<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>roos (seborrheic dermatitis)</strong> heeft momenteel <strong>31 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “roos” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (30)
+## Gerelateerd nieuws (31)
+
+### [Redenen waarom je ondanks regelmatig douchen nog steeds roos hebt.](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZFg5S1E5OWRPS1g3a1d4djVkVGoxdm53a1daVEtzeGdqVl9RNEhENGFVeWx6eWhrakc4NHk1eFAzenE1cFdBR0NfOFZsWXhzMUdqQWlqX1FvSk5YUVRMbnNRSlhvYy1wdkZpZ2lwR3ZtX2s?oc=5)
+
+2026-12-26
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZFg5S1E5OWRPS1g3a1d4djVkVGoxdm53a1daVEtzeGdqVl9RNEhENGFVeWx6eWhrakc4NHk1eFAzenE1cFdBR0NfOFZsWXhzMUdqQWlqX1FvSk5YUVRMbnNRSlhvYy1wdkZpZ2lwR3ZtX2s?oc=5)
+
+---
 
 ### [Verlichte kerstmutsen sieren eerste Warmste Stadstrail in Oudenburg: “Een schot in de roos”](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUw2RnJ5OFcyQWJZNUtsVEVKU3RDVHk3V2tEVFRuN3djUWtZQ0E0VWFRVENZTEJqNm9YTV95NUt2N3ZRYmRZdzY5ektpS1NKOElCd0xzN2pnd05ocE54WWM2T2hkRU9meWpKSUZyaE5ZQUVQQThGX25PSmVEU0k3bDhMeTM5MEYwbTlrNDJhemljOVBYbnpUX2NYSHFFdTV2N21lX3pWWGVKTVRhbllVejd4MzZYZjdObDdyWjlac3hKaFNMRHc?oc=5)
 

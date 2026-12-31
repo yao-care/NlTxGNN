@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Famciclovir?">
-<strong>Famciclovir</strong> heeft momenteel <strong>30 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Famciclovir</strong> heeft momenteel <strong>29 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (30)
+## Gerelateerd nieuws (29)
 
 ### [Hans de Booij (68) leeft na ‘Annabel’-roem met long covid en 420 euro pensioen op Malta: “Nederland is onbetaalbaar geworden”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON3VEUlpZX2ZhNHlEc2NZbzd1VWpHZGM0Vzlhb2Q5U2Vwd19sc0JvdTN4dWZKYmpBWkp1aGtzR0tfYzR0X2l0LXVzX3cxVGVKbVp2Tm1UZEk5RG1nT290RzRmNkdfSTczbWJmZlFvbzdfZlNOUEVmcFNPMXY5TkxfdTFWdng1REkwT2NNeFkteFFtZWJ2QUNkOGp5TlRRNXpwMFR3R18wV0MwRl9wNElQZWgwTk5yRnhvRkVoR0prNEVQYTdYYUozdWlCT3VrUzl6MUVzMUFkVldPMV9lTmxSRWZMSkdNckk4RUE?oc=5)
 
@@ -330,16 +330,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJv
 <span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5)
-
----
-
-### [Waarom verloopt waterpokken vaker ernstig bij volwassenen?](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TNnFEdmlLWHNudGY0M004dDFTeHBfQlpHWG9fcDh6bkVWVnBRMjlJUHQ1QVFGUVBJVVo2MzJfcjFaT2ozMkhLMUhtOGpzTHhXeUpEZml1a1pfUWlJVlZiWndObWlYNVlmWTE0eUpvZFp3VVNfaGUxSDVqbw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">waterpokken</span>
-
-<span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TNnFEdmlLWHNudGY0M004dDFTeHBfQlpHWG9fcDh6bkVWVnBRMjlJUHQ1QVFGUVBJVVo2MzJfcjFaT2ozMkhLMUhtOGpzTHhXeUpEZml1a1pfUWlJVlZiWndObWlYNVlmWTE0eUpvZFp3VVNfaGUxSDVqbw?oc=5)
 
 ---
 

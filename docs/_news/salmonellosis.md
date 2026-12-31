@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over salmonella (salmonellosis)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over salmonella (salmonellosis). 2 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over salmonella (salmonellosis). 3 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>salmonella (salmonellosis)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “salmonella” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (2)
+## Gerelateerd nieuws (3)
+
+### [Landelijke terugroepactie voor Jules & Max rôtis de volaille wegens salmonella](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTlUNjhnbHFaaHN6LWlrcGUtM2FSeXpWR051NUJ1ZnVWdUk1a1p1RFpOcTV0NlhBUXN1d2ZBVEcwUFFFd1dYeDBnclFWTS1xSUYyS2lqemhYWFhXaXBqaXJQOFhBQWh5a0lrWUVKZ3ZydkdxSldfbktHSzVKdVoyWUtmV1FGX20zb0l5SV9SaHNXMENtUG9kZ0luZE5yVVZTVElYRzQ1SU51M1otV1BZ?oc=5)
+
+2026-12-24
+
+Bron: [frankrijkactueel.nl](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTlUNjhnbHFaaHN6LWlrcGUtM2FSeXpWR051NUJ1ZnVWdUk1a1p1RFpOcTV0NlhBUXN1d2ZBVEcwUFFFd1dYeDBnclFWTS1xSUYyS2lqemhYWFhXaXBqaXJQOFhBQWh5a0lrWUVKZ3ZydkdxSldfbktHSzVKdVoyWUtmV1FGX20zb0l5SV9SaHNXMENtUG9kZ0luZE5yVVZTVElYRzQ1SU51M1otV1BZ?oc=5)
+
+---
 
 ### [VMT's Kerstmenu Amuse - Crostini hummus met salmonella als ongenode gast](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGlKdE9TRzgwWFA5R0c3dGJXUFRPazUwZ01hbnhEZTN0VzZJLXRDYTlFSXctZEFpakE5U1AyVURlQlBPdmZlOVlIcGVUTExsemVnTjJSbHkxdVZRb2dWZEdFNGxNSFFscGU1ZjJnNzE4RkpsdTNBWXB5VUNCVGdqUjJ5OVprNVZSaFJwY1RFUzEwMThWU3NhWUln?oc=5)
 

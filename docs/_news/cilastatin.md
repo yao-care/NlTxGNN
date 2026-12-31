@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cilastatin. 9 voorspelde indicaties."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Nieuws over Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Cilastatin?">
-<strong>Cilastatin</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Cilastatin</strong> heeft momenteel <strong>5 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Deze pagina combineert de door AI voorspelde indicaties voor Cilastatin met het 
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (5)
+
+### [Landelijke terugroepactie voor Jules & Max rôtis de volaille wegens salmonella](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTlUNjhnbHFaaHN6LWlrcGUtM2FSeXpWR051NUJ1ZnVWdUk1a1p1RFpOcTV0NlhBUXN1d2ZBVEcwUFFFd1dYeDBnclFWTS1xSUYyS2lqemhYWFhXaXBqaXJQOFhBQWh5a0lrWUVKZ3ZydkdxSldfbktHSzVKdVoyWUtmV1FGX20zb0l5SV9SaHNXMENtUG9kZ0luZE5yVVZTVElYRzQ1SU51M1otV1BZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Verband: “salmonella” → voorspelde indicatie “salmonellosis” (L5)</span>
+
+Bron: [frankrijkactueel.nl](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTlUNjhnbHFaaHN6LWlrcGUtM2FSeXpWR051NUJ1ZnVWdUk1a1p1RFpOcTV0NlhBUXN1d2ZBVEcwUFFFd1dYeDBnclFWTS1xSUYyS2lqemhYWFhXaXBqaXJQOFhBQWh5a0lrWUVKZ3ZydkdxSldfbktHSzVKdVoyWUtmV1FGX20zb0l5SV9SaHNXMENtUG9kZ0luZE5yVVZTVElYRzQ1SU51M1otV1BZ?oc=5)
+
+---
 
 ### [Upstream Bio Inc. maakt positieve resultaten bekend van fase 2 van de VIBRANT-studie naar verekitug bij chronische rhinosinusitis met neuspoliepen - MarketScreener Nederland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUJweGU1WnpVTm4zX0hFc1lUWnN3T3hQZEVQaEMtdWxvZnVJNHE2YkpWUlJENjR0YlJIV2RKcEpFTzN2RkZYUWY2NkdnNWxwdXcxV2NxYXJhdHBia2U0MlFCM3lZVWJWVzdqR0JFeGJTNlRwY01yMGF6ZUhjQm1hbEs1SGF0ZEswVkR1VllPS1JGamtlVzJBeFhsdEZKTDVUZTh3anRzOENuZFJtaVY4VHV3ejQ3Ymd0RS1UTWwzcmxSeWQxR2N4SXlXcGZpZ0k0YS02OG1GbzVTX1NBOTExMFZiTVNGaVp4bnZUYi1n?oc=5)
 

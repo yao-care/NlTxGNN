@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Flavoxate. 8 voorspelde indicaties."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Flavoxate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Flavoxate?">
-<strong>Flavoxate</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 8 voorspelde indicaties.
+<strong>Flavoxate</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 8 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,13 @@ Deze pagina combineert de door AI voorspelde indicaties voor Flavoxate met het l
 <li>Caudaequinasyndroom (cauda equina syndrome)</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>gastroduodenitis</li>
-<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 maagzweren</span></li>
+<li>peptic ulcer disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (15)
+## Gerelateerd nieuws (13)
 
 ### [André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’ - Weekend Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5)
 
@@ -169,26 +169,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3BTUFdN
 <span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Bron: [FunX](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnJNRjgwX21GZGNtaExjN1I2ZzZZd2dtbF9nMTE5dnRZT0JYb2xNSE5SRWpONld1aFVFcTdPUW9raDJaWW5RUk9nS3ZkandvRW5mVXRITE5jVFRhWlBRYnFfcmhsMFlvOUZmR1M0VzdZbnA0UEM3dzhCQTB5cTNFT0ZPUExITWljRWZKVlVXdUlMZHpPc2tRcTMtdnRLNmRBdXJEM1ZrSXJkb0VKbXBzWW5lb1hzR0NteklFTUM1OU1ZdmJkdlJLYmljWHJIX0V3bXB4UHJFZHZ6NVBOaFNmS3MxZHc5NFQ1?oc=5)
-
----
-
-### [Maagzweren bij paarden: meer dan alleen omeprazol - Bit & Cap](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWF1aGhVdzdrT2I2VlZDVXp3QWtFN2xWNGotOTZBRDRub183VngwNVpVYjJpYl9TUVdtalVOV1N2d1FzbGJzT2loSjBZelMwUWJIZTFoSVB3dEIzTXZ1dHhMN2lSbWZuc3hwZFdLMnRuY053MlN6WG5ZYkpPcTZ4VzVza0c0b2htRmtHQjhCNERZTFFaWUNKWEFFR0xmRGs?oc=5)
-
-2026-12-02 <span class="news-indication-tag">maagzweren</span>
-
-<span class="news-basis">Verband: “maagzweren” → voorspelde indicatie “peptic ulcer disease” (L5)</span>
-
-Bron: [Bit & Cap](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWF1aGhVdzdrT2I2VlZDVXp3QWtFN2xWNGotOTZBRDRub183VngwNVpVYjJpYl9TUVdtalVOV1N2d1FzbGJzT2loSjBZelMwUWJIZTFoSVB3dEIzTXZ1dHhMN2lSbWZuc3hwZFdLMnRuY053MlN6WG5ZYkpPcTZ4VzVza0c0b2htRmtHQjhCNERZTFFaWUNKWEFFR0xmRGs?oc=5)
-
----
-
-### [Alan Ritchson opent zijn hart: diagnose bipolaire stoornis en ADHD na crisis in 2019](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolaire stoornis</span>
-
-<span class="news-basis">Verband: “ADHD” → voorspelde indicatie “ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
 
 ---
 

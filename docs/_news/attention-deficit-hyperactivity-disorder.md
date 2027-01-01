@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over ADHD (attention deficit-hyperactivity disorder)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over ADHD (attention deficit-hyperactivity disorder). 14 berichten, 10 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over ADHD (attention deficit-hyperactivity disorder). 13 berichten, 10 gerelateerde geneesmiddelen."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 10 gerelateerde geneesmiddelen.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> heeft momenteel <strong>13 nieuwsberichten</strong> en 10 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “ADHD” en toont afzon
 </ul>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (13)
 
 ### [André Hazes openhartig over impact ADHD: ‘Daar heb ik nu allemaal last van’ - Weekend Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU1JTUFyNHh4RFN5cHhzRmRjVHV4VXZrN3ZvZVA0WXJWRG1vMUExRjlFY2JITUppTloyaHpRd3VzaGp0VVBJU3FhTmpYRXZsVEc0QVp4S1Y0MTNmM25VVmlJMkRseVROZ3F3eE5JMVlRT01SSU9nZDEtR25BZWlvTVlrTDd0UG44OGhYczA2bFFhdjVDRlE2Q081Z3RWcnkwQ2lIS1JNWk5NcVV0Ync?oc=5)
 
@@ -142,14 +142,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3BTUFdN
 2026-12-03
 
 Bron: [FunX](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQnJNRjgwX21GZGNtaExjN1I2ZzZZd2dtbF9nMTE5dnRZT0JYb2xNSE5SRWpONld1aFVFcTdPUW9raDJaWW5RUk9nS3ZkandvRW5mVXRITE5jVFRhWlBRYnFfcmhsMFlvOUZmR1M0VzdZbnA0UEM3dzhCQTB5cTNFT0ZPUExITWljRWZKVlVXdUlMZHpPc2tRcTMtdnRLNmRBdXJEM1ZrSXJkb0VKbXBzWW5lb1hzR0NteklFTUM1OU1ZdmJkdlJLYmljWHJIX0V3bXB4UHJFZHZ6NVBOaFNmS3MxZHc5NFQ1?oc=5)
-
----
-
-### [Alan Ritchson opent zijn hart: diagnose bipolaire stoornis en ADHD na crisis in 2019](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
-
-2026-12-02
-
-Bron: [Headliner.nl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtVQS1HT3VxQmJsRFJEeVVOVVY0V1c3MG1JSDA3V2lONjJsa0NKNG5uX3I0SmZnbVhKSXlITDVJMVUxMzgyZnZydG9VY3RxdDIzd3lDOHVUdEM0NDdXWDBpWmFUcm41Um5IcS1rdHotdWEyZlJqUnNtTUtkQnpVN1VWRWw2YUpRMWNsWmgyaHpIZnBUYWN0ODF4MXU0SlUxZzRQbloxS1V0SjI4cWVkNTA5VWw?oc=5)
 
 ---
 

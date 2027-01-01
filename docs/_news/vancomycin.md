@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Vancomycin. 10 voorspelde indicaties."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Vancomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Vancomycin?">
-<strong>Vancomycin</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Vancomycin</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Vancomycin met het 
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (2)
 
 ### [Landelijke terugroepactie voor Jules & Max rôtis de volaille wegens salmonella](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTlUNjhnbHFaaHN6LWlrcGUtM2FSeXpWR051NUJ1ZnVWdUk1a1p1RFpOcTV0NlhBUXN1d2ZBVEcwUFFFd1dYeDBnclFWTS1xSUYyS2lqemhYWFhXaXBqaXJQOFhBQWh5a0lrWUVKZ3ZydkdxSldfbktHSzVKdVoyWUtmV1FGX20zb0l5SV9SaHNXMENtUG9kZ0luZE5yVVZTVElYRzQ1SU51M1otV1BZ?oc=5)
 
@@ -61,16 +61,6 @@ Bron: [frankrijkactueel.nl](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 <span class="news-basis">Verband: “salmonella” → voorspelde indicatie “salmonellosis” (L5)</span>
 
 Bron: [www.vmt.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGlKdE9TRzgwWFA5R0c3dGJXUFRPazUwZ01hbnhEZTN0VzZJLXRDYTlFSXctZEFpakE5U1AyVURlQlBPdmZlOVlIcGVUTExsemVnTjJSbHkxdVZRb2dWZEdFNGxNSFFscGU1ZjJnNzE4RkpsdTNBWXB5VUNCVGdqUjJ5OVprNVZSaFJwY1RFUzEwMThWU3NhWUln?oc=5)
-
----
-
-### [Drie salmonella-serotypen betrokken bij uitbraken rond tomaten](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU9wanNoZUkwajd5SElBcVpwWUY2b055OGZFcVlmSkdzZUMwNUsxR3hjQktJNEZzcUdIZzg4NGdnVHZkcUFpQWE3emZBMHpJaWo1dUlicEw4OGJyVG4zMTRYQmFDY1gwMVFZbnQtTnN4SWM0YmJrd19zOFNwbDJDMDVWY1JlSjFwaV9HZ0pVTQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Verband: “salmonella” → voorspelde indicatie “salmonellosis” (L5)</span>
-
-Bron: [www.vmt.nl](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU9wanNoZUkwajd5SElBcVpwWUY2b055OGZFcVlmSkdzZUMwNUsxR3hjQktJNEZzcUdIZzg4NGdnVHZkcUFpQWE3emZBMHpJaWo1dUlicEw4OGJyVG4zMTRYQmFDY1gwMVFZbnQtTnN4SWM0YmJrd19zOFNwbDJDMDVWY1JlSjFwaV9HZ0pVTQ?oc=5)
 
 ---
 

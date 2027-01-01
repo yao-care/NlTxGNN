@@ -27,12 +27,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Nieuws over Acyclovir",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/alitretinoin/": [
@@ -104,12 +104,12 @@
     {
       "url": "/news/anastrozole/",
       "title": "Nieuws over Anastrozole",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/neuroblastoma/",
@@ -164,12 +164,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Nieuws over Baclofen",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/bendamustine/": [
@@ -251,12 +251,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nieuws over Bupropion",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/cabergoline/": [
@@ -287,12 +287,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Nieuws over Carboplatin",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -379,12 +379,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nieuws over Cilastatin",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nieuws over salmonella (salmonellosis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -473,22 +473,17 @@
     {
       "url": "/news/clozapine/",
       "title": "Nieuws over Clozapine",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nieuws over Tourette (tourette syndrome)",
       "count": 8
-    },
-    {
-      "url": "/news/bipolar-disorder/",
-      "title": "Nieuws over bipolaire stoornis (bipolar disorder)",
-      "count": 1
     }
   ],
   "/drugs/colchicine/": [
@@ -582,12 +577,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Nieuws over Diazepam",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/insomnia/",
@@ -638,19 +633,19 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 44
+      "count": 43
     }
   ],
   "/drugs/droperidol/": [
     {
       "url": "/news/droperidol/",
       "title": "Nieuws over Droperidol",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/common-cold/",
@@ -708,7 +703,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -725,12 +720,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Nieuws over Ethambutol",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nieuws over meningokokkenziekte (meningococcal infection)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/tuberculosis/",
@@ -788,12 +783,12 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nieuws over long covid (sequela of covid-19)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/chickenpox/",
       "title": "Nieuws over waterpokken (chickenpox)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/felbamate/": [
@@ -819,17 +814,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Nieuws over Flavoxate",
-      "count": 15
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
-    },
-    {
-      "url": "/news/peptic-ulcer-disease/",
-      "title": "Nieuws over maagzweren (peptic ulcer disease)",
-      "count": 1
+      "count": 13
     }
   ],
   "/drugs/fludarabine/": [
@@ -877,12 +867,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Nieuws over Fluorouracil",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/fosfomycin/": [
@@ -918,12 +908,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Nieuws over Gemcitabine",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "Nieuws over darmkanker (colonic neoplasm)",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -964,17 +954,12 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "Nieuws over Hyaluronidase",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nieuws over dermatitis",
       "count": 2
-    },
-    {
-      "url": "/news/diabetic-retinopathy/",
-      "title": "Nieuws over diabetische retinopathie (diabetic retinopathy)",
-      "count": 1
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1278,12 +1263,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Nieuws over Midodrine",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/modafinil/": [
@@ -1348,7 +1333,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/olmesartan/": [
@@ -1392,18 +1377,6 @@
       "count": 3
     }
   ],
-  "/drugs/oxybutynin/": [
-    {
-      "url": "/news/oxybutynin/",
-      "title": "Nieuws over Oxybutynin",
-      "count": 1
-    },
-    {
-      "url": "/news/peptic-ulcer-disease/",
-      "title": "Nieuws over maagzweren (peptic ulcer disease)",
-      "count": 1
-    }
-  ],
   "/drugs/oxytetracycline/": [
     {
       "url": "/news/oxytetracycline/",
@@ -1432,12 +1405,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Nieuws over Pimozide",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/insomnia/",
@@ -1540,12 +1513,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nieuws over Ropinirole",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nieuws over ADHD (attention deficit-hyperactivity disorder)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
@@ -1759,12 +1732,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nieuws over Vancomycin",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nieuws over salmonella (salmonellosis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/vecuronium/": [
@@ -1793,12 +1766,12 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Nieuws over leukemie (myeloid leukemia)",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "Nieuws over leverkanker (liver sarcoma)",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/neuroblastoma/",

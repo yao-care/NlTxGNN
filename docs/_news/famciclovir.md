@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Famciclovir. 9 voorspelde indicaties."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Famciclovir
@@ -42,6 +42,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Famciclovir met het
 </div>
 
 ## Gerelateerd nieuws (29)
+
+### [Bornse Mirjam Pol vecht tegen long covid voor comeback](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmtWSDJWd29DdGk2bWNhWk1YYm9RZ2pqUkFfWEY1b1VCNmE5cHFkYmdNblFoVDJJNFlETFNfWG1sbm5jMHhnX2Vab01kRDJwSzI0LUtGanJvcHljc0dsRkYxYTJjRTNtM2VZemZaVklyNDB6S2c0eEp6cS02WEhyMkp3UTRCcnFxdEp2TS1JblpkUkpnZnVHQmdrenB2QnFzU1Zj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Verband: “long covid” → voorspelde indicatie “sequela of COVID-19” (L5)</span>
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmtWSDJWd29DdGk2bWNhWk1YYm9RZ2pqUkFfWEY1b1VCNmE5cHFkYmdNblFoVDJJNFlETFNfWG1sbm5jMHhnX2Vab01kRDJwSzI0LUtGanJvcHljc0dsRkYxYTJjRTNtM2VZemZaVklyNDB6S2c0eEp6cS02WEhyMkp3UTRCcnFxdEp2TS1JblpkUkpnZnVHQmdrenB2QnFzU1Zj?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVlzeVRra0t4ak1ZcmtHazZSVWVRN1R4a25FN0RoLUJzN0dfbm5vajYyZDgxZ2tSQm1nalhpTjYtRFU1NTd4SkkwWEQ1cWZocl9jWjFWdGJpRDVwUGN2Y2Y3WDFnNHd1Zmk5QnVfSTZDcUxKSmNzVFJXVzVrR2c4UWxVSG9uX0NJSlJCdVd6aFpqdEpKcWxUVUtB?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHppdHd3QTk3NzRKZG42U0F1WS1INGctb2tESWViSDNLTXZ6Wllub3BjN2JReXFBNDdFcTJlUDBvWE5VMDl0RGlETm5WMFVWOTA4amp3cTBRZkFKck52VmhZSWZ6Nlg3a0NDMzQ0SVBVYjJiT0JHcDMwWnI5MS1Md1I3bnRtWkFMSGtSS2Rqai1yNDNzNGlMMVVMQlNPNE8wbjM0cUtZRlZhTGZXcDVyRk13?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMingFBVV95cUxQSnpRLVh3dkFKdEk2YTVmemVZaWtSWG9BMGhkbk13ZXBsOWJRdTFIRDA4Mm0yN21hYkJBeHo4VW1iR1NTSEs2Q1BQTzVqUHRUdGRrY0hOajQ2X280NHREQjhhTjNESDdHZUJ5LXg0Q2kwT3l2cUdMNlV0ZlNsOWlXcEtIODlwZXZLczFNanFLbkhGU2dBVGctUGRoQzBWUQ?oc=5)
+
+---
 
 ### [Hans de Booij (68) leeft na ‘Annabel’-roem met long covid en 420 euro pensioen op Malta: “Nederland is onbetaalbaar geworden”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON3VEUlpZX2ZhNHlEc2NZbzd1VWpHZGM0Vzlhb2Q5U2Vwd19sc0JvdTN4dWZKYmpBWkp1aGtzR0tfYzR0X2l0LXVzX3cxVGVKbVp2Tm1UZEk5RG1nT290RzRmNkdfSTczbWJmZlFvbzdfZlNOUEVmcFNPMXY5TkxfdTFWdng1REkwT2NNeFkteFFtZWJ2QUNkOGp5TlRRNXpwMFR3R18wV0MwRl9wNElQZWgwTk5yRnhvRkVoR0prNEVQYTdYYUozdWlCT3VrUzl6MUVzMUFkVldPMV9lTmxSRWZMSkdNckk4RUE?oc=5)
 
@@ -320,16 +330,6 @@ Bron: [NRC - Nieuws, achtergronden en onderzoeksjournalistiek](https://news.goog
 <span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5)
-
----
-
-### [Waterpokken bij volwassenen: zelfs met weinig blaasjes kan er nog steeds ernstige ademhalingsproblemen ontstaan.](https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">waterpokken</span>
-
-<span class="news-basis">Verband: “waterpokken” → voorspelde indicatie “chickenpox” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5)
 
 ---
 

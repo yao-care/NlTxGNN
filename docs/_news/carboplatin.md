@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Carboplatin. 9 voorspelde indicaties."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Carboplatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Carboplatin?">
-<strong>Carboplatin</strong> heeft momenteel <strong>22 nieuwsberichten</strong> en 9 voorspelde indicaties.
+<strong>Carboplatin</strong> heeft momenteel <strong>21 nieuwsberichten</strong> en 9 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Carboplatin met het
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (22)
+## Gerelateerd nieuws (21)
 
 ### [Darmkanker treft steeds vaker jongere mensen; artsen waarschuwen voor symptomen die gemakkelijk over het hoofd gezien kunnen worden.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmNTZlZKN2pDNHRWQ0xPRU5CNnhpWFhBay15RHhlazdCdHV2azNCLWZaQmxGTUtnbWkydnZnd0NVR2x4SGdfQzZGcktXYjFXVUw5U1l1Z3FvT3ZaMmtMbVdRaWI1aFpWQVhUVjA0bVFkY2w2ZGFnTlFoN2NGQXN5VEVtUzNXZVRTN3VSSUtadUE?oc=5)
 
@@ -250,16 +250,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0xiOXQ2
 <span class="news-basis">Verband: “dikkedarmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
 
 Bron: [KW.be](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVi1TVnBkTXJHNjNPMFpVa3psbHdsWWdGOGlEOV9LQVdockdWY1ZVd253cjdJWkNFaWlPUm9IZC04SEFndXNCRlVQSlF3WkhPc3MwMHJsenBCeUVhdWFXdGY1SkgtNGZ3R2lVZVBlb3A1UldWNF9vZmdfR1RKeXBOaURrcGh6clg0bzdzM1FTSEdVQkRkQVAxbFY1S1R1dndGNFZOZG9XWktCdEhBcERHa0VUZ3hHX3JSSWZoZlhlRk1iQnR6TFk4dk1ibHp5VzNMQ19hUEhrbF9yY0RsR1d3U0JvcDFsMDlFUDJLVTJ3eHo2X0NSYVdz?oc=5)
-
----
-
-### [Kan hogere dosis bestraling patiënten met teruggekeerde darmkanker langer klachtenvrij houden? - Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVA1ajlZNVM4ZTdDajYwZXBUdm5WVG83N0E2d0V3TzFiNVo1dVFUSDdmcC1KZEphaXYySkJGV2RmZ0R3VklZbWpXRDRDSmxvNEJxV3U2NjRKSVZwdnNjSWJ4Rm96bDlOc0Rkb21GTXE2RDRrUTVFelZvYmpzUzJ4SXpYaDd0UC1YbTd6SFdSQmtMTU8yaEp0UG5sOGlhR3hIUERhanFWeWl1cExTN1pWRHFhRUtheTQtSXpIRmR3TGwtQnNGenF4VTBldkt0SHNLbEdQQ1J3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">darmkanker</span>
-
-<span class="news-basis">Verband: “darmkanker” → voorspelde indicatie “colon mucinous adenocarcinoma” (L5)</span>
-
-Bron: [Catharina Ziekenhuis](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVA1ajlZNVM4ZTdDajYwZXBUdm5WVG83N0E2d0V3TzFiNVo1dVFUSDdmcC1KZEphaXYySkJGV2RmZ0R3VklZbWpXRDRDSmxvNEJxV3U2NjRKSVZwdnNjSWJ4Rm96bDlOc0Rkb21GTXE2RDRrUTVFelZvYmpzUzJ4SXpYaDd0UC1YbTd6SFdSQmtMTU8yaEp0UG5sOGlhR3hIUERhanFWeWl1cExTN1pWRHFhRUtheTQtSXpIRmR3TGwtQnNGenF4VTBldkt0SHNLbEdQQ1J3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over long covid (sequela of covid-19)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over long covid (sequela of covid-19). 25 berichten, 2 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over long covid (sequela of covid-19). 26 berichten, 2 gerelateerde geneesmiddelen."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over long covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>25 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
+<strong>long covid (sequela of covid-19)</strong> heeft momenteel <strong>26 nieuwsberichten</strong> en 2 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “long covid” en toont
 </ul>
 </div>
 
-## Gerelateerd nieuws (25)
+## Gerelateerd nieuws (26)
+
+### [Bornse Mirjam Pol vecht tegen long covid voor comeback](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmtWSDJWd29DdGk2bWNhWk1YYm9RZ2pqUkFfWEY1b1VCNmE5cHFkYmdNblFoVDJJNFlETFNfWG1sbm5jMHhnX2Vab01kRDJwSzI0LUtGanJvcHljc0dsRkYxYTJjRTNtM2VZemZaVklyNDB6S2c0eEp6cS02WEhyMkp3UTRCcnFxdEp2TS1JblpkUkpnZnVHQmdrenB2QnFzU1Zj?oc=5)
+
+2026-12-31
+
+Bron: [AD.nl](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmtWSDJWd29DdGk2bWNhWk1YYm9RZ2pqUkFfWEY1b1VCNmE5cHFkYmdNblFoVDJJNFlETFNfWG1sbm5jMHhnX2Vab01kRDJwSzI0LUtGanJvcHljc0dsRkYxYTJjRTNtM2VZemZaVklyNDB6S2c0eEp6cS02WEhyMkp3UTRCcnFxdEp2TS1JblpkUkpnZnVHQmdrenB2QnFzU1Zj?oc=5) · [Tubantia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVlzeVRra0t4ak1ZcmtHazZSVWVRN1R4a25FN0RoLUJzN0dfbm5vajYyZDgxZ2tSQm1nalhpTjYtRFU1NTd4SkkwWEQ1cWZocl9jWjFWdGJpRDVwUGN2Y2Y3WDFnNHd1Zmk5QnVfSTZDcUxKSmNzVFJXVzVrR2c4UWxVSG9uX0NJSlJCdVd6aFpqdEpKcWxUVUtB?oc=5) · [De Gelderlander](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHppdHd3QTk3NzRKZG42U0F1WS1INGctb2tESWViSDNLTXZ6Wllub3BjN2JReXFBNDdFcTJlUDBvWE5VMDl0RGlETm5WMFVWOTA4amp3cTBRZkFKck52VmhZSWZ6Nlg3a0NDMzQ0SVBVYjJiT0JHcDMwWnI5MS1Md1I3bnRtWkFMSGtSS2Rqai1yNDNzNGlMMVVMQlNPNE8wbjM0cUtZRlZhTGZXcDVyRk13?oc=5) · [de Stentor](https://news.google.com/rss/articles/CBMingFBVV95cUxQSnpRLVh3dkFKdEk2YTVmemVZaWtSWG9BMGhkbk13ZXBsOWJRdTFIRDA4Mm0yN21hYkJBeHo4VW1iR1NTSEs2Q1BQTzVqUHRUdGRrY0hOajQ2X280NHREQjhhTjNESDdHZUJ5LXg0Q2kwT3l2cUdMNlV0ZlNsOWlXcEtIODlwZXZLczFNanFLbkhGU2dBVGctUGRoQzBWUQ?oc=5)
+
+---
 
 ### [Hans de Booij (68) leeft na ‘Annabel’-roem met long covid en 420 euro pensioen op Malta: “Nederland is onbetaalbaar geworden”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON3VEUlpZX2ZhNHlEc2NZbzd1VWpHZGM0Vzlhb2Q5U2Vwd19sc0JvdTN4dWZKYmpBWkp1aGtzR0tfYzR0X2l0LXVzX3cxVGVKbVp2Tm1UZEk5RG1nT290RzRmNkdfSTczbWJmZlFvbzdfZlNOUEVmcFNPMXY5TkxfdTFWdng1REkwT2NNeFkteFFtZWJ2QUNkOGp5TlRRNXpwMFR3R18wV0MwRl9wNElQZWgwTk5yRnhvRkVoR0prNEVQYTdYYUozdWlCT3VrUzl6MUVzMUFkVldPMV9lTmxSRWZMSkdNckk4RUE?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Anastrozole?">
-<strong>Anastrozole</strong> heeft momenteel <strong>45 nieuwsberichten</strong> en 5 voorspelde indicaties.
+<strong>Anastrozole</strong> heeft momenteel <strong>44 nieuwsberichten</strong> en 5 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Anastrozole met het
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (45)
+## Gerelateerd nieuws (44)
 
 ### [De man dacht dat zijn jicht was teruggekeerd, maar was geschokt toen bleek dat hij leukemie had.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDJLb0xnS0lCanhTOTRVQ0pvR2FqVDlISzM5dUE5RDk5ZXJGbTl5cEp1Q2s1bGp2XzRZU08wNmRNZVpuUUxtRENXLU9HSHpKNC1UUHdUdllwS3VnOTN1X0d4RS1CWWdtWkxsQzA5d3FNblI4Q01fdkFOeUtyRGxfbmwyZ24wUmZ5OWVGZlZYck1nRWIzZlZHdGlzSmxFX3c?oc=5)
 
@@ -476,16 +476,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmM3NDM0
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzh0WlV3ZHVjcEE5ZlBsQjg1UFhiY25sNERxNnJoNkxJNXpiZkNTMUtzdVptVEFtdm4xMUo4MWRzdGl4WjBWSzBhcG12bktWN1RFdG92MWNINFd0dDl1S29oMk9fZWJUVGluMkZNWUVuOENXOTRfQnZoSm5jZHZVbnRxZUpJMzNoandTb05SbjkxY0ZZWG93a3BLZVVKQ3c?oc=5)
-
----
-
-### [Een 15-jarig meisje met een zeldzame vorm van leukemie ontsnapt ternauwernood aan de dood; artsen wezen slechts op de symptomen.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlo5NW12RDJtWjJWQjVobWVPcEdMN0dvZ3FFT1ppeDJ6WkJyNXRhdHRwVVR5MUF4VXNCbFFCeDZ2cVdVQlBFR19qbTMtLVVKQXRhSEZsSDdpZ05Va3d2R01qLUctMEdRdFB4dm9ISkg4czZZNVlodFpfcGpXaXE5QnZiQWlvQVJJNDBfb09ER091cC1HUGxTVy1R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leukemie</span>
-
-<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “monocytic leukemia” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlo5NW12RDJtWjJWQjVobWVPcEdMN0dvZ3FFT1ppeDJ6WkJyNXRhdHRwVVR5MUF4VXNCbFFCeDZ2cVdVQlBFR19qbTMtLVVKQXRhSEZsSDdpZ05Va3d2R01qLUctMEdRdFB4dm9ISkg4czZZNVlodFpfcGpXaXE5QnZiQWlvQVJJNDBfb09ER091cC1HUGxTVy1R?oc=5)
 
 ---
 

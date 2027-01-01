@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over waterpokken (chickenpox)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over waterpokken (chickenpox). 4 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over waterpokken (chickenpox). 3 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over waterpokken (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over waterpokken (chickenpox)?">
-<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>4 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>waterpokken (chickenpox)</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “waterpokken” en toon
 </ul>
 </div>
 
-## Gerelateerd nieuws (4)
+## Gerelateerd nieuws (3)
 
 ### [Het Centrum voor Ziektebestrijding en -preventie houdt de inspanningen ter preventie en bestrijding van waterpokken op de Hoang Tung basisschool en middelbare school in de gaten.](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEYzTzlCZ3FoTzJhV2lCU0VBcmM3V0lrYVlKYUFiaFFOQTRNTlFYYWxJT095aHRQM2lfNDViVVJvbE1iRmFMX1FqZC1HUHdZdk5aX2xzSTczNG5BcjNiNVBwclpEOWpXVXBqZVh4V0ptX3FSYzlGSndrTVpzY2dpMHZFVzdvejVYdXBqS3VBdU9WTzJsYWtIYllRdlk3UE5RSXY4OFlkS2RvQ1VRbDRyMXExTnlKVWJYTmxoc3FsbjBrSUZZOHdJMVlrSFZfLTQ4dTlj?oc=5)
 
@@ -53,14 +53,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBjVlpDa1J1
 2026-12-03
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTkyZHJvTVgxMVNXdjJpMEJIX3I4NGczQm5IUzNBS0JqZWNGTHhXeGo3cGtDMDAtcWRXMk13QjJWM3BqRFRnWEtzZU9XQ1RYQ2prdTltOUhKeTZrOWRBejBjVGYyY3ZyeWVmaWd1b2lDSGRhTDViS0l6YW1tTmJiV3NWUVRSd0dXejFOY2FFQUhzeUE?oc=5)
-
----
-
-### [Waterpokken bij volwassenen: zelfs met weinig blaasjes kan er nog steeds ernstige ademhalingsproblemen ontstaan.](https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5)
-
-2026-12-02
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObTd5Tnh5ZFhFZWVUSlJzdGZab0U1M0RZVGtEVjQtNzB6SzJfMGt3WUFGWTBqSWxUNTZLWGtKYnJxcHFfSzJJT3AtdlV0WHM1blVVX1FFV3JVeWQ4NGFmOXdSeDMtdVN2N3VDRjQ2ZWdOdnFNbXBmZUw0WHQ1Y1V4dFR0TU9wc3FkLTFmdVRVLXQ3N2QtZ1E?oc=5)
 
 ---
 

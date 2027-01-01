@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fluorouracil. 10 voorspelde indicaties."
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Fluorouracil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Fluorouracil?">
-<strong>Fluorouracil</strong> heeft momenteel <strong>14 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Fluorouracil</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Deze pagina combineert de door AI voorspelde indicaties voor Fluorouracil met he
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (14)
+## Gerelateerd nieuws (16)
+
+### [Voorkom proactief de gevaren van cirrose en leverkanker als gevolg van hepatitis B.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0puTlUyN0tDMkpaSUlCOGFpMXgzWjg1MWtHdkE1M3RPX0FOS01PT1kzRzliZnJjdzRYMHhuXzV4NTFEanZuak50WXFQY2hBamtBQTJoWmRSdFhQRHlVVzF2ZkxKWkxPZVpXaDV6cXoxcVQ0MVczd0NDa1A1bFJUSzdtam11NlAtOGhWU2lFOA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">leverkanker</span>
+
+<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0puTlUyN0tDMkpaSUlCOGFpMXgzWjg1MWtHdkE1M3RPX0FOS01PT1kzRzliZnJjdzRYMHhuXzV4NTFEanZuak50WXFQY2hBamtBQTJoWmRSdFhQRHlVVzF2ZkxKWkxPZVpXaDV6cXoxcVQ0MVczd0NDa1A1bFJUSzdtam11NlAtOGhWU2lFOA?oc=5)
+
+---
+
+### [Onderzoek onder meer dan 350.000 mensen: Dagelijks koffie drinken helpt het risico op leverkanker te verlagen.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnZyRndmbmlkb0Q0UDByUDhUN2p3Q21lY3FUaGpYeTNsWVVVQTh2V0xMQ1kyTXgwaE5IbmVjU0toQ3d4MUN5NUVjUEstLTVsWEhEQTNiQ0NCZHVwOWJzaFRBRmluQVhMZVl2UHd0S09qUjdlWlZDSEJabW9ELXFfekFZbGp1T2Z0Zlh5Q2FWWm1TSTdsdW85eEZrcVRXMlF6aUJSNUNJaWE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">leverkanker</span>
+
+<span class="news-basis">Verband: “leverkanker” → voorspelde indicatie “liver sarcoma” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnZyRndmbmlkb0Q0UDByUDhUN2p3Q21lY3FUaGpYeTNsWVVVQTh2V0xMQ1kyTXgwaE5IbmVjU0toQ3d4MUN5NUVjUEstLTVsWEhEQTNiQ0NCZHVwOWJzaFRBRmluQVhMZVl2UHd0S09qUjdlWlZDSEJabW9ELXFfekFZbGp1T2Z0Zlh5Q2FWWm1TSTdsdW85eEZrcVRXMlF6aUJSNUNJaWE?oc=5)
+
+---
 
 ### [Gratis screening op leverkanker en schildklieraandoeningen.](https://news.google.com/rss/articles/CBMihgFBVV95cUxORXN1TFRPc2dzbnJIUF9ldVA5MlpFSlAzRUZudmdObWYwVThqU01FTGVKdmhEbW1XYWtZaDlVdTUzeGRlc2RHVkVPM3ptblExbWpkYlBteWlyR05nSk5QbThlUElld3VrZS0zNGZuUldjdklhc3lHem41S1oycUkyblFEQktxUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Hyaluronidase. 10 voorspelde indicaties."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Hyaluronidase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Hyaluronidase?">
-<strong>Hyaluronidase</strong> heeft momenteel <strong>3 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Hyaluronidase</strong> heeft momenteel <strong>2 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Hyaluronidase met h
 <li>severe nonproliferative diabetic retinopathy</li>
 <li>renal tubular acidosis</li>
 <li class="indication-matched">dermatitis<span class="indication-tag">📰 dermatitis</span></li>
-<li class="indication-matched">diabetic retinopathy<span class="indication-tag">📰 diabetische retinopathie</span></li>
+<li>diabetic retinopathy</li>
 <li>acrodermatitis chronica atrophicans</li>
 <li>diabetic cataract</li>
 <li>neonatal dermatomyositis</li>
@@ -42,7 +42,7 @@ Deze pagina combineert de door AI voorspelde indicaties voor Hyaluronidase met h
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (3)
+## Gerelateerd nieuws (2)
 
 ### [Bij droog weer is de kans op een opvlamming van atopische dermatitis groter: hoe moet medicatie dan worden gebruikt?](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHhzZnBFdVdQWVQ3UVRRVjRnTFdWaTFvYWV6WGIwcjdsSFBCQVNKM25UdnlTNzlBdEJ3QjBBX0VnYW1nZDAxdkd0c3lnQ0NMNVVOd1ZfaGJ1THpzUC1RR1JzeFpnak51V09oR1UzcnZROVB5cUVrbkNfdUdxeEpWQW1tT2dpWm40VXRsdHZ4UQ?oc=5)
 
@@ -61,16 +61,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHhzZnBF
 <span class="news-basis">Verband: “dermatitis” → voorspelde indicatie “dermatitis” (L4)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObklTVy11V1pwNElhdUwwdUctaDE2eVh0YUJkVnlSUzVlbWJjd0U2STNMT2JhV0dkMlYxbXB3WFJfdkQxckd4MTBNWnFkZ1piN0k4TnRSajFPVms2X2FnVF8wSm1sZXVOMEJIdkVsQlM1RXVibmNSYmExeVpPLXJjbkQ3WXBqZk91RWdPbWZ3SUZBVHM?oc=5)
-
----
-
-### [Diabetische retinopathie: verborgen schade, zelfs wanneer het zicht helder blijft.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWxTQ0I3alNMbzlSTGdMY0c5Sm9fYWtyMVROSHVYVHg1d0p5WWFRQTJXY3FCbDZrdURYc3BucExuQ3RoT2RQc3psdGVsdlhXWXgxRm1iOE51ekF6YmZ4U2VaLWhDaGFnRnBaaUJNYnNsdXVRclY0QkJiVlphRzhhVmZVMmFLTFNZWWdScmxjcHA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">diabetische retinopathie</span>
-
-<span class="news-basis">Verband: “diabetische retinopathie” → voorspelde indicatie “diabetic retinopathy” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWxTQ0I3alNMbzlSTGdMY0c5Sm9fYWtyMVROSHVYVHg1d0p5WWFRQTJXY3FCbDZrdURYc3BucExuQ3RoT2RQc3psdGVsdlhXWXgxRm1iOE51ekF6YmZ4U2VaLWhDaGFnRnBaaUJNYnNsdXVRclY0QkJiVlphRzhhVmZVMmFLTFNZWWdScmxjcHA?oc=5)
 
 ---
 

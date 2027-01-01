@@ -3,9 +3,9 @@ layout: default
 title: "Nieuws over meningokokkenziekte (meningococcal infection)"
 parent: Gezondheidsnieuws
 nav_exclude: true
-description: "Gezondheidsnieuws over meningokokkenziekte (meningococcal infection). 15 berichten, 1 gerelateerde geneesmiddelen."
+description: "Gezondheidsnieuws over meningokokkenziekte (meningococcal infection). 16 berichten, 1 gerelateerde geneesmiddelen."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over meningokokkenziekte (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over meningokokkenziekte (meningococcal infection)?">
-<strong>meningokokkenziekte (meningococcal infection)</strong> heeft momenteel <strong>15 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
+<strong>meningokokkenziekte (meningococcal infection)</strong> heeft momenteel <strong>16 nieuwsberichten</strong> en 1 gerelateerde geneesmiddelen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Deze pagina bundelt het laatste gezondheidsnieuws over “meningokokkenziekte”
 </ul>
 </div>
 
-## Gerelateerd nieuws (15)
+## Gerelateerd nieuws (16)
+
+### [Meningokokkenziekte: Wees alert op asymptomatische infectiebronnen.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEdIQ1Z3WmcxcmR2SEdZdExBV3I1UEVlLUNrQVpaQUMyWlRmUlVCc21ETFJQVVRyNUhNVmZrVkpWVS1IMzFpRlRKeEdwaTRJaEpMcFFNSldiNDNaSVdXOE9EY05zUnNBTm03MDB2NEJJUUJiNmNsRjE2eG9aT015WGtGaHNfdw?oc=5)
+
+2026-12-28
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEdIQ1Z3WmcxcmR2SEdZdExBV3I1UEVlLUNrQVpaQUMyWlRmUlVCc21ETFJQVVRyNUhNVmZrVkpWVS1IMzFpRlRKeEdwaTRJaEpMcFFNSldiNDNaSVdXOE9EY05zUnNBTm03MDB2NEJJUUJiNmNsRjE2eG9aT015WGtGaHNfdw?oc=5)
+
+---
 
 ### [Meningokokkenziekte is gevaarlijk omdat de symptomen, zoals koorts en hoofdpijn, gemakkelijk over het hoofd worden gezien.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmlNYndKS3VQNjEzRjJka0gzSnh5VzVyUWZzTlJZcUxXTkdjb0p1VG1TamVwOVN4RlFCR04zRERxMlhJbzhGVGNhR05xN0x5YXh3T3hOTXhiMzlub3RSMkdYZWpLSFNEakt2ZjV1R09pcVhHQkNla0NKNGpHd3hySTd2RU5heGRuLWhRdWctRGc0R19MVk1fWQ?oc=5)
 

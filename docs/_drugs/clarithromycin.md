@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "clarithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
-last_modified_at: 2026-12-25
-description: "Clarithromycin: voorspelde nieuwe indicatie Polyklonaal hyperviscositeitssyndroom (polyclonal hyperviscosity syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 20 (geldig: 19)"
+last_modified_at: 2027-01-01
+description: "Clarithromycin: voorspelde nieuwe indicatie Polyklonaal hyperviscositeitssyndroom (polyclonal hyperviscosity syndrome) (bewijsniveau L5). In Nederland, CBG-vergunningen: 20 (geldig: 17)"
 ---
 
 # Clarithromycin
@@ -48,8 +48,8 @@ Claritromycine is een macrolide-antibioticum dat bij meerdere bacteriële infect
 | Voorspelde nieuwe indicatie | Polyklonaal hyperviscositeitssyndroom (polyclonal hyperviscosity syndrome) |
 | TxGNN-voorspellingsscore | 0,9935 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 19 van 20) |
-| Aantal vergunningen | 20 (geldig: 19) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 17 van 20) |
+| Aantal vergunningen | 20 (geldig: 17) |
 | Aanbevolen besluit | Hold (aanhouden) |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -73,8 +73,6 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
 | RVG 21555 | Klacid SR, 500 mg tablet met gereguleerde afgifte | CLARITROMYCINE | Tablet met gereguleerde afgifte | Viatris Healthcare Limited | Geldig |
-| RVG 29081 | Claritromycine Teva 250 mg, filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Teva Nederland B.V. | Geldig |
-| RVG 29082 | Claritromycine Teva 500 mg, filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Teva Nederland B.V. | Geldig |
 | RVG 29849 | Claritromycine SUN 250 mg, filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Sun Pharmaceutical Industries Europe B.V. | Geldig |
 | RVG 29850 | Claritromycine SUN 500 mg, filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Sun Pharmaceutical Industries Europe B.V. | Geldig |
 | RVG 30789 | Claritromycine Sandoz 250 mg, filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Sandoz B.V. | Geldig |
@@ -91,6 +89,8 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 118826 | Claritromycine Accord 250 mg filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
 | RVG 118827 | Claritromycine Accord 500 mg filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Accord Healthcare B.V. | Geldig |
 | RVG 110766 | Panclamox 40 / 500 / 1000 mg, maagsapresistente tablet / filmomhulde tablet / f… | CLARITROMYCINE, AMOXICILLINE 3-WATER, PANTOPRAZOL NATRIUM 1,5-WATER | Filmomhulde tablet, Maagsapresistente tablet | – | Geldig |
+| RVG 29081 | Claritromycine Teva 250 mg, filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Teva Nederland B.V. | Niet geregistreerd |
+| RVG 29082 | Claritromycine Teva 500 mg, filmomhulde tabletten | CLARITROMYCINE | Filmomhulde tablet | Teva Nederland B.V. | Niet geregistreerd |
 | RVG 113261 | Claritromycine Fair-Med 500 mg filmomhulde tabletten | CLARITROMYCINE | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

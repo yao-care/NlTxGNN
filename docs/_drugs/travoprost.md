@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 329
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "Travoprost"
 predicted_indications: ["visceral calciphylaxis", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "vascular disease", "angiodysplasia of stomach", "blue toe syndrome", "idiopathic spontaneous coronary artery dissection", "lymphangiectasis", "hemangioendothelioma"]
-description: "Travoprost: voorspelde nieuwe indicatie Visceral calciphylaxis (bewijsniveau L5). In Nederland, CBG-vergunningen: 21 (geldig: 21)"
+description: "Travoprost: voorspelde nieuwe indicatie Visceral calciphylaxis (bewijsniveau L5). In Nederland, CBG-vergunningen: 21 (geldig: 20)"
 ---
 
 # Travoprost
@@ -48,8 +48,8 @@ Travoprost is een prostaglandine-F2-alfa-analoog dat oorspronkelijk wordt gebrui
 | Voorspelde nieuwe indicatie | Visceral calciphylaxis |
 | TxGNN-voorspellingsscore | 1.0000 |
 | Evidentieniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 21 van 21) |
-| Aantal vergunningen | 21 (geldig: 21) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 20 van 21) |
+| Aantal vergunningen | 21 (geldig: 20) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?
@@ -87,7 +87,6 @@ Voor "vaatziekte" en "hemangio-endothelioom" zijn publicaties gevonden, maar die
 | RVG 112274 | Travoprost ratiopharm 40 microgram/ml, oogdruppels, oplossing | TRAVOPROST | Oogdruppels, oplossing | ratiopharm GmbH | Geldig |
 | RVG 114244 | TRAVAPRESS 40 microgram/ml oogdruppels, oplossing | TRAVOPROST | Oogdruppels, oplossing | S.C. Rompharm Company S.R.L. | Geldig |
 | RVG 114248 | Travoprost Tiefenbacher 40 microgram/ml oogdruppels, oplossing | TRAVOPROST | Oogdruppels, oplossing | Alfred E. Tiefenbacher GmbH & Co. KG | Geldig |
-| RVG 115990 | Leachim 40 microgram/ml oogdruppels, oplossing | TRAVOPROST | Oogdruppels, oplossing | Alfred E. Tiefenbacher GmbH & Co. KG | Geldig |
 | RVG 116772 | Vizitrav 40 microgram/ml oogdruppels, oplossing | TRAVOPROST | Oogdruppels, oplossing | – | Geldig |
 | RVG 125405 | Travoprost Viatris 40 microgram/ml, oogdruppels, oplossing | TRAVOPROST | Oogdruppels, oplossing | Viatris Limited | Geldig |
 | RVG 131082 | Travic-Opto 40 microgram/ml oogdruppels, oplossing in verpakking voor eenmalig… | TRAVOPROST | Oogdruppels, oplossing | Uni-Pharma Kleon Tsetis Pharmaceutical Laboratories S.A | Geldig |
@@ -98,6 +97,7 @@ Voor "vaatziekte" en "hemangio-endothelioom" zijn publicaties gevonden, maar die
 | RVG 120088 | FILIOP 40 microgram/ml + 5 mg/ml oogdruppels, oplossing | TIMOLOLMALEAAT, TRAVOPROST | Oogdruppels, oplossing | Horus Pharma S.A.S. | Geldig |
 | RVG 120089 | Kivizidiale 40 microgram/ml + 5 mg/ml oogdruppels, oplossing | TIMOLOLMALEAAT, TRAVOPROST | Oogdruppels, oplossing | Bausch + Lomb Ireland Limited | Geldig |
 | RVG 131426 | Travitim-Opto 40 microgram/ml + 5 mg/ml oogdruppels, oplossing in een verpakkin… | TIMOLOLMALEAAT, TRAVOPROST | Oogdruppels, oplossing | Uni-Pharma Kleon Tsetis Pharmaceutical Laboratories S.A. | Geldig |
+| RVG 132554 | Syntragut 40 microgram/ml + 5 mg/ml oogdruppels, oplossing in verpakking voor é… | TIMOLOLMALEAAT, TRAVOPROST | Oogdruppels, oplossing | OmniVision GmbH | Geldig |
 
 Getoond worden 20 van de 21 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

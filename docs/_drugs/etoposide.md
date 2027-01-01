@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Etoposide"
 predicted_indications: ["well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "Ewing sarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "rhabdomyosarcoma (disease)", "embryonal extrahepatic bile duct rhabdomyosarcoma", "parameningeal embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Etoposide: voorspelde nieuwe indicatie Goed gedifferentieerd foetaal adenocarcinoom van de long (well-differentiated fetal adenocarcinoma of the lung) (bewijsniveau L5). Oorspronkelijke indicatie: Ni…"
 ---
 
@@ -50,8 +50,8 @@ Etoposide is een celdodend (cytotoxisch) middel dat al lang bij kanker wordt geb
 | Voorspelde nieuwe indicatie | Goed gedifferentieerd foetaal adenocarcinoom van de long (well-differentiated fetal adenocarcinoma of the lung) |
 | TxGNN-voorspellingsscore | 0,9994 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 8 van 10) |
-| Aantal vergunningen | 10 (geldig: 8) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 7 van 10) |
+| Aantal vergunningen | 10 (geldig: 7) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -89,11 +89,11 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd.
 | RVG 08543 | Vepesid 100 mg, capsules, zacht | ETOPOSIDE | Capsule, zacht | CHEPLAPHARM Arzneimittel GmbH | Geldig |
 | RVG 10375 | Vepesid 50 mg, capsules, zacht | ETOPOSIDE | Capsule, zacht | CHEPLAPHARM Arzneimittel GmbH | Geldig |
 | RVG 16010 | Toposin 20 mg/ml, concentraat voor oplossing voor intraveneuze infusie | ETOPOSIDE | Concentraat voor oplossing voor infusie | Teva B.V. | Geldig |
-| RVG 16307 | Eposin, concentraat voor oplossing voor infusie 20 mg/ml | ETOPOSIDE | Concentraat voor oplossing voor infusie | Pharmachemie B.V. | Geldig |
 | RVG 110921 | Etoposide Fresenius Kabi 20 mg/ml, concentraat voor oplossing voor infusie | ETOPOSIDE | Concentraat voor oplossing voor infusie | Fresenius Kabi Nederland B.V. | Geldig |
 | RVG 113482 | Etoposide Accord 20 mg/ml, concentraat voor oplossing voor infusie | ETOPOSIDE | Concentraat voor oplossing voor infusie | Accord Healthcare B.V. | Geldig |
 | RVG 125732 | Etoposide Hikma 20 mg/ml concentraat voor oplossing voor infusie | ETOPOSIDE | Concentraat voor oplossing voor infusie | Hikma Farmaceutica (Portugal), S.A. | Geldig |
 | RVG 128540//08543 | Vepesid 100 mg capsules, zacht | ETOPOSIDE | Capsule, zacht | Eureco-Pharma B.V. | Geldig |
+| RVG 16307 | Eposin, concentraat voor oplossing voor infusie 20 mg/ml | ETOPOSIDE | Concentraat voor oplossing voor infusie | Pharmachemie B.V. | Niet geregistreerd |
 | RVG 119839//10375 | Vepesid 50 mg, capsules, zacht | ETOPOSIDE | – | – | Niet geregistreerd |
 | RVG 131742//08543 | Vepesid 100 mg capsules, zacht | ETOPOSIDE | Capsule, zacht | Orifarm A/S | Niet geregistreerd |
 

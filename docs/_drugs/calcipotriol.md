@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 67
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Calcipotriol: voorspelde nieuwe indicatie Seborroïsche keratose (bewijsniveau L3). Oorspronkelijke indicatie: Niet vastgelegd in de beschikbare vergunningsgegevens (de indicatiete…"
 monitor_inn: "Calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -52,8 +52,8 @@ Daarvoor zijn **geen geregistreerde klinische studies** en **4 publicaties** bes
 | Voorspelde nieuwe indicatie | Seborroïsche keratose |
 | TxGNN-voorspellingsscore | 0,9996 |
 | Bewijsniveau | L3 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 17 van 18) |
-| Aantal vergunningen | 18 (geldig: 17) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 16 van 18) |
+| Aantal vergunningen | 18 (geldig: 16) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -93,7 +93,6 @@ Er zijn momenteel geen gerelateerde klinische studies geregistreerd.
 | RVG 33409 | Calcipotriol 0,05 mg/g, zalf | CALCIPOTRIOL | Zalf | Sandoz B.V. | Geldig |
 | RVG 33410 | Calcipotriol Sandoz zalf 0,05 mg/g, zalf | CALCIPOTRIOL | Zalf | Sandoz B.V. | Geldig |
 | RVG 101239 | Calcipotriol Sandoz lotion 0,05 mg/ml, oplossing voor cutaan gebruik | CALCIPOTRIOL | Oplossing voor cutaan gebruik | Sandoz B.V. | Geldig |
-| RVG 101240 | Calcipotriol Sandoz 0,05 mg/ml, oplossing voor cutaan gebruik | CALCIPOTRIOL | Oplossing voor cutaan gebruik | Sandoz B.V. | Geldig |
 | RVG 27095 | Dovobet 50 microgram/0,5 mg/g zalf | BETAMETHASONDIPROPIONAAT, CALCIPOTRIOL 1-WATER | Zalf | LEO Pharma A/S | Geldig |
 | RVG 100401 | Dovobet 50 microgram/0,5 mg/g gel | BETAMETHASONDIPROPIONAAT, CALCIPOTRIOL 1-WATER | Gel | LEO Pharma A/S | Geldig |
 | RVG 112323 | Calcipotriol/Betamethason Teva 50 microgram/g + 0,5 mg/g, zalf | BETAMETHASONDIPROPIONAAT, CALCIPOTRIOL | Zalf | Teva Nederland B.V. | Geldig |
@@ -106,6 +105,7 @@ Er zijn momenteel geen gerelateerde klinische studies geregistreerd.
 | RVG 133237//127013 | Wynzora 50 microgram/g + 0,5 mg/g crème | BETAMETHASONDIPROPIONAAT, CALCIPOTRIOL | Crème | Medcor Pharmaceuticals B.V. | Geldig |
 | RVG 133640//127013 | Wynzora 50 microgram/g + 0,5 mg/g crème | BETAMETHASONDIPROPIONAAT, CALCIPOTRIOL | Crème | Euro Registratie Collectief B.V. | Geldig |
 | RVG 136800//127013 | Winxory 50 microgram/g + 0,5 mg/g crème | BETAMETHASONDIPROPIONAAT, CALCIPOTRIOL | Crème | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 101240 | Calcipotriol Sandoz 0,05 mg/ml, oplossing voor cutaan gebruik | CALCIPOTRIOL | Oplossing voor cutaan gebruik | Sandoz B.V. | Niet geregistreerd |
 | RVG 101242 | Calcipotriol Sandoz 0,05 mg/ml, oplossing voor cutaan gebruik | CALCIPOTRIOL | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

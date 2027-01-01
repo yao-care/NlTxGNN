@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 202
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "Levetiracetam"
 predicted_indications: ["beta-ketothiolase deficiency"]
-description: "Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 75 (geldig: 71)"
+description: "Levetiracetam: voorspelde nieuwe indicatie Beta-ketothiolase deficiency (bewijsniveau L5). In Nederland, CBG-vergunningen: 76 (geldig: 72)"
 ---
 
 # Levetiracetam
@@ -52,8 +52,8 @@ Een belangrijke kanttekening: de voorspelling met de hoogste rangorde is niet de
 | Voorspelde nieuwe indicatie | Beta-ketothiolase deficiency |
 | TxGNN-voorspellingsscore | 0.9990 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 71 van 75) |
-| Aantal vergunningen | 75 (geldig: 71) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 72 van 76) |
+| Aantal vergunningen | 76 (geldig: 72) |
 | Aanbevolen beslissing | Hold (onderzoeksvraag) |
 
 ---
@@ -116,7 +116,7 @@ Selectie van de meest relevante publicaties (alle algemene aanvalspopulaties):
 | RVG 108514 | TRUND 750 mg, filmomhulde tabletten | LEVETIRACETAM | Filmomhulde tablet | Glenmark Pharmaceuticals s.r.o. | Geldig |
 | RVG 108515 | TRUND 1000 mg, filmomhulde tabletten | LEVETIRACETAM | Filmomhulde tablet | Glenmark Pharmaceuticals s.r.o. | Geldig |
 
-Getoond worden 20 van de 75 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 76 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

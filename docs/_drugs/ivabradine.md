@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 189
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Ivabradine: voorspelde nieuwe indicatie Hypertrichose (bewijsniveau L5). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens van het CBG-MEB (indicatietekst ontbr…"
 monitor_inn: "ivabradine"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
@@ -52,8 +52,8 @@ Ivabradine is een hartfrequentieverlagend middel dat de HCN-kanalen (If-stroom) 
 | Voorspelde nieuwe indicatie | Hypertrichose |
 | TxGNN-voorspellingsscore | 0,9979 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 47 van 50) |
-| Aantal vergunningen | 50 (geldig: 47) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 29 van 50) |
+| Aantal vergunningen | 50 (geldig: 29) |
 | Aanbevolen beslissing | Hold |
 
 ---

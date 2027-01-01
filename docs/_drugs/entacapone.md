@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Entacapone"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
-last_modified_at: 2026-12-25
-description: "Entacapone: voorspelde nieuwe indicatie PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration) (bewijsniveau L5). In Nederland, CBG-vergunningen: 38 (geldig: 38)"
+last_modified_at: 2027-01-01
+description: "Entacapone: voorspelde nieuwe indicatie PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration) (bewijsniveau L5). In Nederland, CBG-vergunningen: 38 (geldig: 36)"
 ---
 
 # Entacapone
@@ -48,8 +48,8 @@ Entacapone is een COMT-remmer die wordt gebruikt als aanvullende behandeling bij
 | Voorspelde nieuwe indicatie | PLA2G6-geassocieerde neurodegeneratie (PLA2G6-associated neurodegeneration) |
 | TxGNN-voorspellingsscore | 0,9976 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 38 van 38) |
-| Aantal vergunningen | 38 (geldig: 38) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 36 van 38) |
+| Aantal vergunningen | 38 (geldig: 36) |
 | Aanbevolen besluit | Hold (aanhouden) |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -75,9 +75,7 @@ Momenteel is er geen relevante literatuur beschikbaar.
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
 | EU/1/10/665 | Entacapone Teva 200 mg, filmomhulde tabletten | ENTACAPONE | Filmomhulde tablet | Teva B.V. | Geldig |
-| EU/1/11/708 | Entacapone Orion 200 mg filmomhulde tabletten | ENTACAPONE | Filmomhulde tablet | Orion Corporation | Geldig |
 | EU/1/98/081 | Comtan, 200 mg omhulde tabletten | ENTACAPONE | Filmomhulde tablet | Orion Corporation | Geldig |
-| EU/1/98/082 | Comtess, 200 mg omhulde tabletten | ENTACAPONE | Filmomhulde tablet | Orion Corporation | Geldig |
 | RVG 107812 | Entacapone Viatris 200 mg, filmomhulde tabletten | ENTACAPONE | Filmomhulde tablet | Viatris Limited | Geldig |
 | RVG 110741 | Entacapone Unichem 200 mg filmomhulde tabletten | ENTACAPONE | Filmomhulde tablet | Unichem Laboratories Limited | Geldig |
 | RVG 111101 | Encapia 200 mg, filmomhulde tabletten | ENTACAPONE | Filmomhulde tablet | – | Geldig |
@@ -94,6 +92,8 @@ Momenteel is er geen relevante literatuur beschikbaar.
 | RVG 116839 | Levodopa/Carbidopa/Entacapone Lannacher 75 mg/18,75 mg/200 mg filmomhulde table… | CARBIDOPA 1-WATER, ENTACAPONE, LEVODOPA | Filmomhulde tablet | G.L. Pharma GmbH | Geldig |
 | RVG 116840 | Levodopa/Carbidopa/Entacapone Lannacher 100 mg/25 mg/200 mg filmomhulde tablett… | CARBIDOPA 1-WATER, ENTACAPONE, LEVODOPA | Filmomhulde tablet | G.L. Pharma GmbH | Geldig |
 | RVG 116841 | Levodopa/Carbidopa/Entacapone Lannacher 125 mg/31,25 mg/200 mg filmomhulde tabl… | CARBIDOPA 1-WATER, ENTACAPONE, LEVODOPA | Filmomhulde tablet | G.L. Pharma GmbH | Geldig |
+| RVG 116842 | Levodopa/Carbidopa/Entacapone Lannacher 150 mg/37,5 mg/200 mg filmomhulde table… | CARBIDOPA 1-WATER, ENTACAPONE, LEVODOPA | Filmomhulde tablet | G.L. Pharma GmbH | Geldig |
+| RVG 116843 | Levodopa/Carbidopa/Entacapone Lannacher 175 mg/43,75 mg/200 mg filmomhulde tabl… | CARBIDOPA 1-WATER, ENTACAPONE, LEVODOPA | Filmomhulde tablet | G.L. Pharma GmbH | Geldig |
 
 Getoond worden 20 van de 38 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

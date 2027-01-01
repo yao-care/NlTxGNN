@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "diclofenac"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
-last_modified_at: 2026-12-25
-description: "Diclofenac: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L5). In Nederland, CBG-vergunningen: 69 (geldig: 66)"
+last_modified_at: 2027-01-01
+description: "Diclofenac: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L5). In Nederland, CBG-vergunningen: 70 (geldig: 67)"
 ---
 
 # Diclofenac
@@ -48,8 +48,8 @@ Diclofenac is een niet-selectieve cyclo-oxygenaseremmer (NSAID) die in Nederland
 | Voorspelde nieuwe indicatie | Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) |
 | TxGNN-voorspellingsscore | 0,9969 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 66 van 69) |
-| Aantal vergunningen | 69 (geldig: 66) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 67 van 70) |
+| Aantal vergunningen | 70 (geldig: 67) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?
@@ -93,7 +93,7 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 31377 | Voltaren Emulgel 1.16 % gel, gel 11.6 mg/g | DICLOFENAC DIETHYLAMINE | Gel | Haleon Netherlands B.V. | Geldig |
 | RVG 31532 | Eminocs 50 mg/ml, drank | DICLOFENAC KALIUM | Drank | Dymalife Pharmaceutical S.r.l. | Geldig |
 
-Getoond worden 20 van de 69 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 70 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

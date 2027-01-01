@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Cholecalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Cholecalciferol: voorspelde nieuwe indicatie acromesomele dysplasie, type Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) (bewijsniveau L5). Oorspronkelijke indicatie: Niet …"
 ---
 
@@ -48,8 +48,8 @@ Colecalciferol (vitamine D3) is een vitamine D-preparaat dat in Nederland in de 
 | Voorspelde nieuwe indicatie | acromesomele dysplasie, type Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) |
 | TxGNN-voorspellingsscore | 0,9978 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 162 van 167) |
-| Aantal vergunningen | 167 (geldig: 162) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 158 van 167) |
+| Aantal vergunningen | 167 (geldig: 158) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -90,14 +90,14 @@ Momenteel is er geen gerelateerde literatuur beschikbaar voor deze voorspelde in
 | RVG 117095 | Colecalciferol Benferol 100.000 IE zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Consilient Health Limited | Geldig |
 | RVG 117325//109397 | D-Cure 25.000 IE, drank | CHOLECALCIFEROL, CHOLECALCIFEROL | Drank | EU-Pharma B.V. | Geldig |
 | RVG 118130 | Colecalciferol Benferol 5.600 IE zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Consilient Health Limited | Geldig |
-| RVG 119111 | Vitamine D3 STADA 800 IE zachte capsules | CHOLECALCIFEROL | Capsule, zacht | Stada Arzneimittel AG | Geldig |
-| RVG 119112 | Vitamine D3 STADA 3.200 IE zachte capsules | CHOLECALCIFEROL | Capsule, zacht | Stada Arzneimittel AG | Geldig |
-| RVG 119113 | Vitamine D3 STADA 20.000 IE zachte capsules | CHOLECALCIFEROL | Capsule, zacht | Stada Arzneimittel AG | Geldig |
-| RVG 119114 | Vitamine D3 STADA 10.000 IE/ml druppels voor oraal gebruik, oplossing | CHOLECALCIFEROL | Druppels voor oraal gebruik, oplossing | Stada Arzneimittel AG | Geldig |
 | RVG 119115 | Vitamine D3 STADA 25.000 IE drank | CHOLECALCIFEROL | Drank | Stada Arzneimittel AG | Geldig |
 | RVG 120373 | Colecalciferol Strides 800 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Strides Pharma (Cyprus) Limited | Geldig |
 | RVG 122362 | Colecalciferol Strides 3.200 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Strides Pharma (Cyprus) Limited | Geldig |
 | RVG 122363 | Colecalciferol Strides 20.000 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Strides Pharma (Cyprus) Limited | Geldig |
+| RVG 123138 | Dekristol 25.000 IE harde capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, hard | Mibe GmbH Arzneimittel | Geldig |
+| RVG 123894 | Cholecalciferol Pharmascope 400 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Pharmascope Limited | Geldig |
+| RVG 123895 | Cholecalciferol Pharmascope 800 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Pharmascope Limited | Geldig |
+| RVG 123896 | Cholecalciferol Pharmascope 1000 IE, zachte capsules | CHOLECALCIFEROL, CHOLECALCIFEROL | Capsule, zacht | Pharmascope Limited | Geldig |
 
 Getoond worden 20 van de 167 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

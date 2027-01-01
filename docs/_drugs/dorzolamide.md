@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "dorzolamide"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "alopecia", "diffuse alopecia areata", "congestive heart failure", "acute pulmonary heart disease", "respiratory failure"]
-last_modified_at: 2026-12-25
-description: "Dorzolamide: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 18)"
+last_modified_at: 2027-01-01
+description: "Dorzolamide: voorspelde nieuwe indicatie Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) (bewijsniveau L5). In Nederland, CBG-vergunningen: 24 (geldig: 19)"
 ---
 
 # Dorzolamide
@@ -48,8 +48,8 @@ Dorzolamide is een koolzuuranhydraseremmer die als oogdruppel wordt gebruikt. He
 | Voorspelde nieuwe indicatie | Hypotrichosis simplex van de hoofdhuid (hypotrichosis simplex of the scalp) |
 | TxGNN-voorspellingsscore | 0,9995 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 18 van 23) |
-| Aantal vergunningen | 23 (geldig: 18) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 19 van 24) |
+| Aantal vergunningen | 24 (geldig: 19) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?
@@ -89,11 +89,11 @@ Er is momenteel geen gerelateerde literatuur beschikbaar.
 | RVG 120553 | Dorzolamide + Timolol Stulln zonder conserveermiddel 20 mg/ml + 5 mg/ml oogdrup… | DORZOLAMIDEHYDROCHLORIDE, TIMOLOLMALEAAT | Oogdruppels, oplossing | Pharma Stulln GmbH | Geldig |
 | RVG 120935 | COSOPT Multidose conserveermiddelvrij 20 mg/ml + 5 mg/ml oogdruppels, oplossing | DORZOLAMIDEHYDROCHLORIDE, TIMOLOLMALEAAT | Oogdruppels, oplossing | Santen Oy | Geldig |
 | RVG 131746 | Odyrtim 20 mg/ml + 5 mg/ml oogdruppels, oplossing in verpakking voor eenmalig g… | DORZOLAMIDEHYDROCHLORIDE, TIMOLOLMALEAAT | Oogdruppels, oplossing | Uni-Pharma Kleon Tsetis Pharmaceutical Laboratories S.A | Geldig |
+| RVG 133460 | Apleona 20 mg/ml + 5 mg/ml oogdruppels, oplossing | DORZOLAMIDEHYDROCHLORIDE, TIMOLOLMALEAAT | Oogdruppels, oplossing | Pharmaselect International Beteiligungs GmbH | Geldig |
 | RVG 135045 | Dorzolamide/Timolol Sandoz 20/5 mg/ml, oogdruppels, oplossing | DORZOLAMIDEHYDROCHLORIDE, TIMOLOLMALEAAT | Oogdruppels, oplossing | Sandoz B.V. | Geldig |
 | RVG 118454//17618 | TRUSOPT 20 mg/ml, oogdruppels, oplossing | DORZOLAMIDEHYDROCHLORIDE | – | – | Niet geregistreerd |
-| RVG 116218//33660 | Cosopt conserveermiddelvrij, oogdruppels, oplossing, flacon voor eenmalig gebru… | TIMOLOLMALEAAT, DORZOLAMIDEHYDROCHLORIDE, NATRIUMHYDROXIDE (E 524) | – | – | Niet geregistreerd |
 
-Getoond worden 20 van de 23 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 24 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

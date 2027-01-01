@@ -7,8 +7,8 @@ evidence_level: L2
 indication_count: 9
 monitor_inn: "Clozapine"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "schizophreniform disorder", "bipolar disorder", "major affective disorder", "attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "Malan overgrowth syndrome"]
-last_modified_at: 2026-12-25
-description: "Clozapine: voorspelde nieuwe indicatie Manische bipolaire stoornis (manic bipolar affective disorder) (bewijsniveau L2). In Nederland, CBG-vergunningen: 47 (geldig: 46)"
+last_modified_at: 2027-01-01
+description: "Clozapine: voorspelde nieuwe indicatie Manische bipolaire stoornis (manic bipolar affective disorder) (bewijsniveau L2). In Nederland, CBG-vergunningen: 49 (geldig: 48)"
 ---
 
 # Clozapine
@@ -48,8 +48,8 @@ Clozapine is een atypisch antipsychoticum met een breed receptorprofiel. Het TxG
 | Voorspelde nieuwe indicatie | Manische bipolaire stoornis (manic bipolar affective disorder) |
 | TxGNN-voorspellingsscore | 0.9995 |
 | Bewijsniveau | L2 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 46 van 47) |
-| Aantal vergunningen | 47 (geldig: 46) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 48 van 49) |
+| Aantal vergunningen | 49 (geldig: 48) |
 | Aanbevolen beslissing | Doorgaan met randvoorwaarden |
 
 ## Waarom is deze voorspelling redelijk?
@@ -105,7 +105,7 @@ Het bewijs ondersteunt dit vooral bij behandelresistente bipolaire stoornis. Een
 | RVG 106837 | Clozapine CF 200 mg, tabletten | CLOZAPINE | Tablet | Centrafarm B.V. | Geldig |
 | RVG 116183 | Clozapine Accord 25 mg, tabletten | CLOZAPINE | Tablet | Accord Healthcare B.V. | Geldig |
 
-Getoond worden 20 van de 47 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 49 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

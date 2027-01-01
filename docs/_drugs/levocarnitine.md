@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 204
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "Levocarnitine"
 predicted_indications: ["autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "diabetic nephropathy", "rheumatoid arthritis", "sclerosing cholangitis", "gout", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congestive heart failure", "hypoalphalipoproteinemia"]
 description: "Levocarnitine: voorspelde nieuwe indicatie Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome (bewijsniveau L5). Oorspronkelijke indicatie: Niet vermeld in de l…"
@@ -50,8 +50,8 @@ Levocarnitine is een vorm van carnitine, een stof die het lichaam gebruikt voor 
 | Voorspelde nieuwe indicatie | Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome |
 | TxGNN-voorspellingsscore | 0.9994 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 11 van 11) |
-| Aantal vergunningen | 11 (geldig: 11) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 12 van 12) |
+| Aantal vergunningen | 12 (geldig: 12) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -99,6 +99,7 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 127084//11193 | Levocarnitine Eureco-Pharma 100 mg/ml, drank | LEVOCARNITINE | Drank | Eureco-Pharma B.V. | Geldig |
 | RVG 129568//11192 | Levocarnitine ERC 200 mg/ml, oplossing voor injectie | LEVOCARNITINE | Oplossing voor injectie | Euro Registratie Collectief B.V. | Geldig |
 | RVG 133937 | Levocarnitine Expharma 330 mg, filmomhulde tabletten | LEVOCARNITINE | Filmomhulde tablet | ExtractumPharma Zrt. | Geldig |
+| RVG 136352 | Levocarnitine Aspire 300 mg/ml drank | LEVOCARNITINE | Drank | Aspire Pharma (Malta) Limited | Geldig |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

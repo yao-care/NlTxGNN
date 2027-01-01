@@ -17,8 +17,8 @@
   "drugs_none_current": 10,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 8902,
-  "items_current": 8533
+  "items_total": 8919,
+  "items_current": 8475
  },
  "reviews": {
   "records": 1004,
@@ -41,7 +41,7 @@
    "t": "Acetaminophen",
    "u": "/drugs/acetaminophen/",
    "l": "N/A",
-   "lt": 279,
+   "lt": 280,
    "lv": 278,
    "r": 1,
    "i": ""
@@ -96,7 +96,7 @@
    "u": "/drugs/cholecalciferol/",
    "l": "L5",
    "lt": 167,
-   "lv": 162,
+   "lv": 158,
    "r": 2,
    "i": "type Campailla-Martinelli"
   },

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Carvedilol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
-last_modified_at: 2026-12-25
-description: "Carvedilol: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 34 (geldig: 34)"
+last_modified_at: 2027-01-01
+description: "Carvedilol: voorspelde nieuwe indicatie Maligne hypertensieve nierziekte (malignant hypertensive renal disease) (bewijsniveau L5). In Nederland, CBG-vergunningen: 34 (geldig: 16)"
 ---
 
 # Carvedilol
@@ -48,8 +48,8 @@ Carvedilol is een bloeddrukverlagend geneesmiddel met een gecombineerde bèta- e
 | Voorspelde nieuwe indicatie | Maligne hypertensieve nierziekte (malignant hypertensive renal disease) |
 | TxGNN-voorspellingsscore | 0,9955 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 34 van 34) |
-| Aantal vergunningen | 34 (geldig: 34) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 16 van 34) |
+| Aantal vergunningen | 34 (geldig: 16) |
 | Aanbevolen beslissing | Hold (aanhouden) |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -88,10 +88,10 @@ Er is momenteel geen gerelateerde literatuur beschikbaar voor deze voorspelling.
 | RVG 107594 | Carvedilol Aurobindo 6,25 mg, filmomhulde tabletten | CARVEDILOL | Filmomhulde tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 107595 | Carvedilol Aurobindo 12,5 mg, filmomhulde tabletten | CARVEDILOL | Filmomhulde tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 107596 | Carvedilol Aurobindo 25 mg, filmomhulde tabletten | CARVEDILOL | Filmomhulde tablet | – | Geldig |
-| RVG 117806 | Carivalan 6,25 mg/5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Geldig |
-| RVG 117808 | Carivalan 6,25 mg/7,5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Geldig |
-| RVG 117809 | Carivalan 12,5 mg/5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Geldig |
-| RVG 117810 | Carivalan 12,5 mg/7,5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Geldig |
+| RVG 117806 | Carivalan 6,25 mg/5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Niet geregistreerd |
+| RVG 117808 | Carivalan 6,25 mg/7,5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Niet geregistreerd |
+| RVG 117809 | Carivalan 12,5 mg/5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Niet geregistreerd |
+| RVG 117810 | Carivalan 12,5 mg/7,5 mg filmomhulde tabletten | CARVEDILOL, IVABRADINEHYDROCHLORIDE | Filmomhulde tablet | Les Laboratoires Servier | Niet geregistreerd |
 
 Getoond worden 20 van de 34 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

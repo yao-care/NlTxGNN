@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 129
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-15
+last_modified_at: 2027-01-01
 description: "Emtricitabine: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (kattenaids) (bewijsniveau L5). Oorspronkelijke indicatie: Hiv-infectie en aids (de gegevens over de Nederlandse v…"
 monitor_inn: "Emtricitabine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -50,8 +50,8 @@ Emtricitabine is een remmer van het omgekeerde transcriptase (NRTI), oorspronkel
 | Voorspelde nieuwe indicatie | Feline acquired immunodeficiency syndrome (kattenaids) |
 | TxGNN-voorspellingsscore | 0,9992 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 42 van 44) |
-| Aantal vergunningen | 44 (geldig: 42) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 46 van 48) |
+| Aantal vergunningen | 48 (geldig: 46) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -109,7 +109,7 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd.
 | RVG 117050 | Emtricitabine/Tenofovirdisoproxil Teva 200mg/245 mg, filmomhulde tabletten | EMTRICITABINE, TENOFOVIRDISOPROXILFOSFAAT | Filmomhulde tablet | Teva Nederland B.V. | Geldig |
 | RVG 117310 | Emtricitabine/Tenofovirdisoproxil DOC Generici, 200 mg/245 mg filmomhulde table… | EMTRICITABINE, TENOFOVIRDISOPROXILSUCCINAAT | Filmomhulde tablet | DOC Generici S.r.l. | Geldig |
 
-Getoond worden 20 van de 44 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 48 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

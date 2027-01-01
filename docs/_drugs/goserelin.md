@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 174
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "goserelin"
 predicted_indications: ["amenorrhea (disease)", "renal hypoplasia (disease)", "renal hypoplasia, bilateral"]
-description: "Goserelin: voorspelde nieuwe indicatie Amenorroe (amenorrhea (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 22)"
+description: "Goserelin: voorspelde nieuwe indicatie Amenorroe (amenorrhea (disease)) (bewijsniveau L5). In Nederland, CBG-vergunningen: 23 (geldig: 17)"
 ---
 
 # Goserelin
@@ -48,8 +48,8 @@ Goserelin is een GnRH-agonist die de hypofyse-gonadeas onderdrukt. Het TxGNN-mod
 | Voorspelde nieuwe indicatie | Amenorroe (amenorrhea (disease)) |
 | TxGNN-voorspellingsscore | 0.9999 |
 | Evidenceniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 22 van 23) |
-| Aantal vergunningen | 23 (geldig: 22) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 17 van 23) |
+| Aantal vergunningen | 23 (geldig: 17) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?
@@ -79,13 +79,8 @@ Er is momenteel geen relevante literatuur beschikbaar.
 | RVG 12277 | Zoladex-3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | AstraZeneca B.V | Geldig |
 | RVG 18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | AstraZeneca B.V | Geldig |
 | RVG 28357//12277 | Zoladex 3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | Euro Registratie Collectief B.V. | Geldig |
-| RVG 119234//12277 | Zoladex-3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | Originalis B.V. | Geldig |
-| RVG 119235//12277 | Zoladex-3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | Originalis B.V. | Geldig |
-| RVG 119236//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Originalis B.V. | Geldig |
-| RVG 119237//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Originalis B.V. | Geldig |
 | RVG 120093//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Orifarm A/S | Geldig |
 | RVG 125241//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Euro Registratie Collectief B.V. | Geldig |
-| RVG 125936//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Originalis B.V. | Geldig |
 | RVG 126446//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Medcor Pharmaceuticals B.V. | Geldig |
 | RVG 128711//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Orifarm A/S | Geldig |
 | RVG 129312//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Medcor Pharmaceuticals B.V. | Geldig |
@@ -96,6 +91,11 @@ Er is momenteel geen relevante literatuur beschikbaar.
 | RVG 133352//12277 | Zoladex-3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | Medcor Pharmaceuticals B.V. | Geldig |
 | RVG 135073//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantaat | Euro Registratie Collectief b.v. | Geldig |
 | RVG 136533//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantatietablet | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 136557//12277 | Zoladex 3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | Euro Registratie Collectief B.V. | Geldig |
+| RVG 136952//18562 | Zoladex-10,8, implantatiestaafje 10,8 mg | GOSERELINEACETAAT | Implantaat | Euro Registratie Collectief B.V. | Geldig |
+| RVG 119118//12277 | Zoladex 3,6 mg, implantatiestaafje | GOSERELINEACETAAT | – | – | Niet geregistreerd |
+| RVG 119234//12277 | Zoladex-3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | Originalis B.V. | Niet geregistreerd |
+| RVG 119235//12277 | Zoladex-3,6, implantatiestaafje 3,6 mg | GOSERELINEACETAAT | Implantatietablet | Originalis B.V. | Niet geregistreerd |
 
 Getoond worden 20 van de 23 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

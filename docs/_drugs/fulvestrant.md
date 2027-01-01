@@ -5,7 +5,7 @@ parent: Matig bewijs (L3-L4)
 nav_order: 167
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Fulvestrant: voorspelde nieuwe indicatie HIV-infectie (bewijsniveau L4). Oorspronkelijke indicatie: Niet beschikbaar in de gegevens (de vergunning bevat geen indicatiete…"
 monitor_inn: "Fulvestrant"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acne (disease)", "brachydactyly-syndactyly syndrome", "hemoglobinopathy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -48,8 +48,8 @@ Fulvestrant is een selectieve estrogeenreceptor-antagonist en -afbreker; de oors
 | Voorspelde nieuwe indicatie | HIV-infectie |
 | TxGNN-voorspellingsscore | 0,9991 |
 | Bewijsniveau | L4 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 15 van 15) |
-| Aantal vergunningen | 15 (geldig: 15) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 14 van 15) |
+| Aantal vergunningen | 15 (geldig: 14) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -85,13 +85,13 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd voor HIV-inf
 | RVG 121870 | Fulvestrant EVER Pharma 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | EVER Valinject GmbH | Geldig |
 | RVG 123359 | Fulvestrant Accord 250 mg oplossing voor injectie in voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Accord Healthcare B.V. | Geldig |
 | RVG 125141 | Fulvestrant Zentiva 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Zentiva k.s. | Geldig |
-| RVG 125142 | Vastaloma 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Zentiva k.s. | Geldig |
 | RVG 125853 | Fulvestrant Glenmark 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Glenmark Arzneimittel GmbH | Geldig |
 | RVG 126293 | Imarsa 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Gedeon Richter Plc | Geldig |
 | RVG 126295 | Fulvestrant Xiromed 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Medical Valley Invest AB | Geldig |
 | RVG 126297 | Fulvefar 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Laboratorios Farmalán, S.A. | Geldig |
 | RVG 126302 | Fulvestrant Leon Farma 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Laboratorios Leon Farma, S.A. | Geldig |
 | RVG 128463 | Fulvestrant Eugia 250 mg, oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Eugia Pharma (Malta) Limited | Geldig |
+| RVG 125142 | Vastaloma 250 mg oplossing voor injectie in een voorgevulde spuit | FULVESTRANT | Oplossing voor injectie | Zentiva k.s. | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

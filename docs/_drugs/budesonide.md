@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Budesonide"
 predicted_indications: ["atopic eczema", "bronchitis", "dermatitis, atopic", "polyp of vocal cord", "polyp of middle ear", "epulis", "fibroepithelial polyp", "uterine polyp", "polyp of frontal sinus", "polyp of external auditory canal"]
-last_modified_at: 2026-12-25
-description: "Budesonide: voorspelde nieuwe indicatie Eczeem (atopic eczema) (bewijsniveau L5). In Nederland, CBG-vergunningen: 68 (geldig: 67)"
+last_modified_at: 2027-01-01
+description: "Budesonide: voorspelde nieuwe indicatie Eczeem (atopic eczema) (bewijsniveau L5). In Nederland, CBG-vergunningen: 69 (geldig: 66)"
 ---
 
 # Budesonide
@@ -48,8 +48,8 @@ Budesonide is een glucocorticoïd met een breed ontstekingsremmend en immuunonde
 | Voorspelde nieuwe indicatie | Eczeem (atopic eczema) |
 | TxGNN-voorspellingsscore | 0,9996 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 67 van 68) |
-| Aantal vergunningen | 68 (geldig: 67) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 66 van 69) |
+| Aantal vergunningen | 69 (geldig: 66) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -91,8 +91,6 @@ Het merendeel van deze literatuur gaat over contactsensibilisatie en bijwerkinge
 | RVG 13699 | Pulmicort 400 Turbuhaler, 400 microgram/dosis, inhalatiepoeder | BUDESONIDE | Inhalatiepoeder | AstraZeneca B.V | Geldig |
 | RVG 14758 | Pulmicort 100 Turbuhaler, 100 microgram/dosis, inhalatiepoeder | BUDESONIDE | Inhalatiepoeder | AstraZeneca B.V | Geldig |
 | RVG 15660 | Entocort Klysma, suspensie voor rectaal gebruik 2 mg/100 ml | BUDESONIDE | Suspensie voor rectaal gebruik | Tillotts Pharma GmbH | Geldig |
-| RVG 18062 | Budesonide 200 Cyclocaps, inhalatiepoeder in harde capsule 200 microgram | BUDESONIDE | Inhalatiepoeder in harde capsule | Teva B.V. | Geldig |
-| RVG 18063 | Budesonide 400 Cyclocaps, inhalatiepoeder in harde capsule 400 microgram | BUDESONIDE | Inhalatiepoeder in harde capsule | Teva B.V. | Geldig |
 | RVG 18765 | Entocort capsules 3 mg, capsules met gereguleerde afgifte | BUDESONIDE | Capsule met verlengde afgifte, hard | Tillotts Pharma GmbH | Geldig |
 | RVG 22557 | Budenofalk, maagsapresistente capsules 3 mg | BUDESONIDE | Maagsapresistente capsule, hard | Dr. Falk Pharma Benelux B.V. | Geldig |
 | RVG 24012 | Budesonide Aurobindo nevel 50, 50 microgram/dosis, neusspray,suspensie | BUDESONIDE | Neusspray, suspensie | Aurobindo Pharma B.V. | Geldig |
@@ -105,8 +103,10 @@ Het merendeel van deze literatuur gaat over contactsensibilisatie en bijwerkinge
 | RVG 32122 | Budesonide Sandoz 0,25 mg/ml, vernevelsuspensie in ampul | BUDESONIDE | Vernevelsuspensie | Sandoz B.V. | Geldig |
 | RVG 32123 | Budesonide Sandoz 0,5 mg/ml, vernevelsuspensie in ampul | BUDESONIDE | Vernevelsuspensie | Sandoz B.V. | Geldig |
 | RVG 32251 | Budesonide Allgen 200 CFK-vrije aërosol, aërosoloplossing 200 microgram/dosis | BUDESONIDE | Aërosol, oplossing | All-Gen Pharmaceuticals & Generics B.V. | Geldig |
+| RVG 32454 | Budesonide Novolizer 400 microgram, inhalatiepoeder | BUDESONIDE | Inhalatiepoeder | Viatris Healthcare Limited | Geldig |
+| RVG 102383 | Budenofalk Schuim 2 mg, schuim voor rectaal gebruik | BUDESONIDE | Schuim voor rectaal gebruik | Dr. Falk Pharma Benelux B.V. | Geldig |
 
-Getoond worden 20 van de 68 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 69 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

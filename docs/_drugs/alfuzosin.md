@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 25
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Alfuzosin: voorspelde nieuwe indicatie Ambras-type hypertrichosis universalis congenita (bewijsniveau L5). Oorspronkelijke indicatie: Benigne prostaathyperplasie"
 monitor_inn: "alfuzosin"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "allergic urticaria", "persistent fetal circulation syndrome", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
@@ -48,8 +48,8 @@ Alfuzosine is een alfa-1-adrenoreceptorantagonist die oorspronkelijk wordt gebru
 | Voorspelde nieuwe indicatie | Ambras-type hypertrichosis universalis congenita |
 | TxGNN-voorspellingsscore | 1,0000 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 8 van 9) |
-| Aantal vergunningen | 9 (geldig: 8) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 7 van 9) |
+| Aantal vergunningen | 9 (geldig: 7) |
 | Aanbevolen besluit | Hold |
 
 ## Waarom is deze voorspelling (on)aannemelijk?
@@ -75,13 +75,13 @@ Er is momenteel geen gerelateerde literatuur beschikbaar.
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
 | RVG 31128 | Alfuzosine HCl CF 10 mg, tabletten met verlengde afgifte | ALFUZOSINEHYDROCHLORIDE | Tablet met verlengde afgifte | Centrafarm B.V. | Geldig |
-| RVG 31635 | Alfuzosinehydrochloride 2,5 mg PCH, filmomhulde tabletten | ALFUZOSINEHYDROCHLORIDE | Filmomhulde tablet | Pharmachemie B.V. | Geldig |
 | RVG 32989 | Alfuzosine HCl SUN 10 mg tabletten, tabletten met verlengde afgifte | ALFUZOSINEHYDROCHLORIDE | Tablet met verlengde afgifte | Sun Pharmaceutical Industries Europe B.V. | Geldig |
 | RVG 33134 | Alfuzosine HCl Sandoz retard 10 mg, tabletten met verlengde afgifte | ALFUZOSINEHYDROCHLORIDE | Tablet met verlengde afgifte | Sandoz B.V. | Geldig |
 | RVG 33407 | Alfuzosine HCl Retard Viatris 10 mg, tabletten met verlengde afgifte | ALFUZOSINEHYDROCHLORIDE | Tablet met verlengde afgifte | Viatris Limited | Geldig |
 | RVG 103826 | Alfuzosine HCl Aurobindo 2,5 mg, filmomhulde tabletten | ALFUZOSINEHYDROCHLORIDE | Filmomhulde tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 105908 | Alfuzosine HCl Aurobindo 10 mg, tabletten met verlengde afgifte | ALFUZOSINEHYDROCHLORIDE | Tablet met verlengde afgifte | Aurobindo Pharma B.V. | Geldig |
 | RVG 128378//23923 | Xatral XR 10 mg, tabletten met verlengde afgifte | ALFUZOSINEHYDROCHLORIDE | Tablet met verlengde afgifte | Medcor Pharmaceuticals B.V. | Geldig |
+| RVG 31635 | Alfuzosinehydrochloride 2,5 mg PCH, filmomhulde tabletten | ALFUZOSINEHYDROCHLORIDE | Filmomhulde tablet | Pharmachemie B.V. | Niet geregistreerd |
 | RVG 110187//23923 | Xatral XR 10 mg, tabletten met verlengde afgifte | ALFUZOSINEHYDROCHLORIDE | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

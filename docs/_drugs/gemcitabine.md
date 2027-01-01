@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 170
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "gemcitabine"
 predicted_indications: ["rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "endometrial mixed adenocarcinoma", "villoglandular endometrial endometrioid adenocarcinoma", "endometrial mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "mucin-rich endometrial endometrioid adenocarcinoma"]
-description: "Gemcitabine: voorspelde nieuwe indicatie Rectum mucinous adenocarcinoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 22 (geldig: 22)"
+description: "Gemcitabine: voorspelde nieuwe indicatie Rectum mucinous adenocarcinoma (bewijsniveau L5). In Nederland, CBG-vergunningen: 22 (geldig: 20)"
 ---
 
 # Gemcitabine
@@ -50,8 +50,8 @@ Gemcitabine is een cytostaticum (nucleosideanaloog) dat oorspronkelijk wordt gek
 | Voorspelde nieuwe indicatie | Rectum mucinous adenocarcinoma |
 | TxGNN-voorspellingsscore | 0.9977 |
 | Bewijsniveau | L5 (zie toelichting hieronder) |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 22 van 22) |
-| Aantal vergunningen | 22 (geldig: 22) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 20 van 22) |
+| Aantal vergunningen | 22 (geldig: 20) |
 | Aanbevolen besluit | Proceed with Guardrails (doorgaan met waarborgen) |
 
 *Toelichting bewijsniveau:* Fase 3-studies zijn aanwezig (NCT00006459, NCT00093795 en NCT00408408 zijn afgerond). De data bevatten echter geen gepubliceerde resultaten of eindpunten per studie. Het niveau L1 is daarom gebaseerd op het aantal en de fase van de studies en moet worden bevestigd door de primaire publicaties te beoordelen.
@@ -117,8 +117,6 @@ Voor deze indicatie zijn vooral overzichtsartikelen gevonden; er zijn geen geran
 | Registratienummer | Productnaam | Werkzame stof(fen) | Farmaceutische vorm | Registratiehouder | Status |
 |------|------|------|------|------|------|
 | RVG 100527 | Gemcitabine SUN 1000 mg poeder voor oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Poeder voor oplossing voor infusie | Sun Pharmaceutical Industries Europe B.V. | Geldig |
-| RVG 101088 | Gemcitabine 200 mg PCH, poeder voor oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Poeder voor oplossing voor infusie | Pharmachemie B.V. | Geldig |
-| RVG 101089 | Gemcitabine 1000 mg PCH, poeder voor oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Poeder voor oplossing voor infusie | Pharmachemie B.V. | Geldig |
 | RVG 102546 | Gemcitabine Hikma 200 mg, poeder voor oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Poeder voor oplossing voor infusie | Hikma Farmaceutica (Portugal), S.A. | Geldig |
 | RVG 102550 | Gemcitabine Hikma 1 g, poeder voor oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Poeder voor oplossing voor infusie | Hikma Farmaceutica (Portugal), S.A. | Geldig |
 | RVG 106596 | Gemcitabine Sandoz 40 mg/ml, concentraat voor oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Concentraat voor oplossing voor infusie | Sandoz B.V. | Geldig |
@@ -136,6 +134,8 @@ Voor deze indicatie zijn vooral overzichtsartikelen gevonden; er zijn geen geran
 | RVG 117786 | Gemcitabine SUN 2200 mg oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Oplossing voor infusie | – | Geldig |
 | RVG 121182 | Gemcitabine SUN 1400 mg oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Oplossing voor infusie | Sun Pharmaceutical Industries Europe B.V. | Geldig |
 | RVG 124450 | Gemcitabine Hikma 38 mg/ml concentraat voor oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Concentraat voor oplossing voor infusie | Hikma Farmaceutica (Portugal), S.A. | Geldig |
+| RVG 131076 | Gemcitabine SUN 1300 mg oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Oplossing voor infusie | Sun Pharmaceutical Industries Europe B.V. | Geldig |
+| RVG 131077 | Gemcitabine SUN 1500 mg oplossing voor infusie | GEMCITABINEHYDROCHLORIDE | Oplossing voor infusie | Sun Pharmaceutical Industries Europe B.V. | Geldig |
 
 Getoond worden 20 van de 22 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

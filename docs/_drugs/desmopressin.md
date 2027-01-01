@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "desmopressin"
 predicted_indications: ["congenital prothrombin deficiency", "inherited thrombophilia", "Glanzmann thrombasthenia", "primary release disorder of platelets", "Scott syndrome", "flood factor deficiency"]
-last_modified_at: 2026-12-25
-description: "Desmopressin: voorspelde nieuwe indicatie Congenitale protrombinedeficiëntie (congenital prothrombin deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 41 (geldig: 40)"
+last_modified_at: 2027-01-01
+description: "Desmopressin: voorspelde nieuwe indicatie Congenitale protrombinedeficiëntie (congenital prothrombin deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 41 (geldig: 37)"
 ---
 
 # Desmopressin
@@ -50,8 +50,8 @@ Desmopressine is een synthetisch analoog van het hormoon vasopressine dat wordt 
 | Voorspelde nieuwe indicatie | Congenitale protrombinedeficiëntie (congenital prothrombin deficiency) |
 | TxGNN-voorspellingsscore | 0,9970 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 40 van 41) |
-| Aantal vergunningen | 41 (geldig: 40) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 37 van 41) |
+| Aantal vergunningen | 41 (geldig: 37) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -103,9 +103,9 @@ Er is geen publicatie die de voorspelde aandoening zelf rechtstreeks onderzoekt.
 | RVG 32841 | Desmopressine-acetaat Sandoz 0,1 mg, tabletten | DESMOPRESSINEACETAAT | Tablet | Sandoz B.V. | Geldig |
 | RVG 32842 | Desmopressine-acetaat Sandoz 0,2 mg, tabletten | DESMOPRESSINEACETAAT | Tablet | Sandoz B.V. | Geldig |
 | RVG 33078 | Desmopressine-acetaat Neusspray Aspire 0,1 mg/ml, neusspray, oplossing | DESMOPRESSINEACETAAT 3-WATER | Neusspray, oplossing | Aspire Pharma (Malta) Limited | Geldig |
-| RVG 116910 | Desmopressine Melt Ferring 60 microgram, lyophilisaat voor oraal gebruik | DESMOPRESSINEACETAAT 0-WATER | Lyophilisaat voor oraal gebruik | Ferring B.V. | Geldig |
-| RVG 116911 | Desmopressine Melt Ferring 120 microgram, lyophilisaat voor oraal gebruik | DESMOPRESSINEACETAAT 0-WATER | Lyophilisaat voor oraal gebruik | Ferring B.V. | Geldig |
-| RVG 116912 | Desmopressine Melt Ferring 240 microgram, lyophilisaat voor oraal gebruik | DESMOPRESSINEACETAAT 0-WATER | Lyophilisaat voor oraal gebruik | Ferring B.V. | Geldig |
+| RVG 117303 | Nocdurna 25 microgram, lyophilisaat voor oraal gebruik | DESMOPRESSINEACETAAT 0-WATER | Lyofilisaat voor oraal gebruik | Ferring B.V. | Geldig |
+| RVG 117304 | Nocdurna 50 microgram, lyophilisaat voor oraal gebruik | DESMOPRESSINEACETAAT 0-WATER | Lyofilisaat voor oraal gebruik | Ferring B.V. | Geldig |
+| RVG 129805 | Desmopressine Teva 60 microgram, tabletten voor sublinguaal gebruik | DESMOPRESSINEACETAAT | Tablet voor sublinguaal gebruik | Teva B.V. | Geldig |
 
 Getoond worden 20 van de 41 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 

@@ -5,10 +5,10 @@ parent: Matig bewijs (L3-L4)
 nav_order: 290
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "rifampicin"
 predicted_indications: ["conjunctivitis", "multiple endocrine neoplasia", "acne (disease)", "conjunctivitis (disease)", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acute contagious conjunctivitis", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome"]
-description: "Rifampicin: voorspelde nieuwe indicatie Conjunctivitis (bewijsniveau L4). In Nederland, CBG-vergunningen: 8 (geldig: 8)"
+description: "Rifampicin: voorspelde nieuwe indicatie Conjunctivitis (bewijsniveau L4). In Nederland, CBG-vergunningen: 10 (geldig: 10)"
 ---
 
 # Rifampicin
@@ -50,8 +50,8 @@ Rifampicine is een antibioticum dat oorspronkelijk wordt gebruikt voor de behand
 | Voorspelde nieuwe indicatie | Conjunctivitis |
 | TxGNN-voorspellingsscore | 0.9995 |
 | Bewijsniveau | L4 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 8 van 8) |
-| Aantal vergunningen | 8 (geldig: 8) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 10 van 10) |
+| Aantal vergunningen | 10 (geldig: 10) |
 | Aanbevolen besluit | Hold |
 
 ---
@@ -103,6 +103,8 @@ Er zijn 19 publicaties gevonden. Hieronder staan de meest relevante. Alleen de s
 | RVG 05766 | Rifadin, suspensie 20 mg/ml | RIFAMPICINE | Suspensie voor oraal gebruik | Sanofi B.V. | Geldig |
 | RVG 06090 | Rifampicine Sandoz 300, capsules 300 mg | RIFAMPICINE | Capsule, hard | Sandoz B.V. | Geldig |
 | RVG 08755 | Rifadin, poeder voor infusievloeistof 600 mg | RIFAMPICINE | Poeder en oplosmiddel voor oplossing voor infusie | Sanofi B.V. | Geldig |
+| RVG 136410//05761 | Rifampicine Eureco-Pharma 150, harde capsules 150 mg | RIFAMPICINE | Capsule, hard | Eureco-Pharma B.V. | Geldig |
+| RVG 136415//06090 | Rifampicine Eureco-Pharma 300, harde capsules 300 mg | RIFAMPICINE | Capsule, hard | Eureco-Pharma B.V. | Geldig |
 | RVG 15460 | Rifinah 300 mg/150 mg, filmomhulde tablet | ISONIAZIDE, RIFAMPICINE | Filmomhulde tablet | Sanofi B.V. | Geldig |
 | RVG 119683//15460 | Rifinah 300 mg/150 mg, filmomhulde tabletten | ISONIAZIDE, RIFAMPICINE | Filmomhulde tablet | – | Geldig |
 

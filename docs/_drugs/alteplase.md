@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Alteplase"
 predicted_indications: ["heparin cofactor 2 deficiency", "congenital coronary artery anomaly", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "coronary stenosis"]
-last_modified_at: 2026-12-25
-description: "Alteplase: voorspelde nieuwe indicatie Heparinecofactor-2-deficiëntie (heparin cofactor 2 deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 8 (geldig: 7)"
+last_modified_at: 2027-01-01
+description: "Alteplase: voorspelde nieuwe indicatie Heparinecofactor-2-deficiëntie (heparin cofactor 2 deficiency) (bewijsniveau L5). In Nederland, CBG-vergunningen: 9 (geldig: 8)"
 ---
 
 # Alteplase
@@ -48,8 +48,8 @@ Alteplase is een trombolytisch middel dat fibrinestolsels oplost. Het TxGNN-mode
 | Voorspelde nieuwe indicatie | Heparinecofactor-2-deficiëntie (heparin cofactor 2 deficiency) |
 | TxGNN-voorspellingsscore | 0,9972 |
 | Evidentieniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 7 van 8) |
-| Aantal vergunningen | 8 (geldig: 7) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 8 van 9) |
+| Aantal vergunningen | 9 (geldig: 8) |
 | Aanbevolen besluit | Hold (aanhouden) |
 
 ## Waarom is deze voorspelling aannemelijk?
@@ -79,6 +79,7 @@ Er is momenteel geen gerelateerde literatuur beschikbaar voor deze voorspelde in
 | RVG 122903//12248 | Actilyse 50 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie | ALTEPLASE | Poeder en oplosmiddel voor oplossing voor injectie | Originalis B.V. | Geldig |
 | RVG 123324//12248 | Actilyse 50 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie | ALTEPLASE | Poeder en oplosmiddel voor oplossing voor injectie | Originalis B.V. | Geldig |
 | RVG 124545//12248 | Actilyse 50 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie | ALTEPLASE | Poeder en oplosmiddel voor oplossing voor injectie | Euro Registratie Collectief B.V. | Geldig |
+| RVG 137472//12247 | Actilyse 20 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie | ALTEPLASE | Poeder en oplosmiddel voor oplossing voor injectie | Originalis B.V. | Geldig |
 | RVG 119660//12248 | Actilyse 50 mg, poeder en oplosmiddel voor oplossing voor injectie en infusie | ALTEPLASE | – | – | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.

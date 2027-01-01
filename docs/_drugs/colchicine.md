@@ -5,7 +5,7 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 96
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Colchicine: voorspelde nieuwe indicatie Plasmodium falciparum-malaria (bewijsniveau L5). Oorspronkelijke indicatie: Jicht"
 monitor_inn: "Colchicine"
 predicted_indications: ["Plasmodium falciparum malaria", "dermatofibrosarcoma protuberans"]
@@ -50,8 +50,8 @@ Colchicine wordt van oudsher gebruikt bij jicht en familiaire mediterrane koorts
 | Voorspelde nieuwe indicatie | Plasmodium falciparum-malaria |
 | TxGNN-voorspellingsscore | 0,9960 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 17 van 17) |
-| Aantal vergunningen | 17 (geldig: 17) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 18 van 18) |
+| Aantal vergunningen | 18 (geldig: 18) |
 | Aanbevolen besluit | Hold |
 
 In de Nederlandse vergunningsgegevens is geen indicatietekst beschikbaar.*
@@ -106,6 +106,7 @@ Momenteel geen gerelateerde klinische studies geregistreerd.
 | RVG 129579 | Colchicine Indoco 0,5 mg, tabletten | COLCHICINE | Tablet | Indoco Remedies Czech s.r.o. | Geldig |
 | RVG 129718 | Colchicine Auro 0,5 mg, tabletten | COLCHICINE | Tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 132800 | Gloricard 0,5 mg tabletten | COLCHICINE | Tablet | Tiofarma B.V. | Geldig |
+| RVG 133115 | Colchicine Ascend 0,5 mg tabletten | COLCHICINE | Tablet | Ascend GmbH | Geldig |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

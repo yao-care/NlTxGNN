@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Cabergoline"
 predicted_indications: ["progeria-short stature-pigmented nevi syndrome", "pituitary cancer", "cerebral palsy, spastic quadriplegic", "glaucoma"]
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Cabergoline: voorspelde nieuwe indicatie Progeria-kleine gestalte-gepigmenteerde naevi-syndroom (progeria-short stature-pigmented nevi syndrome) (bewijsniveau L5). Oorspronkelijke indicatie: Niet ver…"
 ---
 
@@ -48,8 +48,8 @@ Cabergoline is een dopamine-D2-receptoragonist die in Nederland als tablet is ge
 | Voorspelde nieuwe indicatie | Progeria-kleine gestalte-gepigmenteerde naevi-syndroom (progeria-short stature-pigmented nevi syndrome) |
 | TxGNN-voorspellingsscore | 0,9906 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 5 van 6) |
-| Aantal vergunningen | 6 (geldig: 5) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 4 van 6) |
+| Aantal vergunningen | 6 (geldig: 4) |
 | Aanbevolen beslissing | Hold |
 
 ## Waarom is deze voorspelling redelijk?
@@ -74,10 +74,10 @@ Er is momenteel geen gerelateerde literatuur beschikbaar.
 |------|------|------|------|------|------|
 | RVG 15375 | Dostinex, tabletten 0,5 mg | CABERGOLINE | Tablet | Pfizer B.V. | Geldig |
 | RVG 34176 | Cabergoline 0,5 PCH, tabletten 0,5 mg | CABERGOLINE | Tablet | Pharmachemie B.V. | Geldig |
-| RVG 128298//15375 | Dostinex, tabletten 0,5 mg | CABERGOLINE | Tablet | Originalis B.V. | Geldig |
 | RVG 129447 | Cabergoline Aurobindo 0,5 mg, tabletten | CABERGOLINE | Tablet | Aurobindo Pharma B.V. | Geldig |
 | RVG 131086 | Cabergoline Renata, tabletten 0,5 mg | CABERGOLINE | Tablet | Renata Pharmaceuticals (Ireland) Limited | Geldig |
 | RVG 105105 | Cabergoline Sandoz tablet 0,5 mg, tabletten | CABERGOLINE | – | – | Niet geregistreerd |
+| RVG 128298//15375 | Dostinex, tabletten 0,5 mg | CABERGOLINE | Tablet | Originalis B.V. | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

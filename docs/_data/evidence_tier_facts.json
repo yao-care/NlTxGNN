@@ -93,8 +93,8 @@
     "u": "/drugs/clozapine/",
     "l": "L2",
     "i": "Manische bipolaire stoornis",
-    "lt": 47,
-    "lv": 46,
+    "lt": 49,
+    "lv": 48,
     "r": 3,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Clozapine Leyden Delta 25 mg, tabletten als…",
     "x": 0
@@ -171,7 +171,7 @@
     "l": "L2",
     "i": "Acne",
     "lt": 47,
-    "lv": 45,
+    "lv": 44,
     "r": 4,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levonorgestrel Teva 1,5 mg, tabletten als…",
     "x": 0
@@ -319,7 +319,7 @@
     "l": "L3",
     "i": "seborrheic keratosis",
     "lt": 18,
-    "lv": 17,
+    "lv": 16,
     "r": 4,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Calcipotriol Sandoz lotion 0,05 mg/ml…",
     "x": 0
@@ -495,7 +495,7 @@
     "l": "L4",
     "i": "HIV infectious disease",
     "lt": 15,
-    "lv": 15,
+    "lv": 14,
     "r": 4,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Fulvestrant Sandoz 50 mg/ml, oplossing voor…",
     "x": 0
@@ -681,8 +681,8 @@
     "u": "/drugs/rifampicin/",
     "l": "L4",
     "i": "conjunctivitis",
-    "lt": 8,
-    "lv": 8,
+    "lt": 10,
+    "lv": 10,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Rifampicine Sandoz 150, capsules 150 mg als…",
     "x": 0
@@ -807,7 +807,7 @@
     "l": "L5",
     "i": "type Campailla-Martinelli",
     "lt": 167,
-    "lv": 162,
+    "lv": 158,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Devaron 400 IE, tabletten als citaat…",
     "x": 0
@@ -895,7 +895,7 @@
     "l": "L5",
     "i": "zinc, elevated plasma",
     "lt": 111,
-    "lv": 102,
+    "lv": 99,
     "r": 4,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Acelyn 0,05 mg, tabletten als citaat…",
     "x": 0
@@ -960,8 +960,8 @@
     "u": "/drugs/mesalazine/",
     "l": "L5",
     "i": "congenital hypotrichosis with juvenile macular dystrophy",
-    "lt": 82,
-    "lv": 81,
+    "lt": 83,
+    "lv": 82,
     "r": 3,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Salofalk 1,5g Granu-Stix, granulaat met…",
     "x": 0
@@ -978,6 +978,17 @@
     "x": 0
    },
    {
+    "t": "Levetiracetam",
+    "u": "/drugs/levetiracetam/",
+    "l": "L5",
+    "i": "beta-ketothiolase deficiency",
+    "lt": 76,
+    "lv": 72,
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van TRUND 100mg/ml, drank als citaat toegevoegd",
+    "x": 0
+   },
+   {
     "t": "Telmisartan",
     "u": "/drugs/telmisartan/",
     "l": "L5",
@@ -986,17 +997,6 @@
     "lv": 72,
     "r": 5,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Telmisartan Xiromed 20 mg tabletten als…",
-    "x": 0
-   },
-   {
-    "t": "Levetiracetam",
-    "u": "/drugs/levetiracetam/",
-    "l": "L5",
-    "i": "beta-ketothiolase deficiency",
-    "lt": 75,
-    "lv": 71,
-    "r": 3,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van TRUND 100mg/ml, drank als citaat toegevoegd",
     "x": 0
    },
    {
@@ -1055,25 +1055,25 @@
     "x": 0
    },
    {
-    "t": "Budesonide",
-    "u": "/drugs/budesonide/",
-    "l": "L5",
-    "i": "Eczeem",
-    "lt": 68,
-    "lv": 67,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Budenofalk Schuim 2 mg, schuim voor rectaal…",
-    "x": 0
-   },
-   {
     "t": "Diclofenac",
     "u": "/drugs/diclofenac/",
     "l": "L5",
     "i": "Hypotrichosis simplex van de hoofdhuid",
+    "lt": 70,
+    "lv": 67,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Voltaren Emulgel 1.16 %, gel 11.6 mg/g als…",
+    "x": 0
+   },
+   {
+    "t": "Budesonide",
+    "u": "/drugs/budesonide/",
+    "l": "L5",
+    "i": "Eczeem",
     "lt": 69,
     "lv": 66,
     "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Voltaren Emulgel 1.16 %, gel 11.6 mg/g als…",
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Budenofalk Schuim 2 mg, schuim voor rectaal…",
     "x": 0
    },
    {
@@ -1198,17 +1198,6 @@
     "x": 0
    },
    {
-    "t": "Naproxen",
-    "u": "/drugs/naproxen/",
-    "l": "L5",
-    "i": "Brachydactylie-syndactylie-syndroom",
-    "lt": 49,
-    "lv": 49,
-    "r": 4,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aleve Feminax bij menstruatiepijn 275…",
-    "x": 0
-   },
-   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -1220,14 +1209,25 @@
     "x": 0
    },
    {
-    "t": "Ivabradine",
-    "u": "/drugs/ivabradine/",
+    "t": "Naproxen",
+    "u": "/drugs/naproxen/",
     "l": "L5",
-    "i": "hypertrichosis (disease)",
-    "lt": 50,
+    "i": "Brachydactylie-syndactylie-syndroom",
+    "lt": 49,
     "lv": 47,
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Aleve Feminax bij menstruatiepijn 275…",
+    "x": 0
+   },
+   {
+    "t": "Emtricitabine",
+    "u": "/drugs/emtricitabine/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 48,
+    "lv": 46,
     "r": 3,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ivabradine Synthon 2,5 mg, filmomhulde…",
+    "rs": "Verwijderd: “Dit middel is in Nederland geregistreerd en op de markt: 1 geldige vergunning van de 1…",
     "x": 0
    },
    {
@@ -1286,17 +1286,6 @@
     "x": 0
    },
    {
-    "t": "Emtricitabine",
-    "u": "/drugs/emtricitabine/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 44,
-    "lv": 42,
-    "r": 3,
-    "rs": "Verwijderd: “Dit middel is in Nederland geregistreerd en op de markt: 1 geldige vergunning van de 1…",
-    "x": 0
-   },
-   {
     "t": "Bimatoprost",
     "u": "/drugs/bimatoprost/",
     "l": "L5",
@@ -1305,17 +1294,6 @@
     "lv": 40,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Bimatoprost CF 0,1 mg/ml, oogdruppels…",
-    "x": 0
-   },
-   {
-    "t": "Desmopressin",
-    "u": "/drugs/desmopressin/",
-    "l": "L5",
-    "i": "Congenitale protrombinedeficiëntie",
-    "lt": 41,
-    "lv": 40,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minrin 4 microgram/ml oplossing voor…",
     "x": 0
    },
    {
@@ -1341,17 +1319,6 @@
     "x": 0
    },
    {
-    "t": "Entacapone",
-    "u": "/drugs/entacapone/",
-    "l": "L5",
-    "i": "PLA2G6-geassocieerde neurodegeneratie",
-    "lt": 38,
-    "lv": 38,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Entacapone Viatris 200 mg, filmomhulde…",
-    "x": 0
-   },
-   {
     "t": "Lorazepam",
     "u": "/drugs/lorazepam/",
     "l": "L5",
@@ -1374,6 +1341,17 @@
     "x": 0
    },
    {
+    "t": "Desmopressin",
+    "u": "/drugs/desmopressin/",
+    "l": "L5",
+    "i": "Congenitale protrombinedeficiëntie",
+    "lt": 41,
+    "lv": 37,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Minrin 4 microgram/ml oplossing voor…",
+    "x": 0
+   },
+   {
     "t": "Dexamethasone",
     "u": "/drugs/dexamethasone/",
     "l": "L5",
@@ -1385,6 +1363,17 @@
     "x": 0
    },
    {
+    "t": "Entacapone",
+    "u": "/drugs/entacapone/",
+    "l": "L5",
+    "i": "PLA2G6-geassocieerde neurodegeneratie",
+    "lt": 38,
+    "lv": 36,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Entacapone Viatris 200 mg, filmomhulde…",
+    "x": 0
+   },
+   {
     "t": "Latanoprost",
     "u": "/drugs/latanoprost/",
     "l": "L5",
@@ -1393,17 +1382,6 @@
     "lv": 35,
     "r": 3,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Latanoprost Auro 50 microgram/ml…",
-    "x": 0
-   },
-   {
-    "t": "Carvedilol",
-    "u": "/drugs/carvedilol/",
-    "l": "L5",
-    "i": "Maligne hypertensieve nierziekte",
-    "lt": 34,
-    "lv": 34,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Carvedilol Aurobindo 3,125 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1481,6 +1459,17 @@
     "lv": 30,
     "r": 3,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ramipril Aurobindo 5 mg, tabletten als…",
+    "x": 0
+   },
+   {
+    "t": "Ivabradine",
+    "u": "/drugs/ivabradine/",
+    "l": "L5",
+    "i": "hypertrichosis (disease)",
+    "lt": 50,
+    "lv": 29,
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ivabradine Synthon 2,5 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -1627,28 +1616,6 @@
     "x": 0
    },
    {
-    "t": "Gemcitabine",
-    "u": "/drugs/gemcitabine/",
-    "l": "L5",
-    "i": "rectum mucinous adenocarcinoma",
-    "lt": 22,
-    "lv": 22,
-    "r": 4,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Gemcitabine SUN 1000 mg poeder voor…",
-    "x": 0
-   },
-   {
-    "t": "Goserelin",
-    "u": "/drugs/goserelin/",
-    "l": "L5",
-    "i": "Amenorroe",
-    "lt": 23,
-    "lv": 22,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zoladex-10,8, implantatiestaafje 10,8 mg…",
-    "x": 0
-   },
-   {
     "t": "Atenolol",
     "u": "/drugs/atenolol/",
     "l": "L5",
@@ -1679,17 +1646,6 @@
     "lv": 21,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levofloxacine Sandoz 250 mg, filmomhulde…",
-    "x": 0
-   },
-   {
-    "t": "Travoprost",
-    "u": "/drugs/travoprost/",
-    "l": "L5",
-    "i": "visceral calciphylaxis",
-    "lt": 21,
-    "lv": 21,
-    "r": 3,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Travoprost CF 40 microgram/ml, oogdruppels…",
     "x": 0
    },
    {
@@ -1726,6 +1682,28 @@
     "x": 0
    },
    {
+    "t": "Gemcitabine",
+    "u": "/drugs/gemcitabine/",
+    "l": "L5",
+    "i": "rectum mucinous adenocarcinoma",
+    "lt": 22,
+    "lv": 20,
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Gemcitabine SUN 1000 mg poeder voor…",
+    "x": 0
+   },
+   {
+    "t": "Travoprost",
+    "u": "/drugs/travoprost/",
+    "l": "L5",
+    "i": "visceral calciphylaxis",
+    "lt": 21,
+    "lv": 20,
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Travoprost CF 40 microgram/ml, oogdruppels…",
+    "x": 0
+   },
+   {
     "t": "Alfacalcidol",
     "u": "/drugs/alfacalcidol/",
     "l": "L5",
@@ -1737,25 +1715,14 @@
     "x": 0
    },
    {
-    "t": "Atazanavir",
-    "u": "/drugs/atazanavir/",
+    "t": "Dorzolamide",
+    "u": "/drugs/dorzolamide/",
     "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 19,
+    "i": "Hypotrichosis simplex van de hoofdhuid",
+    "lt": 24,
     "lv": 19,
     "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atazanavir Teva 200 mg, harde capsules als…",
-    "x": 0
-   },
-   {
-    "t": "Clarithromycin",
-    "u": "/drugs/clarithromycin/",
-    "l": "L5",
-    "i": "Polyklonaal hyperviscositeitssyndroom",
-    "lt": 20,
-    "lv": 19,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Claritromycine Aurobindo 250 mg…",
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dorzolamide Viatris 20 mg/ml, oogdruppels…",
     "x": 0
    },
    {
@@ -1814,14 +1781,14 @@
     "x": 0
    },
    {
-    "t": "Dorzolamide",
-    "u": "/drugs/dorzolamide/",
+    "t": "Colchicine",
+    "u": "/drugs/colchicine/",
     "l": "L5",
-    "i": "Hypotrichosis simplex van de hoofdhuid",
-    "lt": 23,
+    "i": "Plasmodium falciparum malaria",
+    "lt": 18,
     "lv": 18,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dorzolamide Viatris 20 mg/ml, oogdruppels…",
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Colchicine Mylan 0,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -1858,14 +1825,14 @@
     "x": 0
    },
    {
-    "t": "Colchicine",
-    "u": "/drugs/colchicine/",
+    "t": "Clarithromycin",
+    "u": "/drugs/clarithromycin/",
     "l": "L5",
-    "i": "Plasmodium falciparum malaria",
-    "lt": 17,
+    "i": "Polyklonaal hyperviscositeitssyndroom",
+    "lt": 20,
     "lv": 17,
-    "r": 4,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Colchicine Mylan 0,5 mg, tabletten als…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Claritromycine Aurobindo 250 mg…",
     "x": 0
    },
    {
@@ -1877,6 +1844,17 @@
     "lv": 17,
     "r": 3,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Endoxan omhulde tablet, omhulde tabletten…",
+    "x": 0
+   },
+   {
+    "t": "Goserelin",
+    "u": "/drugs/goserelin/",
+    "l": "L5",
+    "i": "Amenorroe",
+    "lt": 23,
+    "lv": 17,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Zoladex-10,8, implantatiestaafje 10,8 mg…",
     "x": 0
    },
    {
@@ -1899,6 +1877,28 @@
     "lv": 17,
     "r": 4,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Oxybutynine HCl 2,5 mg ICC, tabletten als…",
+    "x": 0
+   },
+   {
+    "t": "Atazanavir",
+    "u": "/drugs/atazanavir/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 19,
+    "lv": 16,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Atazanavir Teva 200 mg, harde capsules als…",
+    "x": 0
+   },
+   {
+    "t": "Carvedilol",
+    "u": "/drugs/carvedilol/",
+    "l": "L5",
+    "i": "Maligne hypertensieve nierziekte",
+    "lt": 34,
+    "lv": 16,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Carvedilol Aurobindo 3,125 mg, filmomhulde…",
     "x": 0
    },
    {
@@ -2188,6 +2188,17 @@
     "x": 0
    },
    {
+    "t": "Levocarnitine",
+    "u": "/drugs/levocarnitine/",
+    "l": "L5",
+    "i": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
+    "lt": 12,
+    "lv": 12,
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levocarnitine, drank 1 g/10 ml als citaat…",
+    "x": 0
+   },
+   {
     "t": "Paclitaxel",
     "u": "/drugs/paclitaxel/",
     "l": "L5",
@@ -2196,17 +2207,6 @@
     "lv": 12,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Paclitaxel Fresenius Kabi 6 mg/ml…",
-    "x": 0
-   },
-   {
-    "t": "Pioglitazone",
-    "u": "/drugs/pioglitazone/",
-    "l": "L5",
-    "i": "Opsismodysplasie",
-    "lt": 12,
-    "lv": 12,
-    "r": 3,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pioglitazon Aurobindo 30 mg tabletten als…",
     "x": 0
    },
    {
@@ -2229,17 +2229,6 @@
     "lv": 11,
     "r": 6,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alvesco Inhalator 160 microgram/dosis…",
-    "x": 0
-   },
-   {
-    "t": "Levocarnitine",
-    "u": "/drugs/levocarnitine/",
-    "l": "L5",
-    "i": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
-    "lt": 11,
-    "lv": 11,
-    "r": 3,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Levocarnitine, drank 1 g/10 ml als citaat…",
     "x": 0
    },
    {
@@ -2320,6 +2309,17 @@
     "x": 0
    },
    {
+    "t": "Pioglitazone",
+    "u": "/drugs/pioglitazone/",
+    "l": "L5",
+    "i": "Opsismodysplasie",
+    "lt": 12,
+    "lv": 10,
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Pioglitazon Aurobindo 30 mg tabletten als…",
+    "x": 0
+   },
+   {
     "t": "Zuclopenthixol",
     "u": "/drugs/zuclopenthixol/",
     "l": "L5",
@@ -2386,14 +2386,14 @@
     "x": 0
    },
    {
-    "t": "Alfuzosin",
-    "u": "/drugs/alfuzosin/",
+    "t": "Alteplase",
+    "u": "/drugs/alteplase/",
     "l": "L5",
-    "i": "Ambras type hypertrichosis universalis congenita",
+    "i": "Heparinecofactor-2-deficiëntie",
     "lt": 9,
     "lv": 8,
-    "r": 4,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alfuzosine HCl Aurobindo 2,5 mg…",
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Actilyse 20 mg, poeder en oplosmiddel voor…",
     "x": 0
    },
    {
@@ -2405,17 +2405,6 @@
     "lv": 8,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Ebastine Teva smelt 10 mg…",
-    "x": 0
-   },
-   {
-    "t": "Etoposide",
-    "u": "/drugs/etoposide/",
-    "l": "L5",
-    "i": "Goed gedifferentieerd foetaal adenocarcinoom van de long",
-    "lt": 10,
-    "lv": 8,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vepesid 100 mg, capsules, zacht als citaat…",
     "x": 0
    },
    {
@@ -2518,6 +2507,17 @@
     "x": 0
    },
    {
+    "t": "Alfuzosin",
+    "u": "/drugs/alfuzosin/",
+    "l": "L5",
+    "i": "Ambras type hypertrichosis universalis congenita",
+    "lt": 9,
+    "lv": 7,
+    "r": 4,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Alfuzosine HCl Aurobindo 2,5 mg…",
+    "x": 0
+   },
+   {
     "t": "Alprostadil",
     "u": "/drugs/alprostadil/",
     "l": "L5",
@@ -2526,17 +2526,6 @@
     "lv": 7,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Prostin VR 0,5 mg/ml, concentraat voor…",
-    "x": 0
-   },
-   {
-    "t": "Alteplase",
-    "u": "/drugs/alteplase/",
-    "l": "L5",
-    "i": "Heparinecofactor-2-deficiëntie",
-    "lt": 8,
-    "lv": 7,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Actilyse 20 mg, poeder en oplosmiddel voor…",
     "x": 0
    },
    {
@@ -2592,6 +2581,17 @@
     "lv": 7,
     "r": 2,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Dehydrobenzperidol 0,5 mg/ml oplossing voor…",
+    "x": 0
+   },
+   {
+    "t": "Etoposide",
+    "u": "/drugs/etoposide/",
+    "l": "L5",
+    "i": "Goed gedifferentieerd foetaal adenocarcinoom van de long",
+    "lt": 10,
+    "lv": 7,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Vepesid 100 mg, capsules, zacht als citaat…",
     "x": 0
    },
    {
@@ -2826,17 +2826,6 @@
     "x": 0
    },
    {
-    "t": "Cabergoline",
-    "u": "/drugs/cabergoline/",
-    "l": "L5",
-    "i": "Progeria-kleine gestalte-gepigmenteerde naevi-syndroom",
-    "lt": 6,
-    "lv": 5,
-    "r": 2,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cabergoline Aurobindo 0,5 mg, tabletten als…",
-    "x": 0
-   },
-   {
     "t": "Captopril",
     "u": "/drugs/captopril/",
     "l": "L5",
@@ -2933,6 +2922,17 @@
     "lv": 4,
     "r": 3,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Eskazole 400 mg, tabletten als citaat…",
+    "x": 0
+   },
+   {
+    "t": "Cabergoline",
+    "u": "/drugs/cabergoline/",
+    "l": "L5",
+    "i": "Progeria-kleine gestalte-gepigmenteerde naevi-syndroom",
+    "lt": 6,
+    "lv": 4,
+    "r": 2,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Cabergoline Aurobindo 0,5 mg, tabletten als…",
     "x": 0
    },
    {
@@ -3076,17 +3076,6 @@
     "lv": 4,
     "r": 6,
     "rs": "“Beide registraties zijn doorgehaald.” → “Beide registratienummers komen niet voor in de actuele Genee”",
-    "x": 0
-   },
-   {
-    "t": "Rifaximin",
-    "u": "/drugs/rifaximin/",
-    "l": "L5",
-    "i": "oral candidiasis",
-    "lt": 5,
-    "lv": 4,
-    "r": 3,
-    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van XIFAXAN 550 mg filmomhulde tabletten als…",
     "x": 0
    },
    {
@@ -3296,6 +3285,17 @@
     "lv": 3,
     "r": 5,
     "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van Mestinon 10, tabletten 10 mg als citaat…",
+    "x": 0
+   },
+   {
+    "t": "Rifaximin",
+    "u": "/drugs/rifaximin/",
+    "l": "L5",
+    "i": "oral candidiasis",
+    "lt": 5,
+    "lv": 3,
+    "r": 3,
+    "rs": "Rubriek 4.1 Therapeutische indicaties van de Nederlandse SmPC van XIFAXAN 550 mg filmomhulde tabletten als…",
     "x": 0
    },
    {

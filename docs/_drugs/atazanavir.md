@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "atazanavir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-12-25
-description: "Atazanavir: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 19 (geldig: 19)"
+last_modified_at: 2027-01-01
+description: "Atazanavir: voorspelde nieuwe indicatie Feline acquired immunodeficiency syndrome (bewijsniveau L5). In Nederland, CBG-vergunningen: 19 (geldig: 16)"
 ---
 
 # Atazanavir
@@ -50,8 +50,8 @@ Atazanavir is een hiv-proteaseremmer. Het TxGNN-model voorspelt dat het mogelijk
 | Voorspelde nieuwe indicatie | Feline acquired immunodeficiency syndrome (feline acquired immunodeficiency syndrome) |
 | TxGNN-voorspellingsscore | 0,9998 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 19 van 19) |
-| Aantal vergunningen | 19 (geldig: 19) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 16 van 19) |
+| Aantal vergunningen | 19 (geldig: 16) |
 | Aanbevolen besluit | Hold |
 
 ---
@@ -94,13 +94,13 @@ Momenteel is er geen gerelateerde literatuur beschikbaar.
 | RVG 121568 | Atazanavir Sandoz 150 mg, harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Sandoz B.V. | Geldig |
 | RVG 121569 | Atazanavir Sandoz 200 mg, harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Sandoz B.V. | Geldig |
 | RVG 121570 | Atazanavir Sandoz 300 mg, harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Sandoz B.V. | Geldig |
-| RVG 122332 | Atazanavir Accord 150 mg harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Accord Healthcare B.V. | Geldig |
-| RVG 122333 | Atazanavir Accord 200 mg harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Accord Healthcare B.V. | Geldig |
-| RVG 122334 | Atazanavir Accord 300 mg harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Accord Healthcare B.V. | Geldig |
 | RVG 122692 | Atazanavir Aurobindo 150 mg, harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Aurobindo Pharma B.V. | Geldig |
 | RVG 122693 | Atazanavir Aurobindo 200 mg, harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Aurobindo Pharma B.V. | Geldig |
 | RVG 122694 | Atazanavir Aurobindo 300 mg, harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Aurobindo Pharma B.V. | Geldig |
 | EU/1/15/1025 | EVOTAZ 300 mg/150 mg filmomhulde tabletten | ATAZANAVIRSULFAAT, COBICISTAT | Filmomhulde tablet | Bristol-Myers Squibb Pharma EEIG | Geldig |
+| RVG 122332 | Atazanavir Accord 150 mg harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Accord Healthcare B.V. | Niet geregistreerd |
+| RVG 122333 | Atazanavir Accord 200 mg harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Accord Healthcare B.V. | Niet geregistreerd |
+| RVG 122334 | Atazanavir Accord 300 mg harde capsules | ATAZANAVIRSULFAAT | Capsule, hard | Accord Healthcare B.V. | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

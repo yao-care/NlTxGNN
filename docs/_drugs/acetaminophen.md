@@ -5,7 +5,7 @@ parent: Alleen bekend gebruik (geen nieuwe voorspellingen)
 nav_order: 16
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 description: "Acetaminophen: bekende toepassingen en marktstatus in Nederland; momenteel geen nieuwe kandidaat-indicatie"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Het TxGNN-deep-learningmodel (score ≥ 0,99) leverde kandidaten op voor Acetami
 | Nieuwe voorspelde indicaties | Geen (alle herleidbare modelkandidaten zijn bekende toepassingen) |
 | Bekende toepassingen onder de modelkandidaten | 0 |
 | Bewijsniveau | Niet van toepassing |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 278 van 279) |
-| Aantal vergunningen | 279 (geldig: 278) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 278 van 280) |
+| Aantal vergunningen | 280 (geldig: 278) |
 
 ## Bekende toepassingen onder de kandidaten van het model
 
@@ -97,7 +97,7 @@ Het TxGNN-deep-learningmodel (score ≥ 0,99) leverde kandidaten op voor Acetami
 | RVG 22876 | AH Paracetamol 240 mg voor kinderen, zetpillen | PARACETAMOL | Zetpil | Healthypharm B.V. | Geldig |
 | RVG 22877 | AH Paracetamol 500 mg, zetpillen | PARACETAMOL | Zetpil | Healthypharm B.V. | Geldig |
 
-Getoond worden 20 van de 279 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
+Getoond worden 20 van de 280 registraties in de gegevens (geldige eerst, enkelvoudige middelen vóór combinatiepreparaten).
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

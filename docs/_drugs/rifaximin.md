@@ -5,10 +5,10 @@ parent: Alleen modelvoorspelling (L5)
 nav_order: 291
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 monitor_inn: "rifaximin"
 predicted_indications: ["oral candidiasis", "commissural lip fistula", "osteoradionecrosis of the mandible", "oral leukoedema", "burning mouth syndrome", "candidiasis"]
-description: "Rifaximin: voorspelde nieuwe indicatie Oral candidiasis (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 4)"
+description: "Rifaximin: voorspelde nieuwe indicatie Oral candidiasis (bewijsniveau L5). In Nederland, CBG-vergunningen: 5 (geldig: 3)"
 ---
 
 # Rifaximin
@@ -50,8 +50,8 @@ Rifaximine is een slecht opgenomen, in de darm werkzaam antibioticum, oorspronke
 | Voorspelde nieuwe indicatie | Oral candidiasis |
 | TxGNN-voorspellingsscore | 0.9975 |
 | Bewijsniveau | L5 |
-| Marktstatus in Nederland | In de handel (geldige vergunningen: 4 van 5) |
-| Aantal vergunningen | 5 (geldig: 4) |
+| Marktstatus in Nederland | In de handel (geldige vergunningen: 3 van 5) |
+| Aantal vergunningen | 5 (geldig: 3) |
 | Aanbevolen beslissing | Hold |
 
 ---
@@ -88,9 +88,9 @@ Momenteel zijn er geen gerelateerde klinische studies geregistreerd.
 |------|------|------|------|------|------|
 | RVG 110659 | XIFAXAN 550 mg filmomhulde tabletten | RIFAXIMINE | Filmomhulde tablet | Norgine B.V. | Geldig |
 | RVG 110660 | TIXTELLER 550 mg filmomhulde tabletten | RIFAXIMINE | Filmomhulde tablet | Alfasigma S.p.A. | Geldig |
-| RVG 129153//110659 | XIFAXAN 550 mg filmomhulde tabletten | RIFAXIMINE | Filmomhulde tablet | Originalis B.V. | Geldig |
 | RVG 136362//110659 | Xifaxan 550 mg filmomhulde tabletten | RIFAXIMINE | Filmomhulde tablet | BModesto B.V. | Geldig |
 | RVG 117454//110659 | XIFAXAN 550 mg filmomhulde tabletten | RIFAXIMINE | – | – | Niet geregistreerd |
+| RVG 129153//110659 | XIFAXAN 550 mg filmomhulde tabletten | RIFAXIMINE | Filmomhulde tablet | Originalis B.V. | Niet geregistreerd |
 
 Bron: CBG-MEB – Geneesmiddeleninformatiebank (metadata.csv); productnaam, werkzame stoffen, farmaceutische vorm en registratiehouder in de oorspronkelijke Nederlandse bewoording van het CBG. „Niet geregistreerd”: het registratienummer komt niet voor in de actuele Geneesmiddeleninformatiebank.
 

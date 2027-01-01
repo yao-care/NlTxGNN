@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Bicalutamide. 10 voorspelde indicaties."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welk nieuws is er over Bicalutamide?">
-<strong>Bicalutamide</strong> heeft momenteel <strong>31 nieuwsberichten</strong> en 10 voorspelde indicaties.
+<strong>Bicalutamide</strong> heeft momenteel <strong>36 nieuwsberichten</strong> en 10 voorspelde indicaties.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Deze pagina combineert de door AI voorspelde indicaties voor Bicalutamide met he
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bekijk het volledige geneesmiddelrapport →</a></p>
 </div>
 
-## Gerelateerd nieuws (31)
+## Gerelateerd nieuws (36)
+
+### [Drie ribben vertoonden necrose bijna 20 jaar na bestralingstherapie voor borstkanker.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXR6UmdxNVZmbWZmVWRGX0czUDFETTZSOVZReHJQY1I3cm43ckVLZ1l6NzA4Uk5vTVNnazZyaGJZSFV4bGZBY0RZakZWTmpkazdXSWI2aExvUzk2RGYwVHBpelI2VV9uMDh1YTR5WFhub1lRWnZwQXZ2d2FCX1dQLUhjY0NFUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXR6UmdxNVZmbWZmVWRGX0czUDFETTZSOVZReHJQY1I3cm43ckVLZ1l6NzA4Uk5vTVNnazZyaGJZSFV4bGZBY0RZakZWTmpkazdXSWI2aExvUzk2RGYwVHBpelI2VV9uMDh1YTR5WFhub1lRWnZwQXZ2d2FCX1dQLUhjY0NFUQ?oc=5)
+
+---
+
+### [Ook mannen krijgen borstkanker: 14 mannen tonen hun littekens tijdens fototentoonstelling](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYll4ZmRPR3JpcEwyRDRpdG5sN3dpZV9LYmtoTUhoU1dxclRJekVDSjRLTEJtTlpjWlNXNE4wbDB4VkNaZWYzbzBwU0pQZUdSRDVkM3hVTm5qY2V5MFBHWmpxOHVRUkJPMlFGMjVZY0hCd05TVXBKTkVPSjZkWkxnY3dfeFp2QW5ucmwxSkRHZFdBcTRXYnZnMngyNzN4bVNDRHhYc0hDZGs2aUVtcTZ4LVJOUG1ncXM5YVRoVnBndVNQd0s4M0gwZFg0dmtlTlJVbGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [HLN](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYll4ZmRPR3JpcEwyRDRpdG5sN3dpZV9LYmtoTUhoU1dxclRJekVDSjRLTEJtTlpjWlNXNE4wbDB4VkNaZWYzbzBwU0pQZUdSRDVkM3hVTm5qY2V5MFBHWmpxOHVRUkJPMlFGMjVZY0hCd05TVXBKTkVPSjZkWkxnY3dfeFp2QW5ucmwxSkRHZFdBcTRXYnZnMngyNzN4bVNDRHhYc0hDZGs2aUVtcTZ4LVJOUG1ncXM5YVRoVnBndVNQd0s4M0gwZFg0dmtlTlJVbGc?oc=5)
+
+---
+
+### [Hoe verschillen de antwoorden van AI's wanneer ze dezelfde vraag over borstkanker krijgen?](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTczbnB6aDROSG9lZ25VUGdLczVxUTBnLWc1LU9nRDVMMXE3cUtkV3FMWW96dWVCRDg2ZWFEVFpySXJ2T0E3U3hFd3dEYmo0Y2htTUdfZEphZmtTYU9UZlVtX3BzZl9kcWVuenJHMkNHc2kyaEVDYmx5dzdyX1FmZEpQdFRSNHM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTczbnB6aDROSG9lZ25VUGdLczVxUTBnLWc1LU9nRDVMMXE3cUtkV3FMWW96dWVCRDg2ZWFEVFpySXJ2T0E3U3hFd3dEYmo0Y2htTUdfZEphZmtTYU9UZlVtX3BzZl9kcWVuenJHMkNHc2kyaEVDYmx5dzdyX1FmZEpQdFRSNHM?oc=5)
+
+---
+
+### [Twintig jaar na een bestralingsbehandeling voor borstkanker ontwikkelde de vrouw zweren op haar borst en necrose van drie ribben.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJuRm00VGEzb3h6eGYwM2hBaHlGSWppZ0d5aVNsamhQcGNzczIxdEYza3hkNlVqU1BBM1d2VFI2WHJHSHVJcmpCYkxza1BaNFB2NGFQZXZFWVo2dlhsQTlTWkgwNVF3U2ZtQTF6WHc1Y21WWHdjcWprSkpBSk1lYnQ3MmMzRXk5cU83elBwbW11dG9CelBicnJZdHRiNmhnYjJJQzZTYS1HREU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjJuRm00VGEzb3h6eGYwM2hBaHlGSWppZ0d5aVNsamhQcGNzczIxdEYza3hkNlVqU1BBM1d2VFI2WHJHSHVJcmpCYkxza1BaNFB2NGFQZXZFWVo2dlhsQTlTWkgwNVF3U2ZtQTF6WHc1Y21WWHdjcWprSkpBSk1lYnQ3MmMzRXk5cU83elBwbW11dG9CelBicnJZdHRiNmhnYjJJQzZTYS1HREU?oc=5)
+
+---
+
+### [[Video] Wereldnieuws 30/12: VN houdt spoedvergadering over Cuba; Frankrijk lekt 81 miljoen vastgoedgegevens; VAE keurt nieuw medicijn tegen borstkanker goed](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWDZERHNMcUF3cjk0UTVZTDlDYkwxRi1leEszNmNKdzIxdjdnUEVsUkVGRnRlVGcwLXhha2VndWVzaGxTR2hFaDltajM4ZGNjSUtMY0k1d1NfUWhDejZmR01DUnRaX3BfMDRfSWg2VXdVdHEyUl8xYmpNbGpsUWEtVzhxX0VNSnFETmpoX0hrZ1ZHWXAxT1VUeTJBNjFqVWpQMHQ0UnU0bW9nUTIybEJSUHllckJxbGxTMmlJbnk2MlVNUkE0cVRaaU90czdpSVRVcl9ndmUwU3RadjhDeG5KNllHaw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">borstkanker</span>
+
+<span class="news-basis">Verband: “borstkanker” → voorspelde indicatie “Mammacarcinoom (female breast carcinoma)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWDZERHNMcUF3cjk0UTVZTDlDYkwxRi1leEszNmNKdzIxdjdnUEVsUkVGRnRlVGcwLXhha2VndWVzaGxTR2hFaDltajM4ZGNjSUtMY0k1d1NfUWhDejZmR01DUnRaX3BfMDRfSWg2VXdVdHEyUl8xYmpNbGpsUWEtVzhxX0VNSnFETmpoX0hrZ1ZHWXAxT1VUeTJBNjFqVWpQMHQ0UnU0bW9nUTIybEJSUHllckJxbGxTMmlJbnk2MlVNUkE0cVRaaU90czdpSVRVcl9ndmUwU3RadjhDeG5KNllHaw?oc=5)
+
+---
 
 ### [Oud-schaatsster Cerise vindt na borstkanker een nieuwe uitdaging in fotografie: ‘Luister naar je lichaam’ - Het Kontakt](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVS1RQ3FlV0llYjQ5ZGFrVi1QeTUtVGd5aGFwc195V0pPeGJmcUZpVnpTRjlBVEl3ZGJiWTRzaTZXVFRsM3JkV3hGVDFhOWg5Z3FTUFFTcGd3c1pIdXpfbVFJbUJmQTdrQXRnSHE3ajV5SDg1XzFqTUk3amI3dEh2OW5qaEJmVmk0b3BqbkJPMWl3LVY5dEg5aXZmTjVuWlJnVnJ2eDhqalR6S2xKQk1nWDhSWjJoWUlUNHBubkNtb1lJNHV4N0FRcjZsMU9ibGZNQzBNckpvNkJwbThTcnFaNzFFMVg1S2dtY2d6X1RLZFFpcEpicnRr?oc=5)
 

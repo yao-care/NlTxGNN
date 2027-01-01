@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Nortriptyline. 2 voorspelde indicaties."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Nortriptyline
@@ -35,6 +35,76 @@ Deze pagina combineert de door AI voorspelde indicaties voor Nortriptyline met h
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Vietnamese toeristen "beven van angst" terwijl ze over de hoogste brug ter wereld in China lopen.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEFBRUQ5b2s5TXhFUWcwa2dUQnY5Ty14Wm9udU5UcDRScWQ1TlRvbi11b25XQVNVNUdlSWpHbXhCWDZsaGR5RklnSHN4OFB1eThrWFFpLXMyNTQ5WERvaFhEVXJkNkJOb2E5UXFDRUw1bmF6c3lUSGs3QnB0QUFINWtuQ21mLWhoc2RXLTZVTzFqU09obWRtcDNfczV5Z25K?oc=5)
+
+2026-12-31 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEFBRUQ5b2s5TXhFUWcwa2dUQnY5Ty14Wm9udU5UcDRScWQ1TlRvbi11b25XQVNVNUdlSWpHbXhCWDZsaGR5RklnSHN4OFB1eThrWFFpLXMyNTQ5WERvaFhEVXJkNkJOb2E5UXFDRUw1bmF6c3lUSGs3QnB0QUFINWtuQ21mLWhoc2RXLTZVTzFqU09obWRtcDNfczV5Z25K?oc=5)
+
+---
+
+### [Angst voor 'poffertjespan': Opel Kadett-liefhebbers vrezen onweer](https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1RzNjVEdjUyaURhMFhzVENsZHRuVFhtTzNVN0VRSXBPVzB5OElxU2dHbHVDQU9pRTFZVzN6Y2txMmw2Vm1lLWRiUEd1M3hkU1JmdnlSbDdhLTJDRGtJQm5LMFhJYXNWSVR5MVRXODFiUjdjbnpoZXc3T1F0S3VMa1NRd2dCU19qZmhfMFFKdmZqc194OU41R1F3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [L1](https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1RzNjVEdjUyaURhMFhzVENsZHRuVFhtTzNVN0VRSXBPVzB5OElxU2dHbHVDQU9pRTFZVzN6Y2txMmw2Vm1lLWRiUEd1M3hkU1JmdnlSbDdhLTJDRGtJQm5LMFhJYXNWSVR5MVRXODFiUjdjbnpoZXc3T1F0S3VMa1NRd2dCU19qZmhfMFFKdmZqc194OU41R1F3?oc=5)
+
+---
+
+### [Niet voor niets zong huisfilosoof A. Hazes: ‘Geef mij nu je angst.’ Ik ben uitgebangd](https://news.google.com/rss/articles/CBMiugFBVV95cUxPajE0ckZnYkFnQm5JN1BmdHdfeGl6RlQtcGF3Q0dNYmdRSUFQdUpLcHBYNEFuSDAySG1pVjdDbzBOWmUybzk0ZV9EUW5Wa3ZUM2pnZ0hZc2l3bG40WjEwdWlxa0N2OFdVTVYxN3ZyLTdFUzdFUUVYaUd0YkFyazVzMldvMVo3ajlhVlhBdmJvOGhUTE52SjJla29GT29teU9NZ0Z1WTdqQWI3R041cy1pUUk1b2F4N1pjV0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Trouw](https://news.google.com/rss/articles/CBMiugFBVV95cUxPajE0ckZnYkFnQm5JN1BmdHdfeGl6RlQtcGF3Q0dNYmdRSUFQdUpLcHBYNEFuSDAySG1pVjdDbzBOWmUybzk0ZV9EUW5Wa3ZUM2pnZ0hZc2l3bG40WjEwdWlxa0N2OFdVTVYxN3ZyLTdFUzdFUUVYaUd0YkFyazVzMldvMVo3ajlhVlhBdmJvOGhUTE52SjJla29GT29teU9NZ0Z1WTdqQWI3R041cy1pUUk1b2F4N1pjV0E?oc=5)
+
+---
+
+### [Simona Halep wil leren skiën: "Ik heb er jarenlang angst voor gehad"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE41OGZPZFY0a1ZEVVlBRnRDejFKRkpGMXVhaTluZmRsZGhfaGRyT1lVazljcFBTLUl4QlpIRDNtTy1OUE96T3hWb1Z3ZmtUelU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE41OGZPZFY0a1ZEVVlBRnRDejFKRkpGMXVhaTluZmRsZGhfaGRyT1lVazljcFBTLUl4QlpIRDNtTy1OUE96T3hWb1Z3ZmtUelU?oc=5)
+
+---
+
+### [Vuurwerktherapie voor honden met angst: 'Blinde paniek eraf' - Hart van Nederland](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1ktUW1fcHdoUldTVWcyZlZNZDIzZ0hhTmF3Sl95cGVxWnpjUG1PREN3TDl3VjY5UW5vV0tkdDVrZnUtanpkWm5QeG91R01xLWoxZzRFbDg3aFl3eVo4UmxnV3JnN3BSXzA0LWYzM1JlRTRidk44aEZzeEFVbjBGUW9qemVXSlhkYVJGT0ZSWkpaaW1FaGF2YUtGWlNMSnF3YkdkYldYaFVtODBkdEdCTUpPY3lKdWtpUV84S0J3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [Hart van Nederland](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1ktUW1fcHdoUldTVWcyZlZNZDIzZ0hhTmF3Sl95cGVxWnpjUG1PREN3TDl3VjY5UW5vV0tkdDVrZnUtanpkWm5QeG91R01xLWoxZzRFbDg3aFl3eVo4UmxnV3JnN3BSXzA0LWYzM1JlRTRidk44aEZzeEFVbjBGUW9qemVXSlhkYVJGT0ZSWkpaaW1FaGF2YUtGWlNMSnF3YkdkYldYaFVtODBkdEdCTUpPY3lKdWtpUV84S0J3?oc=5)
+
+---
+
+### [Hart van Nederland - Late Editie: Vuurwerktherapie voor honden met angst: 'Blinde paniek eraf'](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUhOYXNyTEVQRVJ0MmE3S1lCdVBCT2NHbENLUWU4UVJMYTNlVG9GZXZVQWRiTXYyYmotYk5LRXk5dVI5R2hyNVI3dHhEd1hWcTlld3hUWFRPcGIyZWlYcmdFOVJQbmlxN29QSnRkdWhQckVUeThJUWZYUUpPaU5MQ1ZB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [KIJK](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUhOYXNyTEVQRVJ0MmE3S1lCdVBCT2NHbENLUWU4UVJMYTNlVG9GZXZVQWRiTXYyYmotYk5LRXk5dVI5R2hyNVI3dHhEd1hWcTlld3hUWFRPcGIyZWlYcmdFOVJQbmlxN29QSnRkdWhQckVUeThJUWZYUUpPaU5MQ1ZB?oc=5)
+
+---
+
+### [Lynn (24) vecht op Amerikaans podium tegen haar angst: ‘Ik weet wat voor impact je kunt hebben’ - de Stentor](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3FwUFBMM3FjNFU1YVhUVU45TnJlODlROEplV2pZSmJYQlZRMlV4TlhHMzNhNFZ1T1N6eWY4cEkzVXpNVUNVWWlVcDVUaUJVVHIxZkpSY1Nma0J1LVFlWTNaaVkwNmNiT0paRENMd0RuMEhuSFRrSmVmTlpkWmg2ZEgzcTV5aE1ONEZvbkc1UGtHaTh0ODlJTk5Ub3pkaW1IaWRZWmZ2NDk0eGd3M194WTladkJSUDhUVE5OeG9CYlBnZDRpRjBZQ0hLY2l0WkU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
+
+Bron: [de Stentor](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3FwUFBMM3FjNFU1YVhUVU45TnJlODlROEplV2pZSmJYQlZRMlV4TlhHMzNhNFZ1T1N6eWY4cEkzVXpNVUNVWWlVcDVUaUJVVHIxZkpSY1Nma0J1LVFlWTNaaVkwNmNiT0paRENMd0RuMEhuSFRrSmVmTlpkWmg2ZEgzcTV5aE1ONEZvbkc1UGtHaTh0ODlJTk5Ub3pkaW1IaWRZWmZ2NDk0eGd3M194WTladkJSUDhUVE5OeG9CYlBnZDRpRjBZQ0hLY2l0WkU?oc=5) · [AD.nl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnhvNnJvbEc0QXg5Tmtob3gyX0haNnNNa3V4WFRGZE1VNzBOV3g4TzNZZm1zbG5NWHpmb3l1RUlXWlFORzRyd01IYXROSHZMb0txM3VaZzQ2M3dTaFpZRlVrQWVMYzNXemxFQlhPTW1wOEZQUWFwTTFxaTFUMGtLYmc5WnZnSW9Ub2xtVUlYQkF1ZGVNN0JjRXJNSTdEM3c2by1mRTRtQUFFQ0NRSHJWdTBTbWVmWXhuVWhHcFhybnMtRjQ?oc=5)
+
+---
 
 ### [Nieuwe horrorfilm 'Monitor' jaagt fans angst aan met wel heel bijzondere marketingcampagne](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1hJVzd3WkVhMHdLMk1qVi1HdVQ5MHZWT0Z2aFpMZmtJUEVPYVc4Y1ZrdUVDU3hpaDl5WXU2YzhidkxPRmlZZ19ZUVQ4MVQ5RC0wbG5WckhWYXlXakNWRHJteXIwd3hSSm0wWjVmTlB3UGNxNWNwZm1pUk5Bd1g1LS1IRjRsemp1SjNJODJ6aEM1UWN2THltSWRqM003RUhHX3lZVTlB?oc=5)
 
@@ -463,76 +533,6 @@ Bron: [1Twente](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYk1hRnNRNEN
 <span class="news-basis">Verband: “angststoornis” → oorspronkelijke indicatie</span>
 
 Bron: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1ZOcnNJaS1jM2p3UFpOdnJpYmVnUUtzLVlrWXpwSjY2eXc0SDhyUFk4M3ptNTIyWlRsLVhsUjFQSjdOQU9pZnplbGZvMmtNS2VfLXFNRHZYaGhITlhXSGVNYWFobmtZZ3UxYzczRVZtampoSXpja2ZsZVA2SVZ6ek5Sd1BrU25UTHBNZS1NSUlKMmQz?oc=5)
-
----
-
-### [Quantum-angst bracht Bitcoin aan het wankelen in december: experts delen verwachtingen voor 2027](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jYXIyalhJVEJ6V29lcHVMNGMzaFBQZ2FZZW1EUEg1RTZ0Y0VNbjF4Z1FKUlJVREtHZjdfQmNjQmJPUW5yWjh2dldIZWZTVTA3eUxkN01hZzJUbE9fS1F2eEFHZUctX2Z5dkVWdUdkeGdhM3RMX21OaFlMQlVtTjQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [BeInCrypto](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jYXIyalhJVEJ6V29lcHVMNGMzaFBQZ2FZZW1EUEg1RTZ0Y0VNbjF4Z1FKUlJVREtHZjdfQmNjQmJPUW5yWjh2dldIZWZTVTA3eUxkN01hZzJUbE9fS1F2eEFHZUctX2Z5dkVWdUdkeGdhM3RMX21OaFlMQlVtTjQ?oc=5)
-
----
-
-### [Jonge christenen in Myanmar durven geen kerstliederen meer te zingen uit angst voor ontvoering](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUE9ncVFLel91c0h3SlcyMjg1RF9JSmNEa2pYb19aRDZwdDl3MmMyVDZhbVRsOHIxY0tzMXllUzR2aFl2cVRMZl9NMDVqRjFSQ2Jsd1d0TWtGUHdnWWl5Vk9NYnRIdjd0bTFCcVZKOTJYRHg1OXNvOGlPSVdOams1bHA4TVN0bGVhQk1FNlNLbFU5Nm53MDNrQUppMVduaE44YVhyTjNUNVNhYmxwa2UyYjhLRmxNSmRpZzhTMTBn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Cvandaag](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUE9ncVFLel91c0h3SlcyMjg1RF9JSmNEa2pYb19aRDZwdDl3MmMyVDZhbVRsOHIxY0tzMXllUzR2aFl2cVRMZl9NMDVqRjFSQ2Jsd1d0TWtGUHdnWWl5Vk9NYnRIdjd0bTFCcVZKOTJYRHg1OXNvOGlPSVdOams1bHA4TVN0bGVhQk1FNlNLbFU5Nm53MDNrQUppMVduaE44YVhyTjNUNVNhYmxwa2UyYjhLRmxNSmRpZzhTMTBn?oc=5)
-
----
-
-### [Na stilgeboorte van Guus (23+4) is Daphne opnieuw zwanger: 'Een zwangerschap vol geluk en angst' - J/M Ouders](https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWFzcUxwZ3gzek9vVmFrX29yMmFmd0U3MmZ3VnJnVFNKUVlLLVN3S1FMaE1RTGpSZFlpQ3M4M1prLVA4V0V3dk92dFZzOHZUUEhSVmlvb2VkdVljajFtS1pnd2VOLXVwaHVWMXhjajIzUjBqNmpzbXNDcFgyX2xsdEtfS09iS1hONkE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [J/M Ouders](https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWFzcUxwZ3gzek9vVmFrX29yMmFmd0U3MmZ3VnJnVFNKUVlLLVN3S1FMaE1RTGpSZFlpQ3M4M1prLVA4V0V3dk92dFZzOHZUUEhSVmlvb2VkdVljajFtS1pnd2VOLXVwaHVWMXhjajIzUjBqNmpzbXNDcFgyX2xsdEtfS09iS1hONkE?oc=5)
-
----
-
-### [Opvang voor queer jongeren dreigt te verdwijnen: 'Je ziet veel angst en verdriet' - Den Haag FM](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEpRM0tvSWFfbUd5LWo3c1Znemp6MldyOWJXaHkzeGVacjBKajVpSE1BZTYyVmEwamVBX0c0UldoTzRySFA4d0NtbjIyRGoxa1BnSTg2SDVsWUs3OEhrWGsyMTVPVWNqTUlSX29veUNBX1l6ZnlZTXJlNTZ3MDRuT2VDTTQyd1ZleGVzSUg3dXJjRmtLZ0hwNEFfTl9KR3ladEJsQnRITVJHTThfbllLV21RRVIzemc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [Den Haag FM](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEpRM0tvSWFfbUd5LWo3c1Znemp6MldyOWJXaHkzeGVacjBKajVpSE1BZTYyVmEwamVBX0c0UldoTzRySFA4d0NtbjIyRGoxa1BnSTg2SDVsWUs3OEhrWGsyMTVPVWNqTUlSX29veUNBX1l6ZnlZTXJlNTZ3MDRuT2VDTTQyd1ZleGVzSUg3dXJjRmtLZ0hwNEFfTl9KR3ladEJsQnRITVJHTThfbllLV21RRVIzemc?oc=5)
-
----
-
-### [Moderne waarschuwing voor de geestelijke gezondheid - Deel 2: Angststoornissen veroorzaakt door zelfonvolkomenheden en zelfopgelegde emoties](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2c5M1lHNmlBTDNmLUdjSEpQRHhCQUZhTlRYSDhUUENiVXdDUlRkUTVvbWxnX3pJWFlKVHBWZVlYWHZYd1M0UElacXhHc180Y1BtUjJFRzdkeWc4eVlkSl8ySS1JLWpyREtSajFtTE5wd05BaHk5cEl3aGVoSlJPd21wRmVZQXJOOTZnMTJIUFk5WmdwRlNSNGxnc3gyZkpTal9lVW5jelRfY3FuSHBSTDgwTHBFUnN6MlZmNVNoM3FmZnFuV1dxMDduTkJLZXZUNHRKVnlJVnZ3cjdXRFE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">angststoornissen</span>
-
-<span class="news-basis">Verband: “angststoornissen” → oorspronkelijke indicatie</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS2c5M1lHNmlBTDNmLUdjSEpQRHhCQUZhTlRYSDhUUENiVXdDUlRkUTVvbWxnX3pJWFlKVHBWZVlYWHZYd1M0UElacXhHc180Y1BtUjJFRzdkeWc4eVlkSl8ySS1JLWpyREtSajFtTE5wd05BaHk5cEl3aGVoSlJPd21wRmVZQXJOOTZnMTJIUFk5WmdwRlNSNGxnc3gyZkpTal9lVW5jelRfY3FuSHBSTDgwTHBFUnN6MlZmNVNoM3FmZnFuV1dxMDduTkJLZXZUNHRKVnlJVnZ3cjdXRFE?oc=5)
-
----
-
-### [Bitcoin verliest helft van waarde: ‘Veel angst in de markt’](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUVMUGVoaWdyakhKNC1xV0JzbVpKZENCdDVtdFBIZWRKeEtpRUxiTmNpUl8tbmZraVFHamdMUDBVY2t0YzA3OFN4ekpka1VoMkN2SjFtd05FWjBpLW9uM3VBU1Z5RUh5ODk2aFBWQWU1NDhybVhtOU1RTGZXZTFIUUR5WkVXNDRQTkJxcnB1bW1nY2piVDlad3RTaXpqZ1RIUmc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [bnr.nl](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUVMUGVoaWdyakhKNC1xV0JzbVpKZENCdDVtdFBIZWRKeEtpRUxiTmNpUl8tbmZraVFHamdMUDBVY2t0YzA3OFN4ekpka1VoMkN2SjFtd05FWjBpLW9uM3VBU1Z5RUh5ODk2aFBWQWU1NDhybVhtOU1RTGZXZTFIUUR5WkVXNDRQTkJxcnB1bW1nY2piVDlad3RTaXpqZ1RIUmc?oc=5)
-
----
-
-### [Uit angst voor geldvlucht weigert butlerschool in Limburg werkneemster vergoeding te betalen na onterecht ontslag - De Limburger](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb1d5NVQ5TnRodDJSM1IyZlVQVHl4bDFMbmZ2ZWdOQ18yUjVERl9uRWxWX05MQVc4TTgwYU4zaFJMMU5ob0pVdG9nQlB5OWpGS0J1RkQ5WldFTVhVaXFWT1NOWHpYenRmNFBPc1NGQWlrVDYxaDR1VlRjckJ5cU9IWXdVcFJlLXRTWUxNZHRHSzZQMFRrVHZUcGdnMHYyTFlzSVV2UHJRdDRadlEwMEttTDMzSVYtQTdvZTlKNGFGSTJ0NGlDQUhRdW1ob0dXdXBmaWgyX2JNeWdGM25KWmhVUWhQQTBZdERwMTgwbEFpWmRrOWto?oc=5)
-
-2026-12-16 <span class="news-indication-tag">angst</span>
-
-<span class="news-basis">Verband: “angst” → oorspronkelijke indicatie</span>
-
-Bron: [De Limburger](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb1d5NVQ5TnRodDJSM1IyZlVQVHl4bDFMbmZ2ZWdOQ18yUjVERl9uRWxWX05MQVc4TTgwYU4zaFJMMU5ob0pVdG9nQlB5OWpGS0J1RkQ5WldFTVhVaXFWT1NOWHpYenRmNFBPc1NGQWlrVDYxaDR1VlRjckJ5cU9IWXdVcFJlLXRTWUxNZHRHSzZQMFRrVHZUcGdnMHYyTFlzSVV2UHJRdDRadlEwMEttTDMzSVYtQTdvZTlKNGFGSTJ0NGlDQUhRdW1ob0dXdXBmaWgyX2JNeWdGM25KWmhVUWhQQTBZdERwMTgwbEFpWmRrOWto?oc=5)
 
 ---
 

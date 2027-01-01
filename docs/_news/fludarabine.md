@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Fludarabine. 10 voorspelde indicaties."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over Fludarabine
@@ -74,6 +74,16 @@ Bron: [Libelle](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWFfZ1oycDB
 
 ---
 
+### [Een wonderbaarlijke redding: een 4 dagen oude babyjongen met een tumor van 2,1 kg.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX3NGUDQ2RDBtd3Q3WHMtVHhIU3J5U2VKcDJ1bS1xZXRHYmE1ZUg2X1ZUZWtTQ1RMZjFFdlF3STJhMHY2ZHR5VHhTZTZiMVQ1cmljZjk5WXBnZFB6VGlYTjJueGFaX2ppMUtRaHF3TTc1TjAzcEFKYnJSVjlfT3RtMnVHdjBPdWRO?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX3NGUDQ2RDBtd3Q3WHMtVHhIU3J5U2VKcDJ1bS1xZXRHYmE1ZUg2X1ZUZWtTQ1RMZjFFdlF3STJhMHY2ZHR5VHhTZTZiMVQ1cmljZjk5WXBnZFB6VGlYTjJueGFaX2ppMUtRaHF3TTc1TjAzcEFKYnJSVjlfT3RtMnVHdjBPdWRO?oc=5)
+
+---
+
 ### [Gasten die te maken hebben met kanker, zeggen tegen Annemieke: ‘Jullie maken me niet beter, maar ik voel me wel lichter’ - de Stentor](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVhMUXB1MjZjdGtaMmN6bnBYQmhjOEo0R3V0bTJmczZYaGlEeUlzUTFoWTNkWFRsTmlUWGxoVWVxRmhROGRETFRhcmVfVEt5enhYUXpaSnMwOGFTY21HbDV3dHdSZmRuU2N1R0ZBSS1zRXhOanp2S1lFSy1uelBMcjRXbUFNZ1loTGZhREZycmRLY2xtWFdUeE1MaFRYUDFQcGktSTMtZXpDRjczN3NXdUJpWWhDTWVDSWVQandqdGNVQ2FNX1p5anpDRHFhekV4UE15VXZ4azdBdk9HZ3lSbDVxUVZFSk9jWFpRcWdhLW9EQQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">kanker</span>
@@ -101,6 +111,16 @@ Bron: [National Geographic](https://news.google.com/rss/articles/CBMiigFBVV95cUx
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
+
+---
+
+### [Een vier dagen oude baby heeft een gigantische tumor die meer dan de helft van zijn lichaamsgewicht weegt.](https://news.google.com/rss/articles/CBMingFBVV95cUxNVjRmLXJGQlM3WDIxdEV2VlMyWTJNMkJRV2tEbVFnd3VlMmhTdV9pYzYwak10U2hkN2k4WTRhU180LWJPLUJ1NG01NEtiRkM2MFVrYzdicWFocl9YMThaRHhlWnBYMGxYc014T285TW0yc3F2cXNzMHZ5TFBadkdMYnNUbzhBZVNHMVpndjRFVDU2SGJPV1kyUmpsRGdwQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Verband: “tumor” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNVjRmLXJGQlM3WDIxdEV2VlMyWTJNMkJRV2tEbVFnd3VlMmhTdV9pYzYwak10U2hkN2k4WTRhU180LWJPLUJ1NG01NEtiRkM2MFVrYzdicWFocl9YMThaRHhlWnBYMGxYc014T285TW0yc3F2cXNzMHZ5TFBadkdMYnNUbzhBZVNHMVpndjRFVDU2SGJPV1kyUmpsRGdwQQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9uR3llSVdq
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
 
 Bron: [GVA](https://news.google.com/rss/articles/CBMijwJBVV95cUxQX3ZTZUJ1TE96elpfYW5zRmV0a0FoRWd5a1ZxdjMtU2E5MzUwM0VMam05MVkxcHMyTlBPRzZHc2g0Qm82VVdQbWNYUkxJMWhiME1PSUdpeHdZZWpKMVpiVlg4dEFiMDlPWHQ2Q0lUMGNxbUl0N3IzZ0lJREhGLXZYOVFLWS1BLVhySll1T3QxazBUUFJsV0x1YmtCTFdLZ0pDZkxyVWJyeTdKUzlZR1c0UTJVbGVzajdPNGpBb1RjTkI2a3Z5dUY4QzIyYTFWZnFvZ1Uxa1JzUkxCRmV0RVA4YmY5SzlSTTdrNDdGbks4ZUV2dlJvaGJnVlkzeXQ0MjJNQk8tS1RtTzZhcTFuaDZN?oc=5)
-
----
-
-### [Josefien heeft kanker en moest hondje laten inslapen: 'Het is een leeg gevoel' - Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
-
-2026-12-20 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2pZeTB3QTNlWWRqUlpidmdEazB3cHl4QnBJcklwdVBHSEpKbFM1QkFkTUdaWVhkQldvWFBHcU1Vb044cnpCdnZIV2M3c1hIczMwWUNkNDlzV2NLdGJLSU52cmpmT0FWbUpZYUdxZ3NqbGNoSEtqY2Rlam80U3QyMUh4YnZqdG9sY2lPN09qNVZhRDVUUzRUNzFwX1ZfemxRWEJtTHpQY2xJTkUxbThiQlVZMm1B?oc=5)
-
----
-
-### [Claudia heeft kanker en gaat naar Mexico voor behandeling: 'Je bent daar geen protocol'](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “Plasmacelmyeloom (plasma cell myeloma)” (L2)</span>
-
-Bron: [L1](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5)
 
 ---
 

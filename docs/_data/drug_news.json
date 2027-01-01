@@ -108,7 +108,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
       "count": 44
     },
     {
@@ -193,12 +193,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Nieuws over Bicalutamide",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 27
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
@@ -637,7 +637,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
       "count": 44
     }
   ],
@@ -707,7 +707,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
       "count": 44
     },
     {
@@ -800,12 +800,12 @@
     {
       "url": "/news/felbamate/",
       "title": "Nieuws over Felbamate",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/fentanyl/": [
@@ -1059,13 +1059,13 @@
       "count": 50
     },
     {
-      "url": "/news/trigeminal-neuralgia/",
-      "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
-      "count": 2
-    },
-    {
       "url": "/news/epilepsy/",
       "title": "Nieuws over epilepsie (epilepsy)",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
       "count": 1
     }
   ],
@@ -1473,12 +1473,12 @@
     {
       "url": "/news/primidone/",
       "title": "Nieuws over Primidone",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "Nieuws over aangezichtspijn (trigeminal neuralgia)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/propofol/": [
@@ -1675,12 +1675,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Nieuws over Topotecan",
-      "count": 27
+      "count": 32
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "Nieuws over borstkanker (female breast carcinoma)",
-      "count": 27
+      "count": 32
     }
   ],
   "/drugs/tramadol/": [
@@ -1792,7 +1792,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "Nieuws over bloedkanker (myeloid leukemia)",
+      "title": "Nieuws over leukemie (myeloid leukemia)",
       "count": 44
     },
     {

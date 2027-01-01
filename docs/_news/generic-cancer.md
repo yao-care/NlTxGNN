@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over kanker. 50 berichten, 8 gerelateerde geneesmiddelen."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nieuws over kanker
@@ -63,6 +63,14 @@ Bron: [Libelle](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWFfZ1oycDB
 
 ---
 
+### [Een wonderbaarlijke redding: een 4 dagen oude babyjongen met een tumor van 2,1 kg.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX3NGUDQ2RDBtd3Q3WHMtVHhIU3J5U2VKcDJ1bS1xZXRHYmE1ZUg2X1ZUZWtTQ1RMZjFFdlF3STJhMHY2ZHR5VHhTZTZiMVQ1cmljZjk5WXBnZFB6VGlYTjJueGFaX2ppMUtRaHF3TTc1TjAzcEFKYnJSVjlfT3RtMnVHdjBPdWRO?oc=5)
+
+2026-12-30
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX3NGUDQ2RDBtd3Q3WHMtVHhIU3J5U2VKcDJ1bS1xZXRHYmE1ZUg2X1ZUZWtTQ1RMZjFFdlF3STJhMHY2ZHR5VHhTZTZiMVQ1cmljZjk5WXBnZFB6VGlYTjJueGFaX2ppMUtRaHF3TTc1TjAzcEFKYnJSVjlfT3RtMnVHdjBPdWRO?oc=5)
+
+---
+
 ### [Gasten die te maken hebben met kanker, zeggen tegen Annemieke: ‘Jullie maken me niet beter, maar ik voel me wel lichter’ - de Stentor](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVhMUXB1MjZjdGtaMmN6bnBYQmhjOEo0R3V0bTJmczZYaGlEeUlzUTFoWTNkWFRsTmlUWGxoVWVxRmhROGRETFRhcmVfVEt5enhYUXpaSnMwOGFTY21HbDV3dHdSZmRuU2N1R0ZBSS1zRXhOanp2S1lFSy1uelBMcjRXbUFNZ1loTGZhREZycmRLY2xtWFdUeE1MaFRYUDFQcGktSTMtZXpDRjczN3NXdUJpWWhDTWVDSWVQandqdGNVQ2FNX1p5anpDRHFhekV4UE15VXZ4azdBdk9HZ3lSbDVxUVZFSk9jWFpRcWdhLW9EQQ?oc=5)
 
 2026-12-30
@@ -84,6 +92,14 @@ Bron: [National Geographic](https://news.google.com/rss/articles/CBMiigFBVV95cUx
 2026-12-30
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHR3dDBhb1dKdFlkeUJXMnoydTNZOUtoTjNiNVl6eXdrNGlneE04Mm5rdmhxcEdCc1kwT1ZhMzVOVnR6SElPLXpGRnA2UVZBSnd3U3YzUUVzdDhGeHBweGxLc3hvaVZoSFA5QU5tNUlGVDROZ3RTOTI2QmxIcmVvZTczM2RUTzBtYlFDXzFkdXBwTlpfcE40ZEFKWQ?oc=5)
+
+---
+
+### [Een vier dagen oude baby heeft een gigantische tumor die meer dan de helft van zijn lichaamsgewicht weegt.](https://news.google.com/rss/articles/CBMingFBVV95cUxNVjRmLXJGQlM3WDIxdEV2VlMyWTJNMkJRV2tEbVFnd3VlMmhTdV9pYzYwak10U2hkN2k4WTRhU180LWJPLUJ1NG01NEtiRkM2MFVrYzdicWFocl9YMThaRHhlWnBYMGxYc014T285TW0yc3F2cXNzMHZ5TFBadkdMYnNUbzhBZVNHMVpndjRFVDU2SGJPV1kyUmpsRGdwQQ?oc=5)
+
+2026-12-30
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNVjRmLXJGQlM3WDIxdEV2VlMyWTJNMkJRV2tEbVFnd3VlMmhTdV9pYzYwak10U2hkN2k4WTRhU180LWJPLUJ1NG01NEtiRkM2MFVrYzdicWFocl9YMThaRHhlWnBYMGxYc014T285TW0yc3F2cXNzMHZ5TFBadkdMYnNUbzhBZVNHMVpndjRFVDU2SGJPV1kyUmpsRGdwQQ?oc=5)
 
 ---
 
@@ -420,22 +436,6 @@ Bron: [Omroep West](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3dqM2p
 2026-12-19
 
 Bron: [L1](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVhpNGV5c3hhY3NuM3p6N3hYYnNJZEwwZ0xzZkhnNGxGbnZmYmkwbFFrRHhUeWd2OFczQ2VGelgyT0ZRa3ZjMzhjLWFHNVVOUy15VGxqYjFMRzF5YnNBcHJjb2RjZGtfV0NmWXJmQldVT29FdHFrdGdyejItODlVVXNoNTktOVZIaE1JVXhFV3JHUTUzenZFM2ZPUmE0VlZEalhpaWR6UTA3MFl1dWVSbVB5T01rd2luRzJpZTNB?oc=5)
-
----
-
-### [Kanker door stress en een verbrande huid door zonnebrandcrème? Ook Limburgers verkopen onwaarheden online: ‘Veel mensen hebben een slechte bullshitdetector’ - De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
-
-2026-12-19
-
-Bron: [De Limburger](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSEtkYVFQemlWWDk5VmZYR0ZVY3V0eUNubl9CTUR2MXZiSEJLZXl5RmNjWXh0aTJlb0M4bUlwUWFHTF9CT2VvNGRxV1lKMV9rYTU2a2F6S1U1WGtvbzFZODZoRFEtb2YxU0FuNkxyUldTWmdxRUVNR3NOVWhkMkhveFhualdtWS0wVkFXUmxWVkZvcjJWSkdkNEpDeGhFR0R5UmY2RUo2VmU3MExNamRBLU44dUs3ZS1zNHgweWJZRE5Ua29fcHdGZ08yZkJPUXp4TzNFSG5wdlY1SDhvaGxtRTJfSTdlaC1sRW00SXBIR0IzWG4tMTlXNUhSbUhzancxeUI0cmxTams3SzQ0UUgzMEJoQ0piNlBVWFlXOWVHcThRaXlSZDVVVWVSODBiVGc?oc=5)
-
----
-
-### [Amerika keurt nieuwe bloedtest goed die meerdere vormen van kanker kan opsporen](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
-
-2026-12-19
-
-Bron: [Bright](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmZLS3RITG9fTDVfeWkwZnd2cnpmTUM1VkphM3Z3WHh6Q2dlX2M2Z0o5QjJCSVI1MThLbWN2T19jQkFGUU81SjhzY18zaVQwdzRCSEY2dnRrTTV2SDhrUEdZRVB2RUVsYmRhdXVoZS13aWpNX0RoSXJWZnZwZng2T29WZ19yek51MkFZLWY0endrLS12VEhnVVR2THdPSC1vb2FpazRKajdTdlJCSkJ3bTZiMDZQcmdtZWgyMkx3?oc=5)
 
 ---
 

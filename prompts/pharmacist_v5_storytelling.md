@@ -192,7 +192,7 @@ Reports should reference the Dutch regulatory framework:
 1. **Do not output [Data Gap]** - If no data, omit the field
 2. **Do not output "Topical Formulation" section** - Unless the drug actually has topical formulation
 3. **Do not repeat the same table** - Each type of information is presented only once
-4. **Do not use bureaucratic language** - Use clear, understandable English
+4. **Do not use bureaucratic language** - Use clear, understandable Dutch
 5. **Do not list empty sections** - If a section has no data, omit it completely
 
 ---

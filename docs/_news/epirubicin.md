@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Epirubicin. 7 voorspelde indicaties."
 permalink: /news/epirubicin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nieuws over Epirubicin
@@ -40,6 +40,16 @@ Deze pagina combineert de door AI voorspelde indicaties voor Epirubicin met het 
 </div>
 
 ## Gerelateerd nieuws (50)
+
+### [Langdurige bot- en gewrichtspijn bij kinderen kan een waarschuwingssignaal zijn voor acute leukemie.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNZlNjMzhSTTNHeDBCMFljU1RnTFNjMDYzYkZGZzVaVVZkS2daY1YxUGozNkg5WUpXSXl5NnRzSm5aTU1vUkk2X0l1dGNIeDZqYTZHakVjbEcySTdzRnZkZUFxWkdYajFBVVd6eTEtVDBrTk9nOFdNU2EyNzY5QU5CcXlRU204dw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">leukemie</span>
+
+<span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
+
+Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNZlNjMzhSTTNHeDBCMFljU1RnTFNjMDYzYkZGZzVaVVZkS2daY1YxUGozNkg5WUpXSXl5NnRzSm5aTU1vUkk2X0l1dGNIeDZqYTZHakVjbEcySTdzRnZkZUFxWkdYajFBVVd6eTEtVDBrTk9nOFdNU2EyNzY5QU5CcXlRU204dw?oc=5)
+
+---
 
 ### [Vervuilde binnenlucht veroorzaakt jaarlijks miljoenen sterfgevallen en verhoogt risico op longkanker - Newsmonkey -](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWFOZndwd054WGpDY1JTd0tMRWoxcmNpYUxQeVZlMy1vSTFWV1ByYV9kZFNzOHhCM1g5eV9YQ3pZSS1EdHVCZ3piT0t6T19SZThRdVV1WTdySU5aS1BYYjRjZkF1a2h3eUJfd1FxZEtvS3MwQllTckItNy1QT1VnS1BrZUFhQWlUSU04dk5yamtYZFFLd1NpM0w3cGNJZ2thRjNPUGhqaU9mN1hONUhOOERrTVowOTF0bEFwcnNzcGY?oc=5)
 
@@ -528,16 +538,6 @@ Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGdKOTVv
 <span class="news-basis">Verband: “leukemie” → voorspelde indicatie “myeloïde leukemie (myeloid leukemia)” (L5)</span>
 
 Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTms5OVFYMU8wQU8tNEhtSGVRMWp4TzhJZU41N3lZOFRjVllydkJrZFlCV2pNVUxxQjJMcFRzYXN5TDNUaTlRSy13UnVncXpkTzhBS2ljNGxvOWM1YXkxa2FrSWZNQnNBSHRtV21QUkxHRmxtNzJMeWNzUVBScVlOaEVlNlUyaVF0UGZSUVVEXzNPZUItMEhyazBSaHQ4RFpuYWpR?oc=5)
-
----
-
-### [Aanhoudende droge hoest, gevolgd door een medisch onderzoek waarbij gelijktijdig twee soorten longkanker werden vastgesteld.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTThsb2hvUmFYWHFxbXpfRnMyRDJDV3VHLVpCTHFwVDBkaUJuMVBwc3M0RDlBRUMwUHJMcUVlMHJRdEFVRU14NXFzdHBMVXBfVGEwel9XbHhrTkVwQl83bmM4bE9zaEN6V2tnX3BGSzEtVDdjVUExYUQ4VG9HQVczQzdMeEQtbm1seXRuWTg4S1JoMzJSTm5n?oc=5)
-
-2026-12-12 <span class="news-indication-tag">longkanker</span>
-
-<span class="news-basis">Verband: “longkanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L5)</span>
-
-Bron: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTThsb2hvUmFYWHFxbXpfRnMyRDJDV3VHLVpCTHFwVDBkaUJuMVBwc3M0RDlBRUMwUHJMcUVlMHJRdEFVRU14NXFzdHBMVXBfVGEwel9XbHhrTkVwQl83bmM4bE9zaEN6V2tnX3BGSzEtVDdjVUExYUQ4VG9HQVczQzdMeEQtbm1seXRuWTg4S1JoMzJSTm5n?oc=5)
 
 ---
 

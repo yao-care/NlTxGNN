@@ -5,7 +5,7 @@ parent: Gezondheidsnieuws
 nav_exclude: true
 description: "Gezondheidsnieuws over Cytarabine. 9 voorspelde indicaties."
 permalink: /news/cytarabine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nieuws over Cytarabine
@@ -63,6 +63,16 @@ Bron: [HLN](https://news.google.com/rss/articles/CBMimAJBVV95cUxOeXZlSXI2ZkFMRWV
 
 ---
 
+### [Vzw SuperNils lanceert applicatie voor jongvolwassenen met kanker: “Nils zou zo fier zijn”](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeUVpN290RkllNjZDUWlLVk1GZ1JadE0ycnh5dXB1MUJRVGhSQUNKeGhBeE5YRThkZXVZb1dKUGhfUkJqRWNlY2NyeW1uaEpFQ2lFX244cU82anhKWGhZd3pETnZmb3Q3ZDhUOURtV2hyOWkyNWFVZEpKT0RiWU90THdhOE1UVHJyOFZHZ0M5cUZOQmJQTXYtMVpQNFpNQWxrM2Fqbm5UeVJ4ZW9RVi1Nd2k5TXJFeDQxamJ5MFgxTUh5UEVkZ0xJRV9NSkdYVFl5aVNMbXoxUEpMMjJkc3JmdXpwZEhTSjZCcFZaSzFNTFNveWJZellV?oc=5)
+
+2027-01-01 <span class="news-indication-tag">kanker</span>
+
+<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
+
+Bron: [GVA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeUVpN290RkllNjZDUWlLVk1GZ1JadE0ycnh5dXB1MUJRVGhSQUNKeGhBeE5YRThkZXVZb1dKUGhfUkJqRWNlY2NyeW1uaEpFQ2lFX244cU82anhKWGhZd3pETnZmb3Q3ZDhUOURtV2hyOWkyNWFVZEpKT0RiWU90THdhOE1UVHJyOFZHZ0M5cUZOQmJQTXYtMVpQNFpNQWxrM2Fqbm5UeVJ4ZW9RVi1Nd2k5TXJFeDQxamJ5MFgxTUh5UEVkZ0xJRV9NSkdYVFl5aVNMbXoxUEpMMjJkc3JmdXpwZEhTSjZCcFZaSzFNTFNveWJZellV?oc=5) · [Nieuwsblad](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWXJhdEZSNnJUbFJkeXR5Unh4bGVtcl9URk5ORXJrVUlXRDB1TkpkN0ZiQlV2bThDQlRhTk11aEk2YV9OcmdmLV9obUVDYTdSYUZUb3VmZ3JrVHVDYU9aX0NYeUR5MmczS2hwQnFnSUNoc1NYak5nT1d2akFZdG9lZ2RCTVYwM1NHeWxMdWFBbEw2dkRYWnNSdEx2UUx5Q3kzcS1NVFN3WGhQQTNGdy1VcGxUWGt0aWZoNzZ1b05GVGxmZDZWOTVQRGx1WjFuQTZuVzJ4VGtWdUI2bGhxelpDY1lIZHo?oc=5)
+
+---
+
 ### [Kasper (64) werd ongeneeslijk ziek, maar vond zijn leven terug: 'Ik ben niet mijn kanker' - RTV Utrecht](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFp5cTBJb2ZPam5CU1RaSEJFNFJXZExXMVcwMVBWVUhDZU9KQkU5QWMwSVdTTFFHUV9vTXp6LXdWUHAtVkFfT200bTJEazVTU1E2RGNvak1rNW9JdTJYWVJLbEFhSmxrT0VNSzc3LThGMV9LeTZxRGhlX2ZPU1FObThzOXdpTml1TEUwdV9fbzRQN0JsVzFGMW83b0pNRHYxZVZJYlU3aWlHZEtselhSV0ZqRks2U2RONENwc2YzY3pPQQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">kanker</span>
@@ -70,16 +80,6 @@ Bron: [HLN](https://news.google.com/rss/articles/CBMimAJBVV95cUxOeXZlSXI2ZkFMRWV
 <span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
 
 Bron: [RTV Utrecht](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFp5cTBJb2ZPam5CU1RaSEJFNFJXZExXMVcwMVBWVUhDZU9KQkU5QWMwSVdTTFFHUV9vTXp6LXdWUHAtVkFfT200bTJEazVTU1E2RGNvak1rNW9JdTJYWVJLbEFhSmxrT0VNSzc3LThGMV9LeTZxRGhlX2ZPU1FObThzOXdpTml1TEUwdV9fbzRQN0JsVzFGMW83b0pNRHYxZVZJYlU3aWlHZEtselhSV0ZqRks2U2RONENwc2YzY3pPQQ?oc=5)
-
----
-
-### [VIDEO. Vzw SuperNils lanceert applicatie voor jongvolwassenen met kanker: “Nils zou super fier zijn”](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWXJhdEZSNnJUbFJkeXR5Unh4bGVtcl9URk5ORXJrVUlXRDB1TkpkN0ZiQlV2bThDQlRhTk11aEk2YV9OcmdmLV9obUVDYTdSYUZUb3VmZ3JrVHVDYU9aX0NYeUR5MmczS2hwQnFnSUNoc1NYak5nT1d2akFZdG9lZ2RCTVYwM1NHeWxMdWFBbEw2dkRYWnNSdEx2UUx5Q3kzcS1NVFN3WGhQQTNGdy1VcGxUWGt0aWZoNzZ1b05GVGxmZDZWOTVQRGx1WjFuQTZuVzJ4VGtWdUI2bGhxelpDY1lIZHo?oc=5)
-
-2027-01-01 <span class="news-indication-tag">kanker</span>
-
-<span class="news-basis">Verband: “kanker” → voorspelde indicatie “kleincellig longcarcinoom (small cell lung carcinoma)” (L3)</span>
-
-Bron: [Nieuwsblad](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWXJhdEZSNnJUbFJkeXR5Unh4bGVtcl9URk5ORXJrVUlXRDB1TkpkN0ZiQlV2bThDQlRhTk11aEk2YV9OcmdmLV9obUVDYTdSYUZUb3VmZ3JrVHVDYU9aX0NYeUR5MmczS2hwQnFnSUNoc1NYak5nT1d2akFZdG9lZ2RCTVYwM1NHeWxMdWFBbEw2dkRYWnNSdEx2UUx5Q3kzcS1NVFN3WGhQQTNGdy1VcGxUWGt0aWZoNzZ1b05GVGxmZDZWOTVQRGx1WjFuQTZuVzJ4VGtWdUI2bGhxelpDY1lIZHo?oc=5) · [GVA](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdUQtT19MMG9zaFgyYlBpcnZtSGtBakZZblRvOGxJSjNFMkRZOWRkZDFtMUlXN0UyczBMbGVqQ0J4RndRMnBVTXdsQUdnSmg2RzNFR2tPTlJVRXU4Q0pxTy10ZkQwbmYzSUZvMWJsem1ZUTdwTU9FS2RBakZHY1dyTWdjZGdvYy1ISTFxVWZfYVNYQW5UWVJsM3VoSHlvZE9CNWMxQ0t0cnhyb1pkUTVIT0s1b3pxc0lITXh1dkJFVGVDSFctTUZVMlllWFp5RWtqNlVwYURNR3pEN0ZkY1M0U0U2QXpMdWVNNDJfVTlvdm55eU8tbEx4TDcxaw?oc=5)
 
 ---
 
